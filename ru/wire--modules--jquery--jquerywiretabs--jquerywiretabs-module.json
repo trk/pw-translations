@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Jquery/JqueryWireTabs/JqueryWireTabs.module",
+    "textdomain": "wire--modules--jquery--jquerywiretabs--jquerywiretabs-module",
+    "translations": {
+        "4778324acb050ad87cef45324610ff81": {
+            "text": "Плагин jQuery Wire Tabs"
+        },
+        "9fdc49adcef1b65060a39f7a096d09e2": {
+            "text": "Предоставляет плагин jQuery для создания вкладок в ProcessWire."
+        },
+        "d9f813a897729ef85bdc36fe6f9bc91a": {
+            "text": "Запоминать положение вкладок между запросами?"
+        },
+        "6e7b34fa59e1bd229b207892956dc41c": {
+            "text": "Никогда"
+        },
+        "3f8dfcf012a1f2c00ebbe7cc3fe0f265": {
+            "text": "Только после отправки формы"
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Всегда"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCheckbox/InputfieldCheckbox.module",
+    "textdomain": "wire--modules--inputfield--inputfieldcheckbox--inputfieldcheckbox-module",
+    "translations": {
+        "4f8222964f9a317cef99dddc23a121bd": {
+            "text": "Onay Kutusu"
+        },
+        "9c5373f59e41806b9e3e6f204b184bdc": {
+            "text": "Tekli onay kutusu anahtarı"
+        },
+        "2627637e263ef687fa978b576580b8b1": {
+            "text": "İşaretli"
+        },
+        "170635e560a679be3d1a532e2979d08c": {
+            "text": "İşaretli değil"
+        },
+        "abef8912ef3f167ed726c6a56288dce5": {
+            "text": "Onay kutusu etiketi"
+        },
+        "ad96619d37c6ca42363be76aba496b26": {
+            "text": "Alan ve onay kutusu etiketlerinin ayrı olmasını istiyorsanız onay kutusunun yanında görünecek etiketi buraya girin."
+        },
+        "fee76a03fa4f7d7f0cbb391c9474316d": {
+            "text": "Belirtilmezse bunun yerine alan etiketi kullanılır."
+        },
+        "2b8f534fb1669b00aeefa701d92a6a4c": {
+            "text": "İşaretli Değer"
+        },
+        "bdbaf837c2e8cab5eeaef3e1bcf32084": {
+            "text": "\"1\" dışında bir değer girildiğinde, doğrudan onay kutusunun yanında etiket olarak görünür."
+        },
+        "d8a01fab2cac915857b85bc332ec5393": {
+            "text": "İşaretsiz Değer"
+        },
+        "371048ea93404f39d61ae613be3a0b36": {
+            "text": "Bu değer formun kendisinde değil, yalnızca sonuç kayıtlarında yer alır. Özel bir değer taşımasını istemiyorsanız boş bırakmalısınız."
+        }
+    }
+}

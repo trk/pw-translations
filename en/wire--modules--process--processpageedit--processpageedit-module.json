@@ -1,0 +1,644 @@
+{
+    "file": "wire/modules/Process/ProcessPageEdit/ProcessPageEdit.module",
+    "textdomain": "wire--modules--process--processpageedit--processpageedit-module",
+    "translations": {
+        "7ba9fe21b073af37b16f989e23112967": {
+            "text": "Unknown page",
+            "line": 407,
+            "comment": "Init error: Unknown page"
+        },
+        "b8e75fd085c6615286cee6fdc4e880ec": {
+            "text": "This page is locked for edits",
+            "line": 408,
+            "comment": "Init error: Page is locked"
+        },
+        "386397f000925f7d90c87a913a678eed": {
+            "text": "You don't have access to edit",
+            "line": 409,
+            "comment": "Init error: User doesn't have access"
+        },
+        "19959897b0f9d04ebbea294594c10f5d": {
+            "text": "This page might have one or more incomplete fields (attempt to save or publish for more info)",
+            "line": 410
+        },
+        "a9581db07856efb481fddef1b3e168f8": {
+            "text": "No page found",
+            "line": 559
+        },
+        "16e56a7f64aa21e73cf55bd8a6334cf8": {
+            "text": "%s + Exit",
+            "line": 708
+        },
+        "1040873c1bf94b1995201c648a15989d": {
+            "text": "%s + View",
+            "line": 715
+        },
+        "407911b74ab384304ea0190675a00894": {
+            "text": "%s + Add New",
+            "line": 724
+        },
+        "cc231fc91e42d1e391bbce1fc541959f": {
+            "text": "%s + Next",
+            "line": 731
+        },
+        "25ed18e06e982b711a80310caf119563": {
+            "text": "Page View",
+            "line": 782,
+            "context": "panel-title"
+        },
+        "43aaebd9ba4408c30e8e5164b4860ae6": {
+            "text": "Panel",
+            "line": 783,
+            "context": "view-label"
+        },
+        "c772431f8a16790370305c86f948c6f5": {
+            "text": "Modal Popup",
+            "line": 784,
+            "context": "view-label"
+        },
+        "c97f398820bf360b28776372f47a115a": {
+            "text": "New Window/Tab",
+            "line": 785,
+            "context": "view-label"
+        },
+        "7e7b8eaf9921d2a698937d925748e85b": {
+            "text": "Exit + View",
+            "line": 786,
+            "context": "view-label"
+        },
+        "109f29a4bda4c9b4a00ffd5452fe9515": {
+            "text": "Are you sure? An upload is currently in progress and it may be lost if you proceed.",
+            "line": 911
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Save",
+            "line": 924,
+            "comment": "Button: save"
+        },
+        "425fb24086db3ce13f4db8b65c055e11": {
+            "text": "This page incorrectly has trash status, please “save” to fix it",
+            "line": 1070
+        },
+        "a1c508c8dcf832bde214942a479c63e5": {
+            "text": "This page is in the Trash",
+            "line": 1072
+        },
+        "404dd23de1c6c7edc7927e5262b93a1b": {
+            "text": "Save + Keep Unpublished",
+            "line": 1096,
+            "comment": "Button: save unpublished"
+        },
+        "110a4b01beabd53b661a47d4b44bd7a8": {
+            "text": "Publish",
+            "line": 1104,
+            "comment": "Button: publish"
+        },
+        "f15c1cae7882448b3fb0404682e17e61": {
+            "text": "Content",
+            "line": 1150,
+            "comment": "Tab Label: Content"
+        },
+        "64e4aca4297806247f62a7b5f8cbd3df": {
+            "text": "Children",
+            "line": 1176,
+            "comment": "Tab Label: Children"
+        },
+        "9b30437c5e1e966fa90525c93356fd3f": {
+            "text": "Children / Subpages",
+            "line": 1200,
+            "comment": "Children field label"
+        },
+        "b5c4bc5ddd4b490f3e2bf5abc0945f1d": {
+            "text": "There are currently no children/subpages below this page.",
+            "line": 1204
+        },
+        "fcdd8c7fe4647ee6186ea45dd69d425d": {
+            "text": "Children are sorted by \"%s\", per the template setting.",
+            "line": 1208
+        },
+        "a13cc55582da47cab1f7cc7518700c6e": {
+            "text": "Add New Page Here",
+            "line": 1215,
+            "comment": "Button: add new child page"
+        },
+        "7e92f49c92e3f91ed88f03063fc34748": {
+            "text": "Sort Settings",
+            "line": 1227,
+            "comment": "Children sort settings field label"
+        },
+        "ea1a60a080fc428d2c18d9e6d33ded08": {
+            "text": "If you want all current and future children to automatically sort by a specific field, select the field below and optionally check the 'reverse' checkbox to make the sort descending. Leave the sort field blank if you want to be able to drag-n-drop to your own order.",
+            "line": 1229,
+            "comment": "Sort settings description text"
+        },
+        "7ddc881b8c4b63699dd8487273384a38": {
+            "text": "Children are sorted by",
+            "line": 1259,
+            "comment": "Children sort field label"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 1262
+        },
+        "20a90cbb1d0984f5ecf4fe0cf01fe47e": {
+            "text": "Manual drag-n-drop",
+            "line": 1264
+        },
+        "591acadb8502cd6db313b718df45a6f4": {
+            "text": "Native Fields",
+            "line": 1274,
+            "comment": "Optgroup label for sorting by fields native to ProcessWire"
+        },
+        "833956a760d996ae61ea8b385e9fb6f0": {
+            "text": "Custom Fields",
+            "line": 1288,
+            "comment": "Optgroup label for sorting by custom fields"
+        },
+        "d49042595c2674084c92d561b714d522": {
+            "text": "Reverse sort direction?",
+            "line": 1295,
+            "comment": "Checkbox labe to reverse the sort direction"
+        },
+        "f4f70727dc34561dfde1a3c529b6205c": {
+            "text": "Settings",
+            "line": 1320,
+            "comment": "Tab Label: Settings"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Template",
+            "line": 1440,
+            "comment": "Settings: Template field label"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Parent",
+            "line": 1501,
+            "comment": "Settings: Parent field label"
+        },
+        "1ad359c38781f8fc924a380559d60c42": {
+            "text": "Created by User",
+            "line": 1572
+        },
+        "e4d5ce77afa1ac8b139234c7e641d5cd": {
+            "text": "What pages link to this page?",
+            "line": 1610
+        },
+        "b9c25fdc76ccaff0426b33dc56852e77": {
+            "text": "Not listable",
+            "line": 1622
+        },
+        "60c6e03c99253b3bca28a08aa5102fdc": {
+            "text": "Found %d other page(s) linking to this one in Page fields or href links.",
+            "line": 1626
+        },
+        "bd3cc7d2c61580ec64f4225eae3a330e": {
+            "text": "(in page field)",
+            "line": 1631
+        },
+        "ccab4e644acf8e1bc8a9bef59f811803": {
+            "text": "(in href link)",
+            "line": 1632
+        },
+        "ea31b3f98bd7b1a8e71fad1f47ab4bae": {
+            "text": "%d additional pages not shown.",
+            "line": 1650
+        },
+        "3b3ad8a776bd0a0e7498a58c538a95b9": {
+            "text": "Did not find any other pages pointing to this one in page fields or href links.",
+            "line": 1653
+        },
+        "3efee15199d0046c4a68bd6c96c66800": {
+            "text": "What other URLs redirect to this page?",
+            "line": 1681
+        },
+        "c665039391ab01a70f17f05adcc566df": {
+            "text": "Whenever a page is moved or the name changes, we remember the previous location for redirects.",
+            "line": 1690
+        },
+        "d9a0149000506e68eb258bab1ef93e2f": {
+            "text": "Below is a list of URLs (paths) that automatically redirect to this page (using 301 permanent redirect).",
+            "line": 1691
+        },
+        "bc84a6916935bff7a425f45f894a18a6": {
+            "text": "You may delete any paths/URLs or manually add new ones.",
+            "line": 1692
+        },
+        "ea1056a7e305406e5662eb74ed8eb9f1": {
+            "text": "Delete",
+            "line": 1711,
+            "context": "prev-path-delete"
+        },
+        "c28806887f7038aa8c83cef389bfcec6": {
+            "text": "URL",
+            "line": 1724,
+            "context": "prev-path"
+        },
+        "a413997b3fa1374648ebd250435071c5": {
+            "text": "When",
+            "line": 1725,
+            "context": "prev-path-date"
+        },
+        "5ee35a979708ef27ee71dcc13f862da0": {
+            "text": "Language",
+            "line": 1729,
+            "context": "prev-path-language"
+        },
+        "1443a205d4656be20da9f81a5b7a5da9": {
+            "text": "Current",
+            "line": 1734,
+            "context": "prev-path-current"
+        },
+        "1324a129fbb956748409f981833c0736": {
+            "text": "No redirect paths",
+            "line": 1741
+        },
+        "9d76aca60838d896fb7754d4a890eb9d": {
+            "text": "Not yet",
+            "line": 1742
+        },
+        "593d4b34403b76f5c134df5b3c033420": {
+            "text": "Deleted redirect for previous URL: %s",
+            "line": 1755
+        },
+        "2623934b184a9c5b44a0c9992499b5f6": {
+            "text": "Parent",
+            "line": 1784,
+            "context": "prev-path-parent"
+        },
+        "ca2593b9cdd313f5fc57d68fb0e94470": {
+            "text": "Add new redirect URLs",
+            "line": 1795
+        },
+        "71fc4eb5d7649ced69d2936060e7774c": {
+            "text": "Enter additional paths/URLs (one per line) that should redirect to this page.",
+            "line": 1797
+        },
+        "1715e12396d2512d6a079d39809bd855": {
+            "text": "Enter the URL path only (i.e. “/hello/world/”), do NOT include scheme, domain, port, query string or fragments.",
+            "line": 1798
+        },
+        "05977549ad6511429ee4d274f710771d": {
+            "text": "Paths are relative to site root so do NOT include the %s subdirectory at the beginning.",
+            "line": 1801
+        },
+        "b74adc728406a06b4e47a2bcfd534281": {
+            "text": "To specify a language for the redirect, enter path/URL on line prefixed with language name:",
+            "line": 1809
+        },
+        "beb808c0ab58b957ea0350e633392cee": {
+            "text": "/your/%s/url/",
+            "line": 1812,
+            "comment": "/your/[language-name]/url/"
+        },
+        "ab2435deb08297062617b30c57c0ef9e": {
+            "text": "(for %s)",
+            "line": 1813,
+            "comment": "(for [language-title])"
+        },
+        "e638e85311e9a6c568c715cb46e7ac01": {
+            "text": "Added redirect: %s",
+            "line": 1832
+        },
+        "4ece098a04808389cd88f5e62f8a6fa0": {
+            "text": "Unable to add redirect %s because it appears to conflict with another path",
+            "line": 1837
+        },
+        "567d412904b379e49382b6e3b90881ca": {
+            "text": "Created by %1$s on %2$s",
+            "line": 1881,
+            "comment": "Settings: created user/date information line"
+        },
+        "1dec6a532601f755520b9567091e1bf8": {
+            "text": "Last modified by %1$s on %2$s",
+            "line": 1882,
+            "comment": "Settings: modified user/date information line"
+        },
+        "0b7b79dc6ffa228f9e59cecc61c4efb6": {
+            "text": "Published on %s",
+            "line": 1883,
+            "comment": "Settings: published information line"
+        },
+        "4059b0251f66a18cb56f544728796875": {
+            "text": "Info",
+            "line": 1887,
+            "comment": "Settings: Info field label"
+        },
+        "353fd9c25db4b85b975e2248cd165618": {
+            "text": "Page object class: %s",
+            "line": 1894
+        },
+        "5c3e31837320d9c2e9bf33224985ee6c": {
+            "text": "Meta (%d)",
+            "line": 1919
+        },
+        "8c81c7ed5763b0128bc201e43f76922a": {
+            "text": "To enable editing of meta data, see the page edit module [configuration](%s).",
+            "line": 1921
+        },
+        "fde804c5a8064267f627f04b171486e3": {
+            "text": "Meta data is currently accessible to superusers only.",
+            "line": 1924
+        },
+        "5eff9a4d2744aee530397babaaca9b24": {
+            "text": "To enable view or edit of page meta data (for superuser) see the page edit module [configuration](%s).",
+            "line": 1932
+        },
+        "b6755d218d5f4e1cef9cce9cc39aeda9": {
+            "text": "Meta",
+            "line": 1938
+        },
+        "621778cc3b883e89aa8347f48ed97328": {
+            "text": "What is page meta?",
+            "line": 1943
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Status",
+            "line": 1978,
+            "comment": "Settings: Status field label"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Delete",
+            "line": 2001,
+            "comment": "Tab Label: Delete"
+        },
+        "aa47bb0913144619a0a9abc59d59d6ed": {
+            "text": "Delete Permanently",
+            "line": 2012,
+            "comment": "Delete permanently checkbox label"
+        },
+        "7a289ea949902e8fa53efb4b3b4ccea0": {
+            "text": "Move to Trash",
+            "line": 2014,
+            "comment": "Move to trash checkbox label"
+        },
+        "62a92c8e1a013dc0c9a67f2769642e9f": {
+            "text": "Check the box to confirm that you want to do this.",
+            "line": 2018,
+            "comment": "Delete page confirmation instruction"
+        },
+        "70d9be9b139893aa6c69b5e77e614311": {
+            "text": "Confirm",
+            "line": 2019
+        },
+        "6e2e3de95055596f315a073f771342e3": {
+            "text": "This page may not be deleted at this time",
+            "line": 2029,
+            "comment": "Page can't be deleted message"
+        },
+        "2bd339d85ee3b33e513359ce781b60cc": {
+            "text": "Restore",
+            "line": 2053,
+            "comment": "Tab Label: Restore"
+        },
+        "0f9445b68a3d6fffc41f65efa9711f6e": {
+            "text": "Move out of trash and restore to original location",
+            "line": 2054
+        },
+        "514327d866bf40803bfdf3a678af92ba": {
+            "text": "Check the box to confirm that you want to restore this page.",
+            "line": 2069,
+            "comment": "Restore page confirmation instruction"
+        },
+        "d8514ace7bcb47e0d419377402b13142": {
+            "text": "The page will be restored to: **%s**.",
+            "line": 2070
+        },
+        "e6c6e3f3e972de9c735faefa037529ab": {
+            "text": "Original name will be adjusted from **%1$s** to **%2$s** to be unique.",
+            "line": 2072
+        },
+        "4351cfebe4b61d8aa5efa1d020710005": {
+            "text": "View",
+            "line": 2087,
+            "comment": "Tab Label: View"
+        },
+        "d2387a51d9f67d60dfc2cbb23bd04af2": {
+            "text": "Who can access this page?",
+            "line": 2114,
+            "comment": "Roles information field label"
+        },
+        "bbbabdbe1b262f75d99d62880b953be1": {
+            "text": "Role",
+            "line": 2138,
+            "comment": "Roles table column header: Role"
+        },
+        "36c2b914f293a142343cba0f3157d748": {
+            "text": "What they can do",
+            "line": 2139,
+            "comment": "Roles table colum header: what they can do"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(everyone)",
+            "line": 2153,
+            "comment": "Identifies who guest is (everyone)"
+        },
+        "e76ea9d62d4a434a98238f3ec7932075": {
+            "text": "all",
+            "line": 2203,
+            "context": "all permissions"
+        },
+        "802d4ac742bc4c352f14d68f10856b2d": {
+            "text": "Access is defined with this page’s template: %s",
+            "line": 2209,
+            "comment": "Where access is defined: with this page's template"
+        },
+        "890e4f4dd63b6c580cbf534f25914565": {
+            "text": "Access is inherited from page \"%1$s\" and defined with template: %2$s",
+            "line": 2211,
+            "comment": "Where access is defined: inherited from a parent"
+        },
+        "be308063778a2b4976cb94b0e8c7ee84": {
+            "text": "Viewable by its URL if page had a template file (it does not currently).",
+            "line": 2214
+        },
+        "241162af8106d33b2ef6c095a2af444a": {
+            "text": "Your changes were not saved because the submitted form could not be verified.",
+            "line": 2264
+        },
+        "df74a326081d841aef061c999c7979f3": {
+            "text": "Change: %s",
+            "line": 2318,
+            "comment": "Message shown for each changed field"
+        },
+        "c71458ba699635fcdbc6a15dd2b81c4c": {
+            "text": "Removed flagged status because no errors reported during save",
+            "line": 2333
+        },
+        "265dabf958cffe4bf96d445dcddf8678": {
+            "text": "%d change",
+            "line": 2356,
+            "plural": "singular"
+        },
+        "4e5878c0e4b4e901ee96c19e7fd05914": {
+            "text": "%d changes",
+            "line": 2356,
+            "plural": "plural"
+        },
+        "c0df350b3d4fe22546834d74cdc77023": {
+            "text": "Published Page: %s",
+            "line": 2359,
+            "comment": "Message shown when page is published"
+        },
+        "9ce0bc0d85071636f750e39ea86f86c0": {
+            "text": "Saved Page: %s",
+            "line": 2361,
+            "comment": "Message shown when page is saved"
+        },
+        "421318b075c43ddcd5426197f778c43c": {
+            "text": "Cannot be published until errors are corrected",
+            "line": 2363
+        },
+        "91ce4ed84b455bf383570b705a732cd6": {
+            "text": "Page cannot be restored while errors are present",
+            "line": 2369
+        },
+        "e4da3fa39ff5ce0fd581bc97389b5cdf": {
+            "text": "Restored Page: %s",
+            "line": 2371
+        },
+        "e8691f66b2ae08756dac17d0e3b91eb2": {
+            "text": "Error restoring page",
+            "line": 2373
+        },
+        "30b78fb546fe9686f84a740a5e5524a3": {
+            "text": "Changed page URL name to \"%s\" because requested name was already taken.",
+            "line": 2382
+        },
+        "4c2915288e6804dd4b1adf9819439b19": {
+            "text": "There is no editable next page to edit.",
+            "line": 2447
+        },
+        "e1ccd342c70dde8fd239432c69aa55e0": {
+            "text": "Restored previous value",
+            "line": 2657
+        },
+        "f3e0ef028ad1fda84b2b567684c67846": {
+            "text": "Page unpublished because field \"%s\" is required",
+            "line": 2667
+        },
+        "17f8097b4af11ef352554fc7dd416c34": {
+            "text": "Template '%s' is not allowed",
+            "line": 2714,
+            "comment": "Selected template is not allowed"
+        },
+        "f5fafb7927ee3b6486882051f8f1c9b4": {
+            "text": "Added status: %s",
+            "line": 2747
+        },
+        "a8e9b386531e893ec224b5712121f1fe": {
+            "text": "Removed status: %s",
+            "line": 2751
+        },
+        "8add0d1d53fb4f5b1c160acd454e6244": {
+            "text": "Removed trash status",
+            "line": 2757
+        },
+        "c4101b17a6f3bb8ffbe40eb9edef2347": {
+            "text": "This page is not deleteable",
+            "line": 2793
+        },
+        "827884bd1b673b7e58def7d09bf59b8b": {
+            "text": "Deleted page: %s",
+            "line": 2802,
+            "comment": "Page deleted message"
+        },
+        "a419fb9d9fe259c36eb1e4a99462bd1f": {
+            "text": "Moved page to trash: %s",
+            "line": 2807,
+            "comment": "Page moved to trash message"
+        },
+        "6c86eb040dbb20b1c6e1e891774b27ac": {
+            "text": "Unable to move page to trash",
+            "line": 2811,
+            "comment": "Page can't be moved to the trash error"
+        },
+        "11daf8e4f72e87c440ed3e0cac443157": {
+            "text": "Confirm template change",
+            "line": 3009,
+            "comment": "Change template confirmation subhead"
+        },
+        "8f1db4fbdd736bfc472e99f61be9e56f": {
+            "text": "Change template from \"%1$s\" to \"%2$s\"",
+            "line": 3010,
+            "comment": "Change template A to B headline"
+        },
+        "48af63aeec834982fcf91e325aaea998": {
+            "text": "Warning, changing the template will delete the following fields:",
+            "line": 3033,
+            "comment": "Headline that precedes list of fields that will be deleted as a result of template change"
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "Are you sure?",
+            "line": 3043,
+            "comment": "Checkbox label to confirm they want to change template"
+        },
+        "e4c2fcbaac781d00fe1e192a4d94c0e9": {
+            "text": "Please confirm that you understand the above by clicking the checkbox below.",
+            "line": 3046,
+            "comment": "Checkbox description to confirm they want to change template"
+        },
+        "d4ad7f8661990f191def1fb3a6accbd9": {
+            "text": "Changed template to '%s'",
+            "line": 3127,
+            "comment": "Message: template was changed"
+        },
+        "0fdd10ee950975e58b122abb2de3a49b": {
+            "text": "Unpublished: Not visible on site",
+            "line": 3441,
+            "comment": "Settings: Unpublished status checkbox label"
+        },
+        "cacab211629daeffac10e13574e49d9e": {
+            "text": "Hidden: Excluded from lists and searches",
+            "line": 3445,
+            "comment": "Settings: Hidden status checkbox label"
+        },
+        "ab4b835121255016ef73bea7f4ea45a7": {
+            "text": "Locked: Not editable",
+            "line": 3449,
+            "comment": "Settings: Locked status checkbox label"
+        },
+        "9d4409be42bd401755ef515b91df93bc": {
+            "text": "(in default language only)",
+            "line": 3453
+        },
+        "0bcdea7c9e6f5289b7cf4c51e001a8fa": {
+            "text": "Unique: Require page name “%s” to be globally unique",
+            "line": 3454
+        },
+        "7b9bb8a9e6b0d2b64837e652485e11c9": {
+            "text": "Edit Page: %s",
+            "line": 3557
+        },
+        "90a2c610d9bb43ef59bc60c944c7633f": {
+            "text": "Default \"view\" location/action",
+            "line": 3676
+        },
+        "d6b9987fabd38f232ada46d046aa4f88": {
+            "text": "The default type of action used when the \"view\" tab is clicked on in the page editor.",
+            "line": 3677
+        },
+        "6693f0637fd269d6dc92f48127cd664e": {
+            "text": "Enable page meta on settings tab?",
+            "line": 3698
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 3700
+        },
+        "9f2834d49c9989d7a09ec8f0923ebaab": {
+            "text": "View-only",
+            "line": 3701
+        },
+        "26a09af249233d78f7e42753ba7e199d": {
+            "text": "Edit and view",
+            "line": 3702
+        },
+        "ada6df2863cfba5c94a5674acd6f470f": {
+            "text": "This setting applies to superuser only.",
+            "line": 3704
+        },
+        "b9bd5ea88dc84a279914234f91d9f018": {
+            "text": "Non-superusers cannot view or edit page meta data in the admin.",
+            "line": 3705
+        }
+    }
+}

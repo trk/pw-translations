@@ -1,0 +1,450 @@
+{
+    "file": "wire/modules/Process/ProcessPagesExportImport/ProcessPagesExportImport.module",
+    "textdomain": "wire--modules--process--processpagesexportimport--processpagesexportimport-module",
+    "translations": {
+        "352f3461a3066e2817043fb2e9e1f932": {
+            "text": "Export/import is currently only available to superuser",
+            "line": 55
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Export",
+            "line": 68,
+            "lines": [
+                68,
+                928
+            ]
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Import",
+            "line": 74,
+            "lines": [
+                74,
+                134
+            ]
+        },
+        "8894de92408710885e26ee0d7419c76c": {
+            "text": "Import from JSON string",
+            "line": 140
+        },
+        "15c369cf22656869f693431abfbabf35": {
+            "text": "Paste in the JSON string previously exported from this tool.",
+            "line": 142
+        },
+        "1d2c7cbb668a639e64eb4d9d1e11dd21": {
+            "text": "Import from ZIP file upload",
+            "line": 148
+        },
+        "a0bfb8e59e6c13fc8d990781f77694fe": {
+            "text": "Continue",
+            "line": 162
+        },
+        "9307d9361fab3e60165754816f70e52f": {
+            "text": "No import data found",
+            "line": 209
+        },
+        "a6255d9c8319899dbe7c65dc74f9307a": {
+            "text": "Invalid import data",
+            "line": 223
+        },
+        "9a3d09c6f627ab8776c1511913bb6586": {
+            "text": "Imported %d page",
+            "line": 243,
+            "plural": "singular"
+        },
+        "76c8ca770c404ebb67fe48d039cf9956": {
+            "text": "Imported %d pages",
+            "line": 243,
+            "plural": "plural"
+        },
+        "99c9efe732e034ed4b07956b67ae8677": {
+            "text": "Tested import of %d page",
+            "line": 249,
+            "plural": "singular"
+        },
+        "c856d1123aa9d66e1534cd282b3ce877": {
+            "text": "Tested import of %d pages",
+            "line": 249,
+            "plural": "plural"
+        },
+        "c9b0a12dc552dbd618bd32115aff0a23": {
+            "text": "Found %d page for import",
+            "line": 255,
+            "plural": "singular"
+        },
+        "cde6a4cf0bc2c5dea574eb1384c6d083": {
+            "text": "Found %d pages for import",
+            "line": 255,
+            "plural": "plural"
+        },
+        "6a50ab53f47b9f8f811ebbaf822fbb16": {
+            "text": "%d new, %d existing",
+            "line": 260
+        },
+        "bb762878d3e4d3b7a33da405fb77231d": {
+            "text": "No import details to display",
+            "line": 334
+        },
+        "710dea6bdf095f0b2112f36943789222": {
+            "text": "Pages having template “%s” cannot be imported because that template does not exist here.",
+            "line": 374
+        },
+        "6c1d0fdc993bfa095bfa6a0cb500742e": {
+            "text": "Select a template to substitute when creating these pages.",
+            "line": 376
+        },
+        "612bd2323b570ffd7610d860b5fc5b9a": {
+            "text": "OK: Replacing TEMPLATE “%1$s” with “%2$s”",
+            "line": 389
+        },
+        "a700c516b508fc37ecbdd5ef3e4149c3": {
+            "text": "Select replacement for TEMPLATE named “%s”",
+            "line": 394
+        },
+        "037ef64f930a701f646e32b659309203": {
+            "text": "A field named “%s” of type *%s* appears in the import data, but does not exist locally.",
+            "line": 425
+        },
+        "e7b3e14b8ea6b4e9b9ded5935a787200": {
+            "text": "If you want to import this field, select a replacement field here.",
+            "line": 428
+        },
+        "b27e66177b699de288b50b3736392350": {
+            "text": "OK: Replacing FIELD “%1$s” with “%2$s”",
+            "line": 445
+        },
+        "9f2156a6e113d013e84f6b3d0f787f70": {
+            "text": "Select replacement for FIELD named “%s”",
+            "line": 447
+        },
+        "f3418f35aed2653864c898b1fbfa7f89": {
+            "text": "Potential replacement fields",
+            "line": 465
+        },
+        "ea41325267ff33833cdd6f91d5a323d1": {
+            "text": "Other fields (may not be compatible)",
+            "line": 466
+        },
+        "88a97d86b72eac1bb3a897239a5833c7": {
+            "text": "Choose new parent",
+            "line": 504
+        },
+        "39131ec4699f5661159842adf4828d87": {
+            "text": "Pages having parent “%s” cannot be imported because that page does not exist here.",
+            "line": 507
+        },
+        "9d9d340fef6ece85d9fa8cb168e4cc4b": {
+            "text": "Select a parent page to use instead creating these pages.",
+            "line": 509
+        },
+        "3b3a36a05707eb5bd0c5a9c6ef8b6bcc": {
+            "text": "OK: Replacing PARENT “%1$s” with “%2$s”",
+            "line": 519
+        },
+        "6d4769b2c4ab2c7c6596715d9a95b10a": {
+            "text": "Select replacement for PARENT named “%s”",
+            "line": 525
+        },
+        "b8fd4cfffa13fd37bbb33085b3d99559": {
+            "text": "Resource conflicts",
+            "line": 537
+        },
+        "5062a54bca446bff0013b7e3b83971ef": {
+            "text": "Import summary",
+            "line": 652
+        },
+        "b622b3c2bd4167573c69775914e6bb1c": {
+            "text": "Import mode",
+            "line": 681
+        },
+        "a865157a6095cc25e9db226471350ac0": {
+            "text": "Create new pages and update existing pages",
+            "line": 684
+        },
+        "093ee62b9967049d867742cc37db9ec6": {
+            "text": "Create new pages only",
+            "line": 687
+        },
+        "5d22ed76c96cfc210e6659bf465c29d9": {
+            "text": "Skip over pages in the import that already exist",
+            "line": 689
+        },
+        "8e0e1c009bd6cdb0c55e6d1ab601f9c5": {
+            "text": "Update existing pages only",
+            "line": 693
+        },
+        "c420555a575c97be4ef7ef4c6335eabd": {
+            "text": "Skip over pages in the import that do not already exist",
+            "line": 695
+        },
+        "fbd52bbf346d30a5a3c3735d4fd11249": {
+            "text": "Import pages below parent",
+            "line": 704
+        },
+        "f725a6ddc1137ce2162d1adcfb06e5e5": {
+            "text": "When specified, pages will import to the parent page selected here.",
+            "line": 705
+        },
+        "bc148f36b892cd236d9524d31b92ed3a": {
+            "text": "Choose parent",
+            "line": 709
+        },
+        "dc5065164c53ccdaf2afab0a4e92821b": {
+            "text": "Import pages into selected parent and maintain page path structure below it",
+            "line": 718
+        },
+        "9a4182341877068a0de58ca06532a6b5": {
+            "text": "Import pages as children of selected parent page only",
+            "line": 724
+        },
+        "56e30d5f1290e2bc227c986608645134": {
+            "text": "Fields allowed in import",
+            "line": 734
+        },
+        "75cd6d17fcfe896e1521bbec73924c68": {
+            "text": "The following fields were found in the import data.",
+            "line": 735
+        },
+        "21f3733b4c29eea78a95595e8fecfdbd": {
+            "text": "Uncheck any fields that you want to skip during import.",
+            "line": 736
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 740,
+            "lines": [
+                740,
+                989
+            ]
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Label",
+            "line": 741,
+            "lines": [
+                741,
+                990
+            ]
+        },
+        "a1fa27779242b4902f7ae3bdd5c6d508": {
+            "text": "Type",
+            "line": 742,
+            "lines": [
+                742,
+                991
+            ]
+        },
+        "c0a1f9eff88edb62c46edb084004e32b": {
+            "text": "Page name",
+            "line": 750
+        },
+        "0a47bbe324aa63b3431f8c3f89791928": {
+            "text": "Page status",
+            "line": 751
+        },
+        "a6425901f3af36ae6ccc9a92b131595a": {
+            "text": "Page sort index",
+            "line": 752
+        },
+        "9eeba151032b58ca649253627b317237": {
+            "text": "Page meta",
+            "line": 758
+        },
+        "a84ab456be63f90daf5d14573d3a4837": {
+            "text": "Import pages",
+            "line": 772
+        },
+        "993d770e8a02574766cb9e77f05166d1": {
+            "text": "Test Import",
+            "line": 780
+        },
+        "5d762b248f371ac7a53ca63b5686689a": {
+            "text": "Commit Import",
+            "line": 789
+        },
+        "ae5736613c76f3a4222d0aa2986413c6": {
+            "text": "Create new page: %s",
+            "line": 827
+        },
+        "4da66962948d7a922e24b9821417f14f": {
+            "text": "Template: %s",
+            "line": 829
+        },
+        "4fb4efe4086f5f135cdf92d1a6b4d865": {
+            "text": "Update existing page: %s",
+            "line": 831
+        },
+        "ac4191b09ac955dce523147b4ae42732": {
+            "text": "Page: %s – Fail",
+            "line": 834
+        },
+        "eed35940c778016bb521e2e86594020f": {
+            "text": "Page: %s",
+            "line": 837
+        },
+        "622fd1a9153d7f49d2ab40d3a42e9f2a": {
+            "text": "Populated fields:",
+            "line": 856
+        },
+        "d80c9a644617ba76da47a8d5e776ea2a": {
+            "text": "Changed fields:",
+            "line": 858
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "No changes detected",
+            "line": 861
+        },
+        "a6d6ed66ec9bac03cd0439959d6efc07": {
+            "text": "Page cannot be imported",
+            "line": 865
+        },
+        "556843e4a406b780b0cf83c43366a8dd": {
+            "text": "Import successful",
+            "line": 869
+        },
+        "7cd0babd7de67eb353b6b61a3f86702e": {
+            "text": "Import this page?",
+            "line": 905
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 906
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 907
+        },
+        "726d6246df516f81a1716ab64006f70a": {
+            "text": "What pages do you want to export?",
+            "line": 933
+        },
+        "9a4ecf5d3003837af473e07e59527178": {
+            "text": "Pages that I select",
+            "line": 935
+        },
+        "d1ae61f175e8cff2fe2b233bd744601a": {
+            "text": "Pages having parent",
+            "line": 936
+        },
+        "0c0f61a363c410be945c0c948ce24dbd": {
+            "text": "Pages matching search",
+            "line": 937
+        },
+        "4947db62e5b74b73e637f5c4533871c3": {
+            "text": "Select pages",
+            "line": 942
+        },
+        "4fd182637e2da2b261886dfae6c01659": {
+            "text": "Select one or more pages to include in the export.",
+            "line": 943
+        },
+        "dc52b4466bd46f4f22f8a5a3049a5357": {
+            "text": "Select parent page",
+            "line": 950
+        },
+        "8a6a2112bdf498013db64d59f301d886": {
+            "text": "Select the parent of the pages you want to export. The children of this page will be exported.",
+            "line": 951
+        },
+        "e128ece85361c066ea30a503fb868121": {
+            "text": "Additional options",
+            "line": 958
+        },
+        "3c96078602fbe987f0b60fbc8b946092": {
+            "text": "Include the parent page in the export",
+            "line": 961
+        },
+        "556c3dd912453ae5cb3095cd5054e6f4": {
+            "text": "Recursive",
+            "line": 962
+        },
+        "c98c2eece26a5aa7e2c47740d864c713": {
+            "text": "Exports tree of pages rather than just direct children",
+            "line": 963
+        },
+        "42fdbb35b46ad8e66130cc690f8d2e84": {
+            "text": "Include hidden pages",
+            "line": 964
+        },
+        "c7b7b2c71efc438029169573f0c7e7d5": {
+            "text": "Include hidden and unpublished pages",
+            "line": 965
+        },
+        "afbe62b4d04b9023683b0b64f63fb629": {
+            "text": "Build a search to match pages for export",
+            "line": 970
+        },
+        "5487c98ab1a908b9700fa20e3a3ffc1f": {
+            "text": "Add one or more fields to search and match pages for export.",
+            "line": 971
+        },
+        "28024f25f2a4009ee133f8b562b531d5": {
+            "text": "Export fields",
+            "line": 978
+        },
+        "3aee85d275f14778870a9a59094a3248": {
+            "text": "By default, all supported fields on a page are included in the export.",
+            "line": 980
+        },
+        "6a3dac44a256e9471b5fd2ed42b12c0f": {
+            "text": "If you want your export to only include certain fields, then select them here.",
+            "line": 981
+        },
+        "cb8c3657faa795632ec15cbd7721a912": {
+            "text": "If no selection is made, then all supported fields are included in the export.",
+            "line": 982
+        },
+        "e2fe1c296c63b89f877ed53a8be349a1": {
+            "text": "How do you want to save the export?",
+            "line": 1001
+        },
+        "e97986e2d093cf22639cdabd17762178": {
+            "text": "Download ZIP file",
+            "line": 1002
+        },
+        "216db75e2a4bd42aa6718a66268f5905": {
+            "text": "Text for copy/paste",
+            "line": 1003
+        },
+        "52bf0f8917ee90a9e2d755751c651cb3": {
+            "text": "Always choose the ZIP file option if you want to include file or image fields in your export.",
+            "line": 1005
+        },
+        "1828a21cc67aa04125984a6ca450c313": {
+            "text": "Export Now",
+            "line": 1013
+        },
+        "c5806d824bef9a5b89ffad8b8cc3c266": {
+            "text": "JSON for copy/paste (default)",
+            "line": 1016
+        },
+        "7273b7477ad1aad558b4c4fbaba5e3ac": {
+            "text": "ZIP file download",
+            "line": 1017
+        },
+        "f27cd90ca25ec83caa63a757fc2efcb4": {
+            "text": "Pages export data for copy/paste",
+            "line": 1111
+        },
+        "e952a9e4d7f52080bd9d79e49d50c57e": {
+            "text": "This export includes %d page.",
+            "line": 1113,
+            "plural": "singular"
+        },
+        "a5e9f843454d6e5f8aef06784d94e3a2": {
+            "text": "This export includes %d pages.",
+            "line": 1113,
+            "plural": "plural"
+        },
+        "3e0018e76b5cc05092e1129c9b46dad7": {
+            "text": "Click anywhere in the text below to select it for copy.",
+            "line": 1116
+        },
+        "abdb2686b241382010a3933e591a1cbb": {
+            "text": "You can then paste this text to the Import tab of another installation.",
+            "line": 1117
+        },
+        "9e695fb18f1a97591ea92d09db081ff9": {
+            "text": "Run another export",
+            "line": 1121
+        }
+    }
+}

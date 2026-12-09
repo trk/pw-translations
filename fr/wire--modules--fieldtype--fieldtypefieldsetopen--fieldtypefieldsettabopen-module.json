@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFieldsetOpen/FieldtypeFieldsetTabOpen.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefieldsetopen--fieldtypefieldsettabopen-module",
+    "translations": {
+        "7d46168ae11400e7b496a22b2bfe6c6f": {
+            "text": "Ouvrir dans une fenêtre modale ?"
+        },
+        "fb6e6fc9f3f435218d01763c02dec7c3": {
+            "text": "Cochez cette case pour ouvrir cet onglet dans sa propre fenêtre modale. Cela peut améliorer les performances des formulaires volumineux."
+        },
+        "e9f1e9337e418af0267d9475c5b46940": {
+            "text": "Pour répondre à un besoin similaire, vous pouvez plutôt envisager l’option AJAX, disponible sous : Saisie (onglet) > Visibilité > Présentation."
+        }
+    }
+}

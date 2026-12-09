@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeSelector/FieldtypeSelector.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeselector--fieldtypeselector-module",
+    "translations": {
+        "edcca7404d60fa39e1e56bbb6c85c519": {
+            "text": "Valor inicial del selector"
+        },
+        "7705e5655113c7b4e5b224010ac7af38": {
+            "text": "Introduzca una cadena de selector inicial que se utilizará como punto de partida obligatorio para cualquier selector generado a partir de este campo. Todas las páginas que coincidan con el selector del usuario quedarán restringidas dentro del selector que introduzca aquí."
+        },
+        "4795bb99893dc26981eb889746b21499": {
+            "text": "Ejemplo: template=product"
+        },
+        "8de040fe605622e9683d5c72a79d28b4": {
+            "text": "Columnas de vista previa"
+        },
+        "e4dad406b489c052036f2de2bd7dc3a5": {
+            "text": "Introduzca una cadena CSV con los nombres de columnas o campos que se mostrarán en las vistas previas generadas desde este campo."
+        },
+        "9079d8cb5302982d2d861798bc2a2d38": {
+            "text": "Ejemplo: name, template, parent, id"
+        }
+    }
+}

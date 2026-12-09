@@ -1,0 +1,66 @@
+{
+    "file": "wire/core/Module/Tfa/Tfa.php",
+    "textdomain": "wire--core--module--tfa--tfa-php",
+    "translations": {
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancelar"
+        },
+        "f9be528468706e84485c5baa7f553fb9": {
+            "text": "Por favor, configure"
+        },
+        "c8cf6eea8f096ed51160b484d97c5bbd": {
+            "text": "ACTIVADO"
+        },
+        "3b4101362473ebcc69709f89fb96660b": {
+            "text": "¡Autenticación de dos factores activada!"
+        },
+        "6e7655b2bfff79f61f88c1d0b503ff48": {
+            "text": "Para desactivar o cambiar la configuración, seleccione la opción “Ninguno” arriba y guarde."
+        },
+        "8ced11807059756862f53c217354b63a": {
+            "text": "Código caducado"
+        },
+        "e9b342b9b4fa34f406761f626823a71b": {
+            "text": "Tipo de autenticación de dos factores"
+        },
+        "90d6f81578cb44ed4be183c66d52c7f9": {
+            "text": "Después de realizar o cambiar una selección, envíe el formulario y vuelva aquí para configurarlo."
+        },
+        "80a295c9fe7bed66295f4d8c1b52e110": {
+            "text": "Código de autenticación"
+        },
+        "e4282a24d0473bcf155064341f71e92b": {
+            "text": "Código no válido"
+        },
+        "659bdd9c46c5d70535873ddb56cafd06": {
+            "text": "Número máximo de intentos alcanzado"
+        },
+        "e8b4a77d06cf81dc696a4a31e6a46ae2": {
+            "text": "Borrar los navegadores recordados que omiten la introducción del código de autenticación"
+        },
+        "f8b67530ae39d240111ec69291985123": {
+            "text": "Navegadores recordados borrados"
+        },
+        "02737b9a82aa8e3b6e9090dcdbcd2431": {
+            "text": "¿Recordar este equipo?"
+        },
+        "4e74313cb658d8e75c33cc16caa0b078": {
+            "text": "Este equipo/navegador se recordará ahora durante un máximo de %d días."
+        },
+        "5e54e7c01119f2724ce0acbd4c8f6ed3": {
+            "text": "Los cambios de navegador o de ubicación pueden requerir un nuevo código."
+        },
+        "287f75369eba76b6634a6cdf2f1cb915": {
+            "text": "No se requirió el código porque se reconoció el navegador de un inicio de sesión anterior."
+        },
+        "cbb29c6546b8bc6d75f7601de9fbf02b": {
+            "text": "Error al crear o enviar el código de autenticación"
+        },
+        "fcb94183c23245426ccf40bd6d531c69": {
+            "text": "Límite de tiempo alcanzado"
+        },
+        "2f8ed7fafd3c1784a3be4da8eb3d106a": {
+            "text": "…"
+        }
+    }
+}

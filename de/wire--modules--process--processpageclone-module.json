@@ -1,0 +1,90 @@
+{
+    "file": "wire/modules/Process/ProcessPageClone.module",
+    "textdomain": "wire--modules--process--processpageclone-module",
+    "translations": {
+        "366637b8eb1e99b85f6d6535e326a491": {
+            "text": "Seite klonen"
+        },
+        "fae7550bf964aa09e51752b154a6cb23": {
+            "text": "Ermöglicht das Klonen, Kopieren bzw. Duplizieren von Seiten im Administrationsbereich. Fügt allen entsprechenden Seiten in der Seitenliste die Option „Kopieren“ hinzu."
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Kopieren"
+        },
+        "779e23d04b68b9515ffc345454994895": {
+            "text": "Seite kopieren"
+        },
+        "0ac579c02e8d96b65a4bff917771b245": {
+            "text": "Seite konnte nicht geladen werden"
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(Kopie)"
+        },
+        "884ba0e5457b084e152567fd52b66f6c": {
+            "text": "(Kopie %d)"
+        },
+        "3311bb66a5349309e01c99050e744f0b": {
+            "text": "Hiermit wird eine Kopie von %s erstellt"
+        },
+        "59eeb47edc78526e0e13dc0dfa8f6b07": {
+            "text": "Titel der neuen Seite"
+        },
+        "415d40999f28fef452f65616dabfc7a0": {
+            "text": "Neue Seite auf unveröffentlicht setzen?"
+        },
+        "2627956e008c08b8affd8608d7980ff4": {
+            "text": "Wenn diese Option aktiviert ist, erhält die geklonte Seite den Status „Unveröffentlicht“, sodass sie im Frontend Ihrer Website noch nicht sichtbar ist."
+        },
+        "5061c76f17ce15eb2a6092a51cb22aa3": {
+            "text": "Unterseiten ebenfalls kopieren?"
+        },
+        "54d8e0533da1fd4efb5e7628bf83de10": {
+            "text": "(~%d Seite)"
+        },
+        "e80b151cbd7d1db53031e9e6a8214014": {
+            "text": "(~%d Seiten)"
+        },
+        "a6c4c88eb6c7d256bf2e4aa56df4430f": {
+            "text": "Wenn diese Option aktiviert ist, werden auch alle direkten und weiteren Unterseiten zusammen mit dieser Seite geklont."
+        },
+        "06170efdb0d3840cd32dea984d32067a": {
+            "text": "Warnung: Wenn sich darunter eine sehr umfangreiche Seitenstruktur befindet, kann der Vorgang sehr zeitaufwendig sein oder nicht abgeschlossen werden."
+        },
+        "3d8becb7117d425cdbffe4e19bf68048": {
+            "text": "Geklonte Unterseiten auf unveröffentlicht setzen?"
+        },
+        "5cdef78260394826a1705b7de6dbb26b": {
+            "text": "Wenn diese Option aktiviert ist, werden auch alle geklonten direkten und weiteren Unterseiten auf unveröffentlicht gesetzt."
+        },
+        "a5583243979cb2245c72a9a66b462ad3": {
+            "text": "%s + Liste"
+        },
+        "f9772f7f5e3cf401925824dfa930143d": {
+            "text": "%s + Bearbeiten"
+        },
+        "eaf8f5e4c75f5051854bfc111d0d00d3": {
+            "text": "Sie haben keine Berechtigung, diese Seite und ihre Unterseiten zu kopieren."
+        },
+        "6a26ee7a6d1234006bf3806ee697f7d0": {
+            "text": "Seite %s konnte nicht geklont werden"
+        },
+        "7e263f9f6a65e1126c6a599ea015a27c": {
+            "text": "Seite „%1$s“ nach „%2$s“ geklont"
+        },
+        "04ded6e943c2cb8fab9a9b7075462f7c": {
+            "text": "Geklont nach: %s"
+        },
+        "d52cff2047c2d3bd15b08ec62c34eb7d": {
+            "text": "Seite konnte nicht geklont werden"
+        },
+        "ddc8d9e3b58dae52fa498a8923ce2542": {
+            "text": "Immer das vollständige Klon-Formular verwenden?"
+        },
+        "9660d6d75da8a44f742c813ff0050c48": {
+            "text": "Wenn eine Seite keine Unterseiten hat, verwendet dieses Modul eine zeitsparende Schnellaktion, um die Seite zu klonen, ohne den Seitenbaum zu verlassen."
+        },
+        "ce989da485d32ec720265e04064b3a0d": {
+            "text": "Wenn immer das vollständige Formular mit den Klon-Optionen verwendet werden soll (damit Sie vor dem Klonen Name, Titel usw. eingeben können), aktivieren Sie dieses Kontrollkästchen."
+        }
+    }
+}

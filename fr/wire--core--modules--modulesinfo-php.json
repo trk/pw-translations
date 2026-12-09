@@ -1,0 +1,27 @@
+{
+    "file": "wire/core/Modules/ModulesInfo.php",
+    "textdomain": "wire--core--modules--modulesinfo-php",
+    "translations": {
+        "9639e32cab248434a17ab32237cb3b71": {
+            "text": "Appliquer"
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Modifier"
+        },
+        "5a2fc11bf796d8311be4cbec0b42de6a": {
+            "text": "%d nouveau(x) module(s) trouvé(s) :"
+        },
+        "c6c027ba8c6c5d40e280070bd29ded16": {
+            "text": "%d module(s) déplacé(s) trouvé(s) :"
+        },
+        "fcdbac603f98c3289eae424e2b3c1f2f": {
+            "text": "%d module(s) avec un fichier manquant ou nécessitant une nouvelle actualisation trouvé(s) :"
+        },
+        "ad9906aa0524fdfe2d135ea6be8c4a6a": {
+            "text": "%d changement(s) de version de module trouvé(s) (appliqué(s) lors du chargement de chaque module) :"
+        },
+        "3ba3666c48feabf2f2506e1f835ea92e": {
+            "text": "Mise à niveau du module"
+        }
+    }
+}

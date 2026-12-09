@@ -1,0 +1,87 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModuleInstall.php",
+    "textdomain": "wire--modules--process--processmodule--processmoduleinstall-php",
+    "translations": {
+        "38933d5ecc7b9e5ac7859a9b6a1de7eb": {
+            "text": "Opción de instalación del módulo “%s”"
+        },
+        "ccb108ad977122d69f8bbc7758997ff2": {
+            "text": "Asegúrese de que el directorio /site/assets/cache/ tenga permisos de escritura para PHP."
+        },
+        "cfe1ee62b0efc597562d0b78c5196d47": {
+            "text": "Asegúrese de que el directorio de módulos del sitio (/site/modules/) tenga permisos de escritura para PHP."
+        },
+        "34484ec9b680d2670f6c0d0a6ea5cb5a": {
+            "text": "Se requiere la clase ZipArchive y parece que su instalación de PHP no dispone de ella."
+        },
+        "d83612969f53282acff312397c6d8fa8": {
+            "text": "Extraído: %s"
+        },
+        "43b2e82a51daa1adee20374e35b3caa9": {
+            "text": "Se extrajo %d archivo"
+        },
+        "aeb9dc1c219e430958416b2390306776": {
+            "text": "Se extrajeron %d archivos"
+        },
+        "af32834e6517e929e3993eb018b46ac0": {
+            "text": "No se pudo encontrar ningún archivo del módulo"
+        },
+        "2a3cd9a18eaf3b274b4fa40068fff003": {
+            "text": "Archivos copiados correctamente al nuevo directorio:"
+        },
+        "5bb84f541cde4c248e5f6f58ae92c49e": {
+            "text": "No se pudieron copiar los archivos al nuevo directorio:"
+        },
+        "5a3527463defe3c1e1ab721c4942f331": {
+            "text": "No se pudo crear el directorio:"
+        },
+        "a7e401f040fc37065b5d7a8b01e5a592": {
+            "text": "No se pudieron copiar los archivos del módulo:"
+        },
+        "82d70ccfc2a2e0bb66507a3f90c4690e": {
+            "text": "No se pudo eliminar el directorio del módulo fallido:"
+        },
+        "04abd66e622f247f079329fcbc51b97c": {
+            "text": "Tenga en cuenta que %s era un enlace simbólico y se ha convertido en un directorio normal"
+        },
+        "0e30f791217cbeee87323db58731e58f": {
+            "text": "Se realizó una copia de seguridad de %s existente"
+        },
+        "34e8dc0a73d373618c591be38800cd3c": {
+            "text": "Se restauró la copia de seguridad de %s"
+        },
+        "21b1483780050057a84adbf35ec57c05": {
+            "text": "No se pudo completar la carga"
+        },
+        "e7df9a3e1460bdfcaabe5b2e451a6594": {
+            "text": "No se encontraron archivos cargados"
+        },
+        "a4e29333ef852fef776eecdb5b3ac6a1": {
+            "text": "La URL de descarga especificada no es válida"
+        },
+        "c8d7cc9fd8f6298a8ee52a937c29c97d": {
+            "text": "Su ruta %s actualmente no tiene permisos de escritura."
+        },
+        "58c9ef751665d75133cd9f06c2e99f71": {
+            "text": "Debe tener permisos de escritura para ProcessWire antes de poder habilitar esta opción de instalación de módulos."
+        },
+        "5fcb2e65954f268db4a5e500f8187817": {
+            "text": "para habilitar siempre"
+        },
+        "5e13c331fbe3baf04626f93b56d7fb30": {
+            "text": "temporalmente"
+        },
+        "a1af683d99a3a6a621a2c27ec9e468fb": {
+            "text": "para habilitar solo en modo de depuración"
+        },
+        "060aa54c407428fd1b33c89d00abb0db": {
+            "text": "Para habilitarlo, edite el archivo %1$s y especifique: %2$s …o… %3$s"
+        },
+        "7c67236ffb79ce4bb59a4ec3b5a3de0e": {
+            "text": "Esta opción de instalación está configurada para estar disponible solo en modo de depuración."
+        },
+        "3d32978a99cfd1c17aa9effcace86b1c": {
+            "text": "Esta opción de instalación está deshabilitada actualmente."
+        }
+    }
+}

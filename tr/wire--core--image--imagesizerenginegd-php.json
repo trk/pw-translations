@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/Image/ImageSizerEngineGD.php",
+    "textdomain": "wire--core--image--imagesizerenginegd-php",
+    "translations": {
+        "fa08346eefc233da84efcce389e121f6": {
+            "text": "yüklenen '%s' dosyası geçerli görseller listesinde yer almıyor"
+        },
+        "c95521fede03ff8a1b5d17b5b8bcdef7": {
+            "text": "Görsel dosyası üzerinde “%1$s” işlemi için yeterli bellek yok: %2$s"
+        }
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "file": "wire/core/Users/Permissions.php",
+    "textdomain": "wire--core--users--permissions-php",
+    "translations": {
+        "811deefb4c02a58fd629b05b775dbd3a": {
+            "text": "Masquer/afficher les pages"
+        },
+        "078d02bfb62cf6957d8295c0072eb869": {
+            "text": "Publier/dépublier des pages ou modifier des pages déjà publiées"
+        },
+        "419cb8b2ecc5b9144270ebbbb7e65c92": {
+            "text": "Modifier uniquement les pages créées par l'utilisateur"
+        },
+        "7a3c0039ad0f29f74babc54b9d96467d": {
+            "text": "L'utilisateur peut mettre à la corbeille les pages qu'il a créées (sans l'autorisation page-delete)."
+        },
+        "618400fc1b0f0b7a96f2d0c871bd2c6b": {
+            "text": "Utiliser l'éditeur d'images pour manipuler (recadrer, redimensionner, etc.) les images"
+        },
+        "aea865164370da774405c331d6657a6f": {
+            "text": "Modifier le nom des pages publiées qu'il est autorisé à modifier"
+        },
+        "11872ca557915bb50767c6f91d5483d5": {
+            "text": "Administrer les utilisateurs de tout rôle (sauf super-administrateur)"
+        },
+        "5a1dc311dc716c30ccdb008bee94e9d6": {
+            "text": "L'utilisateur peut voir les utilisateurs de tout rôle (y compris super-administrateur)"
+        },
+        "d341b36940e0a17c1d212ab5b32fafa8": {
+            "text": "L'utilisateur peut se voir lui-même (si ce n'est pas déjà autorisé par une autre autorisation)"
+        },
+        "79df97358447942e92d4d6c92d7c0969": {
+            "text": "Voir les utilisateurs qui n'ont aucun autre rôle (uniquement le rôle invité)"
+        },
+        "9d7f65dc30d669d9000ef19ed549228e": {
+            "text": "Voir les utilisateurs ayant le rôle : %s"
+        },
+        "eecc2e81896b43d7a7fad8cd165a8107": {
+            "text": "Administrer les utilisateurs ayant le rôle : %s"
+        },
+        "1cde74a0dce30621ce5a3d6541fb428d": {
+            "text": "L'utilisateur peut ajouter/modifier/supprimer des URL de redirection dans l'éditeur de pages"
+        },
+        "8048bbf682a36eb44e24af9d4996ba3d": {
+            "text": "Modifier les champs d'une page dans la langue : %s"
+        },
+        "c7ec5d220e7d4a02342efda6f6b2be98": {
+            "text": "(également requis pour créer ou supprimer des pages)"
+        },
+        "021ae36974d48cf90a6b204c4abe221b": {
+            "text": "Modifier les champs monolingues sur une page multilingue"
+        },
+        "40840d28513eb3dfb7be0a1fdffae9a7": {
+            "text": "Administrer les langues et les fichiers de traduction statiques"
+        }
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportPageNames.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportpagenames-module",
+    "translations": {
+        "ae739a236065a45c64ad51aacb19498c": {
+            "text": "Active?",
+            "line": 728
+        },
+        "d5af3f8c985a3592422462cce67bc86c": {
+            "text": "A sibling page (id=%1$d) is already using name \"%2$s\" for language: %3$s",
+            "line": 881
+        },
+        "35b837a5674ea74e192fc0fa8b68f46c": {
+            "text": "Page number prefix for pagination",
+            "line": 1583
+        },
+        "68d765216e3092d42524f9f6f14ce93c": {
+            "text": "The page number is appended to this word in paginated URLs for this language. If omitted, \"%s\" will be used.",
+            "line": 1585
+        },
+        "5b5fec43bb1313c56d2e944d9567cd96": {
+            "text": "Default language homepage URL is same as root URL?",
+            "line": 1595,
+            "comment": "label for the home segment option"
+        },
+        "6fbae724946d15c837d8d88af35ed18c": {
+            "text": "Choose **Yes** if you want the homepage of your default language to be served by the root URL **/** (recommended). Choose **No** if you want your root URL to perform a redirect to **/name/** (where /name/ is the default language name of your homepage).",
+            "line": 1596,
+            "comment": "description for the home segment option"
+        },
+        "fccde8e7592dffb93fe985bc462771c0": {
+            "text": "This setting only affects the homepage behavior. If you select No, you must also make sure your homepage has a name defined for the default language.",
+            "line": 1597,
+            "comment": "notes for the home segment option"
+        },
+        "ff88cd079dc8d2fb836b8807f5d266a4": {
+            "text": "Yes - Root URL serves default language homepage (recommended)",
+            "line": 1598
+        },
+        "f1bd84fbcee1b287fe538f7df1cbd700": {
+            "text": "No - Root URL performs a redirect to: /name/",
+            "line": 1599
+        },
+        "47a71e39bf348953dfdfb22317c3e29c": {
+            "text": "Behavior when page not available in requested language (but is available in default language)",
+            "line": 1606
+        },
+        "fdee766baf806159afbcd542efbe9b3d": {
+            "text": "This setting does not apply if the page is editable to the user as it will always be available for preview purposes.",
+            "line": 1607
+        },
+        "34529e0f7f3dd583b0aed3b8a46bff6e": {
+            "text": "Throw a 404 (page not found) error - default behavior",
+            "line": 1608
+        },
+        "395c201c2729d5c7c5e9c1c6cbc2889b": {
+            "text": "Allow it to be rendered for language anyway (if accessed directly by URL)",
+            "line": 1609
+        },
+        "ac7c3f2fbc9e8f4fa1d719d6319ee58b": {
+            "text": "Perform a 301 (permanent) redirect to the page in default language",
+            "line": 1610
+        },
+        "483bb77bebead8ed45f75192b8ea3d78": {
+            "text": "Perform a 302 (temporary) redirect to the page in default language",
+            "line": 1611
+        }
+    }
+}

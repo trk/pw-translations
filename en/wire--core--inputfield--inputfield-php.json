@@ -1,0 +1,152 @@
+{
+    "file": "wire/core/Inputfield/Inputfield.php",
+    "textdomain": "wire--core--inputfield--inputfield-php",
+    "translations": {
+        "efdf8051d64766330e13627274b01787": {
+            "text": "Conditions are expressed with a \"field=value\" selector containing fields and values to match. Multiple conditions should be separated by a comma.",
+            "line": 1646
+        },
+        "33f354f096583d4fb4c01fa05670c1e6": {
+            "text": "Read more about [how to use this](https://processwire.com/api/selectors/inputfield-dependencies/).",
+            "line": 1647
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Visibility",
+            "line": 1653
+        },
+        "c7bc3fddddb62d5b656adc30cea77a55": {
+            "text": "Presentation",
+            "line": 1663
+        },
+        "49632d1c8309d42371ab31fe84d56c91": {
+            "text": "How should this field be displayed in the editor?",
+            "line": 1665
+        },
+        "c3bf447eabe632720a3aa1a7ce401274": {
+            "text": "Open",
+            "line": 1666
+        },
+        "0d2d71d5551271c673df720e61b08cf8": {
+            "text": "Open + Cannot be closed",
+            "line": 1667
+        },
+        "f89871ce31a971990070c480d4c257a6": {
+            "text": "Open + Locked (not editable)",
+            "line": 1668
+        },
+        "5995da1dbd9a2df5487ab0324f2d4a01": {
+            "text": "Open when populated + Closed when blank",
+            "line": 1669
+        },
+        "e75c5e5c17a86f893fac8d2b7b7a3762": {
+            "text": "Open when populated + Closed when blank + Load only when opened (AJAX)",
+            "line": 1671
+        },
+        "3a28674fd51f34234723d80de10c6382": {
+            "text": "Open when populated + Closed when blank + Locked (not editable)",
+            "line": 1673
+        },
+        "2f6f6a0f0c4157d8a5174b75063ba0e2": {
+            "text": "Open when blank + Closed when populated",
+            "line": 1674
+        },
+        "03f4a47830f97377a35321051685071e": {
+            "text": "Closed",
+            "line": 1675
+        },
+        "3567554c6ab1f1648a4b4ecbbbb4733d": {
+            "text": "Closed + Locked (not editable)",
+            "line": 1676
+        },
+        "9101591614e0d079e052d9cbf4e1c203": {
+            "text": "Closed + Load only when opened (AJAX)",
+            "line": 1678
+        },
+        "cb6df4e080dea0319f74d565e587c2b5": {
+            "text": "Options indicated with %s may not work with all input types or placements, test to ensure compatibility.",
+            "line": 1679
+        },
+        "5c6ba25104401c9ee0650230fc6ba413": {
+            "text": "Tab",
+            "line": 1680
+        },
+        "8b046be7dfb9e9164cec9e405df4f690": {
+            "text": "Tab + Load only when clicked (AJAX)",
+            "line": 1681
+        },
+        "9e7fc336ff0486af8f5a7ac2f0d99fc8": {
+            "text": "Tab + Locked (not editable)",
+            "line": 1682
+        },
+        "2145d1256ac3cfac3444b42d04572b4e": {
+            "text": "Hidden (not shown in the editor)",
+            "line": 1684
+        },
+        "44158720c6f7deaff17b2430d3d31254": {
+            "text": "Show this field only if",
+            "line": 1689
+        },
+        "3b57940d51a0ed7f2d5c49363114bd0e": {
+            "text": "Enter the conditions under which the field will be shown.",
+            "line": 1690
+        },
+        "b26d2db211d5748ab5ca3f2b5124e63a": {
+            "text": "Column width (%d%%)",
+            "line": 1703
+        },
+        "0eb0b305235144ffe99e247b24200b09": {
+            "text": "The percentage width of this field's container (10%-100%). If placed next to other fields with reduced widths, it will create floated columns.",
+            "line": 1712,
+            "comment": "Description of colWidth option"
+        },
+        "8387772e28e9c2b81fa8cb674e569663": {
+            "text": "Note that not all fields will work at reduced widths, so you should test the result after changing this.",
+            "line": 1713,
+            "comment": "Notes for colWidth option"
+        },
+        "6e18e908568ef24580d93bfd3e0f40d7": {
+            "text": "Required?",
+            "line": 1719
+        },
+        "c48c7243fc307fd425df738c9f0f4324": {
+            "text": "If checked, a value will be required for this field.",
+            "line": 1724
+        },
+        "4049392fac457a50d9eb641c5873f41e": {
+            "text": "Also use HTML5 “required” attribute?",
+            "line": 1734
+        },
+        "e20047e93328484a90fd0cf82642d0ff": {
+            "text": "Use only on fields *always* visible to the user.",
+            "line": 1736
+        },
+        "c1d71aa80e02ee67489431d11e5f58a8": {
+            "text": "Required only if",
+            "line": 1744
+        },
+        "bb0df4a2d5e0d99eaba53f152ff7f0f7": {
+            "text": "Enter the conditions under which a value will be required for this field.",
+            "line": 1746
+        },
+        "83461cb3fcdceac6ebb0f4f01018c32b": {
+            "text": "Custom class attributes",
+            "line": 1758
+        },
+        "aa7206164d3deb8791db7d56477e074f": {
+            "text": "Optionally add to the class attribute for specific elements in this Inputfield.",
+            "line": 1761
+        },
+        "75f9791dccc88ab32c564ebcc8f5e225": {
+            "text": "Format is one per line of `element:class` where `element` is one of: “wrap”, “header”, “content” or “input” and `class` is one or more class names.",
+            "line": 1762
+        },
+        "03951db7c965cc772f329c01d37f6449": {
+            "text": "If no element is specified then the “input” element is assumed.",
+            "line": 1763
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Example:",
+            "line": 1764
+        }
+    }
+}

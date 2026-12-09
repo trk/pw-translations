@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Process/ProcessPageSort.module",
+    "textdomain": "wire--modules--process--processpagesort-module",
+    "translations": {
+        "4ffa47ba7e31d108826e5575f3a2e113": {
+            "text": "Page Sort and Move",
+            "line": 31,
+            "comment": "getModuleInfo title"
+        },
+        "584e7df02885888b1b91adca6fa16c20": {
+            "text": "Handles page sorting and moving for PageList",
+            "line": 32,
+            "comment": "getModuleInfo summary"
+        },
+        "e2111cfa400d8efca8fff0bbc1a8f15b": {
+            "text": "Your change was not saved because this site is in demo mode",
+            "line": 61
+        },
+        "0db87eb504b99fcf932f155d5da63a4c": {
+            "text": "This Process is only accessible via POST",
+            "line": 65
+        },
+        "96f477ed9c2b2d81e6fc9c3cd2193529": {
+            "text": "You do not have permission to move pages using this parent",
+            "line": 111
+        },
+        "1c43008d48eb0ff1df5fc9087a7ccb8c": {
+            "text": "You do not have permission to sort pages using this parent",
+            "line": 142
+        },
+        "ddc332a75220e5e221857ffb04e8db6e": {
+            "text": "Your sort was not saved because these pages are automatically sorted by %s.",
+            "line": 151
+        }
+    }
+}

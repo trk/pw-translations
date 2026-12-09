@@ -1,0 +1,60 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/SelectableOptionConfig.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--selectableoptionconfig-php",
+    "translations": {
+        "d5d394071928f1f25b0e3c0f0a336d13": {
+            "text": "Bitte bestätigen Sie, dass Sie Optionen löschen möchten"
+        },
+        "c3524d56fb147114b84d6e9dd56110a9": {
+            "text": "Diese Option löschen"
+        },
+        "c766e5be484b0e0a2104bc2fe925000c": {
+            "text": "Diese Optionen löschen"
+        },
+        "69e27cd6eff790dbbd4b6f65275ebaf7": {
+            "text": "LÖSCHEN:"
+        },
+        "1465fa2b1c38fd4e8579e84e2b31a6d6": {
+            "text": "Was soll für die Eingabe verwendet werden?"
+        },
+        "a088b8e4d1d572f82e2661ab0862f00b": {
+            "text": "Je nachdem, welchen Eingabetyp Sie wählen, kann der Benutzer entweder eine einzelne oder mehrere Optionen auswählen. Einige Eingabetypen (wie AsmSelect) unterstützen auch eine benutzersortierbare Auswahl. Manche Eingabetypen bieten zudem weitere Einstellungen auf dem Tab *Eingabe* (sichtbar nach dem Speichern)."
+        },
+        "2b19b4791a203f60ffe7369493dd7b5f": {
+            "text": "Welche Optionen sollen zur Auswahl stehen?"
+        },
+        "7ca00a9ac9a521d8e1d62919da2e66c6": {
+            "text": "Geben Sie pro Zeile eine auswählbare Option ein. Nach dem Speichern wird jeder Option eine ID-Nummer zugewiesen, die beispielsweise als `123=Titel` angezeigt wird. Bitte beachten Sie unsere [Anleitung zur Verwendung dieses Feldes](%s)."
+        },
+        "ebe68b1a7edd199230885058ca3f3351": {
+            "text": "Hinweis zur Mehrsprachigkeit: Definieren Sie die Optionen in der Standardsprache und speichern Sie, bevor Sie sie in andere Sprachen übersetzen."
+        },
+        "0581f7830fb426e1d56efadbc1a09edb": {
+            "text": "Welche Optionen sollen vorausgewählt sein? (falls zutreffend)"
+        },
+        "ad560982b535502d63dbf2f46ea8b3a6": {
+            "text": "Dieses Feld dient zugleich als Vorschau für Ihren gewählten Eingabetyp (%s) und Ihre Optionen."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Keine"
+        },
+        "69a114a946943d26c4ea03ba031b4124": {
+            "text": "Bitte beachten Sie: Ihre Vorauswahl ist nicht aktiv, da dieses Feld kein Pflichtfeld ist. Aktivieren Sie die Option „Erforderlich“ auf dem Eingabe-Tab des Feldes."
+        },
+        "67f541f6547ed8217b9d81909acc241f": {
+            "text": "Die Vorauswahl ist aktiv, da dieses Feld ein Pflichtfeld ist."
+        },
+        "7a55572484844c1b337505ee266d3007": {
+            "text": "Beispiel für die API-Verwendung"
+        },
+        "9786dd72ff72c22b5cde66e2ef3a6c6a": {
+            "text": "Einzelne Auswahl ausgeben:"
+        },
+        "c575fc08137bccf13da4fff3117ff3e2": {
+            "text": "Mehrfachauswahl ausgeben:"
+        },
+        "d51f7ee41ebdd5252b9a4410e297b306": {
+            "text": "Wenn Sie Werte statt Titel ausgeben möchten, ersetzen Sie in den obigen Beispielen „title“ durch „value“."
+        }
+    }
+}

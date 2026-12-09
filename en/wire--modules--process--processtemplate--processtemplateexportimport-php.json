@@ -1,0 +1,231 @@
+{
+    "file": "wire/modules/Process/ProcessTemplate/ProcessTemplateExportImport.php",
+    "textdomain": "wire--modules--process--processtemplate--processtemplateexportimport-php",
+    "translations": {
+        "adb6c5041788e54ab20e2a3ef58fbe6e": {
+            "text": "Select the templates that you want to export",
+            "line": 74
+        },
+        "ad32e604e17467fc435538334fbddf3e": {
+            "text": "NAME",
+            "line": 89
+        },
+        "6f434c508ad901b8667ed22f713e52bb": {
+            "text": "LABEL",
+            "line": 90
+        },
+        "60f5cde0d3f7fde81ba481a6a2ea2c49": {
+            "text": "FIELDS",
+            "line": 91
+        },
+        "40e3819215b52841e19a7cac06b5f065": {
+            "text": "MODIFIED",
+            "line": 92
+        },
+        "e5d07991c975607a12edce23c0da9824": {
+            "text": "Shift+Click to select multiple in sequence. Ctrl+Click (or Cmd+Click) to select multiple individually. Ctrl+A (or Cmd+A) to select all.",
+            "line": 114
+        },
+        "19b7fb53a85de3c8ba85672a91a7398b": {
+            "text": "Export",
+            "line": 121,
+            "context": "button"
+        },
+        "2f1fb3d9f25082e7fdb0befdad16da5f": {
+            "text": "Export Data",
+            "line": 129
+        },
+        "6af8cf07d769a110f0b2483692ef424c": {
+            "text": "Copy and paste this data into the \"Import\" box of another installation.",
+            "line": 130
+        },
+        "9d823cda278191490c2a99bbb912cc9d": {
+            "text": "Click anywhere in the box to select all export data. Once selected, copy the data with CTRL-C or CMD-C.",
+            "line": 131
+        },
+        "722034114c47bfa859a1be8200469fcf": {
+            "text": "Ok",
+            "line": 138,
+            "context": "button",
+            "lines": [
+                138,
+                388
+            ]
+        },
+        "12c658575040446e9b2ffdfaaf7bc115": {
+            "text": "Import",
+            "line": 164,
+            "context": "input"
+        },
+        "dce8c8fe6bdf804f2a98384dedea1360": {
+            "text": "Paste in the data from an export.",
+            "line": 166
+        },
+        "139ef19d3b2f902827257b2ebc33d708": {
+            "text": "Copy the export data from another installation and then paste into the box above with CTRL-V or CMD-V.",
+            "line": 168
+        },
+        "31fde7b05ac8952dacf4af8a704074ec": {
+            "text": "Preview",
+            "line": 174
+        },
+        "22af645d1859cb5ca6da0c484f1f37ea": {
+            "text": "new",
+            "line": 258
+        },
+        "c112bb3542e98308d12d5ecb10a67abc": {
+            "text": "Changes",
+            "line": 281
+        },
+        "5ad234cb2cde4266195252a23ca7d84e": {
+            "text": "Property",
+            "line": 283
+        },
+        "56f05ff480907494bd933f4ad4faf9e2": {
+            "text": "Old Value",
+            "line": 284
+        },
+        "943f335b83ec6549ef45388ececff4e1": {
+            "text": "New Value",
+            "line": 285
+        },
+        "1de056630a16e4be557e090c25f5791e": {
+            "text": "%d notice",
+            "line": 319,
+            "plural": "singular"
+        },
+        "f96edcbe75239be800209c48ae9beb65": {
+            "text": "%d notices",
+            "line": 319,
+            "plural": "plural"
+        },
+        "8ba486983cfbf272f154102c788863e6": {
+            "text": "Found %d property to apply.",
+            "line": 327,
+            "plural": "singular"
+        },
+        "dbda450b59595e4fd37fd581d205334f": {
+            "text": "Found %d properties to apply.",
+            "line": 327,
+            "plural": "plural"
+        },
+        "34eb90456e45e06048e287f649c4fba0": {
+            "text": "No changes pending.",
+            "line": 336
+        },
+        "10683c4dcfaf72824f906297f56bf7a5": {
+            "text": "Modify this template?",
+            "line": 347
+        },
+        "8ed3116cc653ca014c306d4750f6fdb4": {
+            "text": "Create this template?",
+            "line": 348
+        },
+        "a7820bfdb5b31eb4ee4165f2c8bef779": {
+            "text": "Yes",
+            "line": 352,
+            "context": "yes-import"
+        },
+        "1354eb301e2c7c55f79a7f13adb363e3": {
+            "text": "No",
+            "line": 353,
+            "context": "no-import"
+        },
+        "83e14aace19687fe9e1fbb8f913bf569": {
+            "text": "click yes to show changes",
+            "line": 354
+        },
+        "47a35a358887cc2c9994fb517d6a2b0b": {
+            "text": "Sometimes it may take two commits before all changes are applied. Please review any pending changes below and commit them as needed.",
+            "line": 365
+        },
+        "b2ba5835eaaa55607da59f696dcd4a87": {
+            "text": "Please review the changes below and commit them when ready. If there are any changes that you do not want applied, uncheck the boxes where appropriate.",
+            "line": 367
+        },
+        "b604e6f64e19eea098f6d87c63552c53": {
+            "text": "Commit Changes",
+            "line": 373
+        },
+        "16babeb0401a3e00da9891b97e94d6fe": {
+            "text": "Your changes have been applied!",
+            "line": 380
+        },
+        "15055fb4c054396bf293c21c12c578be": {
+            "text": "No changes were found",
+            "line": 382
+        },
+        "55c3a7525ed259e874a6d8f5e7e1b951": {
+            "text": "Notices in %d template",
+            "line": 395,
+            "plural": "singular"
+        },
+        "c444fb69a513bb955e7fc6d2743259c0": {
+            "text": "Notices in %d templates",
+            "line": 395,
+            "plural": "plural"
+        },
+        "941d6506a00bb692b6fef9cd4ae4b5e1": {
+            "text": "Found %d new template to add",
+            "line": 401,
+            "plural": "singular"
+        },
+        "5788268970dc1d50bc88a88494487e11": {
+            "text": "Found %d new templates to add",
+            "line": 401,
+            "plural": "plural"
+        },
+        "6c0ca3ff5408385efd5418b46d06cd85": {
+            "text": "Found %d existing template to update",
+            "line": 407,
+            "plural": "singular"
+        },
+        "b51b8d4de5d4fd2422af0fb2ad529875": {
+            "text": "Found %d existing templates to update",
+            "line": 407,
+            "plural": "plural"
+        },
+        "426de2596501a3cff8977e60c271889c": {
+            "text": "Saved:",
+            "line": 464
+        },
+        "9e8f440807ceee9139987ab8fc6af288": {
+            "text": "Added:",
+            "line": 469
+        },
+        "c5537dee88da6f333d20bfd49cfe1ce4": {
+            "text": "Modified:",
+            "line": 472
+        },
+        "9b64d9a70291ddd3f6c42edec1bb9866": {
+            "text": "Added %d item",
+            "line": 485,
+            "plural": "singular"
+        },
+        "0f1a6168f03f3ac45f46090fef3bf688": {
+            "text": "Added %d items",
+            "line": 485,
+            "plural": "plural"
+        },
+        "1992f81aea256b7d907c455b395d5ea4": {
+            "text": "Modified %d item",
+            "line": 486,
+            "plural": "singular"
+        },
+        "91cfce0d08404cef27087ea2d7c9043a": {
+            "text": "Modified %d items",
+            "line": 486,
+            "plural": "plural"
+        },
+        "c95e1b7b8cdab666cefec077890996f5": {
+            "text": "Skipped %d item",
+            "line": 487,
+            "plural": "singular"
+        },
+        "fc9475948584941277524f1216bb18ff": {
+            "text": "Skipped %d items",
+            "line": 487,
+            "plural": "plural"
+        }
+    }
+}

@@ -1,0 +1,227 @@
+{
+    "file": "wire/modules/Process/ProcessLogin/ProcessLogin.module",
+    "textdomain": "wire--modules--process--processlogin--processlogin-module",
+    "translations": {
+        "a0bfb8e59e6c13fc8d990781f77694fe": {
+            "text": "Continue",
+            "line": 228
+        },
+        "1860fb17b107cbb39cf6bbfa61130803": {
+            "text": "Edit Profile",
+            "line": 229
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "Email",
+            "line": 230,
+            "comment": "Email input label"
+        },
+        "7b27f5e583e36dc50e5648f38c65ac55": {
+            "text": "Login is not supported for that email address.",
+            "line": 231
+        },
+        "355f835c4f5fd628f83983152533363c": {
+            "text": "Cookie check failed: please enable cookies to login.",
+            "line": 232
+        },
+        "d03d931ed70198dc13af35410030754c": {
+            "text": "Javascript check failed: please enable Javascript to login.",
+            "line": 233
+        },
+        "01a569ddc6cf67ddec2a683f0a5f5956": {
+            "text": "Forgot your password?",
+            "line": 234
+        },
+        "fbda2a5cde5a86fc243eb050230f25a6": {
+            "text": "Invalid login name",
+            "line": 235
+        },
+        "99dea78007133396a7b8ed70578ac6ae": {
+            "text": "Login",
+            "line": 236,
+            "comment": "Login submit button label"
+        },
+        "48649d8c2d04aa439d10bc45eaba8f75": {
+            "text": "Login failed",
+            "line": 237
+        },
+        "987180bcb4c386f67e0922affbf79d0b": {
+            "text": "Login",
+            "line": 238,
+            "context": "headline",
+            "comment": "Login form headline"
+        },
+        "5048eab3b6b17142d965cf9d43f6e460": {
+            "text": "You are logged in.",
+            "line": 239
+        },
+        "0d5dfb1efbd4144f5e7c8d80df1d09f1": {
+            "text": "You have logged out",
+            "line": 240
+        },
+        "dc647eb65e6711e155375218212b3964": {
+            "text": "Password",
+            "line": 241,
+            "comment": "Password input label"
+        },
+        "f6039d44b29456b20f8f373155ae4973": {
+            "text": "Username",
+            "line": 242,
+            "comment": "Username input label"
+        },
+        "1c315fe64c02f0dc4a605373f68d911b": {
+            "text": "Username or Email",
+            "line": 243,
+            "comment": "Name/email input label"
+        },
+        "9b74fc37d2e8f56c60b51adb9cfc4b4b": {
+            "text": "Skipping after-login system checks because updates were applied (%s)",
+            "line": 725
+        },
+        "b357b524e740bc85b9790a0712d84a30": {
+            "text": "Email address",
+            "line": 1150
+        },
+        "5682f33e4050198546baa582422d61aa": {
+            "text": "You must [enable the “unique” setting](%s) for your email field",
+            "line": 1157
+        },
+        "59a4a5414d86131a42c9e2715b82bb21": {
+            "text": "All superusers must have an email address defined",
+            "line": 1164
+        },
+        "190c0e4ccd74444bc05cda57fa0465fe": {
+            "text": "See notes below to enable",
+            "line": 1168
+        },
+        "a1413ed049a4bed0e649c409b4462b49": {
+            "text": "Login type",
+            "line": 1173
+        },
+        "987dce661afca3372aa3e05702fb1d06": {
+            "text": "User name",
+            "line": 1174
+        },
+        "9e70a5d3dab1960c04b55a29f310331e": {
+            "text": "Either",
+            "line": 1176
+        },
+        "0300fd7b40fcdc00704dac9cff1a831f": {
+            "text": "To use login-by-email: ",
+            "line": 1179
+        },
+        "8b10281154afa6312e3e8448c14f7134": {
+            "text": "Two-factor authentication",
+            "line": 1210
+        },
+        "aef111cc10b28b4cf297865dbc1253bb": {
+            "text": "Tfa modules in the ProcessWire modules directory",
+            "line": 1214
+        },
+        "ab77fff843383131e8f774ba78654a91": {
+            "text": "To configure this you must first install one or more Tfa modules and then return here.",
+            "line": 1220
+        },
+        "c32dc189adbf7de6a1277780634d1a75": {
+            "text": "Found the following Tfa modules:",
+            "line": 1235
+        },
+        "ef8f23f26034e25bcf827a963aa8c8b7": {
+            "text": "(click to configure)",
+            "line": 1236
+        },
+        "cd718f93e76d48331ff1f6c8a86226a2": {
+            "text": "Force two-factor authentication",
+            "line": 1239
+        },
+        "2eeb1b1520e3542ede796b6245e1695a": {
+            "text": "Type",
+            "line": 1243,
+            "context": "Module name/type"
+        },
+        "23baebcb2653b738b5e1eb8a93e3ee28": {
+            "text": "When a Tfa module is selected here, it will be enabled automatically (at login) for users that are not using two-factor authentication.",
+            "line": 1244
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 1245
+        },
+        "eb85010d3dccc246aa17a0a4671be4a4": {
+            "text": "Roles",
+            "line": 1256,
+            "context": "Roles selection"
+        },
+        "2af7712565017bd05b828e1a625c7375": {
+            "text": "Check roles to force two-factor authentication for, or leave all unchecked to force for ALL roles (when/where possible).",
+            "line": 1257
+        },
+        "f00ee62461e9cc7a824e71feff114251": {
+            "text": "Strongly suggest two-factor authentication for these roles",
+            "line": 1273
+        },
+        "ab848ea82288648eb2aabe4e9e2f4dc6": {
+            "text": "After logging in to the admin, ProcessWire will prompt users in the roles you select here to use two-factor authentication for their accounts.",
+            "line": 1275
+        },
+        "b88a66937b3f8fa44719aa2d7b5ea94d": {
+            "text": "Allow users the option to skip code entry when their browser/location is remembered?",
+            "line": 1287
+        },
+        "d6340b7e300601dbe176deca28d5e216": {
+            "text": "This presents users with a “Remember this computer?” option on the code entry screen at login.",
+            "line": 1289
+        },
+        "275269a543b575d0897e5a56d291cbf1": {
+            "text": "Enter the number of days that a user’s browser/location can be remembered for, or 0 to disable.",
+            "line": 1290
+        },
+        "37eb4d02a9ee33ced10a5ad495bc7ad8": {
+            "text": "User agent (browser, platform, and versions of each)",
+            "line": 1296
+        },
+        "6b7e493b999bf8d0c92bdc3b29024968": {
+            "text": "Non-versioned user agent (browser and platform, but no versions—less likely to change often)",
+            "line": 1297
+        },
+        "cff941a9aa13dfcab50294eeaa022925": {
+            "text": "Accept header (content types user’s browser accepts)",
+            "line": 1298
+        },
+        "c672dab899263b4175d85bfc8cb7e101": {
+            "text": "Current request scheme whether HTTP or HTTPS",
+            "line": 1299
+        },
+        "00a49b9092610102db06e4608e243215": {
+            "text": "Server hostname (value of $config->httpHost)",
+            "line": 1300
+        },
+        "06ed01dbecaff9408ecd32c52b79017a": {
+            "text": "User’s IP address (REMOTE_ADDR)",
+            "line": 1301
+        },
+        "3add8b73a114f103016f69709c744c6b": {
+            "text": "User’s forwarded or client IP address (HTTP_X_FORWARDED_FOR or HTTP_CLIENT_IP)",
+            "line": 1302
+        },
+        "4b5d3e81071a18d907f2cb045c473d68": {
+            "text": "Do not allow user to skip code entry when any of these properties change",
+            "line": 1308
+        },
+        "ef162e74cf4f410e781d7527ff762b2d": {
+            "text": "Changes to password, name, email, or a random cookie in the user’s browser, will always require code entry at login.",
+            "line": 1310
+        },
+        "93e378bb66b2ea325b7f8af83f060341": {
+            "text": "In addition, changes to any checked items below will also require code entry at login.",
+            "line": 1311
+        },
+        "5b83708cddebc0c2b79a0aa6a9fe3b41": {
+            "text": "These properties form a fingerprint of the user’s browser beyond the random cookie that we set.",
+            "line": 1312
+        },
+        "f4ccf290dcc14df62d1579062d98f413": {
+            "text": "This setting only applies when the option to remember browser/location is enabled.",
+            "line": 1313
+        }
+    }
+}

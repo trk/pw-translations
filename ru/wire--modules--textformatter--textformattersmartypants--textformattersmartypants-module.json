@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterSmartypants/TextformatterSmartypants.module",
+    "textdomain": "wire--modules--textformatter--textformattersmartypants--textformattersmartypants-module",
+    "translations": {
+        "25311c7902557e01bc00f49ff049bcd5": {
+            "text": "Использовать для замены символы UTF-8 вместо HTML-сущностей?"
+        },
+        "0c5d2b49bcf5a803467880b04e70010d": {
+            "text": "По умолчанию SmartyPants добавляет и заменяет символы с помощью HTML-сущностей."
+        },
+        "1db1fb23d15114bebcd0b4c9451753ff": {
+            "text": "Если вы заметите проблемы с двойным кодированием, используйте замену на символы UTF-8."
+        },
+        "34ba6fe92bd3442e28614da7804133f7": {
+            "text": "Нет (по умолчанию)"
+        },
+        "438be7072bafe2bb92897edc240e45ae": {
+            "text": "Да (частично)"
+        },
+        "8265970592705983b3983796fe0bb408": {
+            "text": "Да (все)"
+        },
+        "3dbbad2a19b63578a38458d5c9b08980": {
+            "text": "Обратите внимание: при выборе варианта «все» следующие символы будут декодированы (если они закодированы как сущности), даже если они не были добавлены SmartyPants:"
+        }
+    }
+}

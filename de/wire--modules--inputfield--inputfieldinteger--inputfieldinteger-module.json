@@ -1,0 +1,57 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldInteger/InputfieldInteger.module",
+    "textdomain": "wire--modules--inputfield--inputfieldinteger--inputfieldinteger-module",
+    "translations": {
+        "a0faef0851b4294c06f2b94bb1cb2044": {
+            "text": "Ganzzahl"
+        },
+        "15b920388c8c88882ae50ac7e68a52ad": {
+            "text": "Ganzzahl (positiv oder negativ)"
+        },
+        "100b8cad7cf2a56f6df78f171f97a1ec": {
+            "text": "beliebig"
+        },
+        "004d36e4fa95eec8357b066aa20e9d8d": {
+            "text": "Angegebener Wert %3$s wurde entfernt, da er außerhalb des zulässigen Bereichs liegt (Min=%1$s, Max=%2$s)"
+        },
+        "ddf1608e4f7def4fd584f806267255d4": {
+            "text": "Numerischer Eingabetyp"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text"
+        },
+        "edb082a8145b0705db7f2b843ed57471": {
+            "text": "Zahl (HTML5)"
+        },
+        "339f8a8a3ec4255e3982690df6c764fc": {
+            "text": "Die Auswahl des Typs „Zahl“ aktiviert in unterstützten Browsern eine zusätzliche clientseitige Validierung."
+        },
+        "bf23ca4feca536a9667209e45869c2f1": {
+            "text": "Eingabegröße"
+        },
+        "320e94493eb997536f4ec1eb75a61c38": {
+            "text": "Geben Sie das Attribut „size“ für das Eingabefeld an oder 0 für die volle Breite."
+        },
+        "08adfc4e3f75347c88b665609425d43a": {
+            "text": "Der Standardwert ist %d."
+        },
+        "702a538a7348a9e52b08913558867f70": {
+            "text": "Minimalwert"
+        },
+        "e9aac774de6f4b2d481938ff2403e5a8": {
+            "text": "Der minimal zulässige Wert für dieses Feld. Zum Ignorieren leer lassen."
+        },
+        "48b0ece3cdd23c3605c8d7ee617c43ca": {
+            "text": "Maximalwert"
+        },
+        "41f052267baa5d7342df9bad1b957733": {
+            "text": "Der maximal zulässige Wert für dieses Feld. Zum Ignorieren leer lassen."
+        },
+        "3a5dcb943d6bc607c6b2658350526bc5": {
+            "text": "Anfangswert"
+        },
+        "6b2dbf9c383cf3fcf4cc27147020c3b5": {
+            "text": "Anfänglich zugewiesener Wert."
+        }
+    }
+}

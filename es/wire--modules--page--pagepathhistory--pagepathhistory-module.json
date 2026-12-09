@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/Page/PagePathHistory/PagePathHistory.module",
+    "textdomain": "wire--modules--page--pagepathhistory--pagepathhistory-module",
+    "translations": {
+        "112a51baa056cba6320b36b7a71bcb1c": {
+            "text": "Antigüedad mínima (segundos)"
+        },
+        "6f6974b30b7af85a0b0b8e3382fc9345": {
+            "text": "Comenzar a registrar el historial de una página transcurridos estos segundos tras su creación. Se recomiendan al menos 2 segundos o más."
+        },
+        "b26126a5fdfea23d379aa813c392d533": {
+            "text": "Predeterminado: %s"
+        },
+        "2bcf586c695b0ada1781efb8ac78d294": {
+            "text": "Se eliminaron %d rutas históricas de páginas"
+        },
+        "c6d134febe49205b49a3d50c095359e1": {
+            "text": "¿Eliminar todo el historial de rutas de páginas?"
+        },
+        "49ec38867ac66d1ebc5e03d7d27b5939": {
+            "text": "Actualmente hay %d rutas históricas de páginas en la base de datos."
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "¿Está seguro?"
+        },
+        "7d77cfb1efb2f2ae3b3870708b58d7ee": {
+            "text": "Esta información se utiliza para redirecciones automáticas y otras funciones. No podrá recuperarse una vez eliminada. Marque la casilla para confirmar que realmente desea hacerlo."
+        }
+    }
+}

@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageList.module",
+    "textdomain": "wire--modules--process--processpagelist--processpagelist-module",
+    "translations": {
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Papelera"
+        },
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Cambiar"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancelar"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Seleccionar"
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Deseleccionar"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Más"
+        },
+        "d95deddfb80310ff0d1d63013611777c": {
+            "text": "Haga clic y arrastre para mover"
+        },
+        "5ca370c3b4f85b5c8308b75ea46984cb": {
+            "text": "Error de red, inténtelo de nuevo más tarde"
+        },
+        "024dae797f407f0f2bd724f6301999a1": {
+            "text": "Error desconocido; inténtelo de nuevo más tarde"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Mostrar todo"
+        },
+        "9f8ce5c6cbebc34795f4241c8932573a": {
+            "text": "(%d páginas)"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Añadir nueva"
+        },
+        "411cec7236cb829a791512f1b67a0cc8": {
+            "text": "Ocultar estas páginas en las listas de páginas"
+        },
+        "41df189ac4766e373988ce9c915491bc": {
+            "text": "Seleccione una o más páginas que no desee que aparezcan en las listas de páginas."
+        },
+        "7b4ae78013cd06d78b6b04f15dcbf69c": {
+            "text": "Excepto cuando (condición AND)"
+        },
+        "d60116abe437a67aba5ba11a37144d33": {
+            "text": "Sistema en modo de depuración"
+        },
+        "03ab4ed39b0a2c874ec38105730cad72": {
+            "text": "Sistema en modo avanzado"
+        },
+        "0f574db5ad2d196b7b0714fb2344a865": {
+            "text": "El usuario actual es superusuario"
+        },
+        "e834b638a7a5df6f0de0c57b1d6ac901": {
+            "text": "¿Permitir que los editores que no son superusuarios usen la Papelera?"
+        },
+        "6288d796be4065eb3b00cf1fe1f7b613": {
+            "text": "Cuando está marcado, los usuarios podrán ver las páginas en la papelera (solo las páginas a las que tengan acceso)."
+        },
+        "98ee3deee3a12fa7795a82801d19a020": {
+            "text": "Esto también habilitará las acciones «Enviar a la papelera» y «Restaurar», cuando el control de acceso lo permita."
+        },
+        "157fa6b945671169a76bc677977f368d": {
+            "text": "Nombre del campo de página a mostrar"
+        },
+        "bdfca484a650a86abab2578865834ac3": {
+            "text": "Cada página en una lista de páginas se identifica mediante una etiqueta, normalmente un campo de título o encabezado. Aquí puede especificar qué campo debe utilizar. Para especificar varios campos, separe cada nombre de campo con un espacio o utilice su propia cadena de formato con los nombres de campo entre {llaves}. Si el campo se resuelve en un objeto (como otra página), especifique la propiedad con un punto, p. ej., {anotherpage.title}. Tenga en cuenta que si el formato especificado da como resultado un valor en blanco, ProcessWire utilizará el campo \"name\" de la página."
+        },
+        "8593fb74b02478b2734e442f86507d7b": {
+            "text": "De forma opcional, puede anular esta configuración por plantilla en los ajustes «avanzados» de cada plantilla."
+        },
+        "7f46e875eed0badd2516b23657f4f320": {
+            "text": "¿Mostrar acciones de página al pasar el cursor?"
+        },
+        "04f8c71ea1d550c45b3c987978fe56b3": {
+            "text": "De forma predeterminada, las acciones de una página aparecen tras hacer clic (al menos en el tema de administración predeterminado). Para que aparezcan al pasar el cursor, marque esta casilla."
+        },
+        "bcf77f341a0ec5189588bdad819c9ee7": {
+            "text": "Para ver más opciones aquí, consulte la configuración $config->pageList en /wire/config.php. Puede copiar esos ajustes a /site/config.php y sobrescribirlos."
+        },
+        "eceb8bf0921f19bb3ae6972e7902c887": {
+            "text": "El valor predeterminado es %d."
+        },
+        "f0ebf50a114d563bc9bd51eb8df08f5a": {
+            "text": "Si se deja en el valor predeterminado, esta configuración también puede especificarse en el array $config->pageList."
+        },
+        "43da4fffe875f34908241df94ccb535b": {
+            "text": "Número de páginas a mostrar antes de la paginación"
+        },
+        "94d3f06b64640bda750ee1d7c7527fe4": {
+            "text": "Velocidad de animación (en ms)"
+        },
+        "453420e78223c3c2ff7a28bfc3a44dde": {
+            "text": "Es la velocidad a la que cada rama del árbol de páginas se despliega o contrae. Los valores más bajos son más rápidos pero menos visibles. Para desactivar la animación, especifique 0."
+        },
+        "a8a530c941af87d6dc1d0d907cd4ee3f": {
+            "text": "Tipo de cantidad de subpáginas"
+        },
+        "f472347ec718962a0e4560a410768cf1": {
+            "text": "En la lista de páginas se muestra la cantidad de subpáginas junto a cada página cuando corresponde. ¿Qué tipo de cantidad debe mostrar?"
+        },
+        "8c06d8c7bf685599eb5de83ad4d79d08": {
+            "text": "Al mostrar descendientes, la cantidad incluye a todos los descendientes, sean visibles en la lista para el usuario o no."
+        },
+        "1cf8145a75b3d3d0f52759b1808c9cac": {
+            "text": "Subpáginas directas (predeterminado)"
+        },
+        "f9e98f3e587cf5da4ddb460f0aa52437": {
+            "text": "Descendientes: subpáginas, nietas, bisnietas y sucesivas…"
+        },
+        "3f842a2d7d72a4f7fb3e400a5b569f0b": {
+            "text": "Ambos: subpáginas/descendientes"
+        },
+        "d86d2e0723883a6f48c9c0c05d3584b6": {
+            "text": "Ambos: descendientes/subpáginas"
+        },
+        "69ff054adc667458622b780aabe13d60": {
+            "text": "Mostrar el número de ID de página en su lugar"
+        }
+    }
+}

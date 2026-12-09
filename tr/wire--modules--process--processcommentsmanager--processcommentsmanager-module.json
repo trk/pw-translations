@@ -1,0 +1,309 @@
+{
+    "file": "wire/modules/Process/ProcessCommentsManager/ProcessCommentsManager.module",
+    "textdomain": "wire--modules--process--processcommentsmanager--processcommentsmanager-module",
+    "translations": {
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Yorumlar"
+        },
+        "37128d5a4c6200152c60cd46c829d635": {
+            "text": "Sitenizdeki yorumları sayfa düzenleyicisi dışından yönetin."
+        },
+        "6f8063417ab31f38d864c28302f3de2f": {
+            "text": "Onaylandı"
+        },
+        "2d13df6f8b5e4c5af9f87e0dc39df69d": {
+            "text": "Onay Bekliyor"
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Tümü"
+        },
+        "15422d54ec0d47000dc86a9820a5237e": {
+            "text": "Öne Çıkarıldı"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Sil"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Hayır"
+        },
+        "8cc46df5ae23686a6fbb8e132f4aaf26": {
+            "text": "Yanıtlar"
+        },
+        "98a0736c51255f757cf109bccfa1d7e2": {
+            "text": "Kurulu herhangi bir yorum alanı bulunmuyor"
+        },
+        "adf240c38c161d42244e9eb21f515ba2": {
+            "text": "Lütfen bir yorum alanı seçin"
+        },
+        "9f97f1e4ae9c77faa2f4d30bb84dd69b": {
+            "text": "URL içinde herhangi bir yorum alanı belirtilmedi"
+        },
+        "4f85d037300d5f7efcf7fdc3f973db7f": {
+            "text": "Tanınmayan alan"
+        },
+        "b718adec73e04ce3ec720dd11a06a308": {
+            "text": "ID"
+        },
+        "6a65e2235642194467bf83001d23639d": {
+            "text": "Yanıtlanan yorum"
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Sayfa"
+        },
+        "d63635a63603e4ef806df97294a902ed": {
+            "text": "#%d numaralı yorumun üst verileri"
+        },
+        "ca962ca6f37c2772794953e327cd7cb2": {
+            "text": "Yorumda şu anda herhangi bir üst veri bulunmuyor"
+        },
+        "78159fc614d1e3df7d39aa351f0578e2": {
+            "text": "Üst Veri JSON Düzenleyicisi"
+        },
+        "daa6b483e9f6ca081ec7e0b4a352f9e9": {
+            "text": "Değişiklikleri kaydet"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "Herhangi bir değişiklik algılanmadı"
+        },
+        "646282aa96109d00b491937c02c1753a": {
+            "text": "#%d numaralı yorumun üst verileri güncellendi"
+        },
+        "7126c205afb1135079ad7a47630a2cba": {
+            "text": "#%d numaralı yorumun üst verileri güncellenirken hata oluştu"
+        },
+        "663cac8a406b356e671fb273a143ab84": {
+            "text": "Geçersiz JSON nedeniyle kaydedilemiyor"
+        },
+        "5d25563c1a89451d742876569bc17e1c": {
+            "text": "#%d numaralı yorumu düzenle"
+        },
+        "a8232bdb3f7f5bd453b463e79fbf9864": {
+            "text": "%2$s tarafından yazılan #%1$d numaralı yorum"
+        },
+        "d754a9e8cb640da12849a040f3ca8176": {
+            "text": "Yanıtınız"
+        },
+        "90f2f5cb0d375a1b5d2ef2888c551e1e": {
+            "text": "Seçilen sayfa düzenlenebilir değil"
+        },
+        "62f6fe8b39b423d3d3c6056557b86f78": {
+            "text": "Seçilen sayfada şu alan bulunmuyor: %s"
+        },
+        "301fdff99e595b9e55d94b9b51b24277": {
+            "text": "#%d numaralı yorum silindi"
+        },
+        "9ee770091bc28969ca49eb8b60826002": {
+            "text": "#%d numaralı yorum güncellendi"
+        },
+        "42c2e3ae4b782ca91970d7420496f69f": {
+            "text": "#%d numaralı yorum eklendi"
+        },
+        "30d34af303a36cdbee9d37d27980cdfe": {
+            "text": "Yorum kaydedilirken hata oluştu"
+        },
+        "b692fa2b57872b7a287d9acb6c616828": {
+            "text": "Yazan / Yazar"
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "E-posta"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Durum"
+        },
+        "0eceeb45861f9585dd7a97a3e36f85c6": {
+            "text": "Oluşturulma Tarihi"
+        },
+        "4c9d8240b71a9037b069004ccaa62aad": {
+            "text": "Web Sitesi / URL"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Metin"
+        },
+        "63e90287fd383e2e42e4778c0e9d7a71": {
+            "text": "Olumlu Oylar"
+        },
+        "b45352aeca3646b5fb15baa385d44224": {
+            "text": "Olumsuz Oylar"
+        },
+        "d37c550d781bfb93b0088a2470598bcf": {
+            "text": "Yıldızlar"
+        },
+        "5d97927a6eed8f7f5a628428615d1174": {
+            "text": "Yukarıdaki e-posta adresine şu durumda bildirim gönder"
+        },
+        "6e7b34fa59e1bd229b207892956dc41c": {
+            "text": "Hiçbir zaman"
+        },
+        "988c8ef2841b65928303615052466c17": {
+            "text": "Bu yoruma yanıt verildiğinde"
+        },
+        "67ac3c361b7fe0ebf62c067bf3e31500": {
+            "text": "Bu sayfaya yeni bir yorum gönderildiğinde"
+        },
+        "7cc293f9e7daf09af51e3e04210059af": {
+            "text": "Diğer kullanıcılara bildirim gönderilsin mi?"
+        },
+        "1a595440a8aebad5a30f09f2fd73cf66": {
+            "text": "“Evet” seçildiğinde, bildirim almayı tercih etmiş kullanıcılara bu yeni yorum hakkında e-posta gönderilir."
+        },
+        "54370b79c5171298a76fecdc5bb56e8e": {
+            "text": "Sayfa bulunamadı: %d"
+        },
+        "13cda2cfc29efb3f6a7b8b9f7c24acd9": {
+            "text": "%d numaralı sayfada şu alan bulunmuyor: %s"
+        },
+        "36099fd1f86153fbe98d6d09ad5c64fd": {
+            "text": "#%1$d numaralı yorum, %2$d numaralı sayfadan %3$d numaralı sayfaya taşındı"
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "düzenle"
+        },
+        "1bda80f2be4d3658e0baa43fbe7ae8c1": {
+            "text": "görüntüle"
+        },
+        "e9a23cbc455158951716b440c3d165e0": {
+            "text": "üst veri"
+        },
+        "4e97aeeaa8b15ca1180fcd1f3ac478d1": {
+            "text": "Tarih"
+        },
+        "004bf6c9a40003140292e97330236c53": {
+            "text": "Eylem"
+        },
+        "6f9e04c43332fd4945f2c933c8eea611": {
+            "text": "Yazan"
+        },
+        "c6e190b284633c48e39e55049da3cce8": {
+            "text": "Web"
+        },
+        "4dfbb099eafd3c82e033bf92946d3ce6": {
+            "text": "E-posta"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Yok"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Üst Yorum"
+        },
+        "b3c5b21d2cb47cc950fd4667edaf404c": {
+            "text": "Konum"
+        },
+        "e84afaab83ecb301b3d97ce4174d2773": {
+            "text": "yanıtla"
+        },
+        "06d9d9227a6c26ee0148439a24dd351f": {
+            "text": "Yanıtlanan: %s"
+        },
+        "8c3560971347019d5f97199e943831f0": {
+            "text": "Oylar"
+        },
+        "aaf9ed605d0193362321ba0def15c9b7": {
+            "text": "Bildirim"
+        },
+        "9b4a46700a216e7f86402b5a11722f5f": {
+            "text": "Yorum ID"
+        },
+        "5aee9dbd2a188839105073571bee1b1f": {
+            "text": "düzenleyici"
+        },
+        "2eaf1946befd8d1cec85046ac88324e3": {
+            "text": "Y/m/d H:i"
+        },
+        "0b5be322b470d22de5cd2ecdf9e9361f": {
+            "text": "Bu yorumun yanıtladığı yorumun ID numarası."
+        },
+        "e8108834c7ffb39092e8284f6ebeae5d": {
+            "text": "Bu yorumun bulunduğu sayfanın ID numarası."
+        },
+        "824d3f8e2abf1d4d5501516dafa0797c": {
+            "text": "Bu değere sahip tüm yorumları görüntüle"
+        },
+        "f64f516a321829f21a8686d7411c184e": {
+            "text": "Sayfayı görüntüle"
+        },
+        "5bcd278346ef0ee9a549bd38478ed1e6": {
+            "text": "Değeri düzenle"
+        },
+        "3fa4031425bbfdb55a03849422d8d9dc": {
+            "text": "Sayfayı düzenle"
+        },
+        "436ab3711aae372f3890d1885f4d4d2a": {
+            "text": "Yalnızca bu sayfadaki yorumları göster"
+        },
+        "cd8c15f27abadeefe68a23b7333543aa": {
+            "text": "Yorum düzenleyici"
+        },
+        "bc9e60a9d89ccff64f5282425aa1374e": {
+            "text": "Bu yorumu yanıtla"
+        },
+        "02334c757771bda658242d624c167dc7": {
+            "text": "Üst verileri görüntüle/düzenle"
+        },
+        "a690f09cec7c496921a55201d25b9a09": {
+            "text": "Yanıtlanan #"
+        },
+        "43ffce869929998c02ec3de3dd218d03": {
+            "text": "%d yanıt"
+        },
+        "af617b357692e5cded9ff1dd859080b3": {
+            "text": "%d yanıt"
+        },
+        "a35fa72f9544ae5e79a5ec2fab77a292": {
+            "text": "%d değer"
+        },
+        "98c29131727c2ed01bf8da85368e996b": {
+            "text": "%d değer"
+        },
+        "d442d63d91aee0c27fffe480c591f6d8": {
+            "text": "Durumu ayarla:"
+        },
+        "4f5d5f295ddc8fd8673e74dd5fbe114a": {
+            "text": "yorum / sayfa"
+        },
+        "1ef29a5a234edee09d7e54a321740181": {
+            "text": "Tümünü seç / seçimi kaldır"
+        },
+        "67148361142da466e462aed78d201888": {
+            "text": "Seçili öğe yok"
+        },
+        "a46e2270222c49988714ec7916109fc4": {
+            "text": "Eylemler (seçili öğeler)"
+        },
+        "e8eaf777c8e1f5b4e219d2e79cfd755f": {
+            "text": "Sıfırla: Olumlu Oylar"
+        },
+        "cf2dd3571dc6f61216f9f14785d7e227": {
+            "text": "Sıfırla: Olumsuz Oylar"
+        },
+        "dec8ba3ab6e0a24199eb5b6c43a9c846": {
+            "text": "Tarih (yeni–eski)"
+        },
+        "33abd1fd65941eb346da43ae77afbbb0": {
+            "text": "Tarih (eski–yeni)"
+        },
+        "ff138d55cfc1cb9ad05eff795e830b6c": {
+            "text": "Yıldızlar (yüksek–düşük)"
+        },
+        "5a4745441b4ca1eaecd9d27664d7a667": {
+            "text": "Yıldızlar (düşük–yüksek)"
+        },
+        "a4c295f303bd3ad4c69344a18dc68420": {
+            "text": "Sırala:"
+        },
+        "eee1a3d85e91b9944c98c7558f706b27": {
+            "text": "Kaydedilmemiş değişiklikleriniz var!"
+        },
+        "aa55eeb3bfe951eb9d56e8a919d80781": {
+            "text": "/ toplam %d"
+        },
+        "30f29dc6505d24512de6f3189a5bda62": {
+            "text": "Gösterilecek yorum yok"
+        }
+    }
+}

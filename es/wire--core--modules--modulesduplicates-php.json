@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/Modules/ModulesDuplicates.php",
+    "textdomain": "wire--core--modules--modulesduplicates-php",
+    "translations": {
+        "58a6d03e30331d26f3ab31c392c104ab": {
+            "text": "Parece haber varias copias del módulo \"%s\" en el sistema de archivos."
+        },
+        "47edefbd0afb7d34d9a1ea2e99a18d1b": {
+            "text": "Edite la configuración del módulo para indicar a ProcessWire cuál utilizar:"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "file": "wire/core/Fieldgroups/Fieldgroups.php",
+    "textdomain": "wire--core--fieldgroups--fieldgroups-php",
+    "translations": {
+        "abce719a5ff28157e0e92337d8dcf8bd": {
+            "text": "No se pudo encontrar el campo: %s"
+        },
+        "f1d3c736f589a82f1519c711fd4123c0": {
+            "text": "No se pudo encontrar el campo para establecer el contexto del campo: %s"
+        },
+        "fdd1e49a5de74a22586acf7420fcbd8d": {
+            "text": "Advertencia: todos los datos de estos campo(s) se eliminarán permanentemente (por favor, confirme): %s"
+        }
+    }
+}

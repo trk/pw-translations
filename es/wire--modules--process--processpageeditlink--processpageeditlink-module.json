@@ -1,0 +1,141 @@
+{
+    "file": "wire/modules/Process/ProcessPageEditLink/ProcessPageEditLink.module",
+    "textdomain": "wire--modules--process--processpageeditlink--processpageeditlink-module",
+    "translations": {
+        "0f1d07df1a82d22e187c72bacabc1117": {
+            "text": "Elegir página"
+        },
+        "97e7c9a7d06eac006a28bf05467fcc8b": {
+            "text": "Enlace"
+        },
+        "63a11faa3a692d4e00fa8e03bbe8a0d6": {
+            "text": "Texto del enlace"
+        },
+        "f6f7f0f8aa1ef94fdf01a81f1cb24e7a": {
+            "text": "Enlazar a URL"
+        },
+        "c1ea9d15a4b45722e553d5227d2a68ec": {
+            "text": "Introduzca una URL, dirección de correo electrónico, ancla o palabras para buscar una página."
+        },
+        "16fc67b7eaa1e52e2ad1ecd9d42917bc": {
+            "text": "Seleccionar ancla"
+        },
+        "b7a5bb32ec6b8bdd7933e1aed1226051": {
+            "text": "Anclas encontradas en el texto que está editando."
+        },
+        "99e7707748ae048e17c5810fad119e0b": {
+            "text": "Seleccionar página"
+        },
+        "d98192e3cb911892e861fde0f812f062": {
+            "text": "Seleccionar subpágina"
+        },
+        "034cc05920524f811060e035664d50a6": {
+            "text": "Funciona igual que \"Seleccionar página\" arriba, pero puede resultar más rápido si enlaza a subpáginas de la página actual."
+        },
+        "287234a1ff35a314b5b6bc4e5828e745": {
+            "text": "Atributos"
+        },
+        "b78a3223503896721cca1303f776159b": {
+            "text": "Título"
+        },
+        "26175e18932f5310229ab78e3acdee97": {
+            "text": "Texto adicional para describir el enlace."
+        },
+        "c41a31890959544c6523af684561abe5": {
+            "text": "Destino"
+        },
+        "918dfcbd7b97a5aa266ceb37a76c3dee": {
+            "text": "Dónde se abrirá este enlace."
+        },
+        "eba991d56b1be0b940d722211bab87bc": {
+            "text": "Rel"
+        },
+        "d9167711e3727337c3e12dbaaac4511f": {
+            "text": "Relación del enlace con el documento."
+        },
+        "9bd81329febf6efe22788e03ddeaf0af": {
+            "text": "Clase"
+        },
+        "dcbd7beee5b5739c187b51f6305c7639": {
+            "text": "Clases adicionales que pueden afectar al aspecto o comportamiento del enlace."
+        },
+        "22d6eb83c9e9109699daa15ef964e88f": {
+            "text": "Puede personalizar los atributos disponibles mostrados arriba en la configuración del módulo %s."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        },
+        "d7e5b64c4aa7c174c3b8e7c013f57891": {
+            "text": "abrir en una ventana nueva"
+        },
+        "14ca6a0caadcbfe73ca835d810b6efe5": {
+            "text": "indicar a los buscadores que no sigan el enlace"
+        },
+        "1aa14e9f377b528b5537d70fbd35c6a2": {
+            "text": "Seleccionar archivo"
+        },
+        "518c59a47fc797ac7a43040c96b8e2e2": {
+            "text": "Mostrando archivos de la página:"
+        },
+        "c5f771f4ab4f2373fd1466d0713df329": {
+            "text": "Elija el archivo de esta página al que desea enlazar."
+        },
+        "0fc76f2ae9061248b25a11b099e80fd6": {
+            "text": "Para seleccionar un archivo de otra página, haga clic en 'Seleccionar página' arriba y elija la página de la que desea seleccionar un archivo."
+        },
+        "6c7999851a00aff2df139ead430fac5c": {
+            "text": "Opciones de atributo"
+        },
+        "61cafe4d184180188afc6ae4ec17f4a3": {
+            "text": "Introduzca una opción de atributo `valor`, `valor=etiqueta` o `valor=\"etiqueta\"` por línea (consulte las notas para más detalles)."
+        },
+        "5bc6b41974c85a4c0c1294baa5c1df6b": {
+            "text": "El usuario podrá seleccionarlas como opciones al añadir enlaces."
+        },
+        "4ab1b6e87b9bca976ee22a682f2b83ff": {
+            "text": "Para que una opción aparezca seleccionada por defecto (en enlaces nuevos), preceda el valor con un signo más “+”."
+        },
+        "6d30081bc30ae23fbca0a3266b239bc1": {
+            "text": "Para incluir etiquetas, especifique `valor=etiqueta` para mostrar **“valor (etiqueta)”** en cada opción seleccionable."
+        },
+        "c1911c8116edd857ca7ade57e8e6dbb6": {
+            "text": "O especifique `valor=\"etiqueta\"` (la etiqueta entre comillas) para mostrar solo **“etiqueta”** (ocultando el valor) en cada opción seleccionable."
+        },
+        "a09630836c5a01bfa93c8cdfbbb065d3": {
+            "text": "Atributos para enlaces externos"
+        },
+        "e9dddc56cb31e7187911409b28313905": {
+            "text": "Especifique los atributos seleccionados por defecto que se rellenarán automáticamente cuando se detecte un enlace externo."
+        },
+        "7f4fd9351aed8f03ec4559872d125eb4": {
+            "text": "Si se utiliza, el valor debe ser uno de los que haya predefinido arriba."
+        },
+        "eafd32d33d67b845444c70572e6c1e50": {
+            "text": "Ejemplo: Especificar **nofollow** hará que, por defecto, los buscadores no sigan los enlaces externos."
+        },
+        "1da324557a591359538e1705e30b5dea": {
+            "text": "Ejemplo: Especificar **_blank** hará que, por defecto, los enlaces externos se abran en una ventana nueva."
+        },
+        "eb629addbfc0dd4a0353d6defff81923": {
+            "text": "Tipo de URL para enlaces a páginas"
+        },
+        "9d622cf09c8c619959d7e4712908b73a": {
+            "text": "Ruta completa/absoluta desde la raíz (por defecto)"
+        },
+        "2c8a0fad581fd58be051633bfdaa53d0": {
+            "text": "URL relativas solo en las mismas ramas"
+        },
+        "4750338c560d44be6d53bd75e386a966": {
+            "text": "URL relativas siempre"
+        },
+        "2453cc3c047929e3210a51607202b8bb": {
+            "text": "*Actualmente experimental"
+        },
+        "9491696e5b7bee831c2ec3a3c7459b0b": {
+            "text": "¿Desactivar la función de edición del texto del enlace?"
+        },
+        "22b321657da8101c6637060a8dbd0e37": {
+            "text": "Desactiva la función “Editar texto del enlace”, lo que permite admitir enlaces que contengan marcado existente."
+        }
+    }
+}

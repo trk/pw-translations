@@ -1,0 +1,22 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTinyMCE/InputfieldTinyMCETools.php",
+    "textdomain": "wire--modules--inputfield--inputfieldtinymce--inputfieldtinymcetools-php",
+    "translations": {
+        "a6a7c6fa6520c795ddc1fd8b117fe491": {
+            "text": "Error decoding JSON for TinyMCE property \"%1$s\" - %2$s",
+            "line": 268
+        },
+        "e8edb193e1cb171a17efe2765d72af71": {
+            "text": "File does not exist",
+            "line": 294
+        },
+        "a5a785b9182301d3185676786dedab6f": {
+            "text": "File extension is not .json",
+            "line": 298
+        },
+        "5af86e6c312dea2e9c0f1397bbd0590f": {
+            "text": "Error encoding JSON for TinyMCE property \"%1$s\" - %2$s",
+            "line": 322
+        }
+    }
+}

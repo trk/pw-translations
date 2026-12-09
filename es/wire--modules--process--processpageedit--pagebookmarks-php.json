@@ -1,0 +1,45 @@
+{
+    "file": "wire/modules/Process/ProcessPageEdit/PageBookmarks.php",
+    "textdomain": "wire--modules--process--processpageedit--pagebookmarks-php",
+    "translations": {
+        "7a69d6b27362b48011a2a09c56e04bce": {
+            "text": "Marcadores"
+        },
+        "d0b0f5485a703781d56c4c55bdce4da7": {
+            "text": "Editar marcadores"
+        },
+        "a181a603769c1f98ad927e7367c7aa51": {
+            "text": "todos"
+        },
+        "e0748a9891a21b21d3c6f6376ab12f8f": {
+            "text": "Actualmente no hay marcadores definidos"
+        },
+        "ed881bac6397ede33c0a285c9f50bb83": {
+            "text": "todos"
+        },
+        "d5a8dcb24e93ee00847e32750d56eca5": {
+            "text": "Marcadores para: %s"
+        },
+        "9a013ed2472d5e17678963b8a653a0ac": {
+            "text": "Editor de marcadores de %s"
+        },
+        "cfbe50a1f9e891f884e3e6318d635a89": {
+            "text": "Tenga en cuenta que solo los superusuarios pueden ver este editor."
+        },
+        "7317631eaad804856acd03ce85bd8ef7": {
+            "text": "Añadir marcador"
+        },
+        "1aaddfb42057a3f42fbd26b95d3b9c78": {
+            "text": "Haga clic en la acción \"añadir marcador\" a continuación para seleccionar la(s) página(s) que desea añadir como marcadores. Si desea que los marcadores aparezcan solo para un rol de usuario específico, seleccione primero el rol arriba."
+        },
+        "09c3829dccd8e7db10887f1ec26c7431": {
+            "text": "Marcadores guardados"
+        },
+        "e750f199f551e1b0b52dd0f5228da48d": {
+            "text": "¿Permitir el uso de marcadores?"
+        },
+        "53b820d38e547eb253a74a242a29e16f": {
+            "text": "Los marcadores le permiten crear accesos directos a páginas desde este módulo, configurables por rol de usuario. Resulta útil para aplicaciones grandes."
+        }
+    }
+}

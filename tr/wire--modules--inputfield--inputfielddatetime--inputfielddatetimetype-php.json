@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetimeType.php",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetimetype-php",
+    "translations": {
+        "a3ef9f5df1011cd91de192594a183ccc": {
+            "text": "Geçersiz tarih/saat. Lütfen şu biçimi kullanın: %s"
+        },
+        "0f0ec93d2b3910d9ac6a59f49cc32271": {
+            "text": "Geçersiz tarih/saat: %1$s. Lütfen şu biçimi kullanın: %2$s"
+        }
+    }
+}

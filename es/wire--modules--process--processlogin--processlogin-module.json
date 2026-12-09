@@ -1,0 +1,165 @@
+{
+    "file": "wire/modules/Process/ProcessLogin/ProcessLogin.module",
+    "textdomain": "wire--modules--process--processlogin--processlogin-module",
+    "translations": {
+        "a0bfb8e59e6c13fc8d990781f77694fe": {
+            "text": "Continuar"
+        },
+        "1860fb17b107cbb39cf6bbfa61130803": {
+            "text": "Editar perfil"
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "Correo electrónico"
+        },
+        "7b27f5e583e36dc50e5648f38c65ac55": {
+            "text": "No se admite el inicio de sesión para esa dirección de correo electrónico."
+        },
+        "355f835c4f5fd628f83983152533363c": {
+            "text": "Error en la comprobación de cookies: habilite las cookies para iniciar sesión."
+        },
+        "d03d931ed70198dc13af35410030754c": {
+            "text": "Error en la comprobación de JavaScript: habilite JavaScript para iniciar sesión."
+        },
+        "01a569ddc6cf67ddec2a683f0a5f5956": {
+            "text": "¿Olvidó su contraseña?"
+        },
+        "fbda2a5cde5a86fc243eb050230f25a6": {
+            "text": "Nombre de inicio de sesión no válido"
+        },
+        "99dea78007133396a7b8ed70578ac6ae": {
+            "text": "Iniciar sesión"
+        },
+        "48649d8c2d04aa439d10bc45eaba8f75": {
+            "text": "Error al iniciar sesión"
+        },
+        "987180bcb4c386f67e0922affbf79d0b": {
+            "text": "Iniciar sesión"
+        },
+        "5048eab3b6b17142d965cf9d43f6e460": {
+            "text": "Ha iniciado sesión."
+        },
+        "0d5dfb1efbd4144f5e7c8d80df1d09f1": {
+            "text": "Ha cerrado sesión"
+        },
+        "dc647eb65e6711e155375218212b3964": {
+            "text": "Contraseña"
+        },
+        "f6039d44b29456b20f8f373155ae4973": {
+            "text": "Nombre de usuario"
+        },
+        "1c315fe64c02f0dc4a605373f68d911b": {
+            "text": "Nombre de usuario o correo electrónico"
+        },
+        "9b74fc37d2e8f56c60b51adb9cfc4b4b": {
+            "text": "Omitiendo las comprobaciones del sistema posteriores al inicio de sesión porque se aplicaron actualizaciones (%s)"
+        },
+        "b357b524e740bc85b9790a0712d84a30": {
+            "text": "Dirección de correo electrónico"
+        },
+        "5682f33e4050198546baa582422d61aa": {
+            "text": "Debe [habilitar la opción «único»](%s) para su campo de correo electrónico"
+        },
+        "59a4a5414d86131a42c9e2715b82bb21": {
+            "text": "Todos los superusuarios deben tener una dirección de correo electrónico definida"
+        },
+        "190c0e4ccd74444bc05cda57fa0465fe": {
+            "text": "Consulte las notas a continuación para habilitarlo"
+        },
+        "a1413ed049a4bed0e649c409b4462b49": {
+            "text": "Tipo de inicio de sesión"
+        },
+        "987dce661afca3372aa3e05702fb1d06": {
+            "text": "Nombre de usuario"
+        },
+        "9e70a5d3dab1960c04b55a29f310331e": {
+            "text": "Cualquiera"
+        },
+        "0300fd7b40fcdc00704dac9cff1a831f": {
+            "text": "Para usar el inicio de sesión por correo electrónico: "
+        },
+        "8b10281154afa6312e3e8448c14f7134": {
+            "text": "Autenticación de dos factores"
+        },
+        "aef111cc10b28b4cf297865dbc1253bb": {
+            "text": "Módulos Tfa en el directorio de módulos de ProcessWire"
+        },
+        "ab77fff843383131e8f774ba78654a91": {
+            "text": "Para configurar esto, primero debe instalar uno o más módulos Tfa y luego volver aquí."
+        },
+        "c32dc189adbf7de6a1277780634d1a75": {
+            "text": "Se encontraron los siguientes módulos Tfa:"
+        },
+        "ef8f23f26034e25bcf827a963aa8c8b7": {
+            "text": "(haga clic para configurar)"
+        },
+        "cd718f93e76d48331ff1f6c8a86226a2": {
+            "text": "Forzar autenticación de dos factores"
+        },
+        "2eeb1b1520e3542ede796b6245e1695a": {
+            "text": "Tipo"
+        },
+        "23baebcb2653b738b5e1eb8a93e3ee28": {
+            "text": "Cuando se selecciona un módulo Tfa aquí, se habilitará automáticamente (al iniciar sesión) para los usuarios que no estén utilizando autenticación de dos factores."
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Deshabilitado"
+        },
+        "eb85010d3dccc246aa17a0a4671be4a4": {
+            "text": "Roles"
+        },
+        "2af7712565017bd05b828e1a625c7375": {
+            "text": "Marque los roles para los que desea forzar la autenticación de dos factores, o déjelos todos desmarcados para forzarla en TODOS los roles (cuando y donde sea posible)."
+        },
+        "f00ee62461e9cc7a824e71feff114251": {
+            "text": "Recomendar encarecidamente la autenticación de dos factores para estos roles"
+        },
+        "ab848ea82288648eb2aabe4e9e2f4dc6": {
+            "text": "Después de iniciar sesión en el panel de administración, ProcessWire solicitará a los usuarios de los roles que seleccione aquí que utilicen la autenticación de dos factores en sus cuentas."
+        },
+        "b88a66937b3f8fa44719aa2d7b5ea94d": {
+            "text": "¿Permitir a los usuarios la opción de omitir la introducción del código cuando se recuerde su navegador/ubicación?"
+        },
+        "d6340b7e300601dbe176deca28d5e216": {
+            "text": "Esto muestra a los usuarios la opción «¿Recordar este equipo?» en la pantalla de introducción del código al iniciar sesión."
+        },
+        "275269a543b575d0897e5a56d291cbf1": {
+            "text": "Introduzca el número de días durante los cuales se puede recordar el navegador/ubicación de un usuario, o 0 para deshabilitarlo."
+        },
+        "37eb4d02a9ee33ced10a5ad495bc7ad8": {
+            "text": "Agente de usuario (navegador, plataforma y versiones de cada uno)"
+        },
+        "6b7e493b999bf8d0c92bdc3b29024968": {
+            "text": "Agente de usuario sin versiones (navegador y plataforma, pero sin versiones; menos propenso a cambiar con frecuencia)"
+        },
+        "cff941a9aa13dfcab50294eeaa022925": {
+            "text": "Encabezado Accept (tipos de contenido que acepta el navegador del usuario)"
+        },
+        "c672dab899263b4175d85bfc8cb7e101": {
+            "text": "Esquema de la solicitud actual, ya sea HTTP o HTTPS"
+        },
+        "00a49b9092610102db06e4608e243215": {
+            "text": "Nombre de host del servidor (valor de $config->httpHost)"
+        },
+        "06ed01dbecaff9408ecd32c52b79017a": {
+            "text": "Dirección IP del usuario (REMOTE_ADDR)"
+        },
+        "3add8b73a114f103016f69709c744c6b": {
+            "text": "Dirección IP reenviada o del cliente del usuario (HTTP_X_FORWARDED_FOR o HTTP_CLIENT_IP)"
+        },
+        "4b5d3e81071a18d907f2cb045c473d68": {
+            "text": "No permitir que el usuario omita el ingreso del código cuando cambie cualquiera de estas propiedades"
+        },
+        "ef162e74cf4f410e781d7527ff762b2d": {
+            "text": "Los cambios en la contraseña, el nombre, el correo electrónico o una cookie aleatoria en el navegador del usuario siempre requerirán el ingreso del código al iniciar sesión."
+        },
+        "93e378bb66b2ea325b7f8af83f060341": {
+            "text": "Además, los cambios en cualquiera de los elementos marcados a continuación también requerirán el ingreso del código al iniciar sesión."
+        },
+        "5b83708cddebc0c2b79a0aa6a9fe3b41": {
+            "text": "Estas propiedades forman una huella digital del navegador del usuario más allá de la cookie aleatoria que establecemos."
+        },
+        "f4ccf290dcc14df62d1579062d98f413": {
+            "text": "Esta configuración solo se aplica cuando está habilitada la opción para recordar navegador/ubicación."
+        }
+    }
+}

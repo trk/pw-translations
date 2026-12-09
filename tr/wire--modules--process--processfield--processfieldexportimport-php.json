@@ -1,0 +1,156 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessFieldExportImport.php",
+    "textdomain": "wire--modules--process--processfield--processfieldexportimport-php",
+    "translations": {
+        "71eaa2b13692809e39c2f0c36e7f1d7f": {
+            "text": "Dışa aktarmak istediğiniz alanları seçin"
+        },
+        "ad32e604e17467fc435538334fbddf3e": {
+            "text": "AD"
+        },
+        "6f434c508ad901b8667ed22f713e52bb": {
+            "text": "ETİKET"
+        },
+        "948495146facadfe8859789036313d79": {
+            "text": "TÜR"
+        },
+        "e5d07991c975607a12edce23c0da9824": {
+            "text": "Ardışık birden fazla öğe seçmek için Shift+Tıklama yapın. Tek tek birden fazla öğe seçmek için Ctrl+Tıklama (veya Cmd+Tıklama) yapın. Tümünü seçmek için Ctrl+A (veya Cmd+A) tuşlarını kullanın."
+        },
+        "19b7fb53a85de3c8ba85672a91a7398b": {
+            "text": "Dışa Aktar"
+        },
+        "2f1fb3d9f25082e7fdb0befdad16da5f": {
+            "text": "Dışa Aktarma Verisi"
+        },
+        "6af8cf07d769a110f0b2483692ef424c": {
+            "text": "Bu veriyi kopyalayıp başka bir kurulumdaki \"İçe Aktar\" kutusuna yapıştırın."
+        },
+        "9d823cda278191490c2a99bbb912cc9d": {
+            "text": "Tüm dışa aktarma verisini seçmek için kutunun içinde herhangi bir yere tıklayın. Seçildikten sonra veriyi CTRL-C veya CMD-C ile kopyalayın."
+        },
+        "722034114c47bfa859a1be8200469fcf": {
+            "text": "Tamam"
+        },
+        "e37dfad06455f0c5d79778a5020d946d": {
+            "text": "İçe Aktar"
+        },
+        "dce8c8fe6bdf804f2a98384dedea1360": {
+            "text": "Bir dışa aktarmadan alınan veriyi yapıştırın."
+        },
+        "139ef19d3b2f902827257b2ebc33d708": {
+            "text": "Başka bir kurulumdan dışa aktarma verisini kopyalayın ve ardından CTRL-V veya CMD-V ile yukarıdaki kutuya yapıştırın."
+        },
+        "31fde7b05ac8952dacf4af8a704074ec": {
+            "text": "Önizleme"
+        },
+        "22af645d1859cb5ca6da0c484f1f37ea": {
+            "text": "yeni"
+        },
+        "c112bb3542e98308d12d5ecb10a67abc": {
+            "text": "Değişiklikler"
+        },
+        "5ad234cb2cde4266195252a23ca7d84e": {
+            "text": "Özellik"
+        },
+        "56f05ff480907494bd933f4ad4faf9e2": {
+            "text": "Eski Değer"
+        },
+        "943f335b83ec6549ef45388ececff4e1": {
+            "text": "Yeni Değer"
+        },
+        "939704657d1c6c48005bdb67bc14ee75": {
+            "text": "Öncelikle bu alanın türünü elle \"%s\" olarak değiştirmenizi, ardından ek değişiklikleri uygulamak için buraya geri dönmenizi öneririz."
+        },
+        "c3005b0d579421afe9654e94b7f60c41": {
+            "text": "%d hata"
+        },
+        "2169b4627df97333ed94d1e30a9b8148": {
+            "text": "%d hata"
+        },
+        "8ba486983cfbf272f154102c788863e6": {
+            "text": "Uygulanacak %d özellik bulundu."
+        },
+        "dbda450b59595e4fd37fd581d205334f": {
+            "text": "Uygulanacak %d özellik bulundu."
+        },
+        "34eb90456e45e06048e287f649c4fba0": {
+            "text": "Bekleyen değişiklik yok."
+        },
+        "c4fd77379e1e463339786fbbc671068c": {
+            "text": "Bu alan değiştirilsin mi?"
+        },
+        "2f4ddf245d305802ffed479ba3b88451": {
+            "text": "Bu alan oluşturulsun mu?"
+        },
+        "a7820bfdb5b31eb4ee4165f2c8bef779": {
+            "text": "Evet"
+        },
+        "1354eb301e2c7c55f79a7f13adb363e3": {
+            "text": "Hayır"
+        },
+        "83e14aace19687fe9e1fbb8f913bf569": {
+            "text": "değişiklikleri göstermek için evet seçeneğine tıklayın"
+        },
+        "47a35a358887cc2c9994fb517d6a2b0b": {
+            "text": "Tüm değişikliklerin uygulanması bazen iki kez onaylama (uygulama) gerektirebilir. Lütfen aşağıda bekleyen değişiklikleri gözden geçirin ve gerekiyorsa uygulayın."
+        },
+        "b2ba5835eaaa55607da59f696dcd4a87": {
+            "text": "Lütfen aşağıdaki değişiklikleri gözden geçirin ve hazır olduğunuzda uygulayın. Uygulanmasını istemediğiniz değişiklikler varsa ilgili kutuların işaretini kaldırın."
+        },
+        "b604e6f64e19eea098f6d87c63552c53": {
+            "text": "Değişiklikleri Uygula"
+        },
+        "16babeb0401a3e00da9891b97e94d6fe": {
+            "text": "Değişiklikleriniz uygulandı!"
+        },
+        "15055fb4c054396bf293c21c12c578be": {
+            "text": "Herhangi bir değişiklik bulunamadı"
+        },
+        "9e06b5dbfb31f1828888bca905c2e88e": {
+            "text": "%d alanda hata bulundu"
+        },
+        "68949530f08adb8c1a98b2a452c25604": {
+            "text": "%d alanda hata bulundu"
+        },
+        "98e916ede6d185f77336fd8e0c08bfe0": {
+            "text": "Eklenecek %d yeni alan bulundu"
+        },
+        "9bdf5048d07cd31f11ccd839cc2d077a": {
+            "text": "Eklenecek %d yeni alan bulundu"
+        },
+        "927d189873b1f34075deb20406d33644": {
+            "text": "Güncellenecek %d mevcut alan bulundu"
+        },
+        "5cc06b731a19a2b34a1e3a0e79e35690": {
+            "text": "Güncellenecek %d mevcut alan bulundu"
+        },
+        "426de2596501a3cff8977e60c271889c": {
+            "text": "Kaydedildi:"
+        },
+        "22e3e6ff427708ffbb7a54e2e91bc99e": {
+            "text": "Alan eklendi"
+        },
+        "9de8e0c21384ddfd634fd87a48f6b3b2": {
+            "text": "Alan değiştirildi"
+        },
+        "99dc52a2961a9de2d42d6dbd498b0103": {
+            "text": "%d alan eklendi"
+        },
+        "46b6c6eede6b98b8ac580770f6215f35": {
+            "text": "%d alan eklendi"
+        },
+        "0ecf1cc5ca067272faabd8c0900efe68": {
+            "text": "%d alan değiştirildi"
+        },
+        "18e7924633aa136c8b5ba3827b3f7058": {
+            "text": "%d alan değiştirildi"
+        },
+        "c9185726324b2953e521ff596b287f25": {
+            "text": "%d alan atlandı"
+        },
+        "0cf5f939a615a083962e96f06b8ed6ea": {
+            "text": "%d alan atlandı"
+        }
+    }
+}

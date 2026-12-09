@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportInstall.php",
+    "textdomain": "wire--modules--languagesupport--languagesupportinstall-php",
+    "translations": {
+        "3ae44849cea119dd44333ce66ad5b388": {
+            "text": "Zum Installieren klicken:"
+        },
+        "f62784baf73b04e9986e5e2e5141c1ac": {
+            "text": "Neue Sprachen hinzufügen und konfigurieren"
+        },
+        "b326de895188c390f00d3e3165a4e183": {
+            "text": "Ändern Sie den Typ Ihres Felds \"title\" von \"Seitentitel\" zu \"Seitentitel (Mehrsprachig)\""
+        },
+        "38655673ed547e757e9275d9132e8002": {
+            "text": "Ändern Sie den Typ aller weiteren gewünschten \"Text\"-Felder zu \"Text (Mehrsprachig)\""
+        },
+        "e28586cd56c48fc4522b6f5838c69781": {
+            "text": "Ändern Sie den Typ aller weiteren gewünschten \"Textbereich\"-Felder zu \"Textbereich (Mehrsprachig)\""
+        },
+        "cce78dc6ebbec7385a01f2146d6d01c8": {
+            "text": "Nächste Schritte"
+        },
+        "11073190b7d624dffd2b0ed1d24e99be": {
+            "text": "Um die Einrichtung der Mehrsprachigkeit fortzusetzen, empfehlen wir die folgenden nächsten Schritte."
+        },
+        "03936c46ccc75e527d1c061c9307cb2b": {
+            "text": "Die folgenden Links werden in einem neuen Fenster bzw. Tab geöffnet. Schließen Sie diese nach Abschluss, um hierher zurückzukehren."
+        },
+        "02860eb2acccc8d47fc0503ceae2b550": {
+            "text": "Installieren Sie das Modul LanguageSupportFields, bevor Sie versuchen, Textfeldtypen zu ändern."
+        }
+    }
+}

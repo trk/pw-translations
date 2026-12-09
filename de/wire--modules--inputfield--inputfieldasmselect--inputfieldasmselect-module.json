@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldAsmSelect/InputfieldAsmSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldasmselect--inputfieldasmselect-module",
+    "translations": {
+        "81d47864028ab1d7917192d7c72a3bd4": {
+            "text": "Umgang mit gelöschten Einträgen"
+        },
+        "4a81ddae4d13f3c7c6e47f9b2f6a5e23": {
+            "text": "Eintrag zum Löschen markieren (mit Option zum Wiederherstellen)"
+        },
+        "08da7e4a00dc5f70c2845c6162f5e477": {
+            "text": "Eintrag sofort entfernen"
+        },
+        "74e906bc8df82271d879cf0df37fc13c": {
+            "text": "Ausgewählte Seiten mit dem Seiteneditor verknüpfen?"
+        },
+        "341aefc07b2236054d74eb4c5b312c8a": {
+            "text": "Wenn aktiviert, verlinken die ausgewählten Beschriftungen direkt zur Bearbeitung der jeweiligen Seite."
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Nein"
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Ja"
+        },
+        "1cd298de417a75485be2184aab1f77b2": {
+            "text": "(im Modalfenster)"
+        }
+    }
+}

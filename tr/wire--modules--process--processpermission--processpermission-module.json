@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Process/ProcessPermission/ProcessPermission.module",
+    "textdomain": "wire--modules--process--processpermission--processpermission-module",
+    "translations": {
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "İzinler"
+        },
+        "175111b089b0e62fbde2b5344f2a547f": {
+            "text": "Sistem izinlerini yönetin"
+        },
+        "179e210d56ed91c1da0ac7cff7234b21": {
+            "text": "Önceden tanımlı sistem izinlerini kur"
+        },
+        "f6a3c2ccb1bf0db768a1e710b1bb4b8f": {
+            "text": "Kurmak istediğiniz her isteğe bağlı iznin yanındaki kutuyu işaretleyin."
+        },
+        "f42c0a03ea62c2f657939fd15ef033cb": {
+            "text": "Kurulduğunda, kullanıcının açıklanan görevi tamamlayabilmesi için bu izne sahip olması gerekir."
+        },
+        "76455df332216051d893a89ac3b39deb": {
+            "text": "Kurulu DEĞİLKEN, kullanıcının açıklanan kaynağa halihazırda düzenleme erişimi varsa bu izne sahip olduğu varsayılır."
+        },
+        "3900b58fd6fe4828f0595efc2d4f574f": {
+            "text": "Sonuç olarak bu izin kurulduğunda, rollere atanana kadar mevcut erişimi kaldırabilir."
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Kur"
+        },
+        "934d155461a5e54ed0cfed45b64272ed": {
+            "text": "Yeni bir özel izin ekle"
+        },
+        "baa866af125aefed417409d878f6d013": {
+            "text": "İsteğe bağlı izin eklendi: %s"
+        }
+    }
+}

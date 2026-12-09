@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Process/ProcessPermission/ProcessPermission.module",
+    "textdomain": "wire--modules--process--processpermission--processpermission-module",
+    "translations": {
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "Autorisations"
+        },
+        "175111b089b0e62fbde2b5344f2a547f": {
+            "text": "Gérer les autorisations système"
+        },
+        "179e210d56ed91c1da0ac7cff7234b21": {
+            "text": "Installer des autorisations système prédéfinies"
+        },
+        "f6a3c2ccb1bf0db768a1e710b1bb4b8f": {
+            "text": "Cochez la case à côté de chaque autorisation facultative que vous souhaitez installer."
+        },
+        "f42c0a03ea62c2f657939fd15ef033cb": {
+            "text": "Une fois installée, l'utilisateur doit disposer de cette autorisation pour effectuer la tâche décrite."
+        },
+        "76455df332216051d893a89ac3b39deb": {
+            "text": "Lorsqu'elle n'est PAS installée, l'autorisation est présumée si l'utilisateur dispose déjà d'un accès en modification à la ressource décrite."
+        },
+        "3900b58fd6fe4828f0595efc2d4f574f": {
+            "text": "Par conséquent, si elle est installée, cette autorisation peut retirer un accès existant jusqu'à ce qu'elle soit attribuée à des rôles."
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Installer"
+        },
+        "934d155461a5e54ed0cfed45b64272ed": {
+            "text": "Ajouter une nouvelle autorisation personnalisée"
+        },
+        "baa866af125aefed417409d878f6d013": {
+            "text": "Autorisation facultative ajoutée : %s"
+        }
+    }
+}

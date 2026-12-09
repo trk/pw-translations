@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportPageNames.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportpagenames-module",
+    "translations": {
+        "ae739a236065a45c64ad51aacb19498c": {
+            "text": "Actif ?"
+        },
+        "d5af3f8c985a3592422462cce67bc86c": {
+            "text": "Une page sœur (id=%1$d) utilise déjà le nom « %2$s » pour la langue : %3$s"
+        },
+        "35b837a5674ea74e192fc0fa8b68f46c": {
+            "text": "Préfixe du numéro de page pour la pagination"
+        },
+        "68d765216e3092d42524f9f6f14ce93c": {
+            "text": "Le numéro de page est ajouté à la suite de ce mot dans les URL paginées pour cette langue. En cas d'omission, « %s » sera utilisé."
+        },
+        "5b5fec43bb1313c56d2e944d9567cd96": {
+            "text": "L'URL de la page d'accueil de la langue par défaut est-elle identique à l'URL racine ?"
+        },
+        "6fbae724946d15c837d8d88af35ed18c": {
+            "text": "Choisissez **Oui** si vous souhaitez que la page d'accueil de votre langue par défaut soit servie par l'URL racine **/** (recommandé). Choisissez **Non** si vous souhaitez que votre URL racine effectue une redirection vers **/nom/** (où /nom/ est le nom de votre page d'accueil dans la langue par défaut)."
+        },
+        "fccde8e7592dffb93fe985bc462771c0": {
+            "text": "Ce paramètre affecte uniquement le comportement de la page d'accueil. Si vous sélectionnez Non, vous devez également vous assurer que votre page d'accueil dispose d'un nom défini pour la langue par défaut."
+        },
+        "ff88cd079dc8d2fb836b8807f5d266a4": {
+            "text": "Oui - L'URL racine sert la page d'accueil de la langue par défaut (recommandé)"
+        },
+        "f1bd84fbcee1b287fe538f7df1cbd700": {
+            "text": "Non - L'URL racine effectue une redirection vers : /nom/"
+        },
+        "47a71e39bf348953dfdfb22317c3e29c": {
+            "text": "Comportement lorsque la page n'est pas disponible dans la langue demandée (mais l'est dans la langue par défaut)"
+        },
+        "fdee766baf806159afbcd542efbe9b3d": {
+            "text": "Ce paramètre ne s'applique pas si la page est modifiable par l'utilisateur, car elle sera toujours disponible à des fins de prévisualisation."
+        },
+        "34529e0f7f3dd583b0aed3b8a46bff6e": {
+            "text": "Générer une erreur 404 (page introuvable) - comportement par défaut"
+        },
+        "395c201c2729d5c7c5e9c1c6cbc2889b": {
+            "text": "Autoriser tout de même l'affichage pour cette langue (en cas d'accès direct par URL)"
+        },
+        "ac7c3f2fbc9e8f4fa1d719d6319ee58b": {
+            "text": "Effectuer une redirection 301 (permanente) vers la page dans la langue par défaut"
+        },
+        "483bb77bebead8ed45f75192b8ea3d78": {
+            "text": "Effectuer une redirection 302 (temporaire) vers la page dans la langue par défaut"
+        }
+    }
+}

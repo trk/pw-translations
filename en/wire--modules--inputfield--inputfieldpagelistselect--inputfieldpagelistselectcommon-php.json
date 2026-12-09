@@ -1,0 +1,14 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageListSelect/InputfieldPageListSelectCommon.php",
+    "textdomain": "wire--modules--inputfield--inputfieldpagelistselect--inputfieldpagelistselectcommon-php",
+    "translations": {
+        "3c472536e5f2ba17397ad099bf7bea1f": {
+            "text": "Page %d not viewable",
+            "line": 89
+        },
+        "417c313c31381894998d5fa72eac82c8": {
+            "text": "Unable to render this field due to missing parent page in field settings.",
+            "line": 107
+        }
+    }
+}

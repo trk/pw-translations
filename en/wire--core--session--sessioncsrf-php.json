@@ -1,0 +1,10 @@
+{
+    "file": "wire/core/Session/SessionCSRF.php",
+    "textdomain": "wire--core--session--sessioncsrf-php",
+    "translations": {
+        "f5456cee91779e33a9f38ddca5081710": {
+            "text": "This request was aborted because it appears to be forged.",
+            "line": 253
+        }
+    }
+}

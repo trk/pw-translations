@@ -1,0 +1,34 @@
+{
+    "file": "wire/core/Modules/ModulesInfo.php",
+    "textdomain": "wire--core--modules--modulesinfo-php",
+    "translations": {
+        "9639e32cab248434a17ab32237cb3b71": {
+            "text": "Apply",
+            "line": 1130
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Edit",
+            "line": 1154
+        },
+        "5a2fc11bf796d8311be4cbec0b42de6a": {
+            "text": "Found %d new module(s):",
+            "line": 1165
+        },
+        "c6c027ba8c6c5d40e280070bd29ded16": {
+            "text": "Found %d moved module(s):",
+            "line": 1170
+        },
+        "fcdbac603f98c3289eae424e2b3c1f2f": {
+            "text": "Found %d module(s) missing file or needing another refresh:",
+            "line": 1175
+        },
+        "ad9906aa0524fdfe2d135ea6be8c4a6a": {
+            "text": "Found %d module version changes (applied when each module is loaded):",
+            "line": 1179
+        },
+        "3ba3666c48feabf2f2506e1f835ea92e": {
+            "text": "Upgrading module",
+            "line": 1273
+        }
+    }
+}

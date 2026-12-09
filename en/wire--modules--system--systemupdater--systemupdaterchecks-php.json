@@ -1,0 +1,162 @@
+{
+    "file": "wire/modules/System/SystemUpdater/SystemUpdaterChecks.php",
+    "textdomain": "wire--modules--system--systemupdater--systemupdaterchecks-php",
+    "translations": {
+        "b39229143b1147a73a48df31c1231d8c": {
+            "text": "Multiple issues detected, please review:",
+            "line": 106
+        },
+        "cea2995cd3259dca15a20b501b1e458b": {
+            "text": "Please note that your root %s file is not up-to-date with this ProcessWire version, please update it when possible.",
+            "line": 131,
+            "lines": [
+                131,
+                161
+            ]
+        },
+        "18dd427864e5d5894d6427b120729661": {
+            "text": "To suppress this warning, replace or add the following in the top of your existing .htaccess file:",
+            "line": 166
+        },
+        "00146110e54292132937e7963d2a8658": {
+            "text": "Please note that your %1$s configuration is not up-to-date with the directives in %2$s (included with ProcessWire) for this ProcessWire version, please update it when possible.",
+            "line": 210
+        },
+        "3c26c2edc90079eba9221af32a6105c4": {
+            "text": "Please note that your %1$s configuration does not appear to have the directives from %2$s (included with ProcessWire), which protect files that should not be accessible from the web.",
+            "line": 215
+        },
+        "628820c3863bc2b7fc3ffe06bd70da21": {
+            "text": "After updating, make sure the php_fastcgi block in your Caddyfile has the following line, then reload Caddy:",
+            "line": 220
+        },
+        "c0cb11e1751b73c4e88e33e7aab30c2f": {
+            "text": "After updating, make sure your nginx PHP location block has the following line, then reload nginx:",
+            "line": 223
+        },
+        "3ce93c026eb9e6490b97440cb30648ac": {
+            "text": "Welcome to ProcessWire!",
+            "line": 287
+        },
+        "b5e8bf8e4ff52c6a5284ed10f7951738": {
+            "text": "If this installation is currently being used for development or testing, we recommend enabling debug mode.",
+            "line": 288
+        },
+        "ecd4a06df60ea2b6392432bbd11f1d76": {
+            "text": "Debug mode ensures all errors are visible, which can be helpful during development or troubleshooting.",
+            "line": 289
+        },
+        "917cf9b7a671b533087c8f7b0bf8d157": {
+            "text": "It also enables additional developer information to appear here in the admin.",
+            "line": 290
+        },
+        "cb6a03bb5f07396e7eca71a86ad46e43": {
+            "text": "You can enable debug mode by editing your %s file and adding the following:",
+            "line": 291
+        },
+        "f1d50e08fba3212773302367c8513449": {
+            "text": "Please note: this notification will not be shown again. Remember to disable debug mode before going live.",
+            "line": 293
+        },
+        "233b54b5df8647fadbfb62e9c4def925": {
+            "text": "Security Warning: file '%s' exists and should be deleted as soon as possible.",
+            "line": 322
+        },
+        "af80a5c155ef19f812145cab6f2ea8a0": {
+            "text": "File '%s' is for a web server that this site is not using, and should be deleted.",
+            "line": 335
+        },
+        "7ba9982e6cae459db14db8bad5ad68b9": {
+            "text": "Warning, your %s file specifies file permissions that are too loose for many environments:",
+            "line": 358
+        },
+        "748befe7a5d432caba8b6cadc4076e92": {
+            "text": "Read \"Securing file permissions\" for more details",
+            "line": 368
+        },
+        "5ff81a1ae7c80f730595ed1100007665": {
+            "text": "To suppress this warning, add the following to your %s file:",
+            "line": 372
+        },
+        "359a712bdea64131ff4e83fbc7233af6": {
+            "text": "Warning: you have a field named “published” that conflicts with the page “published” property.",
+            "line": 392
+        },
+        "e51b9afa44f26fb147585eda2b708808": {
+            "text": "Please rename your field field to something else and update any templates referencing it.",
+            "line": 393
+        },
+        "60d0f1128804dfd5fa013c3d02c67012": {
+            "text": "Your current locale setting is “%s”.",
+            "line": 413
+        },
+        "9cdeee8e8a463c558dc372434cc5dbb1": {
+            "text": "Note: your current server locale setting isn’t working as expected with the UTF-8 charset and may cause minor issues.",
+            "line": 414
+        },
+        "0d61f8370cad1d412f80b84d143e1257": {
+            "text": "C",
+            "line": 420
+        },
+        "f8239d6a9013fae244731a805aa50b09": {
+            "text": "Please translate the “C” locale setting for each language to the compatible locale in %s",
+            "line": 425
+        },
+        "d5877d284caca4c9b4d55adb8e6e758c": {
+            "text": "For example, the locale setting for US English might be: %s",
+            "line": 440
+        },
+        "7ca79a1980d88028a56fcee7c711685e": {
+            "text": "Please add this to your %1$s file (adjust “%2$s” as needed):",
+            "line": 451
+        },
+        "6ed94bc4b5b5d4c1bfd4c90792c39c68": {
+            "text": "The site is in debug mode, suitable for sites in development",
+            "line": 473
+        },
+        "1ffd655d9788eba2b285e4363eab7b51": {
+            "text": "If this is a live/production site, you should disable debug mode in %1$s with: %2$s",
+            "line": 476
+        },
+        "bac4951f14a17b95173f02192629e8b3": {
+            "text": "Your PHP memory_limit is currently set to %s.",
+            "line": 496
+        },
+        "c57b443779cf3185492a1248dbead5a0": {
+            "text": "We recommend increasing it to at least %s.",
+            "line": 501
+        },
+        "cec93480f3d9c56dd41deb0dd62594bf": {
+            "text": "As a performance optimization, consider increasing it to at least %s.",
+            "line": 506
+        },
+        "87d16ab6475fc685c551a3deb26b0314": {
+            "text": "Warning, the database time differs from PHP time by %s.",
+            "line": 563
+        },
+        "47d93b16dbcd03998421dc17103a206c": {
+            "text": "%s - database time",
+            "line": 564
+        },
+        "c43fe72c10f6c324e4f7bbbace58084e": {
+            "text": "%s - PHP time",
+            "line": 565
+        },
+        "ccd3671a8af3a1c2f505db9228bf30b3": {
+            "text": "Please edit your %1$s file and update your %2$s to match that of your database.",
+            "line": 567
+        },
+        "0c56b1743edd58151ac157e68e28aed4": {
+            "text": "See PHP timezones list",
+            "line": 571
+        },
+        "8f0362971b64ae326b6a57f21f9d5ce4": {
+            "text": "Required version: %1$s, Found version: %2$s.",
+            "line": 591
+        },
+        "d331f06185da085f65656f31a7a8a795": {
+            "text": "Unable to locate required file: %s",
+            "line": 595
+        }
+    }
+}

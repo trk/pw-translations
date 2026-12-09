@@ -1,0 +1,84 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePageTable/FieldtypePageTable.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module",
+    "translations": {
+        "56d29e2358c489ca2ba085412d22b543": {
+            "text": "Sélectionnez un ou plusieurs modèles pour les éléments"
+        },
+        "23eb7651d596fbeec11e64a6c67925d9": {
+            "text": "Voici les modèles qui seront utilisés par les pages gérées depuis ce champ. Vous pouvez créer un nouveau modèle adapté aux besoins spécifiques de ce champ."
+        },
+        "cc338cc1f9035c657183288e8a8679c4": {
+            "text": "Veuillez cliquer sur Enregistrer après avoir sélectionné un modèle ; le reste de la configuration dans l'onglet Saisie affichera alors davantage de contexte."
+        },
+        "280bdbf9e514764e2b558c5a45b03ba3": {
+            "text": "Sélectionnez une page parente pour les éléments"
+        },
+        "0aa782b2995bb478abdc16ebbb4a3e12": {
+            "text": "Tous les éléments créés et gérés depuis ce champ seront placés sous la page parente que vous sélectionnez ici."
+        },
+        "5243227b5f4a58e7cc1be6b30f4bbce8": {
+            "text": "Si aucune page parente n'est sélectionnée, les éléments seront placés en tant que sous-pages de la page en cours de modification."
+        },
+        "7a25f2fb1df8b415ae376a1bc744ddc1": {
+            "text": "Comportements de page"
+        },
+        "f80a4ad87fee7c9fdc19b7769495fdb5": {
+            "text": "Ne rien faire"
+        },
+        "4cfd1fcdeecdd1e6acb46393d787316c": {
+            "text": "Les mettre à la corbeille"
+        },
+        "6ac9a034dc3a8b4cf5a3902d2b7755d4": {
+            "text": "Les supprimer"
+        },
+        "eb2f5e1930872f2aed78a2ffca4af260": {
+            "text": "Les dépublier"
+        },
+        "8840e48a3c2b71738f5a52d5ae1e084f": {
+            "text": "Les masquer"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Supprimer"
+        },
+        "88ab1471027561ff02fc8cfbd073ebc2": {
+            "text": "Que doit-il advenir des éléments « %s » lorsque la page conteneur est supprimée définitivement ?"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Mettre à la corbeille"
+        },
+        "bdea0eb389c61e57930d661c74b21423": {
+            "text": "Que doit-il advenir des éléments « %s » lorsque la page conteneur est mise à la corbeille ?"
+        },
+        "181e9a13059454fb2212f1bf10f394ac": {
+            "text": "Dépublier"
+        },
+        "22b094a7d09fdb1839dbfe384a0f4fac": {
+            "text": "Que doit-il advenir des éléments « %s » lorsque la page conteneur est dépubliée ?"
+        },
+        "113931420c7a2560f63fcd9af198df3f": {
+            "text": "Champs de tri"
+        },
+        "b72b1e7470d1bbec8cb9ae2eb8843131": {
+            "text": "Saisissez le nom du champ selon lequel trier le tableau. Pour un tri décroissant, faites précéder le nom du champ d'un trait d'union, par exemple « -date » au lieu de « date »."
+        },
+        "bad3d943c1f7443d2205de6edd995d6e": {
+            "text": "Vous pouvez indiquer plusieurs champs de tri en les séparant par une virgule, par exemple « last_name, first_name, -birthday »."
+        },
+        "8198f788c0d53d819605c0dcdfdfe413": {
+            "text": "Laissez ce champ vide pour utiliser le tri manuel par glisser-déposer (par défaut)."
+        },
+        "45d73190974ac3630e646d1171fc39ed": {
+            "text": "Champs à joindre"
+        },
+        "add6aa65011565f0ae1ae3cc01b4841c": {
+            "text": "Saisissez les noms des champs à charger avec les éléments, séparés par des virgules, par exemple « summary, date »."
+        },
+        "1cf699ef3a54f8f4c12842d712379426": {
+            "text": "Cela évite d'exécuter une requête supplémentaire par élément pour chacun de ces champs lors du parcours et de l'accès aux éléments."
+        },
+        "610d5ab39c987ccd3390df5a61a41912": {
+            "text": "Les champs de tri sont toujours chargés avec les éléments, tout comme les champs dont l'option de chargement automatique est activée."
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "file": "wire/core/Pages/PagesEditor.php",
+    "textdomain": "wire--core--pages--pageseditor-php",
+    "translations": {
+        "9ba12390dc16d0bb6b897e136830b4e4": {
+            "text": "Başlıksız Sayfa"
+        },
+        "659a129a2ef73cd3628cdb82dd2ecfb7": {
+            "text": "“%s” şablonunu kullanan sayfa taşınamaz."
+        },
+        "de2497c4afe885df1cae702f984bc35d": {
+            "text": "Seçilen “%1$s” üst sayfası, alt sayfalara izin vermeyen “%2$s” şablonunu kullanıyor."
+        },
+        "054467106726884f49f1059fa63c12a7": {
+            "text": "“%3$s” sayfasının kullandığı “%2$s” şablonu, “%4$s” şablonunu kullanan alt sayfalara izin vermediği için “%1$s” sayfası taşınamıyor."
+        },
+        "39f8623f438de062026d1508751a5e3d": {
+            "text": "Taşınan sayfanın “%4$s” şablonu, yeni üst sayfa “%3$s” tarafından kullanılan “%2$s” şablonuna izin vermediği için “%1$s” sayfası taşınamıyor."
+        },
+        "f99ff7a362ba2a69eb85a3e3f2bfe1e4": {
+            "text": "Seçilen “%1$s” üst sayfasında zaten “%2$s” adında bir sayfa var."
+        },
+        "f7b20059533e8267e92eecda0b6eee8e": {
+            "text": "\"%s\" alanı kaydedilirken hata oluştu"
+        }
+    }
+}

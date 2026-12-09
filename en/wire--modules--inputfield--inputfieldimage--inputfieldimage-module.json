@@ -1,0 +1,194 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/InputfieldImage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--inputfieldimage-module",
+    "translations": {
+        "fff0d600f8a0b5e19e88bfb821dd1157": {
+            "text": "Images",
+            "line": 63,
+            "comment": "Module Title"
+        },
+        "8a29508fcba587b8af0cfb36c544ee0d": {
+            "text": "One or more image uploads (sortable)",
+            "line": 64,
+            "comment": "Module Summary"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Crop",
+            "line": 142
+        },
+        "e24ee2487879116dcab772c0ac4fe341": {
+            "text": "Focus",
+            "line": 143
+        },
+        "a4374740662193b987e63eb5b727c994": {
+            "text": "Variations",
+            "line": 144
+        },
+        "f4843c1c797abf1a256c8802b6cd9f51": {
+            "text": "Dimensions",
+            "line": 145
+        },
+        "b18c29b8470190a02813415a04a2191f": {
+            "text": "Filesize",
+            "line": 146
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Edit",
+            "line": 147
+        },
+        "f6462f94fa453f425245109b06f64d22": {
+            "text": "drag and drop in new images above",
+            "line": 148
+        },
+        "382b0f5185773fa0f67a8ed8056c7759": {
+            "text": "N/A",
+            "line": 149,
+            "comment": "for JS"
+        },
+        "f4795ac01103c68bc75e637665b7bd12": {
+            "text": "This images field may have unsaved changes that could be lost after this action. Please save before cropping, or double-click the button proceed anyway.",
+            "line": 150
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Visibility",
+            "line": 151
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Hidden",
+            "line": 152
+        },
+        "d6a369d29506d3151a76c33791fc80b6": {
+            "text": "drop in new image file to replace",
+            "line": 294
+        },
+        "819258e827e9ef9ba926940f30b2697e": {
+            "text": "drag circle to center of focus",
+            "line": 295
+        },
+        "f0b3dbf5ce5950ff0ecc7dbea5f8a874": {
+            "text": "There are older/low quality thumbnail preview images above – check this box to re-create them.",
+            "line": 390
+        },
+        "126b21ce46c39d12c24058791a236777": {
+            "text": "Invalid image",
+            "line": 428
+        },
+        "41cfe40655c4b51507eff9d22bd777f2": {
+            "text": "Image of %s does not meet minimum size requirements",
+            "line": 446
+        },
+        "5e244fccb2d4cda18bebf756dacce94c": {
+            "text": "Image of %s exceeds maximum allowed size",
+            "line": 466
+        },
+        "7e4cc6c00140cefcecd178df1836fbba": {
+            "text": "Image resized to fit maximum allowed dimensions",
+            "line": 478
+        },
+        "180481333cbd9cb56beaae68deab6541": {
+            "text": "Click to rename",
+            "line": 747
+        },
+        "3311dff3fd166c37c1bf2e9014cdee71": {
+            "text": "Originally:",
+            "line": 751
+        },
+        "96733a97d96b04ddd6e06cdf3147df1e": {
+            "text": "Not editable.",
+            "line": 838
+        },
+        "06df33001c1d7187fdd81ea1f5b277aa": {
+            "text": "Actions",
+            "line": 977
+        },
+        "9356bea0f207cd50faacd40798850038": {
+            "text": "Action applied at save.",
+            "line": 988
+        },
+        "9ffbd422925a6839ee820ddbc59278c5": {
+            "text": "Flip",
+            "line": 1036
+        },
+        "8d2de5368588552fbae54044ac5c7b3d": {
+            "text": "Rotate",
+            "line": 1037
+        },
+        "ed75712b0eb1913c28a3872731ffd48d": {
+            "text": "Duplicate",
+            "line": 1038
+        },
+        "9d639c16d0e22f1f4f9b79593e260ce6": {
+            "text": "Remove variations",
+            "line": 1039
+        },
+        "baca1adb243ae63002bbb02b3ce5c28d": {
+            "text": "Rebuild variations",
+            "line": 1040
+        },
+        "40c760714d188227815e2e1ed3369c29": {
+            "text": "Remove focus",
+            "line": 1041
+        },
+        "c9b416167392c2b301810695b92efa12": {
+            "text": "vert",
+            "line": 1042
+        },
+        "2ef2dfb893d25c30e3e2bda1a10c8952": {
+            "text": "horiz",
+            "line": 1043
+        },
+        "f6cb3e816496528d4187db53bc66567f": {
+            "text": "both",
+            "line": 1044
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Copy",
+            "line": 1045
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Paste",
+            "line": 1046
+        },
+        "e4ddc7e3d69547eea44ee08c02eb350d": {
+            "text": "Reduce 50%",
+            "line": 1047
+        },
+        "60e7841801c8734e320b527cbfa8d022": {
+            "text": "B&W",
+            "line": 1048,
+            "comment": "Black and White"
+        },
+        "b84a9a38377dc1ab6c6d5005cb461f0d": {
+            "text": "Sepia",
+            "line": 1049
+        },
+        "62a5e490880a92eef74f167d9dc6dca0": {
+            "text": "Hide",
+            "line": 1050
+        },
+        "c41263e9868393a11717a8fd89de95f8": {
+            "text": "Unhide",
+            "line": 1051
+        },
+        "36400352f439e8894099e79dc33fada1": {
+            "text": "Recreated all legacy thumbnails",
+            "line": 1351
+        },
+        "0cb9400e4e73f627d6587cf549c60907": {
+            "text": "Duplicated file %1$s => %2$s",
+            "line": 1436
+        },
+        "80a599081d30053c4cf6bc91230a9e6c": {
+            "text": "Executed action “%1$s” on file %2$s",
+            "line": 1508
+        },
+        "a45c16f718396868c97a72efcc571842": {
+            "text": "Failed action “%1$s” on file %2$s",
+            "line": 1510
+        },
+        "ac8883f9998c8b328a96855575eebcc5": {
+            "text": "No handler found for action “%1$s” on file %2$s",
+            "line": 1512
+        }
+    }
+}

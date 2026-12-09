@@ -1,0 +1,16 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldFieldset/InputfieldFieldset.module",
+    "textdomain": "wire--modules--inputfield--inputfieldfieldset--inputfieldfieldset-module",
+    "translations": {
+        "5b3a50aadfa94048d38820473b25ec57": {
+            "text": "Fieldset",
+            "line": 21,
+            "comment": "Module Title"
+        },
+        "80b64fcc30458532fff6446e92e98c54": {
+            "text": "Groups one or more fields together in a container",
+            "line": 22,
+            "comment": "Module Summary"
+        }
+    }
+}

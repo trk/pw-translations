@@ -1,0 +1,117 @@
+{
+    "file": "wire/modules/Process/ProcessPageSearch/ProcessPageSearch.module",
+    "textdomain": "wire--modules--process--processpagesearch--processpagesearch-module",
+    "translations": {
+        "4ecb0055aa1e66535afeaf6093585618": {
+            "text": "Buscar"
+        },
+        "1da914fe3f639d8b3d977a006d2b0c69": {
+            "text": "Se encontró %1$d página usando el selector: %2$s"
+        },
+        "dc87414810d43e27f63b89feabadc943": {
+            "text": "Se encontraron %1$d páginas usando el selector: %2$s"
+        },
+        "2c44229630ad7e2758a89bd14435a31b": {
+            "text": "No se especificó ninguna búsqueda"
+        },
+        "f802f85dd1eb6a1b3fb0591c682807e9": {
+            "text": "Buscar en campo(s):"
+        },
+        "52b9d143876d2754dd01be52587b1de8": {
+            "text": "Tipo de búsqueda:"
+        },
+        "75ecaaafd1f677d07360709be6528768": {
+            "text": "Buscar:"
+        },
+        "9e230fa5487a0172264f31c0a1b08b61": {
+            "text": "Limitar a la plantilla:"
+        },
+        "6f9d01a14011f05fffe48559583fc609": {
+            "text": "Ordenar por:"
+        },
+        "fa4e2f0cea3ceef82c840df64fecb9e4": {
+            "text": "¿Invertir orden?"
+        },
+        "1e9c565e43a1f652a2718003bbad887e": {
+            "text": "Campo(s) a mostrar:"
+        },
+        "d27c07f4c0dd15e39cedd91c19cb279f": {
+            "text": "Buscar"
+        },
+        "b4805a9af05d82889758dda70003cfc6": {
+            "text": "Opciones de búsqueda"
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Avanzado"
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "editar"
+        },
+        "8aa55d906b86496efeb66b0eae7d75ce": {
+            "text": "Páginas"
+        },
+        "03164877c3d4b788308e3fbfe3199751": {
+            "text": "Búsqueda en vivo del administrador"
+        },
+        "d1032e06eff58a781d56ae06b0ebeb85": {
+            "text": "Orden de búsqueda"
+        },
+        "e8159c4a91a92ac26a6c03ef7aaf6dac": {
+            "text": "Estos son los tipos de búsqueda que se realizarán durante una búsqueda en vivo del administrador."
+        },
+        "e6325f7d83769dd875f667c2dbcd5fd7": {
+            "text": "Arrástrelos al orden en el que desea que se muestren los resultados de búsqueda."
+        },
+        "94d8d93a863e2724dc409c7b5771bf76": {
+            "text": "(excluido)"
+        },
+        "8cf4111a5e458360994845128c2b07b3": {
+            "text": "Excluir tipos de búsqueda"
+        },
+        "fbb4e524dc820fa07f82c23211611ad9": {
+            "text": "Seleccione los tipos de búsqueda que desea excluir de la búsqueda en vivo. Pueden ser tipos que no necesite buscar con frecuencia."
+        },
+        "cee52fb451f657b046988a3535ad9fad": {
+            "text": "Cuantos más tipos excluya, más rápida será la búsqueda en vivo."
+        },
+        "1b803e4573be96837e8a286f9ba111c4": {
+            "text": "Cualquier tipo seleccionado seguirá pudiendo buscarse si se solicita específicamente en la búsqueda."
+        },
+        "5b2201bc8bf61333c472ab98b9f3b2c3": {
+            "text": "Por ejemplo, si excluyó el tipo “trash”, aún podrá buscarlo anteponiendo “trash=” a su búsqueda, como “trash=hola”."
+        },
+        "608da9c856f25abd4d2a774f9c5aa9a0": {
+            "text": "(configuración para el tipo páginas)"
+        },
+        "e1eee8c1f21fe51aa15f3006cd6419f4": {
+            "text": "Campos de página en los que buscar"
+        },
+        "14521e8e790db172e8c476f9d77291c0": {
+            "text": "Esto se aplica únicamente a los resultados de búsqueda de “páginas” y “papelera”."
+        },
+        "4f745aea666e6efcb5ff18f1d9275693": {
+            "text": "Recomendamos limitar esto a 1 o 2 campos como máximo para garantizar que la búsqueda en vivo sea rápida. Por lo general, bastaría con buscar en el campo “title”."
+        },
+        "719994663f2fff9ce4cd0935acc6c6a5": {
+            "text": "Campos de página en los que buscar si el usuario pulsa “Intro” en el cuadro de búsqueda"
+        },
+        "50570447523d04b47c7c79f8c135a3ae": {
+            "text": "Por lo general será lo mismo que lo anterior, aunque también puede agregar campo(s) adicional(es)."
+        },
+        "72dc6e522da22345e91fd3dde26d792e": {
+            "text": "Por ejemplo, en lugar de buscar solo en el campo “title”, también puede buscar en un campo “body”."
+        },
+        "f9702fc01ddd6b314fe6d74ac54995b6": {
+            "text": "Operador de búsqueda predeterminado para búsquedas de palabras sueltas y parciales"
+        },
+        "bbeff731bf48359f60959f600e6240c2": {
+            "text": "Operador de búsqueda predeterminado para búsquedas de varias palabras (frases)"
+        },
+        "2d29cf36f3ebbd5bab570d70070e5102": {
+            "text": "Nombre(s) de campo predeterminado(s) para mostrar en los resultados de búsqueda"
+        },
+        "6cfd6f09104bdac467bb40624aae4e9c": {
+            "text": "Si especifica más de un campo, sepárelos con un espacio."
+        }
+    }
+}

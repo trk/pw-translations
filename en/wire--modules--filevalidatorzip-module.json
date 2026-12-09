@@ -1,0 +1,86 @@
+{
+    "file": "wire/modules/FileValidatorZip.module",
+    "textdomain": "wire--modules--filevalidatorzip-module",
+    "translations": {
+        "bf2d65a16292c9af3546d38d45d6440e": {
+            "text": "PHP’s ZipArchive class is not available and is required",
+            "line": 226
+        },
+        "901f7679d5b7e5f889905e3e497bc1dc": {
+            "text": "Given ZIP file does not exist",
+            "line": 235
+        },
+        "ac8d9bd688de2b232ae759bbaebf8025": {
+            "text": "Unable to open ZIP file",
+            "line": 241
+        },
+        "0bbdc88edbcc35d134c91aa27d1536da": {
+            "text": "Too many files in ZIP",
+            "line": 257
+        },
+        "dadb21939e6f73323245f7b2eef589b1": {
+            "text": "Cannot read",
+            "line": 266
+        },
+        "bcc999252fc65da5706a4f02668d9957": {
+            "text": "File index %d:",
+            "line": 272
+        },
+        "54d958757333cf1fe035b16d36b14a64": {
+            "text": "Missing required file(s):",
+            "line": 283
+        },
+        "5225297fc7408f9250b0a50c159c5716": {
+            "text": "Not enough files in ZIP",
+            "line": 286
+        },
+        "46b2fff041e169a86bdcbbea9b9c8a43": {
+            "text": "Total extracted ZIP size exceeds max allowed size",
+            "line": 332
+        },
+        "ff37598a5803947360801ce09cf14c2d": {
+            "text": "Exceeds max allowed size",
+            "line": 337
+        },
+        "9c0f3bcd8917c84b09bd1a52bb89ac76": {
+            "text": "Exceeds max allowed directory depth",
+            "line": 342
+        },
+        "a4d2cdb297b0e419ef34fd783406dab2": {
+            "text": "Exceeds max compression ratio",
+            "line": 347
+        },
+        "55f8555aa8b4cb55f267fad4531cc8d9": {
+            "text": "File is encrypted",
+            "line": 353
+        },
+        "13b452ed8bb7b98d246a71a535ad81bb": {
+            "text": "Matched fatalNames pattern",
+            "line": 360
+        },
+        "3952944336f85ed33f2c0fe830420acd": {
+            "text": "Max files allowed in a ZIP",
+            "line": 532
+        },
+        "dd3fc14fd534df3ce4dbb4009da7e806": {
+            "text": "Max directory depth",
+            "line": 533
+        },
+        "638d24377e7b87c2406dd54505c548a7": {
+            "text": "Max uncompressed MB of entire ZIP",
+            "line": 534
+        },
+        "1378852791ebb8ea2455c79f7e437ed2": {
+            "text": "Max uncompressed MB of any file in ZIP",
+            "line": 535
+        },
+        "0098ec6f6a5c878634df452e0e814723": {
+            "text": "Max number of errors to report",
+            "line": 536
+        },
+        "ab2aef8fa48e69a31fbbe0f650737e36": {
+            "text": "Max allowed compression ratio (0 to ignore)",
+            "line": 537
+        }
+    }
+}

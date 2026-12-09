@@ -1,0 +1,16 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageTitle/InputfieldPageTitle.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagetitle--inputfieldpagetitle-module",
+    "translations": {
+        "2864512e4161ae21b145798e32938abf": {
+            "text": "Page Title",
+            "line": 14,
+            "comment": "Module Title"
+        },
+        "dc643f0a55e724a742f7bcc43fa5b84e": {
+            "text": "Handles input of Page Title and auto-generation of Page Name (when name is blank)",
+            "line": 15,
+            "comment": "Module Summary"
+        }
+    }
+}

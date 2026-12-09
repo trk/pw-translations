@@ -1,0 +1,16 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterEntities.module",
+    "textdomain": "wire--modules--textformatter--textformatterentities-module",
+    "translations": {
+        "895d280780a54e8c5561dea1f6a4b34d": {
+            "text": "HTML Entity Encoder (htmlspecialchars)",
+            "line": 18,
+            "comment": "Module Title"
+        },
+        "9bb1720cc990c910fd69b4b3690cfbce": {
+            "text": "Entity encode ampersands, quotes (single and double) and greater-than/less-than signs using htmlspecialchars(str, ENT_QUOTES). It is recommended that you use this on all text/textarea fields except those using a rich text editor or a markup language like Markdown.",
+            "line": 19,
+            "comment": "Module Summary"
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "file": "wire/core/Tools/MarkupQA/MarkupQA.php",
+    "textdomain": "wire--core--tools--markupqa--markupqa-php",
+    "translations": {
+        "2c8c8cc955bc953e099536d83ba3f9be": {
+            "text": "it is in the trash",
+            "line": 584
+        },
+        "246a94be559f0335084685fddb9debf3": {
+            "text": "points to the admin",
+            "line": 590
+        },
+        "bb07bf84b3c2188ebdc8883e128685f8": {
+            "text": "Unable to resolve link on page %1$s in field \"%2$s\": %3$s",
+            "line": 752
+        },
+        "82767b749996ed727738e156e277919f": {
+            "text": "Re-created image variation",
+            "line": 983
+        },
+        "e7f0084e8dc972e4cd7d238f17f5cbce": {
+            "text": "Unable to re-create image variation",
+            "line": 988
+        }
+    }
+}

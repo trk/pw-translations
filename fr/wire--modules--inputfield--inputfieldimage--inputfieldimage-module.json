@@ -1,0 +1,144 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/InputfieldImage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--inputfieldimage-module",
+    "translations": {
+        "fff0d600f8a0b5e19e88bfb821dd1157": {
+            "text": "Images"
+        },
+        "8a29508fcba587b8af0cfb36c544ee0d": {
+            "text": "Un ou plusieurs téléversements d'images (triables)"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Recadrer"
+        },
+        "e24ee2487879116dcab772c0ac4fe341": {
+            "text": "Point focal"
+        },
+        "a4374740662193b987e63eb5b727c994": {
+            "text": "Variantes"
+        },
+        "f4843c1c797abf1a256c8802b6cd9f51": {
+            "text": "Dimensions"
+        },
+        "b18c29b8470190a02813415a04a2191f": {
+            "text": "Taille du fichier"
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Modifier"
+        },
+        "f6462f94fa453f425245109b06f64d22": {
+            "text": "glissez-déposez de nouvelles images ci-dessus"
+        },
+        "382b0f5185773fa0f67a8ed8056c7759": {
+            "text": "N/D"
+        },
+        "f4795ac01103c68bc75e637665b7bd12": {
+            "text": "Ce champ d'images peut contenir des modifications non enregistrées qui pourraient être perdues après cette action. Veuillez enregistrer avant de recadrer, ou double-cliquez sur le bouton pour continuer malgré tout."
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Visibilité"
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Masqué"
+        },
+        "d6a369d29506d3151a76c33791fc80b6": {
+            "text": "déposez un nouveau fichier image pour le remplacer"
+        },
+        "819258e827e9ef9ba926940f30b2697e": {
+            "text": "faites glisser le cercle au centre du point focal"
+        },
+        "f0b3dbf5ce5950ff0ecc7dbea5f8a874": {
+            "text": "Il y a des miniatures d'aperçu anciennes ou de faible qualité ci-dessus – cochez cette case pour les recréer."
+        },
+        "126b21ce46c39d12c24058791a236777": {
+            "text": "Image non valide"
+        },
+        "41cfe40655c4b51507eff9d22bd777f2": {
+            "text": "L'image de %s ne respecte pas la taille minimale requise"
+        },
+        "5e244fccb2d4cda18bebf756dacce94c": {
+            "text": "L'image de %s dépasse la taille maximale autorisée"
+        },
+        "7e4cc6c00140cefcecd178df1836fbba": {
+            "text": "Image redimensionnée pour correspondre aux dimensions maximales autorisées"
+        },
+        "180481333cbd9cb56beaae68deab6541": {
+            "text": "Cliquez pour renommer"
+        },
+        "3311dff3fd166c37c1bf2e9014cdee71": {
+            "text": "À l'origine :"
+        },
+        "96733a97d96b04ddd6e06cdf3147df1e": {
+            "text": "Non modifiable."
+        },
+        "06df33001c1d7187fdd81ea1f5b277aa": {
+            "text": "Actions"
+        },
+        "9356bea0f207cd50faacd40798850038": {
+            "text": "Action appliquée lors de l'enregistrement."
+        },
+        "9ffbd422925a6839ee820ddbc59278c5": {
+            "text": "Retourner"
+        },
+        "8d2de5368588552fbae54044ac5c7b3d": {
+            "text": "Pivoter"
+        },
+        "ed75712b0eb1913c28a3872731ffd48d": {
+            "text": "Dupliquer"
+        },
+        "9d639c16d0e22f1f4f9b79593e260ce6": {
+            "text": "Supprimer les variantes"
+        },
+        "baca1adb243ae63002bbb02b3ce5c28d": {
+            "text": "Reconstruire les variantes"
+        },
+        "40c760714d188227815e2e1ed3369c29": {
+            "text": "Supprimer le point focal"
+        },
+        "c9b416167392c2b301810695b92efa12": {
+            "text": "vert."
+        },
+        "2ef2dfb893d25c30e3e2bda1a10c8952": {
+            "text": "horiz."
+        },
+        "f6cb3e816496528d4187db53bc66567f": {
+            "text": "les deux"
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Copier"
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Coller"
+        },
+        "e4ddc7e3d69547eea44ee08c02eb350d": {
+            "text": "Réduire de 50 %"
+        },
+        "60e7841801c8734e320b527cbfa8d022": {
+            "text": "N&B"
+        },
+        "b84a9a38377dc1ab6c6d5005cb461f0d": {
+            "text": "Sépia"
+        },
+        "62a5e490880a92eef74f167d9dc6dca0": {
+            "text": "Masquer"
+        },
+        "c41263e9868393a11717a8fd89de95f8": {
+            "text": "Afficher"
+        },
+        "36400352f439e8894099e79dc33fada1": {
+            "text": "Toutes les anciennes miniatures ont été recréées"
+        },
+        "0cb9400e4e73f627d6587cf549c60907": {
+            "text": "Fichier dupliqué %1$s => %2$s"
+        },
+        "80a599081d30053c4cf6bc91230a9e6c": {
+            "text": "Action « %1$s » exécutée sur le fichier %2$s"
+        },
+        "a45c16f718396868c97a72efcc571842": {
+            "text": "Échec de l’action « %1$s » sur le fichier %2$s"
+        },
+        "ac8883f9998c8b328a96855575eebcc5": {
+            "text": "Aucun gestionnaire trouvé pour l’action « %1$s » sur le fichier %2$s"
+        }
+    }
+}

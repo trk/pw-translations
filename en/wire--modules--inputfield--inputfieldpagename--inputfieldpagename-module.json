@@ -1,0 +1,34 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageName/InputfieldPageName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagename--inputfieldpagename-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 135,
+            "comment": "Field label for 'Name'"
+        },
+        "152cfcb2150e04c8533d86e9d7642b11": {
+            "text": "Any combination of letters (a-z), numbers (0-9), dashes or underscores (no spaces).",
+            "line": 157,
+            "comment": "Field description describing what characters are allowed"
+        },
+        "5e6587062568e96fc604e79a948a7460": {
+            "text": "Character replacements configuration is disabled because $config->pageNameCharset is UTF8.",
+            "line": 351
+        },
+        "f48a4577939e2ab65867848e6b439a81": {
+            "text": "Character replacements",
+            "line": 376
+        },
+        "9d250aded0473671ec3f113407f9809c": {
+            "text": "Enter the replacements that will occur when a user is entering characters into a page name field. Enter one replacement per line in key=value format. Meaning, on each new line, enter the character(s) you want to replace followed by an equals sign \"=\" and the ascii character(s) you want to replace with.",
+            "line": 377,
+            "comment": "Character replacements description"
+        },
+        "9bc6bf958fcb86296c17a2b2db2a00a6": {
+            "text": "The replacement value for each must be one or more of: a-z, 0-9, dash, underscore or period.",
+            "line": 378,
+            "comment": "Character replacements notes"
+        }
+    }
+}

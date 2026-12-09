@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/FieldsetPageInstructions.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--fieldsetpageinstructions-php",
+    "translations": {
+        "fce8db7e35654f2d39ed13c88caeb595": {
+            "text": "Dies ist ein Beispieltext"
+        },
+        "e24b5159feaf11cbc2866fc792dcb205": {
+            "text": "Anleitung zur Verwendung dieses Feldes"
+        },
+        "dda3c63808783d90468ffc36857b1ad2": {
+            "text": "Dieser Feldbereich-Typ verwendet (im Hintergrund) eine separate Seite, um die Werte der oben ausgewählten Felder zu speichern."
+        },
+        "43ef844d717ad05c793ebe3fc0bfa46f": {
+            "text": "Ein Vorteil besteht darin, dass Sie Felder wiederverwenden können, die möglicherweise bereits außerhalb des Feldbereichs auf Ihrer Seite vorhanden sind."
+        },
+        "450f315bbf5a730f06d882603e2351ee": {
+            "text": "Beispielsweise können Sie ein Feld „title“ auf Ihrer Seite und ein weiteres in Ihrem Feldbereich haben. Dasselbe gilt für alle anderen Felder."
+        },
+        "082323774f8bcc4a3b546017f4699653": {
+            "text": "Dies ist möglich, weil Felder im Feldbereich einen eigenen Namensraum – eine eigene Seite – getrennt von der Hauptseite haben."
+        },
+        "1c965c7b269c1b604d6490030b52cb9a": {
+            "text": "Nachfolgend finden Sie mehrere Beispiele für die Verwendung dieses Feldes in Ihren Vorlagendateien und über die API."
+        },
+        "2b9532c496c737a7d979ede12021cbfc": {
+            "text": "Wert abrufen:"
+        },
+        "3cdf9e98ed82c4005e72a8d904f2c396": {
+            "text": "Wert ausgeben:"
+        },
+        "e77be29cea913a45c5a64261aab889fe": {
+            "text": "Wert innerhalb von Auszeichnung ausgeben:"
+        },
+        "a1846e66c3581626834fa2b2b713a751": {
+            "text": "Wert setzen:"
+        },
+        "c17698c4f96778fb0e1c2cf7e08354fa": {
+            "text": "Wert setzen und speichern:"
+        },
+        "07eb153eceddb68a89d41166e566601a": {
+            "text": "dies deaktiviert bei Bedarf die Ausgabeformatierung"
+        },
+        "d4dcb894c9c0f44c78175f84b15a0b57": {
+            "text": "Feldbereich einer anderen (kürzeren) Variable zuweisen und einen Wert ausgeben:"
+        },
+        "89c8a04262edb041b1d1cf735fd36a4b": {
+            "text": "Seiten suchen, deren Feldbereich ein Feld „%s“ mit dem Text „example“ enthält:"
+        }
+    }
+}

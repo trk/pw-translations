@@ -1,0 +1,85 @@
+{
+    "file": "wire/modules/LanguageSupport/ProcessLanguage.module",
+    "textdomain": "wire--modules--languagesupport--processlanguage-module",
+    "translations": {
+        "3a08e2e340ab29fd9263af48193cbf8e": {
+            "text": "Languages",
+            "line": 22
+        },
+        "8ff1c082c6dbbbb942d86d0620b18aca": {
+            "text": "Manage system languages",
+            "line": 24
+        },
+        "e29dcc5c9ac228a6986599e4ec13613c": {
+            "text": "CSV Import:",
+            "line": 89
+        },
+        "eb277f118345e1e4c0f1b81cec469ee9": {
+            "text": "Live Search",
+            "line": 165
+        },
+        "585cff0204f1e344b4ea709b6e2928b4": {
+            "text": "Text to search for",
+            "line": 167
+        },
+        "eb1aa189659918acda10866815cacccd": {
+            "text": "Refresh search phrase index",
+            "line": 169
+        },
+        "59b2ae438ca9f446f5cd4d79d3395446": {
+            "text": "Click here to build search phrase index",
+            "line": 173
+        },
+        "038126bcfc832f08d96c331d0316f5da": {
+            "text": "Search all translatable files for specific text/phrase.",
+            "line": 187
+        },
+        "3e6c8fe6aa8a8d75014ff9ed52aa30be": {
+            "text": "Click found matches to edit translation or add file (if not already present).",
+            "line": 188
+        },
+        "3f045b24a15220ad5572f3ad51dd80e0": {
+            "text": "CSV translation file to be imported after save",
+            "line": 219
+        },
+        "897d3357128f316af8d6a605c545a702": {
+            "text": "%d phrase",
+            "line": 259,
+            "plural": "singular"
+        },
+        "f38977b9226f40d3b86bae7d9611a880": {
+            "text": "%d phrases",
+            "line": 259,
+            "plural": "plural"
+        },
+        "8327b21ed9628232c90353c7c08ad16f": {
+            "text": "%d abandoned",
+            "line": 263
+        },
+        "c4337ed7fd3fa9186398110fdd126ba0": {
+            "text": "%d blank",
+            "line": 264
+        },
+        "ed2a971bca5defe00f300999d777b058": {
+            "text": "%d fallback",
+            "line": 265
+        },
+        "1514a1c310fe6db41aeda8f1b1006713": {
+            "text": "Edit",
+            "line": 269,
+            "context": "edit-language-file"
+        },
+        "7ccfd146fb192231dafacaa68c6fad13": {
+            "text": "Find Files to Translate",
+            "line": 304
+        },
+        "9b73fd4d710e72a212bfc7dbe5692405": {
+            "text": "Download ZIP",
+            "line": 313
+        },
+        "54df9536f2bc89e18bec27b0d34ab42e": {
+            "text": "Download CSV",
+            "line": 320
+        }
+    }
+}

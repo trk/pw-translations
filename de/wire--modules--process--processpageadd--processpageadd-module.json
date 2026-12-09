@@ -1,0 +1,108 @@
+{
+    "file": "wire/modules/Process/ProcessPageAdd/ProcessPageAdd.module",
+    "textdomain": "wire--modules--process--processpageadd--processpageadd-module",
+    "translations": {
+        "c4f4f1adddc771c086745ca04050d415": {
+            "text": "Seite hinzufügen"
+        },
+        "e1622ba9f41f5b695bddc69e3ceaa204": {
+            "text": "Neue Seite hinzufügen"
+        },
+        "a3e80c9c5e2dfb9f58712a83e2006a5e": {
+            "text": "Wo möchten Sie die neue %s hinzufügen?"
+        },
+        "100e1438e523c6553ac21fd872262d56": {
+            "text": "Bitte wählen Sie unten eine übergeordnete %s Seite aus:"
+        },
+        "2298e69a8c95260f81457d8bb74b91ba": {
+            "text": "Derzeit gibt es keine Vorlagen mit definierten Beziehungen zwischen übergeordneten und untergeordneten Seiten, die erforderlich sind, um hier „Neu hinzufügen“-Schnellzugriffe anzuzeigen."
+        },
+        "bf4ac1b27288d052237b266bafed78a5": {
+            "text": "Um dies zu konfigurieren, bearbeiten Sie eine beliebige Vorlage (Einrichtung > Vorlagen) und klicken Sie auf den Tab „Familie“."
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "OK"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Neu hinzufügen"
+        },
+        "46b60bab6d1b7ba1219e3e973f798bb8": {
+            "text": "Die Vorlage der übergeordneten Seite legt fest, dass hier keine Unterseiten hinzugefügt werden dürfen"
+        },
+        "4adda0ba499618f088c016218590568a": {
+            "text": "Die Vorlage „%1$s“ erlaubt keine übergeordneten Seiten vom Typ „%2$s“"
+        },
+        "8ac79db907beb1536bae6c8bebcd2d8f": {
+            "text": "Die übergeordnete Seite vom Typ „%1$s“ erlaubt keine Unterseiten vom Typ „%2$s“"
+        },
+        "66734a327a9407446a6c13da6d7e88ad": {
+            "text": "Sie haben keine Berechtigung, Seiten unter der übergeordneten Seite %s hinzuzufügen"
+        },
+        "950464785f49f016bb3488b4bead5c7e": {
+            "text": "Die angegebene übergeordnete Seite ist nicht zulässig (%s)"
+        },
+        "5ffb937a7aaced6b2c652cd8b8650135": {
+            "text": "Der eingegebene Name wird bereits verwendet. Wenn Sie ihn nicht ändern, wird der Name nach dem Speichern automatisch eindeutig gemacht."
+        },
+        "d337f7f6b3b52602b84f206e80fc6a85": {
+            "text": "Hier sind keine Vorlagen zum Hinzufügen neuer Seiten zulässig."
+        },
+        "76effbf5625101a8e29d5720e986ee6a": {
+            "text": "Vorlage „%s“ ist hier nicht zulässig."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Vorlage"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Übergeordnete Seite"
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Speichern"
+        },
+        "7d4be9f67818bd22d064880270a3e4af": {
+            "text": "Speichern + Veröffentlichen"
+        },
+        "591d3e7786bdfa26890da22a5565f1f5": {
+            "text": "Speichern + Veröffentlichen + Weitere hinzufügen"
+        },
+        "41553b358b6daba19bf079d5ad3eefb1": {
+            "text": "Unbenutzte temporäre Seite"
+        },
+        "9c99ecab6aa8967c077e01a0b3f51668": {
+            "text": "Seite %1$s mit Vorlage erstellt: %2$s"
+        },
+        "bd71df4fde063d60b0fe33d87f52f7ff": {
+            "text": "Warnung: Der von Ihnen gewählte Name „%1$s“ wurde bereits verwendet und wurde in „%2$s“ geändert."
+        },
+        "abc32b2bc5cd1b61b5d3738f09405c0d": {
+            "text": "Fehlendes Pflichtfeld: Name"
+        },
+        "9d9c4e8d05601024166b9a3b0cb46ad6": {
+            "text": "Die Auswahl einer Vorlage ist erforderlich"
+        },
+        "a713b3cf3828f00d541e6ae14b294a8f": {
+            "text": "Die oben ausgewählten Seiten stellen Lesezeichen zu den übergeordneten Seiten dar, denen Unterseiten hinzugefügt werden sollen. Beachten Sie, dass das Lesezeichen nicht angezeigt wird, wenn ein Benutzer keine Berechtigung hat, einer bestimmten übergeordneten Seite eine Seite hinzuzufügen (sei es aufgrund der Zugriffskontrolle oder der Familieneinstellungen der Vorlage)."
+        },
+        "e0f8c45404ac3252900cc035530cd905": {
+            "text": "Sortierreihenfolge der Vorlagen-Schnellzugriffe"
+        },
+        "94eef4670f102676a952d0989f852649": {
+            "text": "Um die Reihenfolge der „Neu hinzufügen“-Schnellzugriffe für Seitenvorlagen zu ändern, ziehen Sie die Optionen per Drag-and-drop in die gewünschte Reihenfolge."
+        },
+        "557335482992652fdefe6cc17332688f": {
+            "text": "Um Vorlagen zu diesen Schnellzugriffen hinzuzufügen oder daraus zu entfernen, öffnen Sie im Vorlagen-Editor den Tab „Familie“."
+        },
+        "bb8bbda58833ce19eef6193e1918e8cf": {
+            "text": "Automatisches Veröffentlichen deaktivieren"
+        },
+        "b2a25c3747d55c5c17c8fdd9df6b4fb5": {
+            "text": "Standardmäßig werden Seiten, die ausschließlich globale Felder (meist „title“) enthalten, beim Hinzufügen automatisch veröffentlicht."
+        },
+        "586ac396098f671914f6d39ca427dfe8": {
+            "text": "Dadurch wird der unveröffentlichte Zustand übersprungen, was in manchen Fällen eine hilfreiche Zeitersparnis sein kann."
+        },
+        "fdea6cb8047656097fa26264565210a0": {
+            "text": "Sie können dieses Verhalten optional deaktivieren, indem Sie das untenstehende Kontrollkästchen aktivieren."
+        }
+    }
+}

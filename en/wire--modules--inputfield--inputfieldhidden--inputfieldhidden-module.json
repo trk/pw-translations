@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldHidden/InputfieldHidden.module",
+    "textdomain": "wire--modules--inputfield--inputfieldhidden--inputfieldhidden-module",
+    "translations": {
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Hidden",
+            "line": 17,
+            "comment": "Module Title"
+        },
+        "8cdce0bfaf52b2e928d3cc993e3feeca": {
+            "text": "Hidden input in a form",
+            "line": 19,
+            "comment": "Module Summary"
+        },
+        "689202409e48743b914713f96d93947c": {
+            "text": "Value",
+            "line": 91
+        },
+        "1758cb96bcb06c04bd244697d51ed7dd": {
+            "text": "Value to be populated in this hidden field.",
+            "line": 92
+        }
+    }
+}

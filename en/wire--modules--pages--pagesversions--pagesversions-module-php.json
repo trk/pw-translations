@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Pages/PagesVersions/PagesVersions.module.php",
+    "textdomain": "wire--modules--pages--pagesversions--pagesversions-module-php",
+    "translations": {
+        "f58b62f73535d235e623829d8f49efb5": {
+            "text": "Partial version not supported (file fields), saved full version",
+            "line": 607
+        },
+        "46e5303febf0fd42bc75eb6d84f5bcc4": {
+            "text": "Cannot restore unknown version %s",
+            "line": 835
+        },
+        "27edffb87c9cbaf975bb85d59d31ccd1": {
+            "text": "Restore failed, page does not allow versions",
+            "line": 841
+        },
+        "9f66078634fc514b3a80712ccba99216": {
+            "text": "One or more fields requested does not support partial restore.",
+            "line": 847
+        },
+        "7e93a8f391ec1880dd917548c9d3ef35": {
+            "text": "Skipped because unable to encode value",
+            "line": 1074
+        },
+        "f12b727dae181f6ef422bda8b0c59ff3": {
+            "text": "Skipped because value is too large to save in a version",
+            "line": 1077
+        },
+        "deb746b40b48d5a48a2a01839bd32fd8": {
+            "text": "Paginated value cannot be versioned",
+            "line": 1114
+        },
+        "2a10652c119026e84c5415ebad4eebae": {
+            "text": "Page %d field %s",
+            "line": 1632
+        },
+        "be80256370788ee6d94e2597c3fd7a75": {
+            "text": "Page %d",
+            "line": 1651
+        }
+    }
+}

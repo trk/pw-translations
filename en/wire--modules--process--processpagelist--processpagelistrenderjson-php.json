@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageListRenderJSON.php",
+    "textdomain": "wire--modules--process--processpagelist--processpagelistrenderjson-php",
+    "translations": {
+        "de306d89ec101aba6fb73c6879710e6c": {
+            "text": "404 Page Not Found",
+            "line": 70,
+            "comment": "Label for '404 Page Not Found' page in PageList // Overrides page title if used"
+        },
+        "e3afed0047b08059d0fada10f400c1e5": {
+            "text": "Admin",
+            "line": 72,
+            "comment": "Label for 'Admin' page in PageList // Overrides page title if used"
+        },
+        "f413b7eb4ef50a382b0fe0cfe04fdc30": {
+            "text": "Trash open: drag pages below here to trash them",
+            "line": 113,
+            "comment": "Message that appears next to the Trash page when open"
+        }
+    }
+}

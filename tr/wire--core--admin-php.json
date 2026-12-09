@@ -1,0 +1,39 @@
+{
+    "file": "wire/core/admin.php",
+    "textdomain": "wire--core--admin-php",
+    "translations": {
+        "4770143c60d97dbade93239ed205b417": {
+            "text": "Lütfen /site/config.php dosyasındaki $config->httpHosts ayarını doldurun"
+        },
+        "b58d50fe19a614eb8efe87161890e31e": {
+            "text": "(bu ayar doldurulana kadar parola sıfırlama kullanılamaz)"
+        },
+        "d959bbe25cc020e2db5276cb42927c7c": {
+            "text": "daha fazla bilgi"
+        },
+        "657e7a4fc0a8b4f44a06c216edf02d64": {
+            "text": "Tanınmayan HTTP ana makinesi:"
+        },
+        "b6823820033b6cf18c3aa27d252861e0": {
+            "text": "Lütfen /site/config.php dosyasındaki $config->httpHosts ayarınızı güncelleyin"
+        },
+        "3d6623b8d5249788a0d797d4bbc5e5a1": {
+            "text": "İşlem gerekiyor"
+        },
+        "cfdf33cbd93768327b807066fb473750": {
+            "text": "İki faktörlü kimlik doğrulamayı etkinleştir"
+        },
+        "7d1e877f40bcb7e917038fddfbc95043": {
+            "text": "PHP “max_input_vars” sınırı olan %d değerine ulaştınız — lütfen bu değeri artırın."
+        },
+        "c0e293a452a1d7be53a199d8b0a387bd": {
+            "text": "HATA AYIKLAMA MODU ÇAĞRI İZLEME KAYDI"
+        },
+        "af1595f0c5186db6cc35577429366e6d": {
+            "text": "Bu sayfaya atanmış bir işlem yok."
+        },
+        "905d286d5f512b563448eedeb744206d": {
+            "text": "İşlem herhangi bir içerik döndürmedi."
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentFilterAkismet.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentfilterakismet-module",
+    "translations": {
+        "4f56cc1383c1e4170dfe1e715a97f5d6": {
+            "text": "Kommentarfilter: Akismet"
+        },
+        "c6fbad5a67362793950bf96bd0e6dad5": {
+            "text": "Verwendet den Akismet-Dienst, um Kommentar-Spam zu erkennen. Modul-Erweiterung für den Feldtyp „Kommentare“."
+        },
+        "00fee5e9143358a3b00c985f3ed3c43e": {
+            "text": "Akismet-Schlüssel"
+        },
+        "69dccaed52b0f6af3c11c97b72d0b963": {
+            "text": "Wenn Kommentare automatisch als Spam erkannt werden sollen, kann der Feldtyp „Kommentare“ hierfür den Akismet-Dienst nutzen. Um ihn zu verwenden, müssen Sie einen Akismet-API-Schlüssel von akismet.com eingeben. Die Nutzung dieses Dienstes ist optional, wird jedoch empfohlen."
+        }
+    }
+}

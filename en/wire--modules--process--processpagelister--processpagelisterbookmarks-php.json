@@ -1,0 +1,154 @@
+{
+    "file": "wire/modules/Process/ProcessPageLister/ProcessPageListerBookmarks.php",
+    "textdomain": "wire--modules--process--processpagelister--processpagelisterbookmarks-php",
+    "translations": {
+        "84233339a29fc410e77ac95e377b0318": {
+            "text": "Bookmarks",
+            "line": 100,
+            "context": "tab"
+        },
+        "7cdd12aae1c258859c039c4d544338ef": {
+            "text": "My bookmarks",
+            "line": 123
+        },
+        "7f4b49b68a661359eaa86b12fd09cdce": {
+            "text": "Public bookmarks",
+            "line": 124
+        },
+        "bdb19863504282bccbd04237092c8ecb": {
+            "text": "Bookmark",
+            "line": 137,
+            "context": "bookmark-th"
+        },
+        "611554e91bd3fc300cb89db36b831c82": {
+            "text": "Description",
+            "line": 138,
+            "context": "bookmark-th"
+        },
+        "0a88328254c6d3104aaf5aa1416e5493": {
+            "text": "Access",
+            "line": 139,
+            "context": "bookmark-th"
+        },
+        "5a8bc98a8e1cbe7e4aa65ef02ca4626e": {
+            "text": "Actions",
+            "line": 140,
+            "context": "bookmark-th"
+        },
+        "97d0cf512abc18c75dc4200fb4102696": {
+            "text": "all",
+            "line": 175,
+            "context": "bookmark-roles"
+        },
+        "639bae9ac6b3e1a84cebb7b403297b79": {
+            "text": "you",
+            "line": 180
+        },
+        "3964c1856a3770efc8de99fb7d71854f": {
+            "text": "View",
+            "line": 185,
+            "context": "bookmark-action"
+        },
+        "2403884dadada347eaf8537a2dc0e572": {
+            "text": "Modify",
+            "line": 188,
+            "context": "bookmark-action"
+        },
+        "2ae0c04d53921492ca01d03f4913b75b": {
+            "text": "Delete",
+            "line": 190,
+            "context": "bookmark-action"
+        },
+        "4195dd0db33f6f97904fd72fa4386de9": {
+            "text": "Please check the box to confirm you want to delete this bookmark",
+            "line": 228
+        },
+        "bfa974ff994bf6af816d695d88659fda": {
+            "text": "Delete this bookmark?",
+            "line": 233
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 248
+        },
+        "1dd63dcbc0f27a97c60433bff0936901": {
+            "text": "Edit Bookmark",
+            "line": 275
+        },
+        "149e49fd8162d8224947dfe253a802b5": {
+            "text": "Add New Bookmark",
+            "line": 278
+        },
+        "a84bed79c3b725dbbd17b6c4b8337a17": {
+            "text": "Creates a new bookmark matching your current filters, columns and order.",
+            "line": 279
+        },
+        "624cb003e73151369680ecae1fe53f47": {
+            "text": "Title",
+            "line": 287,
+            "context": "bookmark-editor",
+            "comment": "Bookmark title"
+        },
+        "997a44675b11fac14a95280eda5557f5": {
+            "text": "Description",
+            "line": 295,
+            "context": "bookmark-editor",
+            "comment": "Bookmark title"
+        },
+        "8ca63fc5a95e5a226137f8dd03ad81f0": {
+            "text": "What pages should this bookmark show?",
+            "line": 317,
+            "context": "bookmark-editor"
+        },
+        "e7b51c4fbf19dfd1df7c4e05d1be6ca0": {
+            "text": "Columns",
+            "line": 344,
+            "context": "bookmark-editor"
+        },
+        "d448b4319171ecbd0c92be8ddbff245b": {
+            "text": "Bookmark type",
+            "line": 360
+        },
+        "47f9082fc380ca62d531096aa1d110f1": {
+            "text": "Private",
+            "line": 361
+        },
+        "3d067bedfe2f4677470dd6ccf64d05ed": {
+            "text": "Public",
+            "line": 362
+        },
+        "a68194569adc7b00a73840fceb912c24": {
+            "text": "Access",
+            "line": 373,
+            "context": "bookmark-editor"
+        },
+        "644a574fca8608c6447c23ba5c9fb907": {
+            "text": "What user roles will see this bookmark? If no user roles are selected, then all roles with permission to use this Lister can view the bookmark.",
+            "line": 375
+        },
+        "c8a5544122c29a7c5ad0d117b19851d6": {
+            "text": "Allow other users to access this bookmark URL?",
+            "line": 388
+        },
+        "c3cb8a8cca3fc5a906f5c4aa252a856a": {
+            "text": "If you send the bookmark URL to someone else that is already logged in to the admin, they can view the bookmark if you check this box.",
+            "line": 389
+        },
+        "aea2613b569e126e1bf04794045d9214": {
+            "text": "Shareable bookmark URL: [View](%s)",
+            "line": 392
+        },
+        "a240fa27925a635b08dc28c9e4f9216d": {
+            "text": "Order",
+            "line": 411
+        },
+        "6756b991b141463aebfaa74809adb83c": {
+            "text": "Deleted bookmark",
+            "line": 450
+        },
+        "4192fc415b996e703cd7368de70024b2": {
+            "text": "Bookmark is not deletable",
+            "line": 452
+        }
+    }
+}

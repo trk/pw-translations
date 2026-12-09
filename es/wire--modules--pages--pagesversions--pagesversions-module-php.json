@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Pages/PagesVersions/PagesVersions.module.php",
+    "textdomain": "wire--modules--pages--pagesversions--pagesversions-module-php",
+    "translations": {
+        "f58b62f73535d235e623829d8f49efb5": {
+            "text": "No se admite la versión parcial (campos de archivo); se guardó la versión completa"
+        },
+        "46e5303febf0fd42bc75eb6d84f5bcc4": {
+            "text": "No se puede restaurar la versión desconocida %s"
+        },
+        "27edffb87c9cbaf975bb85d59d31ccd1": {
+            "text": "Error al restaurar: la página no permite versiones"
+        },
+        "9f66078634fc514b3a80712ccba99216": {
+            "text": "Uno o más campos solicitados no admiten la restauración parcial."
+        },
+        "7e93a8f391ec1880dd917548c9d3ef35": {
+            "text": "Omitido porque no se pudo codificar el valor"
+        },
+        "f12b727dae181f6ef422bda8b0c59ff3": {
+            "text": "Omitido porque el valor es demasiado grande para guardarlo en una versión"
+        },
+        "deb746b40b48d5a48a2a01839bd32fd8": {
+            "text": "El valor paginado no se puede versionar"
+        },
+        "2a10652c119026e84c5415ebad4eebae": {
+            "text": "Página %d campo %s"
+        },
+        "be80256370788ee6d94e2597c3fd7a75": {
+            "text": "Página %d"
+        }
+    }
+}

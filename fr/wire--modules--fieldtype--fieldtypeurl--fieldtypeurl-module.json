@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeURL/FieldtypeURL.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeurl--fieldtypeurl-module",
+    "translations": {
+        "e6b391a8d2c4d45902a23a8b6585703d": {
+            "text": "URL"
+        },
+        "0ac82d10c1ddd050079962481c40f54f": {
+            "text": "Champ stockant une URL"
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Oui"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Non"
+        },
+        "b38bb5008cd8427aae4e9a8612183a6f": {
+            "text": "Le formateur de texte « Encodeur d'entités HTML » est recommandé pour les champs URL."
+        },
+        "7a51839f06248c613d3b07007f4fc05d": {
+            "text": "Si cette URL doit être utilisée dans une sortie, il est fortement recommandé de sélectionner « Encodeur d'entités HTML » pour « Formateurs de texte » dans l'onglet Détails."
+        },
+        "ab86e8efb5aa46bdab329fa44f7125fc": {
+            "text": "Autoriser les URL relatives/locales sans « http:// » au début ?"
+        },
+        "d1280d091f34a15c77f4145110d7f94d": {
+            "text": "Les URL locales/relatives sont celles sans protocole ni domaine."
+        },
+        "00b2e08d975238a3563e783aa19811fd": {
+            "text": "Autoriser les noms de domaine internationalisés (IDN) ?"
+        },
+        "05e7ec04e65f559e191ad8a7c4a02b03": {
+            "text": "Lorsque cette option est activée, les noms de domaine non ASCII sont autorisés."
+        },
+        "e8e4b5ed6eb1c0a268c7587be6ca66e7": {
+            "text": "Autoriser les guillemets simples et doubles dans les URL ?"
+        },
+        "1b6f57a9eab52d70bc2fff5321da54fb": {
+            "text": "Lorsque cette option est activée, vous devez impérativement vous assurer que ces URL sont encodées en entités lorsqu'elles sont utilisées dans le balisage."
+        },
+        "c4c54678f0d612f89caacaab99768f81": {
+            "text": "Préfixer les URL locales/relatives avec le chemin racine du site ?"
+        },
+        "9d6ce819c098e5c4a7b3464cadbd028a": {
+            "text": "Cette option préfixe automatiquement toute URL commençant par une barre oblique (comme /un/chemin/) avec le chemin racine du site. Cela est utile si votre site s'exécute depuis un sous-répertoire, car vous n'avez pas à inclure ce sous-répertoire dans les URL saisies dans ce champ. Si vous déplacez ultérieurement votre site à la racine d'un domaine (ou dans un autre sous-répertoire), vous n'aurez pas à craindre de liens brisés. Lorsque cette option est activée, saisissez toujours les URL comme si le site s'exécutait à la racine d'un domaine, qu'il soit ou non dans un sous-répertoire. Bien entendu, cela ne s'applique que si vous avez sélectionné « Oui » pour autoriser les URL locales/relatives dans le champ ci-dessus. Les développeurs noteront également que cette option ne s'applique que lorsque le formatage de sortie d'une page est activé."
+        },
+        "ae91f58b191e424e0eaf9022fd5407e9": {
+            "text": "Garantit que les URL ne soient pas brisées lors du déplacement d'un site d'un sous-répertoire vers la racine (l'exemple le plus courant)."
+        }
+    }
+}

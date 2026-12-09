@@ -1,0 +1,169 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--config-php",
+    "translations": {
+        "fefc3e3c3400216f77f0b3c6b12adfb7": {
+            "text": "Input features",
+            "line": 18
+        },
+        "34ad9feb46d0ae8a8ab105230c7e5e1a": {
+            "text": "Default image grid mode",
+            "line": 26
+        },
+        "c53c009277b900e7292c4b49f07ddaec": {
+            "text": "In the admin, the list of images will appear in this mode by default. The user can change it at any time by clicking the icons in the top right corner of the field.",
+            "line": 27
+        },
+        "e6c7b90087278c53b5361182358a2d92": {
+            "text": "If you have recently used this images field, you will have to clear your cookies before seeing any changes to this setting.",
+            "line": 28
+        },
+        "a188c29fb8020eee47113073e366f78e": {
+            "text": "Square grid images",
+            "line": 30
+        },
+        "06d5ddb736061086ad90f364eca1c56d": {
+            "text": "Proportional grid images",
+            "line": 31
+        },
+        "fa996d5ac4351e7e603f3ab1b9f77afe": {
+            "text": "Vertical list (verbose)",
+            "line": 32
+        },
+        "e0f4085735da81540154c2c351147301": {
+            "text": "Focus point selection",
+            "line": 40
+        },
+        "f6a9e8b3977d98dd0e4b7b13720c858b": {
+            "text": "Enables a draggable focus point to select the subject of an image. This helps to generate non-proportional crops.",
+            "line": 41
+        },
+        "17450a5a8844e5a36f3911d94bea2b72": {
+            "text": "A preview of the focus point is also shown when images are in the “Square grid images” mode.",
+            "line": 42
+        },
+        "470ede3fd1e5fcf4fca77d7fbf5df11a": {
+            "text": "Focus point",
+            "line": 43
+        },
+        "2d07823e1de7d7eb6f09477f9070524f": {
+            "text": "Focus point and zoom",
+            "line": 44
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 45
+        },
+        "84a327773a9172357f703ebdbb28680b": {
+            "text": "Maximum image dimensions",
+            "line": 53
+        },
+        "ef375d406da59811c42dc0f5a245dca3": {
+            "text": "Optionally enter the max width and/or height of uploaded images. If specified, images will be resized at upload time when they exceed either the max width or height. The resize is performed at upload time, and thus does not affect any images in the system, or images added via the API.",
+            "line": 55,
+            "comment": "Max image dimensions description"
+        },
+        "16e3e850ce20fe9fa8340e6d27693f61": {
+            "text": "Applies to JPG, PNG and GIF images.",
+            "line": 56
+        },
+        "1a2b9bdaad8fc3ebd6b83463a0def69e": {
+            "text": "Enter the value in number of pixels or leave blank for no limit.",
+            "line": 60,
+            "comment": "Min/Max width/height description"
+        },
+        "e69ccb31941d2fd7923c6b0c01957db3": {
+            "text": "Max width for uploaded images",
+            "line": 65
+        },
+        "c58e466902d0ff945d0677114e41682b": {
+            "text": "Max height for uploaded images",
+            "line": 75
+        },
+        "9fdc5bac96032d0465aa6cc6543d1871": {
+            "text": "How to resize to max dimensions",
+            "line": 85
+        },
+        "434352c2b6134b909827f386b3644f0f": {
+            "text": "Using client-side resize enables you to reduce the file size and dimensions before uploading.",
+            "line": 86
+        },
+        "4a5e1c028e0c6d8925f33b1764db442e": {
+            "text": "When using client-side resize, please specify max width and/or max height in the fields above, or max megapixels in the field below.",
+            "line": 87
+        },
+        "edcf99dacdc6160d6eb8d2efb90ee189": {
+            "text": "Use client-side resize when possible",
+            "line": 89
+        },
+        "4421a363b922af1808ae2b258c9d11bb": {
+            "text": "Use only server-side resize",
+            "line": 90
+        },
+        "41d833b452340b52caa65fdcfe181945": {
+            "text": "Max megapixels for uploaded images",
+            "line": 96
+        },
+        "86d448ef6f037ce16fc358a22921c45c": {
+            "text": "This can be used as an alternative to max width/height. Specify a floating point value.",
+            "line": 97
+        },
+        "bd035d6e1aa04d38e61f36c27150e39d": {
+            "text": "Applicable to client-side resize only.",
+            "line": 98
+        },
+        "fe64c68c1aa30e687be4aa011b33f15f": {
+            "text": "A good value for websites is 1.7 which is roughly 1600x1000 pixels, where 1600 and 1000 can be either width or height.",
+            "line": 99
+        },
+        "c719e0f0e40f5193e0bbe6f9afc408e5": {
+            "text": "Other examples:",
+            "line": 100
+        },
+        "a29b9e543bb7bc0f4b7e2c04d0a1c820": {
+            "text": "Client-side resize quality percent for JPEGs",
+            "line": 110
+        },
+        "ab00b0c8eb852647eee9553c75a100fe": {
+            "text": "Specify a number between 10 (lowest quality/smallest file size) and 100 (highest quality/largest file size). Default is 90.",
+            "line": 111
+        },
+        "dffe78c5f55b8a4187b91c40a03cf904": {
+            "text": "Refuse images exceeding max dimensions?",
+            "line": 128
+        },
+        "aa09d92fbba4044af814b7504798dec3": {
+            "text": "If checked, images that exceed max width/height (that cannot be resized client-side) will be refused rather than resized.",
+            "line": 131
+        },
+        "2d77facadb02370d5dd7c076b5afbee7": {
+            "text": "Minimum image dimensions",
+            "line": 138
+        },
+        "a195023920e6ece61b6211755c9af27f": {
+            "text": "Optionally enter the minimum width and/or height of uploaded images. If specified, images that don't meet these minimums will be refused.",
+            "line": 141,
+            "comment": "Max image dimensions description"
+        },
+        "d704e5da0e9e4ca2aa3e04201575f44c": {
+            "text": "Min width for uploaded images",
+            "line": 149
+        },
+        "b477617de997199bdd26761085aea486": {
+            "text": "Min height for uploaded images",
+            "line": 160
+        },
+        "a39e1de5e7b995d90322ab7d047428bc": {
+            "text": "Swap min/max dimensions for portrait images?",
+            "line": 172
+        },
+        "7f3d934927a1c106f5191c01b36c7766": {
+            "text": "If checked, minimum width/height and maximum width/height dimensions will be swapped for portrait images to accommodate for the different aspect ratio.",
+            "line": 174
+        },
+        "98ebe60c452735dc2ef2249c835eddfe": {
+            "text": "Applies to server-side resizes only.",
+            "line": 175
+        }
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "file": "wire/core/Module/Tfa/Tfa.php",
+    "textdomain": "wire--core--module--tfa--tfa-php",
+    "translations": {
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        },
+        "f9be528468706e84485c5baa7f553fb9": {
+            "text": "Lütfen yapılandırın"
+        },
+        "c8cf6eea8f096ed51160b484d97c5bbd": {
+            "text": "ETKİN"
+        },
+        "3b4101362473ebcc69709f89fb96660b": {
+            "text": "İki faktörlü kimlik doğrulama etkinleştirildi!"
+        },
+        "6e7655b2bfff79f61f88c1d0b503ff48": {
+            "text": "Devre dışı bırakmak veya ayarları değiştirmek için yukarıdan “Yok” seçeneğini seçip kaydedin."
+        },
+        "8ced11807059756862f53c217354b63a": {
+            "text": "Süresi dolmuş kod"
+        },
+        "e9b342b9b4fa34f406761f626823a71b": {
+            "text": "İki faktörlü kimlik doğrulama türü"
+        },
+        "90d6f81578cb44ed4be183c66d52c7f9": {
+            "text": "Bir seçim yaptıktan veya seçimi değiştirdikten sonra formu gönderin ve yapılandırmak için buraya dönün."
+        },
+        "80a295c9fe7bed66295f4d8c1b52e110": {
+            "text": "Doğrulama Kodu"
+        },
+        "e4282a24d0473bcf155064341f71e92b": {
+            "text": "Geçersiz kod"
+        },
+        "659bdd9c46c5d70535873ddb56cafd06": {
+            "text": "Maksimum deneme sayısına ulaşıldı"
+        },
+        "e8b4a77d06cf81dc696a4a31e6a46ae2": {
+            "text": "Doğrulama kodu girmeyi atlayan hatırlanan tarayıcıları temizle"
+        },
+        "f8b67530ae39d240111ec69291985123": {
+            "text": "Hatırlanan tarayıcılar temizlendi"
+        },
+        "02737b9a82aa8e3b6e9090dcdbcd2431": {
+            "text": "Bu bilgisayar hatırlansın mı?"
+        },
+        "4e74313cb658d8e75c33cc16caa0b078": {
+            "text": "Bu bilgisayar/tarayıcı artık %d güne kadar hatırlanacak."
+        },
+        "5e54e7c01119f2724ce0acbd4c8f6ed3": {
+            "text": "Tarayıcı ve/veya konumdaki değişiklikler yeni bir kod gerektirebilir."
+        },
+        "287f75369eba76b6634a6cdf2f1cb915": {
+            "text": "Tarayıcı önceki bir girişten tanındığı için kod gerekmedi."
+        },
+        "cbb29c6546b8bc6d75f7601de9fbf02b": {
+            "text": "Doğrulama kodu oluşturulurken veya gönderilirken hata oluştu"
+        },
+        "fcb94183c23245426ccf40bd6d531c69": {
+            "text": "Süre sınırına ulaşıldı"
+        },
+        "2f8ed7fafd3c1784a3be4da8eb3d106a": {
+            "text": "…"
+        }
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeURL/FieldtypeURL.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeurl--fieldtypeurl-module",
+    "translations": {
+        "e6b391a8d2c4d45902a23a8b6585703d": {
+            "text": "URL",
+            "line": 21
+        },
+        "0ac82d10c1ddd050079962481c40f54f": {
+            "text": "Field that stores a URL",
+            "line": 23
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 102
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 103
+        },
+        "b38bb5008cd8427aae4e9a8612183a6f": {
+            "text": "The \"HTML Entity Encoder\" text formatter is recommended for URL fields.",
+            "line": 107
+        },
+        "7a51839f06248c613d3b07007f4fc05d": {
+            "text": "If this URL will be used for any output, it is strongly recommended that you select the \"HTML Entity Encoder\" for \"Text Formatters\" on the Details tab.",
+            "line": 111,
+            "comment": "Wwarning to use the HTML entity encoder"
+        },
+        "ab86e8efb5aa46bdab329fa44f7125fc": {
+            "text": "Allow relative/local URLs without \"http://\" at the beginning?",
+            "line": 117
+        },
+        "d1280d091f34a15c77f4145110d7f94d": {
+            "text": "Local/relative URLs are those without scheme and domain.",
+            "line": 121
+        },
+        "00b2e08d975238a3563e783aa19811fd": {
+            "text": "Allow internationalized domain names (IDNs)?",
+            "line": 129
+        },
+        "05e7ec04e65f559e191ad8a7c4a02b03": {
+            "text": "When enabled, non-ASCII domain names are allowed.",
+            "line": 133
+        },
+        "e8e4b5ed6eb1c0a268c7587be6ca66e7": {
+            "text": "Allow single/double quote characters in URLs?",
+            "line": 141
+        },
+        "1b6f57a9eab52d70bc2fff5321da54fb": {
+            "text": "When enabled, you should be absolutely certain such URLs are entity encoded when used in markup.",
+            "line": 145
+        },
+        "c4c54678f0d612f89caacaab99768f81": {
+            "text": "Prepend site's root path to local/relative URLs?",
+            "line": 153
+        },
+        "9d6ce819c098e5c4a7b3464cadbd028a": {
+            "text": "This option will automatically prepend the site's root path to any URLs that start with a slash, like /some/path/. This is useful if your site is running from a subdirectory because you won't have to include that subdirectory in the URLs you enter into this field. Should you later move your site to the root of a domain (or another subdirectory) you won't have to worry about broken URLs. With this option enabled, always enter URLs as if the site were running from the root of a domain, regardless of whether it's running from a subdirectory or not. Naturally this is applicable only if you selected 'Yes' to allowing local/relative URLs in the field above. Developers may also want to note that this option applies only when a page's outputFormatting is on.",
+            "line": 157,
+            "comment": "addRoot description"
+        },
+        "ae91f58b191e424e0eaf9022fd5407e9": {
+            "text": "Ensures that URLs aren't broken when moving a site from a subdirectory to root (the most common example).",
+            "line": 158,
+            "comment": "addRoot notes"
+        }
+    }
+}

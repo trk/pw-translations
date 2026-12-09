@@ -1,0 +1,705 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessField.module",
+    "textdomain": "wire--modules--process--processfield--processfield-module",
+    "translations": {
+        "a4ca5edd20d0b5d502ebece575681f58": {
+            "text": "Felder"
+        },
+        "4b2bcb0478b24201a7d60fed561d1b42": {
+            "text": "Einzelne Felder bearbeiten, die Seitendaten enthalten"
+        },
+        "de6cabd848e9a9b758f636776675696d": {
+            "text": "Für die Verwaltung von Feldern ist Superbenutzer-Zugriff erforderlich."
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Speichern"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Löschen"
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Importieren"
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Exportieren"
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "OK"
+        },
+        "0b6c421579ca54de1ee2d79df5df6f05": {
+            "text": "Name"
+        },
+        "83cfa166d441c1b47108e5d6b3f21cbe": {
+            "text": "Beschriftung"
+        },
+        "516a15631804c8878a63ecc155a067fa": {
+            "text": "Typ"
+        },
+        "c101058e7ea21bbbf2a5ac893088e90b": {
+            "text": "Schlagwort"
+        },
+        "189f63f277cd73395561651753563065": {
+            "text": "Schlagwörter"
+        },
+        "c145e5825899a7a53cf8a14b64e53639": {
+            "text": "Schlagwörter verwalten"
+        },
+        "b342aa8cb5e92300b8b0bda3eaf8076d": {
+            "text": "Vorlagen"
+        },
+        "1cdcfe223f7fb1cc15748a347bf161b2": {
+            "text": "Ja"
+        },
+        "b26a4731ede28b0686cf017804aa3574": {
+            "text": "Nein"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Alle anzeigen"
+        },
+        "f3f43e30c8c7d78c6ac0173515e57a00": {
+            "text": "Filter"
+        },
+        "f62aef3d1bcf85a63cf9af0e03a46c0f": {
+            "text": "Nach Vorlage filtern"
+        },
+        "410267bd4e3c99784bab90c5e64b5209": {
+            "text": "Bei Auswahl werden nur die Felder einer bestimmten Vorlage angezeigt. Beim Filtern nach einer Vorlage werden auch integrierte Felder angezeigt. Ein Sternchen (*) kennzeichnet Systemvorlagen."
+        },
+        "363746a770985e537565b276b37c438e": {
+            "text": "Angezeigte Felder der Vorlage: %s"
+        },
+        "a81c2112e97c64099ff86d5b97cb13c6": {
+            "text": "Felder nach Vorlage"
+        },
+        "8870ba7044d8bb0fd95686ec955f9109": {
+            "text": "Nach Typ filtern"
+        },
+        "db2b4f5915e2053955edfec38776a17f": {
+            "text": "Wenn ausgewählt, werden nur Felder des gewählten Typs angezeigt. Integrierte Felder werden beim Filtern nach Feldtyp ebenfalls angezeigt."
+        },
+        "cca90d2e0854b62dc0c77ad0e1679be4": {
+            "text": "Angezeigte Felder des Typs: %s"
+        },
+        "a922cb7ffa163fa26dfe9e44aaa24d32": {
+            "text": "Systemfelder anzeigen?"
+        },
+        "2a7b956033d031e555889f8ddd52754f": {
+            "text": "Wenn aktiviert, werden auch integrierte Felder angezeigt. Dazu gehören Systemfelder und permanente Felder. Systemfelder werden vom System benötigt und können weder gelöscht noch umbenannt werden. Permanente Felder können nicht aus einer Vorlage entfernt werden. Diese Felder werden intern von ProcessWire verwendet."
+        },
+        "7db27839ce9f9208f2b52bb9a48220a9": {
+            "text": "Alle Felder werden angezeigt, einschließlich integrierter System- und permanenter Felder."
+        },
+        "4cca2a863deef0fc4de9115b9164537b": {
+            "text": "Ohne Schlagwort"
+        },
+        "6855bfdf44496210543dabeb8f88a1c0": {
+            "text": "System"
+        },
+        "1bd8f22fdbf8e9e0ca28f3f1e276b085": {
+            "text": "Schlagwort: %s"
+        },
+        "d665a1b10e02b9de8f4115d5b7078976": {
+            "text": "Neues Feld hinzufügen"
+        },
+        "57020ebc4e816481c2fd141b4bcca835": {
+            "text": "Das Feld „%s“ kann nicht gelöscht werden, da es derzeit verwendet wird"
+        },
+        "497db2bfe73864055c60f55095d94707": {
+            "text": "%d Feld(er) gelöscht: %s"
+        },
+        "b9c496c6140fa0fd4855d0c51b75c41f": {
+            "text": "Es wurden keine Felder gelöscht."
+        },
+        "ce47594d53bbd0db00c2aed9a9e60694": {
+            "text": "Aktivieren Sie ein oder mehrere Kontrollkästchen, um Felder zu löschen."
+        },
+        "f9757067733747aed406043e5915f1d7": {
+            "text": "Schlagwortname"
+        },
+        "5da3b0e9c19f86443f6ad42f6d0d1456": {
+            "text": "Wählen Sie alle Felder aus, die dieses Schlagwort erhalten sollen"
+        },
+        "2eea24744a636478929cd8cbbe444ded": {
+            "text": "In der Felderliste eingeklappt anzeigen?"
+        },
+        "cd83a77df71e48e6273b925549e0af71": {
+            "text": "Um dieses Schlagwort zu löschen, entfernen Sie alle zugeordneten Felder."
+        },
+        "ed4def612e69863794dc9c98db08b464": {
+            "text": "Schlagwort „%1$s“ zum Feld hinzugefügt: %2$s"
+        },
+        "ab7c81ccbce2415afa58b092a3c58162": {
+            "text": "Schlagwort „%1$s“ vom Feld entfernt: %2$s"
+        },
+        "d80b6b9388a3f3767f80be5c2ab78976": {
+            "text": "Mit Schlagwörtern können Sie Felder für die Auflistung oder Suche gruppieren."
+        },
+        "718bd4be79fcb0bac1a4ff2e4528d45d": {
+            "text": "Warnung: Das Schlagwort „%s“ hat denselben Namen wie ein Feld."
+        },
+        "9fc8691fab39cc1433cd39430edb0501": {
+            "text": "Neues Schlagwort hinzufügen"
+        },
+        "0056888ec574ec487da813f9c577b27c": {
+            "text": "Sie können Buchstaben, Ziffern oder Unterstriche verwenden."
+        },
+        "288fc0452049b753c8a75464d299ffe3": {
+            "text": "Keine Felder entsprachen Ihrem Filter"
+        },
+        "678cad4866392ed0961cbce7d6ff550d": {
+            "text": "automatisch laden"
+        },
+        "f1cb39a9250fe6002851375559d8bd85": {
+            "text": "global"
+        },
+        "f44c0dcd3537024ab1be348dffe383de": {
+            "text": "System"
+        },
+        "46c5d71a7ab758f0ce5b9124cd8c53a4": {
+            "text": "permanent"
+        },
+        "b1100a1a039c319674c740cdc6382e92": {
+            "text": "erforderlich"
+        },
+        "06dacbad9c7587cdace10537b20b43ca": {
+            "text": "anzeigen, wenn..."
+        },
+        "e2159a4c36a7a7881992637d1da6e379": {
+            "text": "Zugriff"
+        },
+        "0151b4b3cfa88e85b9387dc9490961cf": {
+            "text": "eindeutig"
+        },
+        "ab17e61adc90fe446ec49fe7cd795864": {
+            "text": "Überschreibungen/Kontexte"
+        },
+        "2e97680673e9f48756601bd5672b0d45": {
+            "text": "%d Vorlage"
+        },
+        "f78cb52b393842a378dcbee7bd241ffe": {
+            "text": "%d Vorlagen"
+        },
+        "133027c82744d7b44344c6d2fdd3cd2e": {
+            "text": "(nicht verwendet)"
+        },
+        "dcd217d86ebc19480f6602a1835f440d": {
+            "text": "Feld bearbeiten: %s"
+        },
+        "f98b1dd6f292ac2dfa3f8b0f9a8df9b0": {
+            "text": "Neues Feld hinzufügen"
+        },
+        "4b170345be16c4cee0984c08ab54614d": {
+            "text": "bei Verwendung mit: %s"
+        },
+        "aa4c25b56e75fc2bb56256932d820a04": {
+            "text": "bei Verwendung mit Vorlage „%1$s“ im Kontext „%2$s“"
+        },
+        "113304cf8780906880d1e29935deab16": {
+            "text": "bei Verwendung mit Vorlage: %s"
+        },
+        "94f0fa1e6b7f766dc6432b4d8fd960ae": {
+            "text": "Feldprüfung ergab:"
+        },
+        "64348e0f887e58c6002080b6153add90": {
+            "text": "%d verwaiste Tabellenzeilen gefunden"
+        },
+        "4fd5d5323fc3d2535f351e46ba740d3c": {
+            "text": "… und so weiter …"
+        },
+        "f46277b28f420e695210233a9f1401fc": {
+            "text": "Bitte führen Sie „Aktionen > Felddaten prüfen“ für das Feld %s aus"
+        },
+        "bd5aef6293f875aa908466a69c08a14a": {
+            "text": "Keine Probleme für das Feld %s gefunden"
+        },
+        "cb4e4304ce3fbf227cdae7fecc193fbf": {
+            "text": "Warnung"
+        },
+        "8334c41e37dbbfb061177998028c6d0d": {
+            "text": "Unbekannte Eigenschaften"
+        },
+        "50092a77c044bc5d91bb703429c29157": {
+            "text": "Die folgenden Eigenschaften wurden bei diesem Feld gefunden, aber während der Konfiguration nicht abgerufen. Manchmal deutet dies darauf hin, dass die Eigenschaften nicht mehr verwendet werden. Aktivieren Sie das Kontrollkästchen neben jeder Eigenschaft, die Sie entfernen möchten. Wenn Sie sich nicht sicher sind, ist es unbedenklich, sie einfach beizubehalten."
+        },
+        "b2ab31c6f8fbc066d4840baa6c081821": {
+            "text": "Möglicherweise unbekannte Eigenschaften in diesem Feld gefunden. Bitte prüfen Sie den Reiter „Warnung“."
+        },
+        "292694f229d9162dd0a6510ff0745d4f": {
+            "text": "%d verwaiste Tabellenzeilen entfernen?"
+        },
+        "d94836b689b2cd95f920084c5f27e770": {
+            "text": "In der Tabelle für dieses Feld wurden Datenzeilen gefunden, die zu keiner Seite passen oder zu Seiten gehören, die dieses Feld nicht besitzen."
+        },
+        "cca387b459a5b38bdc63657a1c52c82b": {
+            "text": "Nach Vorlage überschreiben"
+        },
+        "1f2b73286f18ea71c594652199e86dff": {
+            "text": "Abbrechen"
+        },
+        "0ca08f8f4a8a19f7f1ae87c119494327": {
+            "text": "Überschreibungen"
+        },
+        "b98e1358fd47b54afceecd12ace8e18c": {
+            "text": "Die folgenden Einstellungen werden für dieses Feld durch die angegebene(n) Vorlage(n) überschrieben. Aktivieren Sie das Kontrollkästchen rechts neben einer Zeile, um die Überschreibung der Einstellung zu entfernen (wodurch der ursprüngliche Wert wiederhergestellt wird)."
+        },
+        "be777931cbea33cf8f3a5f5cd994ea93": {
+            "text": "Einstellungsüberschreibungen für Feld-Namensraum: %s"
+        },
+        "4eea024c6b0c3cd104fe2b37edf668f9": {
+            "text": "Einstellungsüberschreibungen für Vorlage: %s"
+        },
+        "7d10eb77b41ac086ecfca9a7d417b1c6": {
+            "text": "Einstellungsüberschreibungen nach Vorlage"
+        },
+        "62d09c342e50351059153e99a2fdbb47": {
+            "text": "Um eine überschriebene Einstellung zu bearbeiten oder weitere Einstellungen zu überschreiben, bearbeiten Sie eine beliebige Vorlage und klicken Sie in der Felderliste auf den Feldnamen."
+        },
+        "f08b82b9bcde7ff240df5ed0057e7b08": {
+            "text": "Welche Einstellungen für Überschreibungen zugelassen sind, können Sie im folgenden Feld festlegen."
+        },
+        "760b4bbc37693597edf00f9eeda38cd0": {
+            "text": "Derzeit werden keine Einstellungen durch eine Vorlage überschrieben."
+        },
+        "47ee982b17f699a3dffff43c76df78ec": {
+            "text": "Vorlage"
+        },
+        "a360c947f7ea8bd51220987c073edf15": {
+            "text": "Einstellung"
+        },
+        "e036648db74b48abc2b6af1d56d4596c": {
+            "text": "Änderungen"
+        },
+        "ecd6ac32b4369912ca3321c1dd169dc9": {
+            "text": "Einstellungen, die je Vorlage überschrieben werden dürfen"
+        },
+        "7710897a6218283716118180cd494f1e": {
+            "text": "Aktivierte Einstellungen erscheinen als Konfigurationsoptionen, wenn dieses Feld im Kontext einer bestimmten Vorlage bearbeitet wird."
+        },
+        "089ff074f0a08e950aae098cce20eff4": {
+            "text": "**WARNUNG:** Das Aktivieren von Einstellungen, die über die vom Feldtyp-/Eingabefeldmodul vorgegebenen hinausgehen, funktioniert möglicherweise nicht immer oder kann Probleme verursachen."
+        },
+        "8b55debf249cfc13cc6dc6791ee5d69f": {
+            "text": "Daher empfehlen wir, Änderungen an diesen Einstellungen zuerst in einer Nicht-Produktionsumgebung (Entwicklungsumgebung) zu testen."
+        },
+        "a28cb5dda04811b1ee1749f8b7a5b51d": {
+            "text": "Bitte beachten Sie:"
+        },
+        "cb69676cc6783d1f5bf44dc1680f6e2a": {
+            "text": "Einstellungen in **Fettschrift** sind diejenigen, die das Feldtyp-/Eingabefeldmodul als immer zum Überschreiben zulässig festgelegt hat."
+        },
+        "efd28a1fcd7d855ff111e2f110ae0b20": {
+            "text": "Andere Einstellungen funktionieren beim kontextabhängigen Überschreiben möglicherweise oder auch nicht."
+        },
+        "da23f7900566628f7658f3a693d6bfda": {
+            "text": "Sie sollten alle Einstellungen abwählen, die nicht funktionieren oder anderweitig Probleme verursachen."
+        },
+        "2babe53026309ed1bc4d26626dbaf9b3": {
+            "text": "Details:"
+        },
+        "c4e024e71ba191d41926d9fcfa7cde3a": {
+            "text": "Eingabe:"
+        },
+        "4759b9b64d72e5a1a226e72b31ff919e": {
+            "text": "Frontend-Bearbeitung"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Installieren"
+        },
+        "b35a1460619c7aebb19fddf043d4953d": {
+            "text": "Bitte installieren Sie das Modul zur Frontend-Seitenbearbeitung, um die Frontend-Bearbeitung für Felder zu aktivieren. Laden Sie die Seite nach der Installation neu und kehren Sie hierher zurück, um weitere Optionen anzuzeigen."
+        },
+        "c64f8a38fc13441f6cc860a4cbae887a": {
+            "text": "Feld löschen"
+        },
+        "8bcb61f8472471a1619f7bd55e2c9ad2": {
+            "text": "Dieses Feld wird nicht verwendet und kann sicher gelöscht werden."
+        },
+        "1fa78a97c113bed4e867ec21d9ca918f": {
+            "text": "Dieses Feld kann nicht gelöscht werden, da es von einer oder mehreren Vorlagen verwendet wird."
+        },
+        "a90b5efafea041e94da7fffd2bd530a3": {
+            "text": "Grundlagen"
+        },
+        "9ea1f3769ad9c72e3ebf7de539b53aa1": {
+            "text": "Beschreibung"
+        },
+        "405231013da488699f3761636027e651": {
+            "text": "Die Beschreibung erscheint hier und sieht so aus."
+        },
+        "d421f74dd8c605a337e57a6224f23478": {
+            "text": "Zusätzliche Informationen zur Beschreibung dieses Felds und/oder Hinweise zur Eingabe des Inhalts."
+        },
+        "a6f1b7f6b210b19d1d4ff7722c8fd790": {
+            "text": "Hinweise"
+        },
+        "64a747bce9561ce24781600d47b1cd66": {
+            "text": "Nutzungshinweise oder zusätzliche Informationen, die unterhalb des Eingabefelds erscheinen."
+        },
+        "d3528910cb9ca888a0c859b37fe3cb28": {
+            "text": "Hinweise erscheinen hier und sehen so aus."
+        },
+        "db1620090ae1c6d74219a84f00a71360": {
+            "text": "Tab-Beschriftung"
+        },
+        "4cadbe25399aaee62e9d2f735703a5ec": {
+            "text": "Wenn das Feld in einem eigenen Tab angezeigt wird, können Sie optional eine alternative Tab-Beschriftung angeben, falls diese von der Feldbeschriftung abweicht."
+        },
+        "9578890ecca660be2de225f2a4339c8d": {
+            "text": "Die Tab-Beschriftung sollte idealerweise sehr kurz sein, am besten nur ein Wort."
+        },
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Symbol"
+        },
+        "263155881b5cd9ecb7fb0698bfe6aa20": {
+            "text": "Wenn Sie dem Feld ein Symbol zuordnen möchten, wählen Sie unten ein Symbol aus. Nutzen Sie das Suchfeld, um Symbole nach Namen zu finden, oder [durchsuchen Sie die Symbolgalerie](https://fontawesome.com/v6/search?ic=free-collection)."
+        },
+        "c64518704ce0c0d5501a45763f464276": {
+            "text": "Verwendung"
+        },
+        "5b3a50aadfa94048d38820473b25ec57": {
+            "text": "Feldbereich"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text"
+        },
+        "b2ee912b91d69b435159c7c3f6df7f5f": {
+            "text": "Zahl"
+        },
+        "f9ce9fb40f59e6e3f902d37ce9a6d869": {
+            "text": "Andere Kerntypen"
+        },
+        "27b392b00c460ef1af0f0607105eb198": {
+            "text": "Andere Nicht-Kerntypen"
+        },
+        "4c70e4df2e78286835669f9b70900ba5": {
+            "text": "Noch nicht installiert"
+        },
+        "158b56553ee2e91623b2568e46a4fb82": {
+            "text": "Bestehendes Feld klonen"
+        },
+        "a698a809093ad1c25ea277ff03ae5fc7": {
+            "text": "Aktionen"
+        },
+        "c32404a847502e9920d7582aa7fcd811": {
+            "text": "Feld zu Vorlagen hinzufügen oder daraus entfernen"
+        },
+        "bd4e327785b1573fd5108da2d97210b5": {
+            "text": "Dieses Feld wird in den unten angekreuzten Vorlagen verwendet."
+        },
+        "1abe66d94bd2d1029f681142e99454a3": {
+            "text": "Dieses Feld wird derzeit in keinen Vorlagen verwendet."
+        },
+        "50a4257e8c785ebeb46a186bb2c3e08e": {
+            "text": "Sie können dieses Feld schnell zu Vorlagen hinzufügen oder daraus entfernen, indem Sie die entsprechenden Kontrollkästchen aktivieren oder deaktivieren und auf „Speichern“ klicken."
+        },
+        "8e4fd886f63504810bb594b41a48d32b": {
+            "text": "Nach dem Speichern werden Sie auf dem nächsten Bildschirm aufgefordert, die Hinzufügungen und Entfernungen zu bestätigen."
+        },
+        "995ed8becc596409849c6a652fbf5cd4": {
+            "text": "Befüllte Seiten"
+        },
+        "ceb446e97d336c84d1f870ce7840e4ba": {
+            "text": "Datenzeilen"
+        },
+        "5920c0593225b73a0d667fe26c95d0f7": {
+            "text": "%d Systemvorlagen werden nicht angezeigt, da der erweiterte Modus deaktiviert ist."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Vorlage"
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Beschriftung"
+        },
+        "4dd35391663d2adc8123a95b3d725399": {
+            "text": "Siehe den Tab „Aktionen“, um das Feld zu Vorlagen hinzuzufügen oder daraus zu entfernen."
+        },
+        "f0165e158f427105fe57cb91d5fa53df": {
+            "text": "Dieses Feld wird derzeit nicht verwendet."
+        },
+        "983f66857047c1e6fc8878e54c5c9939": {
+            "text": "Dieses Feld duplizieren/klonen?"
+        },
+        "4debafe5cde021385dce21b063054b59": {
+            "text": "Um dieses Feld zu klonen, geben Sie den Namen des neuen Felds ein, das Sie erstellen möchten."
+        },
+        "ff0d9fae2d1ae47cb2e3c16ce883ed4e": {
+            "text": "Beachten Sie, dass Sie nach dem Absenden dieses Formulars Ihre geklonte Kopie bearbeiten werden."
+        },
+        "011e30aea1ad8c8e81405e295f032cc8": {
+            "text": "Felddaten prüfen"
+        },
+        "494bfa7cbe1a6aaf0e24e92c54664859": {
+            "text": "Prüfen Sie das Feld auf ungenutzte Daten oder andere mögliche Optimierungen. Wenn Probleme gefunden werden, haben Sie nach dem Speichern die Möglichkeit, diese über den Tab „Warnung“ zu beheben."
+        },
+        "799ef6a367b3b36deb5be25ef8e7c91a": {
+            "text": "Zugriff"
+        },
+        "65bd83537129be15c8027ec94bec5bd3": {
+            "text": "Zugriffssteuerung"
+        },
+        "430b7f8bb1e788c4a26b87cdb0e4e902": {
+            "text": "Dies ist ein Systemfeld. Das Aktivieren der Zugriffssteuerung für Systemfelder wird für Produktiv-Websites nicht empfohlen. Um diese Option zu aktivieren, fügen Sie %s zu Ihrer Datei %s hinzu und kehren Sie zu diesem Tab zurück."
+        },
+        "94109d0b682a5ee9086924792ab5d349": {
+            "text": "Möchten Sie die Zugriffssteuerung für dieses Feld verwalten?"
+        },
+        "8c234d4afc42f71cef48c0093be30aa5": {
+            "text": "Wenn aktiviert, können Sie den Lese- und Bearbeitungszugriff auf dieses Feld nach Benutzerrolle einschränken."
+        },
+        "545e847ceb606c0b8140374590f0bdc2": {
+            "text": "Dies ist ein Systemfeld; das Aktivieren der Zugriffssteuerung wird NICHT empfohlen."
+        },
+        "146cec6f36689ef0531abb613c24f68d": {
+            "text": "Welche Rollen dürfen dieses Feld ansehen und/oder bearbeiten?"
+        },
+        "f66ca574111495a45f458a04c77f3c03": {
+            "text": "Benutzer müssen außerdem über Lese- oder Bearbeitungszugriff auf die Seite verfügen, auf der sich das Feld befindet, bevor diese Berechtigungen greifen."
+        },
+        "d39bf1bfbc9aef37bb8d6b935d73e53d": {
+            "text": "Wenn keine Kontrollkästchen aktiviert sind, kann nur der Superbenutzer den Inhalt des Felds ansehen oder bearbeiten."
+        },
+        "afd2f2d22bac5fd1faf1abf753685366": {
+            "text": "Rolle"
+        },
+        "904c279e535c872896eab899b55e9c46": {
+            "text": "Ansehen"
+        },
+        "32bcbddae2df658b6d193932ab97720e": {
+            "text": "Bearbeiten"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(jeder)"
+        },
+        "f41f3f2472b654b9853580182a36144a": {
+            "text": "Zugriffsumschalter"
+        },
+        "2a154a6134b85f7f936aac0194df1bc0": {
+            "text": "Feld im Seiteneditor anzeigen, wenn es sichtbar, aber nicht bearbeitbar ist (Benutzer kann es sehen, aber nicht ändern)"
+        },
+        "8a643d587e2bf89aa615d22c5e9efa6a": {
+            "text": "Feldwert über die API zugänglich machen, auch wenn er nicht sichtbar ist (siehe unten)*"
+        },
+        "517e6c314a1ee61caa35000768dca057": {
+            "text": "Wenn ein Feld nicht sichtbar ist (im Frontend bei aktivierter Ausgabeformatierung), ist der Wert $page->%s eine leere Version des erwarteten Typs, wodurch verhindert wird, dass der Wert angezeigt wird."
+        },
+        "5dab87f5242c802765e397e82db0840b": {
+            "text": "Aktivieren Sie das obige Kontrollkästchen, um dieses Verhalten zu umgehen, sodass der Wert immer über die API zugänglich ist. In diesem Fall müssen Sie die Zugriffsprüfung selbst vornehmen."
+        },
+        "d96a1b8071d5f5f8eb8bc96839d85407": {
+            "text": "Sie können den Lesezugriff für dieses Feld über die API wie folgt prüfen:"
+        },
+        "3be3efa6643b5a3f2af79ace0a5145c4": {
+            "text": "Erweitert"
+        },
+        "3df354a032179f36ea493c3df6643ce1": {
+            "text": "Wenn Sie dieses Feld in der Feldliste optisch mit anderen Feldern gruppieren möchten, geben Sie ein aus einem Wort bestehendes Schlagwort ein. Geben Sie dasselbe Schlagwort auch bei den anderen Feldern ein, mit denen Sie es gruppieren möchten. Um mehrere Schlagwörter anzugeben, trennen Sie diese jeweils durch ein Leerzeichen. Die Verwendung von Schlagwörtern kann sich lohnen, wenn Ihre Website über eine große Anzahl von Feldern verfügt."
+        },
+        "c6e44f0384ed0d130e044f153e7b772f": {
+            "text": "Jedes Schlagwort darf nur aus einem Wort bestehen (Unterstriche sind erlaubt)."
+        },
+        "89e1299f98120a24c999cdffa860d2cb": {
+            "text": "Feld gelöscht"
+        },
+        "7d09843a01448bd5ac4ad4bcfb2c388e": {
+            "text": "Feldname ist erforderlich"
+        },
+        "a9c97bb1362d6960df5b6489b9454678": {
+            "text": "Feldtyp ist erforderlich"
+        },
+        "584afda122df1e41e3a533afdc1b3f6e": {
+            "text": "Feld hinzugefügt"
+        },
+        "f173ffbd0f010d4e164484785d07b7c1": {
+            "text": "Nicht verwendete Eigenschaft entfernt: %s"
+        },
+        "1d44463bf74c66ac465f0f51cee9a827": {
+            "text": "%d verwaiste Zeilen gelöscht"
+        },
+        "d4a2d56009360cb3a587f17538631ce9": {
+            "text": "Feld gespeichert"
+        },
+        "acdd6513356b1414e6d7ec0181240672": {
+            "text": "Sie bearbeiten nun das duplizierte Feld."
+        },
+        "f2b83b9c6e7b4b10852e2920effd3433": {
+            "text": "Fehler beim Duplizieren dieses Feldes"
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(Kopie)"
+        },
+        "2f449cde553921e24ebc7b252209b1dc": {
+            "text": "Feld dupliziert"
+        },
+        "48cf9aec9ee1cd5173596f31f65b83e5": {
+            "text": "Feldname ist leer"
+        },
+        "4072bd91cd44efb5ae4ef51a319fbd79": {
+            "text": "Feldnamen dürfen nur ASCII-Buchstaben, Ziffern oder Unterstriche enthalten."
+        },
+        "2d596b898eecf76afa1f7cca2490f219": {
+            "text": "Der Feldname „%s“ wird bereits verwendet"
+        },
+        "d0de87a477316bfd58f0bf2b1ae2d40d": {
+            "text": "Der Feldname „%s“ ist ein reserviertes Wort"
+        },
+        "65016ddfb236155b595fb479c695866b": {
+            "text": "Feldnamen dürfen nicht mit „_“ oder Ziffern beginnen"
+        },
+        "7d21b87f847b61b92648b2050c3c0529": {
+            "text": "Der Feldname darf nicht mit einem Sprachnamen übereinstimmen"
+        },
+        "6ed7cdaf5655ad6feaf61425896fca0e": {
+            "text": "Fehler in Einstellung „%s“"
+        },
+        "86cdc0e0ad458e6450b25153b0ca0248": {
+            "text": "(Sie haben „%s“ angegeben)"
+        },
+        "ce1e5086faa587952093bfb31f7af1c1": {
+            "text": "Validierung nicht möglich"
+        },
+        "07f32475d23721446e940087c7e26b53": {
+            "text": "Dies funktioniert nicht, da die Werte Seiten-IDs sein müssen"
+        },
+        "71f8bd77c0780518e62960d62ebd72bd": {
+            "text": "Kontext-Überschreibung entfernt"
+        },
+        "e49f1e280534321564ea8d40be20e4d0": {
+            "text": "Typ für Feld ändern: %s"
+        },
+        "a3d843d337eabebe3e81df9bfef414ea": {
+            "text": "Feldtyp von „%1$s“ zu „%2$s“ ändern"
+        },
+        "7d04592612713885f95f51cca38d5708": {
+            "text": "Bitte beachten Sie, dass eine Änderung des Feldtyps das Datenbankschema verändert. Wenn der neue Feldtyp nicht mit dem alten kompatibel ist oder ein deutlich anderes Schema verwendet, kann es zu Datenverlust kommen. Daher wird empfohlen, vor dem Abschluss einer Feldtyp-Änderung eine Sicherung der Datenbank anzulegen."
+        },
+        "cc84c47ce264c6a27bd49ff004d4c555": {
+            "text": "Änderung des Feldtyps bestätigen"
+        },
+        "c2311f219b7dc0a845a537a7a26fa8b3": {
+            "text": "Wenn Sie den Feldtyp wirklich ändern möchten, aktivieren Sie das Kontrollkästchen unten und senden Sie dieses Formular ab."
+        },
+        "58425be3f17ffb9574fd3e5947653330": {
+            "text": "Feldeinstellungen beibehalten?"
+        },
+        "7d912a6056deaad44add9eda5494d120": {
+            "text": "Aktivieren Sie dieses Kontrollkästchen, um alle benutzerdefinierten Einstellungen dieses Feldes (aus den Reitern „Details“ und „Eingabe“) beizubehalten. Dies ist sinnvoll, wenn der neue Feldtyp dieselben oder ähnliche Konfigurationseigenschaften wie der alte Feldtyp besitzt. Es kann jedoch auch dazu führen, dass unnötige oder redundante Konfigurationsdaten im Feld gespeichert bleiben. Sie können dies später jederzeit unter „Erweitert > Felddaten prüfen“ analysieren."
+        },
+        "c2fd10d6fa7d3e1e8bd7c83de24c4d95": {
+            "text": "Änderung des Feldtyps abgebrochen"
+        },
+        "b3dd3da27d2927b5c36e28d771388c7d": {
+            "text": "Feldtyp geändert"
+        },
+        "28eb476c70bc0a64840525602cc5ab69": {
+            "text": "Für den Import von Feldern ist Superbenutzer-Zugriff erforderlich."
+        },
+        "b9b9ac08c6bde335d1b5758d4dfcd1da": {
+            "text": "Feld „%1$s“ aus Vorlage „%2$s“ entfernen"
+        },
+        "e84730e92daf0ff6f2ff21874c281f4e": {
+            "text": "Entfernen des Feldes „%1$s“ aus Vorlage „%2$s“ bestätigen"
+        },
+        "d3abfd9fce44bd366ad49c2614136c14": {
+            "text": "WARNUNG: Dies führt dazu, dass die mit diesem Feld verknüpften Daten dauerhaft gelöscht werden."
+        },
+        "c869dd452643fae1887833d527dc86d0": {
+            "text": "Dadurch wird außerdem %d Datenzeile gelöscht."
+        },
+        "59da98ece56eec26f5f9edd6f051da0b": {
+            "text": "Dadurch werden außerdem %d Datenzeilen gelöscht."
+        },
+        "cdd2e54d443ebc672c6a53d756e682cd": {
+            "text": "Bitte haben Sie nach dem Absenden etwas Geduld, da dieser Vorgang einige Zeit in Anspruch nehmen kann."
+        },
+        "501a7415f8881524421e7a19287a2c62": {
+            "text": "Mit dieser Feld-/Vorlagen-Kombination scheinen keine Datenzeilen verknüpft zu sein"
+        },
+        "cbf08d0edf67562708d7ce679defc030": {
+            "text": "Bitte aktivieren Sie das Kontrollkästchen zur Bestätigung."
+        },
+        "4da66962948d7a922e24b9821417f14f": {
+            "text": "Vorlage: %s"
+        },
+        "8aa6cad0a41ed8f9776dd6a09805c5ae": {
+            "text": "Feld „%1$s“ zu Vorlage „%2$s“ hinzufügen"
+        },
+        "968c4c39df4617d7356ee14137658f3f": {
+            "text": "Wo möchten Sie „%s“ hinzufügen?"
+        },
+        "6620d0d6ed9996e374e77091f72102be": {
+            "text": "Vor %s"
+        },
+        "631a909b3eb785b8b3ae6d4d1a0ed886": {
+            "text": "Nach %s"
+        },
+        "57a9412e7a9b1f328ffef4cd468dabeb": {
+            "text": "Als erstes Feld hinzufügen"
+        },
+        "c40f632e4b3c69bbd1af89f5c5f5c617": {
+            "text": "Nicht hinzufügen"
+        },
+        "7c88547fdcfb8db979ff8e01a8af3cab": {
+            "text": "Zu Vorlage(n) hinzufügen oder daraus entfernen"
+        },
+        "c7d0e111bad6f0fd32c701944fb16475": {
+            "text": "Bitte überprüfen Sie Ihre Änderungen und passen Sie diese an oder bestätigen Sie sie"
+        },
+        "368f6a2142a5d1f203ccd1a9bd8d974f": {
+            "text": "Feld „%1$s“ vor „%3$s“ zur Vorlage „%2$s“ hinzugefügt"
+        },
+        "43f591d56700e6bc6184a8457711d4ed": {
+            "text": "Feld „%1$s“ nach „%3$s“ zur Vorlage „%2$s“ hinzugefügt"
+        },
+        "2dc7474fc7cd98da4c757c25d5acd451": {
+            "text": "Feld „%1$s“ aus Vorlage „%2$s“ entfernt"
+        },
+        "092a2d93903f42f67e257ba6fb82d6a2": {
+            "text": "Fehler beim Entfernen von „%1$s“ aus Vorlage „%2$s“"
+        },
+        "521c36a31c2762741cf0f8890cbe05e3": {
+            "text": "Ein"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Aus"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Alle"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[leer]"
+        },
+        "8db6f3dfa2f2e5da6a736ec49e54f6f9": {
+            "text": "Felddarstellung/-sichtbarkeit"
+        },
+        "722302e393e0ef80cae21af3a433fd64": {
+            "text": "Rollen, die dieses Feld anzeigen dürfen"
+        },
+        "7c5a8ae55e59746ba619775959127870": {
+            "text": "Rollen, die dieses Feld bearbeiten dürfen"
+        },
+        "b1176bb4251df736f9046c88f2752937": {
+            "text": "Zugriffskontrolle aktivieren"
+        },
+        "d8b6bdb4b7004ffa8118daf92c70085d": {
+            "text": "Zugriffskontrolle entfernen"
+        },
+        "4ed588740999fc9926706a97d3e6b3ff": {
+            "text": "Feldwert über die API zugänglich machen, auch wenn er nicht anzeigbar ist"
+        },
+        "03161f60700feb1e18fcb34de842c31a": {
+            "text": "Feldwert NICHT über die API zugänglich machen, wenn er nicht anzeigbar ist"
+        },
+        "23831f621c230fae228ca5bccd05b83e": {
+            "text": "Im Seiteneditor anzeigen, auch wenn nicht bearbeitbar"
+        },
+        "7a3d219a780c47deeba29f396adfc6d0": {
+            "text": "Im Seiteneditor ausblenden, wenn nicht bearbeitbar"
+        },
+        "7cdb55d0d84a64ee84c14621892d8e10": {
+            "text": "Nach dem Speichern eines Feldes zur Feldliste zurückkehren?"
+        },
+        "503eff76a9f0b3c0c78997aa4370e2f0": {
+            "text": "Standardmäßig bleiben Sie nach dem Speichern eines Feldes im Feldeditor. Aktivieren Sie dieses Kontrollkästchen, um stattdessen zur Feldliste zurückzukehren."
+        }
+    }
+}

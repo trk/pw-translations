@@ -1,0 +1,114 @@
+{
+    "file": "wire/core/Inputfield/Inputfield.php",
+    "textdomain": "wire--core--inputfield--inputfield-php",
+    "translations": {
+        "efdf8051d64766330e13627274b01787": {
+            "text": "Bedingungen werden mit einem \"field=value\"-Selektor angegeben, der die abzugleichenden Felder und Werte enthält. Mehrere Bedingungen sollten durch ein Komma getrennt werden."
+        },
+        "33f354f096583d4fb4c01fa05670c1e6": {
+            "text": "Erfahren Sie mehr über [die Verwendung dieser Funktion](https://processwire.com/api/selectors/inputfield-dependencies/)."
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Sichtbarkeit"
+        },
+        "c7bc3fddddb62d5b656adc30cea77a55": {
+            "text": "Darstellung"
+        },
+        "49632d1c8309d42371ab31fe84d56c91": {
+            "text": "Wie soll dieses Feld im Editor angezeigt werden?"
+        },
+        "c3bf447eabe632720a3aa1a7ce401274": {
+            "text": "Geöffnet"
+        },
+        "0d2d71d5551271c673df720e61b08cf8": {
+            "text": "Geöffnet + Kann nicht geschlossen werden"
+        },
+        "f89871ce31a971990070c480d4c257a6": {
+            "text": "Geöffnet + Gesperrt (nicht bearbeitbar)"
+        },
+        "5995da1dbd9a2df5487ab0324f2d4a01": {
+            "text": "Geöffnet, wenn ausgefüllt + Geschlossen, wenn leer"
+        },
+        "e75c5e5c17a86f893fac8d2b7b7a3762": {
+            "text": "Geöffnet, wenn ausgefüllt + Geschlossen, wenn leer + Erst beim Öffnen laden (AJAX)"
+        },
+        "3a28674fd51f34234723d80de10c6382": {
+            "text": "Geöffnet, wenn ausgefüllt + Geschlossen, wenn leer + Gesperrt (nicht bearbeitbar)"
+        },
+        "2f6f6a0f0c4157d8a5174b75063ba0e2": {
+            "text": "Geöffnet, wenn leer + Geschlossen, wenn ausgefüllt"
+        },
+        "03f4a47830f97377a35321051685071e": {
+            "text": "Geschlossen"
+        },
+        "3567554c6ab1f1648a4b4ecbbbb4733d": {
+            "text": "Geschlossen + Gesperrt (nicht bearbeitbar)"
+        },
+        "9101591614e0d079e052d9cbf4e1c203": {
+            "text": "Geschlossen + Erst beim Öffnen laden (AJAX)"
+        },
+        "cb6df4e080dea0319f74d565e587c2b5": {
+            "text": "Mit %s gekennzeichnete Optionen funktionieren möglicherweise nicht mit allen Eingabetypen oder Platzierungen; testen Sie die Kompatibilität."
+        },
+        "5c6ba25104401c9ee0650230fc6ba413": {
+            "text": "Tab"
+        },
+        "8b046be7dfb9e9164cec9e405df4f690": {
+            "text": "Tab + Erst beim Anklicken laden (AJAX)"
+        },
+        "9e7fc336ff0486af8f5a7ac2f0d99fc8": {
+            "text": "Tab + Gesperrt (nicht bearbeitbar)"
+        },
+        "2145d1256ac3cfac3444b42d04572b4e": {
+            "text": "Versteckt (im Editor nicht angezeigt)"
+        },
+        "44158720c6f7deaff17b2430d3d31254": {
+            "text": "Dieses Feld nur anzeigen, wenn"
+        },
+        "3b57940d51a0ed7f2d5c49363114bd0e": {
+            "text": "Geben Sie die Bedingungen ein, unter denen das Feld angezeigt wird."
+        },
+        "b26d2db211d5748ab5ca3f2b5124e63a": {
+            "text": "Spaltenbreite (%d%%)"
+        },
+        "0eb0b305235144ffe99e247b24200b09": {
+            "text": "Die prozentuale Breite des Containers für dieses Feld (10%-100%). Wenn es neben anderen Feldern mit reduzierter Breite platziert wird, entstehen nebeneinanderliegende Spalten."
+        },
+        "8387772e28e9c2b81fa8cb674e569663": {
+            "text": "Beachten Sie, dass nicht alle Felder mit reduzierter Breite funktionieren. Überprüfen Sie daher das Ergebnis nach einer Änderung."
+        },
+        "6e18e908568ef24580d93bfd3e0f40d7": {
+            "text": "Erforderlich?"
+        },
+        "c48c7243fc307fd425df738c9f0f4324": {
+            "text": "Wenn aktiviert, ist für dieses Feld ein Wert erforderlich."
+        },
+        "4049392fac457a50d9eb641c5873f41e": {
+            "text": "Auch das HTML5-Attribut „required“ verwenden?"
+        },
+        "e20047e93328484a90fd0cf82642d0ff": {
+            "text": "Nur bei Feldern verwenden, die für den Benutzer *immer* sichtbar sind."
+        },
+        "c1d71aa80e02ee67489431d11e5f58a8": {
+            "text": "Nur erforderlich, wenn"
+        },
+        "bb0df4a2d5e0d99eaba53f152ff7f0f7": {
+            "text": "Geben Sie die Bedingungen ein, unter denen für dieses Feld ein Wert erforderlich ist."
+        },
+        "83461cb3fcdceac6ebb0f4f01018c32b": {
+            "text": "Benutzerdefinierte Klassenattribute"
+        },
+        "aa7206164d3deb8791db7d56477e074f": {
+            "text": "Fügen Sie optional Klassen zum class-Attribut bestimmter Elemente dieses Eingabefelds hinzu."
+        },
+        "75f9791dccc88ab32c564ebcc8f5e225": {
+            "text": "Das Format ist eine Angabe pro Zeile im Muster `element:class`, wobei `element` eines von „wrap“, „header“, „content“ oder „input“ ist und `class` ein oder mehrere Klassennamen sind."
+        },
+        "03951db7c965cc772f329c01d37f6449": {
+            "text": "Wird kein Element angegeben, wird standardmäßig das Element „input“ angenommen."
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Beispiel:"
+        }
+    }
+}

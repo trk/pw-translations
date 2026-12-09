@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/FieldtypeComments.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--fieldtypecomments-module",
+    "translations": {
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Commentaires"
+        },
+        "a27c92ebebda4931039636893b5c716d": {
+            "text": "Champ qui stocke les commentaires publiés par les utilisateurs pour une seule Page"
+        },
+        "cf5bd74bd24d341a63cdcf36fba20dbb": {
+            "text": "Vous avez déjà voté pour ce commentaire"
+        },
+        "511c09f7e853bcc074d29ba36a8da7f7": {
+            "text": "Erreur lors de l'enregistrement du vote"
+        }
+    }
+}

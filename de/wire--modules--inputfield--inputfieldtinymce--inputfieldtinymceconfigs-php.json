@@ -1,0 +1,561 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTinyMCE/InputfieldTinyMCEConfigs.php",
+    "textdomain": "wire--modules--inputfield--inputfieldtinymce--inputfieldtinymceconfigs-php",
+    "translations": {
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Beispiel:"
+        },
+        "e5f7f63d66023847e693fd34bea09d41": {
+            "text": "Standard:"
+        },
+        "d5c9769aa46da4eae9db3661e9b8e07e": {
+            "text": "Geben Sie `default` an, um den Standardwert zu verwenden."
+        },
+        "8b9035807842a4e4dbe009f3f1478127": {
+            "text": "benutzerdefiniert"
+        },
+        "1cb251ec0d568de6a929b520c4aed8d1": {
+            "text": "Text"
+        },
+        "8c7dd922ad47494fc02c388e12c00eac": {
+            "text": "Datei"
+        },
+        "324003a4dfcaf85c9e0824eef031764b": {
+            "text": "TinyMCE"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Mehr"
+        },
+        "3ec365dd533ddb7ef3d1c111186ce872": {
+            "text": "Details"
+        },
+        "ef05c8098cdb2b34e39c80515fc037bd": {
+            "text": "Symbolleiste"
+        },
+        "f694e073eb9e67f37e64b4f92bd462ec": {
+            "text": "Aktiviert die Symbolleiste mit Icons, die Zugriff auf die meisten Rich-Text-Bearbeitungswerkzeuge bieten."
+        },
+        "50c2e8e0ce3810a576d145650a60bfdc": {
+            "text": "Menüleiste"
+        },
+        "6e80e432881c796d50f54a87dd726cfb": {
+            "text": "Aktiviert eine separate Menüleiste mit Auswahlmenüs und Textbeschriftungen, die über der Symbolleiste erscheint."
+        },
+        "e1d8009677f826c92600706adf4315c8": {
+            "text": "Diese kann optional zusätzlich zur oder anstelle der Symbolleiste verwendet werden."
+        },
+        "624639e9b35ac69c68613b2dc8685127": {
+            "text": "Statusleiste"
+        },
+        "abe0d9304ce091d84da37d901a0138af": {
+            "text": "Die Statusleiste erscheint am unteren Rand des Editors und zeigt das aktuelle Element, anklickbare übergeordnete Elemente sowie das Steuerelement zur Größenänderung des Editors."
+        },
+        "3462a6118d45197dc629efde57ec89d4": {
+            "text": "Sie zeigt außerdem die Wortanzahl an, wenn das Plugin „wordcount“ aktiviert ist."
+        },
+        "d83ff1fe83b7c45fce50406799a063dc": {
+            "text": "Erforderlich für den regulären Editor, optional für den Inline-Editor."
+        },
+        "ad6292f4a1df9a0929e5c7bd7c9be778": {
+            "text": "Fixierte Leisten"
+        },
+        "14af37aa37254a0dcabb802c7be40170": {
+            "text": "Fixiert die Symbol- und Menüleiste beim Scrollen am oberen Bildschirmrand, bis der Editor nicht mehr sichtbar ist."
+        },
+        "a33b45232be3f1e357d94772a3eaa4f1": {
+            "text": "Rechtschreibprüfung"
+        },
+        "5f59bbdce5eaa63a0d2c0e71e33a7ecb": {
+            "text": "Die Rechtschreibprüfung des Browsers unterstreicht falsch geschriebene oder unbekannte Wörter während der Eingabe (in Rot)."
+        },
+        "bda62012057b9ddaf62c5aeae3a6275a": {
+            "text": "HTML-Bereinigung"
+        },
+        "9e75732767f6994561dbec1d2989952c": {
+            "text": "Bereinigt eingegebenes HTML/Auszeichnung mit [htmlpurifier](%s)."
+        },
+        "866f42febaba4acc2a839512df2cf011": {
+            "text": "Hilft dabei, das Speichern potenziell gefährlichen HTMLs zu verhindern und XSS-Schwachstellen zu vermeiden."
+        },
+        "762356662ec1c462f1fc1ff4f5e7e9fd": {
+            "text": "Erhöht jedoch die Wahrscheinlichkeit, dass beabsichtigte Auszeichnungen beeinträchtigt werden."
+        },
+        "f7a34228a921543d1889dae31a6d1f80": {
+            "text": "Die Aktivierung wird dringend empfohlen, sofern nicht allen aktuellen und zukünftigen Benutzern ausdrücklich vertraut wird."
+        },
+        "cf6f1b3647a1c6ff036edabab75fa820": {
+            "text": "Deaktivierung auf eigene Gefahr."
+        },
+        "0945359809dad1fbf3dea1c95a0da951": {
+            "text": "Dokument"
+        },
+        "60e4d5009ff6f1a557dd190cbc61538a": {
+            "text": "Überschreibt den Standard-Inhaltsstil des Editors, um den Dokument-Inhaltsstil zu verwenden."
+        },
+        "9ff9a9ddf963999bea4689881a50871a": {
+            "text": "Dies sieht aus wie ein Blatt Papier, ähnlich wie in einem Textverarbeitungsprogramm."
+        },
+        "bee5b0207812bb9c218a68cc27568b0a": {
+            "text": "Bild-Upload"
+        },
+        "88ec884112a58f66c778a7fce270a22a": {
+            "text": "Ermöglicht das automatische Hochladen von Bildern durch Ziehen und Ablegen in den Editor."
+        },
+        "1cae0a5855580eedd8a4d772200601a0": {
+            "text": "Erfordert, dass die bearbeitete Seite über ein Bilder-Feld verfügt."
+        },
+        "9d723d04c40bfd81835c0766a698cf63": {
+            "text": "Größenänderung"
+        },
+        "c9840f8df0795a01571e8710d9701046": {
+            "text": "Erstellt automatisch optimierte Bilddateien, wenn Bilder durch Ziehen ihrer Anfasser in der Größe verändert werden."
+        },
+        "7850329ddaac44bd91ceb775daa322a9": {
+            "text": "Wenn diese Option nicht aktiviert ist, können Bilder weiterhin durch Ziehen ihrer Anfasser in der Größe geändert werden, es werden jedoch keine neuen Bilddateien erzeugt."
+        },
+        "bf3f06eae0ae8d538bbf2c6a6cfc6e7c": {
+            "text": "Sie können in jedem Fall auch den Bilddialog verwenden, um Bildgrößen und Zuschnitte zu erstellen."
+        },
+        "4f1ced2092b8f0c040d240eb40279a98": {
+            "text": "Einfügefilter"
+        },
+        "9738758347c7e43e1f0c17015eb1527b": {
+            "text": "Reduziert die meisten eingefügten Inhalte auf ihr grundlegendes semantisches HTML, um zu verhindern, dass unsaubere Tags und Attribute durch das Einfügen in den Editor gelangen."
+        },
+        "ffab43041f34145c09f677c53f958962": {
+            "text": "Zulässige Elemente und Attribute lassen sich in den Moduleinstellungen von InputfieldTinyMCE konfigurieren."
+        },
+        "675041c0688049e3611aeb5a830a0749": {
+            "text": "Der Einfügefilter wird nur auf Inhalte angewendet, die extern von außerhalb des TinyMCE-Felds kopiert wurden."
+        },
+        "d5c48f937a78ecb3d8a9ef88e04f0eaf": {
+            "text": "TinyMCE-Editor-Einstellungen"
+        },
+        "6e50a47cad93f586976e7433498d8348": {
+            "text": "Feld, von dem TinyMCE-Einstellungen geerbt werden"
+        },
+        "16f547f7396586718c4ccf855bc3784b": {
+            "text": "Wenn Sie hier ein Feld auswählen, werden die Einstellungen des ausgewählten Felds anstelle der hier konfigurierten verwendet."
+        },
+        "daeea6fec3b4998f276dfd0423f284fd": {
+            "text": "Bitte speichern Sie nach einer Änderung Ihrer Auswahl, bevor Sie weitere Änderungen vornehmen, da sich dadurch die darunter angezeigten Felder ändern."
+        },
+        "d6717f8e8af4b13dee9fe7e9d8af3079": {
+            "text": "Keine (dieses Feld hier konfigurieren)"
+        },
+        "dcf7506e0509678fa1ddf71866c8c164": {
+            "text": "Dieses Feld benötigt ein bestehendes TinyMCE-Feld, dessen Einstellungen übernommen werden können, es sind jedoch derzeit keine anderen TinyMCE-Felder vorhanden."
+        },
+        "4c2f9712147b8f95ef0f6a549899582f": {
+            "text": "Bitte erstellen Sie ein ProcessWire-Feld vom Typ „textarea“, wählen Sie TinyMCE als Eingabefeld-Typ aus und konfigurieren Sie es."
+        },
+        "bb2c9c0028e85b422410bd52618a3ec8": {
+            "text": "Kehren Sie anschließend hierher zurück, um dieses Feld für die Einstellungen dieses Felds auszuwählen."
+        },
+        "890174328c0bc96cc8ed0cd6016822de": {
+            "text": "Keine verfügbar"
+        },
+        "5999529acab095d8dc9fa1c358b5b7b5": {
+            "text": "Wenn keine Auswahl getroffen wird, werden die Standardeinstellungen verwendet."
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Inline-Editor"
+        },
+        "554235d2e24e6887643f1c49c54b5b6d": {
+            "text": "Normaler Editor"
+        },
+        "419bc6a87d20fed089e1941146458220": {
+            "text": "Editor-Modus"
+        },
+        "ab62958a7864050dd48529e0ac77414e": {
+            "text": "(flexible Höhe, vom Benutzer anpassbar)"
+        },
+        "db14ee6e62f1566d37f19f75a4a34a19": {
+            "text": "(variable Höhe passend zum Inhalt)"
+        },
+        "ff9262141579df9d787973a84f1ca39d": {
+            "text": "(feste Höhe gemäß Höheneinstellung)"
+        },
+        "bed749367db56fed396ab1dd2f65df3d": {
+            "text": "Bei Verwendung des Inline-Editors wird der Editor erst geladen (und seine Werkzeugleiste erst sichtbar), wenn Sie in den Text klicken."
+        },
+        "9d2703cba0eaafb89d14b59cc36bac01": {
+            "text": "Bei Verwendung des normalen Editors können Sie unten optional eine Option für verzögertes Laden auswählen."
+        },
+        "80a2ee51249ba53e2d890653da6e9e97": {
+            "text": "Der normale Editor enthält eine Statusleiste und einen Anfasser zur Größenänderung, der Inline-Editor hingegen nicht."
+        },
+        "9c26c480b685e7c751a5640d394ee760": {
+            "text": "Editor-Höhe"
+        },
+        "ad6f1afff50a6c3af1744f29ffece370": {
+            "text": "Geben Sie die anfängliche Editor-Höhe in Pixeln ein."
+        },
+        "845a6b1ca72e21100718c7ef9402945d": {
+            "text": "Wann soll der normale Editor geladen und initialisiert werden?"
+        },
+        "403106ad9c41fc4b528c39f7511a1205": {
+            "text": "Verzögertes Laden kann die Leistung erheblich verbessern, insbesondere wenn sich mehrere Editoren auf derselben Seite befinden."
+        },
+        "4ba794c8b8ab662e51506626cafdc772": {
+            "text": "verzögertes Laden aus"
+        },
+        "e3aa7546e8069428115c0f67c4181512": {
+            "text": "Editor beim Laden der Seite laden"
+        },
+        "c191b9a529da2038800a9edc8eec3db2": {
+            "text": "Editor laden, sobald er sichtbar wird"
+        },
+        "771b26639d188e429d74f6d0aaf4831f": {
+            "text": "Editor beim Anklicken laden"
+        },
+        "98f770b0af18ca763421bac22b4b6805": {
+            "text": "Funktionen"
+        },
+        "727fbf96c43ce67d19204f1aea52088c": {
+            "text": "Geben Sie die Namen der in der Werkzeugleiste zu verwendenden Werkzeuge jeweils durch ein Leerzeichen getrennt ein."
+        },
+        "48fd51d2d4be9cfcd7ed4eb03b588e50": {
+            "text": "Für ein Trennzeichen zwischen Werkzeugen verwenden Sie das Pipe-Zeichen „|“."
+        },
+        "77bb2cc12fa6815bffc81c73c1c09367": {
+            "text": "erfordert das Plugin „%s“"
+        },
+        "b986144e3eb545524992cbdedc4036e3": {
+            "text": "Optionen für die Werkzeugleiste:"
+        },
+        "6d4e9f06ef68ff507b976faf516f5c97": {
+            "text": "Standard-Werkzeugleiste:"
+        },
+        "91dd313aed212cc085d401f0be1280c7": {
+            "text": "Wählen Sie die Namen der Werkzeuge für die Editor-Werkzeugleiste aus oder geben Sie sie ein."
+        },
+        "bb317d81f568f6fcacf58060c2295bf3": {
+            "text": "Beachten Sie beim Hinzufügen neuer Werkzeuge, dass einige Werkzeuge das Aktivieren von Plugins weiter unten in diesen Einstellungen erfordern."
+        },
+        "d83e13e6168c53db445ff5b4a0794734": {
+            "text": "Fahren Sie mit der Maus über die verlinkten Werkzeugnamen am unteren Rand dieses Felds (oder klicken Sie darauf), um weitere Details zu jedem Werkzeug einschließlich etwaiger erforderlicher Plugins anzuzeigen."
+        },
+        "fb1e3a1f4f04bfa91a845ed918bacb66": {
+            "text": "Details zur Werkzeugleiste:"
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Plugins"
+        },
+        "fd6b3b2419adfcbc4d540ea5ec43839c": {
+            "text": "Wählen Sie die Plugins aus, die Sie aktivieren möchten. Viele Plugins schalten bestimmte Werkzeuge frei, die Sie oben zu Ihrer Werkzeugleiste hinzufügen können."
+        },
+        "409c1892b68cb394799262ac57f6d4f1": {
+            "text": "Plugin"
+        },
+        "b5a7adde1af5c87d7fd797b6245c2a39": {
+            "text": "Beschreibung"
+        },
+        "8625e1de7be14c39b1d14dc03d822497": {
+            "text": "Werkzeuge"
+        },
+        "f23c5f6001b935da226312ad26369232": {
+            "text": "MEHR"
+        },
+        "81611afcc41daeec2bfd32acac782252": {
+            "text": "Hierdurch wird die anfängliche Höhe des Editors festgelegt."
+        },
+        "7dd3e2b5cd28a3bbc14668fcc346ccf7": {
+            "text": "Zu aktivierende externe Plugins"
+        },
+        "e89eb3751260ffaa56754d09930568fb": {
+            "text": "Externe Plugins können in den Einstellungen dieses Moduls hinzugefügt und anschließend hier für dieses Feld aktiviert werden."
+        },
+        "91776d10c5debdc34f167525cd49d4da": {
+            "text": "Derzeit sind keine externen Plugins zum Aktivieren vorhanden"
+        },
+        "f28634ecbf7fcc9dfd37c17f4a0991f5": {
+            "text": "Warnung: Diese Einstellung wird durch eine JSON-Einstellung des Moduls überschrieben."
+        },
+        "fe46c03ecd18cad6379dfa2c0bed93f5": {
+            "text": "Diese Einstellung wird derzeit durch eine JSON-Einstellung des Moduls ergänzt."
+        },
+        "4938a75a37a9ee512d5103bf1e38f411": {
+            "text": "Auszeichnungs-Umschalter"
+        },
+        "32cc16dc542ee6932e069e95ad6bbaea": {
+            "text": "Steuert Anpassungen an der Auszeichnung während der Eingabeverarbeitung."
+        },
+        "c512ee8dd684ae9dd667495bb0980f97": {
+            "text": "`<div>`-Tags beim Speichern in `<p>`-Tags umwandeln?"
+        },
+        "e47eb0774916df1e1666a833fd3dd408": {
+            "text": "Leere `<p>`-Tags beim Speichern entfernen?"
+        },
+        "fa5e53120347848173834acad24d6700": {
+            "text": "Geschützte Leerzeichen beim Speichern entfernen?"
+        },
+        "88a4a86e13c0cab2f3a1c49d60cf8550": {
+            "text": "`style`-Attribute aus allen Elementen entfernen"
+        },
+        "4c4054e6dee9fb06480a824ba5b8d1f5": {
+            "text": "Benutzerdefiniertes Einstellungs-JSON"
+        },
+        "98d30d5ee02966f55d1378d7cc8544cf": {
+            "text": "JSON-Text"
+        },
+        "7a2630e3476fa14deec546f6cb6afb2f": {
+            "text": "Geben Sie JSON für beliebige weitere benutzerdefinierte Einstellungen ein, die oben nicht aufgeführt sind."
+        },
+        "f7baa074492456ff7e544f2f5e57d4bc": {
+            "text": "Geben Sie den Pfad zu einer benutzerdefinierten JSON-Einstellungsdatei relativ zum Stammverzeichnis der ProcessWire-Installation ein."
+        },
+        "833c16bba39931a6c9533a0f04c41f59": {
+            "text": "Verwenden Sie dies, um benutzerdefinierte Einstellungen anzugeben, die über die oben unterstützten hinausgehen."
+        },
+        "9faa9c6ff7f2e2246b90d81c587dd296": {
+            "text": "Eine Beispiel-JSON-Einstellungsdatei finden Sie hier: [defaults.json](%s)."
+        },
+        "ece58438a06945588aa745177f15057b": {
+            "text": "Die URL sollte relativ zum Stammverzeichnis der ProcessWire-Installation sein."
+        },
+        "8ee4a159dda38aeaed9db79550ba41a1": {
+            "text": "UI-Stil/Design"
+        },
+        "37912708697e6de284062c710f3c8d3d": {
+            "text": "Wählen Sie den Stil für Werkzeugleiste, Menüleiste, Statusleiste usw. aus."
+        },
+        "814d03603746c1272bef4eb9edca9068": {
+            "text": "Nicht alle Kombinationen aus Benutzeroberfläche und Inhaltsstil funktionieren zwangsläufig gut zusammen, testen Sie diese daher."
+        },
+        "08294acd89b62706142a1b32ff006d2b": {
+            "text": "Geben Sie eine URL bzw. einen Pfad zu einem Verzeichnis ein, das Ihr benutzerdefiniertes Skin enthält."
+        },
+        "7536edf6387debaf13a451e9a1b67f0a": {
+            "text": "Dies ist das Verzeichnis, das eine `skin.css`-Datei und weitere CSS-Dateien enthält."
+        },
+        "ef3d96134230c972b02c17e47386bab1": {
+            "text": "Sie können das [TinyMCE 5 Skin-Tool](%s) verwenden, das auch mit TinyMCE 6 funktioniert."
+        },
+        "4ce001f5457c140d0f3576e788f84463": {
+            "text": "Inhaltsstil"
+        },
+        "603516585841c9a1c4a29523ebd97186": {
+            "text": "Wählen Sie den Stil aus, der für den zu bearbeitenden Text bzw. die Auszeichnung im Editor verwendet werden soll."
+        },
+        "6692e5c04e439358dcae17a5d538f8d5": {
+            "text": "Geben Sie eine URL bzw. einen Pfad zu einer benutzerdefinierten CSS-Datei für den Inhalt ein."
+        },
+        "84c50f0685b8852960c905c787fb9bbd": {
+            "text": "Beispiele finden Sie unter %s."
+        },
+        "dc51902a83c02999001bfa29f742dc83": {
+            "text": "Externe Plugin-Dateien"
+        },
+        "e00cfc353f54caf41f405272c96577b8": {
+            "text": "Verwenden Sie dies, um Ihren TinyMCE-Feldern benutzerdefinierte/externe Plugins zur Verfügung zu stellen."
+        },
+        "3e55e64bae0899b6fc24f061ca6a9eee": {
+            "text": "Geben Sie zeilenweise getrennte URLs zu .js-Dateien relativ zum ProcessWire-Installationsverzeichnis ein."
+        },
+        "f65510b3bfc928ea7b78e9a60452798b": {
+            "text": "Sobald Plugins hier eingetragen sind, müssen Sie sie zusätzlich für alle gewünschten Felder aktivieren."
+        },
+        "bc8ab58bd5bd3b4ca1c467f18bb55c25": {
+            "text": "Plugin über die API hinzufügen oder entfernen:"
+        },
+        "7c1b13883e21b27a3e9982bab00f7acc": {
+            "text": "Rufen Sie addPlugin() einmal bei der Installation und removePlugin() einmal bei der Deinstallation auf."
+        },
+        "679eeb3c83a6b824c286ca2fe94ae314": {
+            "text": "Optionale Einstellungen pro Feld konfigurierbar"
+        },
+        "4baeec3de4ad9f77fc653b33dca4ef7a": {
+            "text": "Aktivieren Sie die Kontrollkästchen für zusätzliche Einstellungen, die Sie individuell für *jedes einzelne TinyMCE-Feld* konfigurierbar machen möchten."
+        },
+        "395900dfe509cff583cee6792a59e552": {
+            "text": "NICHT aktivierte Einstellungen können stattdessen hier (auf dieser Ansicht) konfiguriert werden, und ihre Werte gelten für alle TinyMCE-Felder."
+        },
+        "f9ba843c63e3449d2613142a2723913c": {
+            "text": "Nachdem Sie Ihre Auswahl hier geändert haben, sollten Sie speichern, da dadurch darunter liegende zusätzliche Felder ein- oder ausgeblendet werden."
+        },
+        "0d09b61e85fce5fa7f12769b653a3bee": {
+            "text": "Benutzerdefinierte JSON-Einstellungen"
+        },
+        "95297633d89ae74530071225aadc43c6": {
+            "text": "Ermöglicht es Ihnen, für jedes Feld benutzerdefinierte Einstellungen über eine JSON-Datei oder eine JSON-Zeichenkette hinzuzufügen."
+        },
+        "c68f14d84cd668b3c2faf336ea93780a": {
+            "text": "Zusätzliche CSS-Stile"
+        },
+        "cd4b018d4326e26cf85657ea7246d88f": {
+            "text": "Geben Sie beliebige zusätzliche CSS-Stile ein, die in allen Editoren angewendet werden sollen."
+        },
+        "cd50f451cf2e2c61661b11ef653c695e": {
+            "text": "Dies fügt dem Editor lediglich zusätzliches CSS hinzu. Es definiert keine auswählbaren Stile in der Werkzeug- oder Menüleiste."
+        },
+        "5d6c3ca4e04158624c3a8f1b9003b188": {
+            "text": "Pastefilter-Whitelist"
+        },
+        "d7933954ef4ad07470b66f9c0382e150": {
+            "text": "Kommagetrennte Zeichenkette von Regeln zur Definition einer Whitelist von Tags (und optional Attributen), die beim Einfügen beibehalten werden sollen."
+        },
+        "916dbff7faf436832332bcfc7f72dba3": {
+            "text": "Diese Einstellung wird verwendet, wenn für ein Feld die Funktion „Pastefilter“ ausgewählt ist und der Benutzer formatierten Text einfügt."
+        },
+        "c18b1909828f7a6f7da401eb60d058f1": {
+            "text": "Geben Sie die Zeichenkette `default` ein, um die Standardkonfiguration des Einfügefilters zu verwenden. Geben Sie `text` ein, um Inhalte als reinen Text einzufügen."
+        },
+        "805bd42c7566daeb972b0bb87f58f052": {
+            "text": "Oder geben Sie mehrere kommagetrennte Regeln wie im folgenden Beispiel an."
+        },
+        "fa520b273b01467697bb1266d9295b3e": {
+            "text": "Geben Sie `tag` an, um ein Tag ohne Attribute zu erlauben, `tag[attribute]`, um ein Tag mit einem Attribut zu erlauben, oder `tag[attribute1|attribute2|etc]`, um ein Tag mit mehreren Attributen zu erlauben."
+        },
+        "429b9d4cad6f0a56d1bfe0da001400b4": {
+            "text": "Geben Sie `tag[attribute=value]` an, um ein Tag mit einem bestimmten Attributwert zu erlauben, oder `tag[attribute=a|b|c]`, um ein Tag mit einem Attribut zu erlauben, das einen von mehreren Werten hat."
+        },
+        "2162fd6359bee89941e74bcb16720b49": {
+            "text": "Geben Sie `foo=bar` an, um das Tag `foo` durch das Tag `bar` zu ersetzen; häufige Beispiele sind `b=strong` und `i=em`."
+        },
+        "eee218db103007d8634ca32578dcefbf": {
+            "text": "Standard-Pastefilter-Whitelist:"
+        },
+        "a155aae3bff568df077c41236fbc2b37": {
+            "text": "Wenn Sie erzwingen möchten, dass eine Einstellung eine Feldeinstellung überschreibt, stellen Sie ihr „replace_“ voran, z. B. `{ \"replace_toolbar\": \"styles bold italic\" }`."
+        },
+        "a41472eb18fca6e146cb246a9be83e1a": {
+            "text": "Wenn Sie an eine bestehende Feldeinstellung anhängen möchten, stellen Sie dem Einstellungsnamen „add_“ voran, z. B. `{ \"add_toolbar\": \"undo redo\" }`"
+        },
+        "d7bd6bb99cf37edac9fb5438b1aae797": {
+            "text": "Details zu allen Einstellungen finden Sie in der [TinyMCE-Dokumentation](%s); beachten Sie dabei, dass Sie auch die Präfixe „replace_“ oder „add_“ verwenden können."
+        },
+        "fdcf3e4e97fb93482564297a19351a7c": {
+            "text": "Die Standard-JSON-Datei finden Sie hier: [defaults.json](%s)."
+        },
+        "4786876dd2c2279b89ec4c19d8cd04a9": {
+            "text": "JSON für Überschreibungen der Standardeinstellungen"
+        },
+        "db5ff1bdcc20bddb51e416af708dc4f5": {
+            "text": "Geben Sie das JSON für alle Standardeinstellungen ein, die Sie gegenüber den Modul-Standardwerten überschreiben möchten."
+        },
+        "97e54351cbe4f5410bc8a9cd6f597d72": {
+            "text": "Geben Sie den Pfad zu einer benutzerdefinierten JSON-Datei mit Standardeinstellungen relativ zum ProcessWire-Installationsverzeichnis ein."
+        },
+        "86832d7241a2e254ebf8735dc352a9cb": {
+            "text": "TinyMCE-Sprachübersetzungen"
+        },
+        "877ce32fb4f6539cc61412d5d330ad7c": {
+            "text": "Wählen Sie das Übersetzungspaket aus, das für jede Sprache verwendet werden soll."
+        },
+        "68aa813212a96727dbffca2b46d4d633": {
+            "text": "Debug-Modus?"
+        },
+        "396efe1d6802c9285b67b343ea8f21f8": {
+            "text": "Wenn aktiviert, gibt InputfieldTinyMCE.js ausführliche console.log()-Meldungen für Debugging oder Entwicklung aus."
+        },
+        "6870ae548d25a30a2cf3081ce46864c8": {
+            "text": "Benutzerdefiniertes CSS für Stilformate"
+        },
+        "757236dd33dc836e66aa0bd0f2a8b85c": {
+            "text": "Damit können Sie dem Auswahlmenü „Stile“ in der Werkzeugleiste zusätzliche Einträge als CSS-Klassen hinzufügen."
+        },
+        "af63d4a2ea431651682475b2ec6fddbd": {
+            "text": "Stellen Sie optional `#Headings`, `#Blocks`, `#Inline`, `#Align` oder eine eigene `#Id` voran, um den Eintrag einem Untermenü des Auswahlmenüs „Stile“ hinzuzufügen."
+        },
+        "03ca409b57152c928209533c8a6889a3": {
+            "text": "Sie können einen CSS-Kommentar verwenden, um die Menübeschriftung anzugeben, z. B. `/\\* Red Text \\*/`."
+        },
+        "37533ad352e22760bfcb3e7b948a7898": {
+            "text": "Sie können die Klasse (und optional auch Stile) weglassen, wenn Sie das Element einfach im Auswahlmenü „Stile“ verfügbar machen möchten, z. B. `ins {}`."
+        },
+        "03a686a25a819b4a21095155a5169466": {
+            "text": "Sie können beliebige Stile in GROSSBUCHSTABEN angeben, um sie auch als Inline-Stile in der Auszeichnung zu erzwingen, z. B. `span.alert { COLOR: red; }`."
+        },
+        "7be896cea420ed53a067ce3158b6fdaf": {
+            "text": "Um alle Elemente mit demselben übergeordneten Eintrag zu entfernen (z. B. alle unter „Align“), geben Sie `#Align { display:none }` ein."
+        },
+        "0b6b54402d8e1b6fea7c2c720859f3e9": {
+            "text": "Oder um beispielsweise nur „Align > Center“ zu entfernen, geben Sie `#Align (Center) { display:none }` ein."
+        },
+        "91dc21e12b539c20d3f45ee703d1e770": {
+            "text": "Verwenden Sie CSS-Klassen, um benutzerdefinierte Stile zu erstellen, die dem Auswahlmenü „Stile“ hinzugefügt werden."
+        },
+        "b3fb5872180828949e9a0895da33be9b": {
+            "text": "Beachten Sie, dass dies nur für den Editor gilt."
+        },
+        "05140c46e7f91e85fd2b65da37c04357": {
+            "text": "Sofern Sie keine Inline-Stile erzwingen, sollten Sie entsprechende CSS-Klassen (ohne die #IDs) auch im Stylesheet Ihrer Frontend-Website hinzufügen."
+        },
+        "e74e55d9cf66793e0f5384a6fc69af6b": {
+            "text": "Unzulässige Stile"
+        },
+        "a08a8bd6b50ddbbd38083e8b7e27d60b": {
+            "text": "Durch Leerzeichen, Zeilenumbrüche oder Kommas getrennte Liste von Inline-Stilen, die in style-Attributen der Auszeichnung unzulässig sind."
+        },
+        "3419deb55e1e99da40c72112ac2c7317": {
+            "text": "Jeder Stil wird für alle Elemente deaktiviert."
+        },
+        "6ee573771283310bd80ba372642f8639": {
+            "text": "Um Stile für bestimmte Elemente/Tags zu deaktivieren, verwenden Sie das Format %s oder %s."
+        },
+        "49cb3afc67961951bceeea20806376da": {
+            "text": "Geben Sie an, welche Inline-Stile nicht in der Auszeichnung erscheinen dürfen (z. B. line-height, font-size usw.)."
+        },
+        "92b7e4f56512a2c11e06c436d1b73419": {
+            "text": "Die Verwendung von Kommas oder Zeilenumbrüchen ist optional."
+        },
+        "bb4e6e3259950f60940f366145d48925": {
+            "text": "Auswahlmenüs der Menüleiste"
+        },
+        "25c3936c0382b51a9b6be8f0937e39fc": {
+            "text": "Geben Sie an, welche Werkzeuge in den Auswahlmenüs der Menüleiste erscheinen sollen."
+        },
+        "5f0a0bb8122fc7d6416715d0c272729d": {
+            "text": "Die obersten Auswahlmenü-Einträge, die in der Menüleiste angezeigt werden."
+        },
+        "1d5b3ae20af924c8b98bec14feddf585": {
+            "text": "Aus der Menüleiste zu entfernende Werkzeuge"
+        },
+        "19d14dc54ad27e3ae935d568768f6992": {
+            "text": "Geben Sie an, welche Werkzeuge aus der Menüleiste entfernt werden sollen (sofern verwendet)."
+        },
+        "55976f368f2aedb064e23afe0a596f46": {
+            "text": "Die Menüleiste wird anhand der Modul-Standardeinstellungen und der installierten Plugins aufgebaut."
+        },
+        "026e84317d978baed6a1b51efd7cfd11": {
+            "text": "Wenn es Werkzeuge gibt, die nicht in der Menüleiste angezeigt werden sollen, geben Sie deren Namen hier ein."
+        },
+        "4a1071b7145a51fc978399f397c5fea9": {
+            "text": "Kontextmenü-Werkzeuge"
+        },
+        "62d69c683a3a6f4253665d93d3cf6f3f": {
+            "text": "Geben Sie an, welche Werkzeuge im Kontextmenü erscheinen sollen, wenn Sie mit der rechten Maustaste auf ein Element klicken."
+        },
+        "e1924e74f4a8e1afb1e993466fad4fff": {
+            "text": "Werkzeuge, die im Kontextmenü angezeigt werden, das beim Rechtsklick auf ein Element erscheint."
+        },
+        "17892d841d3e2e983601a24b88f21e8f": {
+            "text": "Bei einem Rechtsklick werden nur die für das Element relevanten Werkzeuge angezeigt."
+        },
+        "1ee7adf80343edf6b4a14542b0195491": {
+            "text": "Überschriften-Optionen"
+        },
+        "a75b8263ff0af3c105247bb530a2595a": {
+            "text": "Wählen Sie aus, welche Überschriften in den Dropdowns „blocks“ und/oder „styles“ verfügbar sein sollen."
+        },
+        "2a5892045fc6e7efb0dd9146545a4c4a": {
+            "text": "Bildfelder für ImgUpload"
+        },
+        "1025eca1f57299c5f86462ab71f9ebb4": {
+            "text": "Wählen Sie aus, welche Bildfelder (für Uploads) unterstützt werden, wenn ein Bild in den Editor gezogen wird."
+        },
+        "43fd41c39ed3325cf0eed70bb658e6d9": {
+            "text": "Wenn keine Felder ausgewählt sind, wird zur Laufzeit automatisch ein verfügbares Bilderfeld gewählt."
+        },
+        "735a7b09d4c797c0801ae198bd08fe6e": {
+            "text": "Wenn die Option „Keine“ ausgewählt ist, wird diese Funktion deaktiviert."
+        },
+        "6cebed5235cc421e425e099a1e8afb2b": {
+            "text": "Wenn mehrere Bildfelder auf einer Seite zutreffen, gilt die obige Auswahlreihenfolge."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Keine"
+        }
+    }
+}

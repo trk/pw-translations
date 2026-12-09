@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeInteger/FieldtypeInteger.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeinteger--fieldtypeinteger-module",
+    "translations": {
+        "91c09f074736481876ccf2f97e04ed07": {
+            "text": "Une valeur vide et 0 sont-ils équivalents ?"
+        },
+        "e128ed87f9f0d6401b081dd75b2dad03": {
+            "text": "Cela détermine la manière dont ProcessWire fait correspondre les pages lors des recherches en base de données."
+        },
+        "07be370e5cef3ea5961cdf07cb34f390": {
+            "text": "Si 0 et vide sont équivalents (l'option Oui), une recherche sur **field=0** ou **field=\"\"** produira les mêmes résultats."
+        },
+        "b4e4ee05aeb0d5812f77886c29c4bb53": {
+            "text": "S'ils ne sont pas équivalents (l'option Non), une recherche sur **field=0** ne correspondra qu'aux champs contenant la valeur 0, et **field=\"\"** ne correspondra qu'aux champs sans valeur."
+        },
+        "47ae95efefc63fa28854884d8c871228": {
+            "text": "Par exemple, avec l'option Oui, **field<1** correspondra à la fois à la valeur 0 et à l'absence de valeur, tandis qu'avec l'option Non, il ne correspondra qu'à 0."
+        },
+        "50c5d87b02ad1694c7b4603240402ef9": {
+            "text": "Oui - Vide et 0 sont équivalents"
+        },
+        "dce91550511a9cfef6fe1bc4d2e93b1b": {
+            "text": "Non - Vide et 0 ont des significations différentes"
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Valeur par défaut"
+        },
+        "382ee7815f7200f67e7a5735816c78d2": {
+            "text": "Cette valeur est attribuée par défaut à ce champ sur les pages où aucune valeur n'est saisie."
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Fieldtype/Fieldtype.php",
+    "textdomain": "wire--core--fieldtype--fieldtype-php",
+    "translations": {
+        "a528ac2d2f326703f458dec14cba03e5": {
+            "text": "Automatisch laden"
+        },
+        "2af316156c9ea64d6d56bfe221486efd": {
+            "text": "Wenn aktiviert, werden die Daten dieses Feldes bei jeder Instanz der Seite geladen, unabhängig davon, ob es zu diesem Zeitpunkt verwendet wird. Wenn deaktiviert, werden die Daten erst bei Bedarf geladen, sobald gezielt auf das Feld zugegriffen wird."
+        },
+        "4cc6684df7b4a92b1dec6fce3264fac8": {
+            "text": "Global"
+        },
+        "ad1bc8634063998074151ecfaaf2e6a1": {
+            "text": "Wenn aktiviert, muss JEDE Seite dieses Feld besitzen. Es wird automatisch zu allen Feldgruppen bzw. Vorlagen hinzugefügt, die es noch nicht enthalten. Das bedeutet nicht, dass ein Wert in diesem Feld erforderlich ist, sondern nur, dass das bearbeitbare Feld auf allen Seiten vorhanden ist."
+        },
+        "cacb4064843717606a3301b974b6f959": {
+            "text": "Der Wert für das Feld „%s“ ist nicht zulässig, da er bereits verwendet wird"
+        }
+    }
+}

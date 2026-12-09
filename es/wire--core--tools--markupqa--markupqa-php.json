@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Tools/MarkupQA/MarkupQA.php",
+    "textdomain": "wire--core--tools--markupqa--markupqa-php",
+    "translations": {
+        "2c8c8cc955bc953e099536d83ba3f9be": {
+            "text": "está en la papelera"
+        },
+        "246a94be559f0335084685fddb9debf3": {
+            "text": "apunta a la administración"
+        },
+        "bb07bf84b3c2188ebdc8883e128685f8": {
+            "text": "No se puede resolver el enlace en la página %1$s en el campo \"%2$s\": %3$s"
+        },
+        "82767b749996ed727738e156e277919f": {
+            "text": "Variación de imagen recreada"
+        },
+        "e7f0084e8dc972e4cd7d238f17f5cbce": {
+            "text": "No se puede recrear la variación de imagen"
+        }
+    }
+}

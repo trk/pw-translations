@@ -1,0 +1,87 @@
+{
+    "release": "3.0.278",
+    "base": {
+        "language": "en",
+        "processwire_version": "3.0.278",
+        "files": 215,
+        "phrases": 4765,
+        "extracted_at": "2026-12-09"
+    },
+    "languages": {
+        "de": {
+            "name": "German",
+            "native_name": "Deutsch",
+            "locale": "de_DE.UTF-8, de_DE.utf8, de_DE, de-DE",
+            "direction": "ltr",
+            "processwire_version": "3.0.278",
+            "pack_version": "3.0.278",
+            "files": 215,
+            "translated": 4765,
+            "total": 4765,
+            "missing": 0,
+            "obsolete": 0,
+            "coverage": 100,
+            "updated_at": "2026-12-09"
+        },
+        "es": {
+            "name": "Spanish",
+            "native_name": "Español",
+            "locale": "es_ES.UTF-8, es_ES.utf8, es_ES, es-ES",
+            "direction": "ltr",
+            "processwire_version": "3.0.278",
+            "pack_version": "3.0.278",
+            "files": 215,
+            "translated": 4765,
+            "total": 4765,
+            "missing": 0,
+            "obsolete": 0,
+            "coverage": 100,
+            "updated_at": "2026-12-09"
+        },
+        "fr": {
+            "name": "French",
+            "native_name": "Français",
+            "locale": "fr_FR.UTF-8, fr_FR.utf8, fr_FR, fr-FR",
+            "direction": "ltr",
+            "processwire_version": "3.0.278",
+            "pack_version": "3.0.278",
+            "files": 215,
+            "translated": 4765,
+            "total": 4765,
+            "missing": 0,
+            "obsolete": 0,
+            "coverage": 100,
+            "updated_at": "2026-12-09"
+        },
+        "ru": {
+            "name": "Russian",
+            "native_name": "Русский",
+            "locale": "ru_RU.UTF-8, ru_RU.utf8, ru_RU, ru-RU",
+            "direction": "ltr",
+            "processwire_version": "3.0.278",
+            "pack_version": "3.0.278",
+            "files": 215,
+            "translated": 4765,
+            "total": 4765,
+            "missing": 0,
+            "obsolete": 0,
+            "coverage": 100,
+            "updated_at": "2026-12-09"
+        },
+        "tr": {
+            "name": "Turkish",
+            "native_name": "Türkçe",
+            "locale": "tr_TR.UTF-8, tr_TR.utf8, tr_TR, tr-TR",
+            "direction": "ltr",
+            "processwire_version": "3.0.278",
+            "pack_version": "3.0.278",
+            "files": 215,
+            "translated": 4765,
+            "total": 4765,
+            "missing": 0,
+            "obsolete": 0,
+            "coverage": 100,
+            "updated_at": "2026-12-09"
+        }
+    }
+}

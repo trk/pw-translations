@@ -1,0 +1,231 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--config-php",
+    "translations": {
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Deaktiviert"
+        },
+        "b39a035a995fc6597c8eb942210d1527": {
+            "text": "Verhalten"
+        },
+        "0c6e8a761530efc7ecfe773a5b5a6f7e": {
+            "text": "Keine - Kommentare werden sofort veröffentlicht"
+        },
+        "4f214f3246f03a94773427de4f2e7699": {
+            "text": "Alle - Alle Kommentare müssen von einem Benutzer mit Bearbeitungsrecht für die Seite genehmigt werden"
+        },
+        "d3a76eec189143c6945282d37bd81bb5": {
+            "text": "Nur neue - Nur Kommentare von Benutzern ohne zuvor genehmigte Kommentare müssen genehmigt werden"
+        },
+        "c98106d2a3b2a0a14016f73894f59d10": {
+            "text": "Kommentarmoderation"
+        },
+        "18800239150e923984ade45f5e961fbd": {
+            "text": "Dies legt fest, wann ein neu verfasster Kommentar auf Ihrer Website erscheint."
+        },
+        "b7f00c1afdf69f32c12c300c02ac1da7": {
+            "text": "Nach dem Absenden des Kommentars weiterleiten?"
+        },
+        "cea2870f162b18b9ab95c8c84da6d05a": {
+            "text": "Wenn aktiviert, führt ProcessWire nach dem Absenden des Kommentars eine Weiterleitung aus, um doppelte Übermittlungen zu verhindern. Empfohlen."
+        },
+        "e90234905413e689d67361b8f618b63f": {
+            "text": "Stilles Speichern?"
+        },
+        "d2c1e7bd67d4253ff76376ed718cf94f": {
+            "text": "Wenn aktiviert, werden Änderungszeitpunkt und Benutzer der Seite beim Hinzufügen eines Kommentars nicht aktualisiert."
+        },
+        "152cae5f743b4ea655ef70fab6684593": {
+            "text": "Benachrichtigungstyp"
+        },
+        "1df95d9b624496ecb2f4158676c98825": {
+            "text": "Keine Benachrichtigungen senden"
+        },
+        "eac16a1e6e640d0fd649262cc154287d": {
+            "text": "Benachrichtigungen an bestimmte E-Mail-Adresse senden"
+        },
+        "56c6193a67167dcdd8befdc1cf3f7958": {
+            "text": "Benachrichtigungen an den Benutzer senden, der die Seite erstellt hat"
+        },
+        "176686fd5ea38cce85007c58bc91861a": {
+            "text": "Benachrichtigungen an bestimmten Benutzer senden"
+        },
+        "a274f4d4670213a9045ce258c6c56b80": {
+            "text": "Benachrichtigungen"
+        },
+        "e3b1a956fff16a2f9b781479bcbea925": {
+            "text": "E-Mail für Administrator-Benachrichtigungen"
+        },
+        "f895a3cb718c7d7cacdf08e19c72a19b": {
+            "text": "E-Mail-Adresse, die benachrichtigt wird, wenn ein neuer Kommentar verfasst wurde. Trennen Sie mehrere E-Mail-Adressen durch Kommas oder Leerzeichen."
+        },
+        "e793b132f67e3437dae254ad00e2cc48": {
+            "text": "Benutzer, die diese E-Mail erhalten, können Kommentare direkt über Links in der E-Mail genehmigen oder ablehnen."
+        },
+        "abf48974ca61ec74f073f2359c29da03": {
+            "text": "Zusätzlich zu (oder anstelle von) E-Mail-Adressen können Sie auch eine oder mehrere der folgenden Angaben verwenden:"
+        },
+        "d0ffa91c19a6c97eac905834065a48a4": {
+            "text": "1. Geben Sie **user:karen** ein, um einem bestimmten Benutzer eine E-Mail zu senden, und ersetzen Sie „karen“ durch den Namen des tatsächlichen Benutzers."
+        },
+        "e703c4cbaf0b1030f389f7a3f4c91f34": {
+            "text": "2. Geben Sie **field:email** ein, um die E-Mail-Adresse aus einem Feld auf der Seite zu beziehen, und ersetzen Sie „email“ durch den Namen des Feldes, das die E-Mail-Adresse enthält."
+        },
+        "0cf8830f9d1aaf42ad9e178f9af4f3d0": {
+            "text": "3. Geben Sie **123:email** ein, um die E-Mail-Adresse über eine bestimmte Seiten-ID und einen Feldnamen zu beziehen, und ersetzen Sie „123“ durch die Seiten-ID und „email“ durch den Namen des Feldes, das die E-Mail-Adresse enthält."
+        },
+        "be4676f05d7147b99e5addd2b27b6889": {
+            "text": "4. Geben Sie **/path/to/page:email** ein, um die E-Mail-Adresse über einen bestimmten Seitenpfad und einen Feldnamen zu beziehen, und ersetzen Sie „/path/to/page“ durch den Seitenpfad und „email“ durch den Namen des Feldes, das die E-Mail-Adresse enthält."
+        },
+        "f6fdd0b4b152fc4fb6fa144eb7718873": {
+            "text": "Absender-E-Mail für Benachrichtigungen"
+        },
+        "a5356041796dfb51e1131f9557cf7225": {
+            "text": "Optionale E-Mail-Adresse, die als Absender für Benachrichtigungen verwendet wird. Leer lassen, um die Standard-E-Mail-Adresse des Servers zu verwenden."
+        },
+        "0ad4c8b2b43eb0c8cfa21dd7571401b5": {
+            "text": "E-Mail-Benachrichtigung bei Spam senden?"
+        },
+        "ec8fbd0794fa6fafb9061431f9bffa03": {
+            "text": "Wenn aktiviert, sendet Ihnen ProcessWire auch dann eine E-Mail-Benachrichtigung, wenn die Nachricht als Spam erkannt wurde."
+        },
+        "031de71d8bede5de985c354bbd23cdc6": {
+            "text": "E-Mail-Benachrichtigungen für Kommentierende zulassen?"
+        },
+        "dc8c7869896eed885ca7b7cc73de8e0a": {
+            "text": "Diese Option ermöglicht es allen, die einen Kommentar verfassen, E-Mail-Benachrichtigungen über neue Kommentare zu erhalten."
+        },
+        "0ad051f48ed2ca988a4b60689eb13ad5": {
+            "text": "Benutzer können E-Mail-Benachrichtigungen nur für Antworten auf ihren eigenen Kommentar erhalten"
+        },
+        "4795eaf7300ae848d67ca8c64cfa357f": {
+            "text": "Benutzer können E-Mail-Benachrichtigungen für alle neuen Kommentare auf der Seite erhalten"
+        },
+        "13bf9d7a10643fcd246e4c242499f945": {
+            "text": "Kommentartext in Benachrichtigungen zulassen?"
+        },
+        "898ded7b2375a02a2642e39971e59cd3": {
+            "text": "Wenn aktiviert, wird in den Benachrichtigungs-E-Mails auch der vollständige Kommentartext angezeigt statt nur eines Links dorthin."
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam"
+        },
+        "694c233e3c1cf5b97224bd5fcbebb340": {
+            "text": "Akismet-Spamfilterdienst verwenden?"
+        },
+        "13df57b389c6175fd742098a67385895": {
+            "text": "Dieser Dienst erkennt den Großteil des Spams automatisch. Bevor Sie ihn verwenden, stellen Sie bitte sicher, dass Sie unter Module > Comment Filter: Akismet einen Akismet-API-Schlüssel eingegeben haben."
+        },
+        "bf31492fe5d4821b483bc7cb8cfe07a3": {
+            "text": "Anzahl der Tage, nach denen Spam gelöscht wird"
+        },
+        "72fe450a750c9f11bf0531e5395e6e75": {
+            "text": "Nach der angegebenen Anzahl von Tagen wird Spam automatisch gelöscht."
+        },
+        "29c2c02a361c9d7028472e5d92cd4a54": {
+            "text": "Ausgabe"
+        },
+        "9e6530a34353d7610fd5455767b28df4": {
+            "text": "Antworttiefe"
+        },
+        "1f33bbe656fa140ce52347fb0af13a18": {
+            "text": "Geben Sie 0 für klassische, flache chronologische Kommentare an. Für verschachtelte Kommentare (Antworten erscheinen direkt beim beantworteten Kommentar) geben Sie die maximal zulässige Antworttiefe an (empfohlen: 0 bis 4)."
+        },
+        "9bf3d3d959883d38b84f1990340bff84": {
+            "text": "Neueste zuerst sortieren?"
+        },
+        "0c9743be855a9e62ab36d4d4eb321932": {
+            "text": "Standardmäßig werden Kommentare chronologisch (älteste zuerst) sortiert. Aktivieren Sie dieses Kontrollkästchen, um diese Reihenfolge umzukehren."
+        },
+        "cba07fe99979c9f01d9c61a39aae3045": {
+            "text": "Website-Feld im Kommentarformular verwenden?"
+        },
+        "bb28b3686215b773129c8259cf0e6525": {
+            "text": "Wenn aktiviert, enthält das Kommentarformular zusätzlich ein Website-Feld."
+        },
+        "b3dc4b8696a26f0852afc3df1785ce24": {
+            "text": "Datums-/Zeitformat (für Kommentarliste)"
+        },
+        "d8b14b9294abd99cef7ccd468f92282e": {
+            "text": "Geben Sie das Datums-/Zeitformat ein, das für die Standardausgabe der Kommentarliste verwendet werden soll."
+        },
+        "033acb4cf2bad26f8dc0a9263c3bbe40": {
+            "text": "Kann ein PHP-[date](%s)- oder [strftime](%s)-Format sein."
+        },
+        "9b627919cf0a2a80c2feaa17bac8f299": {
+            "text": "Kann für ein relatives Datumsformat auch \"relative\" sein."
+        },
+        "9fbc91b8ace5ac4afdc754d6d81d1f28": {
+            "text": "Kommentarbewertungen zulassen?"
+        },
+        "3ffa920a9c00477904f187e62f9d8582": {
+            "text": "Mit der Kommentarbewertung können Besucher Kommentare positiv und/oder negativ bewerten. Die Anzahl der Stimmen wird neben jedem Kommentar angezeigt. Pro Kommentar, IP-Adresse und Stunde ist nur eine positive und/oder negative Bewertung zulässig."
+        },
+        "2d020e5cbf014a734c83323e430afce0": {
+            "text": "Bewertung deaktiviert"
+        },
+        "e344d6ca196c888a521047effab607b3": {
+            "text": "Positive Bewertungen zulassen"
+        },
+        "3404fab8f99ccde53b123699711e6b6c": {
+            "text": "Positive und negative Bewertungen zulassen"
+        },
+        "40e8db84e220fe9c816eb334d1b42a70": {
+            "text": "Sternebewertung verwenden?"
+        },
+        "00837cdf48d92331ec9c355847ed9ef5": {
+            "text": "Mit Sternebewertungen können Kommentierende das kommentierte Thema auf einer Skala von 1 bis 5 Sternen bewerten."
+        },
+        "924daa0b046449bd4fb99af3c97b5f2b": {
+            "text": "So ändern Sie den für die Ausgabe verwendeten Standardstern (HTML ist ebenfalls zulässig):"
+        },
+        "1f2f44c370f66e4d06d25042e93e39c1": {
+            "text": "Deaktiviert"
+        },
+        "359310b90581d6b9baa3cdccc10607b2": {
+            "text": "Ja (Sternebewertung optional)"
+        },
+        "806e88271605e15a20e9d6d47673f42e": {
+            "text": "Ja (Sternebewertung erforderlich)"
+        },
+        "b70aad8c6cb77fde247be00630d7f5ef": {
+            "text": "G: Für die Anzeige auf allen Websites und für jedes Publikum geeignet."
+        },
+        "8e25a98f71c3244890fa8ecf2230fe18": {
+            "text": "PG: Kann unhöfliche Gesten, aufreizend gekleidete Personen, mildere Schimpfwörter oder leichte Gewalt enthalten."
+        },
+        "2900074213d129e33d5d4b6e74076f29": {
+            "text": "R: Kann Dinge wie derbe Ausdrücke, intensive Gewalt, Nacktheit oder den Konsum harter Drogen enthalten."
+        },
+        "043cab853d189bb505d101c3c7ab3176": {
+            "text": "X: Kann explizite sexuelle Darstellungen oder extrem verstörende Gewalt enthalten."
+        },
+        "a4949d12f429ca4af2feb4e30c1e84e4": {
+            "text": "Gravatar verwenden?"
+        },
+        "c5fce56aee82d2bc007cbf213998945b": {
+            "text": "Dieser Dienst stellt zu jedem Kommentar ein Avatar-Bild bereit (eindeutig anhand der E-Mail-Adresse). Wählen Sie zur Aktivierung die maximale Gravatar-Altersfreigabe aus. Diese entspricht den US-Filmfreigaben, wobei G am familienfreundlichsten ist und X nicht."
+        },
+        "e9f6051c655ca4a6773af3f2d8458815": {
+            "text": "Beschreibungen der Freigabestufen bereitgestellt von [Gravatar](https://en.gravatar.com/site/implement/images/)."
+        },
+        "b672f52ade975e864ae6b58722c03689": {
+            "text": "Implementierung"
+        },
+        "309ccca9b8ae5408ee15a28c2bd2c9c2": {
+            "text": "Dieser Abschnitt hilft Ihnen beim Einstieg in die Ausgabe von Kommentaren im Frontend Ihrer Website. Alle Angaben hier sind optional."
+        },
+        "c0cf19f012781de14679b0d857fe4cbd": {
+            "text": "Wenn Sie einen Zwischenspeicher für die Ausgabe verwenden, konfigurieren Sie ihn so, dass der Zwischenspeicher umgangen wird, wenn die GET-Variable \"comment_success\" vorhanden ist."
+        },
+        "e2ee73419f58949b9fdfb97f23a8a6ac": {
+            "text": "PHP-Code zur Ausgabe von Kommentaren"
+        },
+        "2b961475041b8a085eae4ed1a597f76a": {
+            "text": "CSS für die Kommentar-Ausgabe im Frontend"
+        },
+        "4a08db526853d7aa35400a97c968e60d": {
+            "text": "JS für die Kommentar-Ausgabe im Frontend"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/Module/FileCompilerModule.php",
+    "textdomain": "wire--core--module--filecompilermodule-php",
+    "translations": {
+        "e774dc32721ed4babc1996a83868058f": {
+            "text": "Çalışma zamanı yürütme sırası"
+        },
+        "26ca6e7fb5ade62330c73e93dc083cab": {
+            "text": "Diğer FileCompiler modüllerine göre bu modülün çalışma sırası. Daha küçük sayılar önce çalışır."
+        }
+    }
+}

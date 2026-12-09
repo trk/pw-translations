@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--config-php",
+    "translations": {
+        "fefc3e3c3400216f77f0b3c6b12adfb7": {
+            "text": "Girdi özellikleri"
+        },
+        "34ad9feb46d0ae8a8ab105230c7e5e1a": {
+            "text": "Varsayılan görsel ızgara modu"
+        },
+        "c53c009277b900e7292c4b49f07ddaec": {
+            "text": "Yönetim panelinde görsel listesi varsayılan olarak bu modda görünür. Kullanıcı, alanın sağ üst köşesindeki simgelere tıklayarak bu görünümü istediği zaman değiştirebilir."
+        },
+        "e6c7b90087278c53b5361182358a2d92": {
+            "text": "Bu görsel alanını yakın zamanda kullandıysanız, bu ayardaki değişiklikleri görebilmek için çerezlerinizi temizlemeniz gerekir."
+        },
+        "a188c29fb8020eee47113073e366f78e": {
+            "text": "Kare ızgara görselleri"
+        },
+        "06d5ddb736061086ad90f364eca1c56d": {
+            "text": "Orantılı ızgara görselleri"
+        },
+        "fa996d5ac4351e7e603f3ab1b9f77afe": {
+            "text": "Dikey liste (ayrıntılı)"
+        },
+        "e0f4085735da81540154c2c351147301": {
+            "text": "Odak noktası seçimi"
+        },
+        "f6a9e8b3977d98dd0e4b7b13720c858b": {
+            "text": "Görselin konusunu seçmek için sürüklenebilir bir odak noktası etkinleştirir. Bu özellik, orantısız kırpmaların doğru üretilmesine yardımcı olur."
+        },
+        "17450a5a8844e5a36f3911d94bea2b72": {
+            "text": "Görseller “Kare ızgara görselleri” modundayken odak noktasının bir önizlemesi de gösterilir."
+        },
+        "470ede3fd1e5fcf4fca77d7fbf5df11a": {
+            "text": "Odak noktası"
+        },
+        "2d07823e1de7d7eb6f09477f9070524f": {
+            "text": "Odak noktası ve yakınlaştırma"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Devre Dışı"
+        },
+        "84a327773a9172357f703ebdbb28680b": {
+            "text": "En yüksek görsel boyutları"
+        },
+        "ef375d406da59811c42dc0f5a245dca3": {
+            "text": "İsteğe bağlı olarak yüklenen görsellerin en yüksek genişliğini ve/veya yüksekliğini girin. Belirtildiğinde, en yüksek genişliği veya yüksekliği aşan görseller yükleme anında yeniden boyutlandırılır. Yeniden boyutlandırma yükleme sırasında yapıldığından sistemdeki mevcut görselleri veya API aracılığıyla eklenen görselleri etkilemez."
+        },
+        "16e3e850ce20fe9fa8340e6d27693f61": {
+            "text": "JPG, PNG ve GIF görselleri için geçerlidir."
+        },
+        "1a2b9bdaad8fc3ebd6b83463a0def69e": {
+            "text": "Değeri piksel sayısı olarak girin veya sınır olmaması için boş bırakın."
+        },
+        "e69ccb31941d2fd7923c6b0c01957db3": {
+            "text": "Yüklenen görseller için en yüksek genişlik"
+        },
+        "c58e466902d0ff945d0677114e41682b": {
+            "text": "Yüklenen görseller için en yüksek yükseklik"
+        },
+        "9fdc5bac96032d0465aa6cc6543d1871": {
+            "text": "En yüksek boyutlara yeniden boyutlandırma yöntemi"
+        },
+        "434352c2b6134b909827f386b3644f0f": {
+            "text": "İstemci tarafında yeniden boyutlandırma kullanmak, yükleme öncesinde dosya boyutunu ve görsel boyutlarını küçültmenizi sağlar."
+        },
+        "4a5e1c028e0c6d8925f33b1764db442e": {
+            "text": "İstemci tarafında yeniden boyutlandırma kullanırken lütfen yukarıdaki alanlarda en yüksek genişlik ve/veya yüksekliği ya da aşağıdaki alanda en yüksek megapiksel değerini belirtin."
+        },
+        "edcf99dacdc6160d6eb8d2efb90ee189": {
+            "text": "Mümkün olduğunda istemci tarafında yeniden boyutlandırma kullan"
+        },
+        "4421a363b922af1808ae2b258c9d11bb": {
+            "text": "Yalnızca sunucu tarafında yeniden boyutlandırma kullan"
+        },
+        "41d833b452340b52caa65fdcfe181945": {
+            "text": "Yüklenen görseller için en yüksek megapiksel"
+        },
+        "86d448ef6f037ce16fc358a22921c45c": {
+            "text": "Bu ayar, en yüksek genişlik/yükseklik yerine alternatif olarak kullanılabilir. Ondalıklı bir değer belirtin."
+        },
+        "bd035d6e1aa04d38e61f36c27150e39d": {
+            "text": "Yalnızca istemci tarafında yeniden boyutlandırma için geçerlidir."
+        },
+        "fe64c68c1aa30e687be4aa011b33f15f": {
+            "text": "Web siteleri için iyi bir değer yaklaşık 1600x1000 piksele karşılık gelen 1.7 değeridir (1600 ve 1000 genişlik veya yükseklik olabilir)."
+        },
+        "c719e0f0e40f5193e0bbe6f9afc408e5": {
+            "text": "Diğer örnekler:"
+        },
+        "a29b9e543bb7bc0f4b7e2c04d0a1c820": {
+            "text": "JPEG dosyaları için istemci tarafında yeniden boyutlandırma kalite yüzdesi"
+        },
+        "ab00b0c8eb852647eee9553c75a100fe": {
+            "text": "10 (en düşük kalite / en küçük dosya boyutu) ile 100 (en yüksek kalite / en büyük dosya boyutu) arasında bir sayı belirtin. Varsayılan değer 90'dır."
+        },
+        "dffe78c5f55b8a4187b91c40a03cf904": {
+            "text": "En yüksek boyutları aşan görseller reddedilsin mi?"
+        },
+        "aa09d92fbba4044af814b7504798dec3": {
+            "text": "İşaretlendiğinde, en yüksek genişlik/yüksekliği aşan (ve istemci tarafında yeniden boyutlandırılamayan) görseller yeniden boyutlandırılmak yerine reddedilir."
+        },
+        "2d77facadb02370d5dd7c076b5afbee7": {
+            "text": "En düşük görsel boyutları"
+        },
+        "a195023920e6ece61b6211755c9af27f": {
+            "text": "İsteğe bağlı olarak yüklenen görsellerin en düşük genişliğini ve/veya yüksekliğini girin. Belirtildiğinde, bu alt sınırları karşılamayan görseller reddedilir."
+        },
+        "d704e5da0e9e4ca2aa3e04201575f44c": {
+            "text": "Yüklenen görseller için en düşük genişlik"
+        },
+        "b477617de997199bdd26761085aea486": {
+            "text": "Yüklenen görseller için en düşük yükseklik"
+        },
+        "a39e1de5e7b995d90322ab7d047428bc": {
+            "text": "Dikey (portre) görseller için en düşük/en yüksek boyutlar yer değiştirsin mi?"
+        },
+        "7f3d934927a1c106f5191c01b36c7766": {
+            "text": "İşaretlendiğinde, farklı en-boy oranına uyum sağlamak için dikey (portre) görsellerde en düşük genişlik/yükseklik ve en yüksek genişlik/yükseklik boyutları birbiriyle değiştirilir."
+        },
+        "98ebe60c452735dc2ef2249c835eddfe": {
+            "text": "Yalnızca sunucu tarafında yeniden boyutlandırma için geçerlidir."
+        }
+    }
+}

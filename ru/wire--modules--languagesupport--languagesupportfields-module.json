@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportFields.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportfields-module",
+    "translations": {
+        "16d43921f6466356a5420de1d357ffb6": {
+            "text": "Поддержка языков / Поведение при пустом значении"
+        },
+        "d5984c66ace0dae1773e991655e79484": {
+            "text": "Что должно происходить, если значение этого поля пустое?"
+        },
+        "2890518e61caa93e64ca13dbc48fd26a": {
+            "text": "Применяется только к значениям на дополнительных языках во внешней части сайта."
+        },
+        "b22ada5d7a2fc27462f6c477fc5c4dbd": {
+            "text": "Наследовать значение из языка по умолчанию"
+        },
+        "58d2e94541b468a4154422bbbc8a6ba5": {
+            "text": "Оставить пустым"
+        }
+    }
+}

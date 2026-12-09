@@ -1,0 +1,1979 @@
+{
+    "version": 1,
+    "do_not_translate": [
+        "ProcessWire",
+        "WireArray",
+        "PageArray",
+        "Pagefile",
+        "Pagefiles",
+        "Pageimage",
+        "Pageimages",
+        "PageListSelect",
+        "FileCompiler",
+        "FileValidator",
+        "MarkupHTMLPurifier",
+        "AdminThemeUikit",
+        "AdminThemeReno",
+        "FieldtypeOptions",
+        "FieldtypePageTable",
+        "InputfieldTinyMCE",
+        "InputfieldCKEditor",
+        "LanguageSupport",
+        "LanguageSupportFields",
+        "LanguageSupportPageNames",
+        "ProcessLogin",
+        "ProcessPageList",
+        "SessionHandlerDB",
+        "LazyCron",
+        "JqueryUI",
+        "ProFields",
+        "ListerPro",
+        "TinyMCE",
+        "CKEditor",
+        "Akismet",
+        "SmartyPants",
+        "Markdown",
+        "Parsedown"
+    ],
+    "terms": [
+        {
+            "id": "page",
+            "en": "Page / Pages",
+            "forms": [
+                "Page",
+                "Pages"
+            ],
+            "category": "content_model",
+            "meaning": "Core content node in ProcessWire's hierarchical page tree (every document, category, user, or admin screen is a Page).",
+            "translations": {
+                "tr": {
+                    "singular": "Sayfa",
+                    "plural": "Sayfalar"
+                },
+                "de": {
+                    "singular": "Seite",
+                    "plural": "Seiten"
+                },
+                "fr": {
+                    "singular": "Page",
+                    "plural": "Pages"
+                },
+                "es": {
+                    "singular": "Página",
+                    "plural": "Páginas"
+                },
+                "ru": {
+                    "singular": "Страница",
+                    "plural": "Страницы"
+                }
+            },
+            "exact_matches": {
+                "Page": {
+                    "tr": "Sayfa",
+                    "de": "Seite",
+                    "fr": "Page",
+                    "es": "Página",
+                    "ru": "Страница"
+                },
+                "Pages": {
+                    "tr": "Sayfalar",
+                    "de": "Seiten",
+                    "fr": "Pages",
+                    "es": "Páginas",
+                    "ru": "Страницы"
+                }
+            }
+        },
+        {
+            "id": "parent",
+            "en": "Parent",
+            "forms": [
+                "Parent",
+                "Parents"
+            ],
+            "category": "content_model",
+            "meaning": "The immediate container page above a page in the ProcessWire page tree (or parent comment in threaded comments).",
+            "translations": {
+                "tr": {
+                    "singular": "Üst Sayfa",
+                    "plural": "Üst Sayfalar",
+                    "notes": "Use 'Üst Yorum' only inside comment threading contexts."
+                },
+                "de": {
+                    "singular": "Übergeordnete Seite",
+                    "plural": "Übergeordnete Seiten",
+                    "notes": "Use 'Übergeordneter Kommentar' in comment threading."
+                },
+                "fr": {
+                    "singular": "Page parente",
+                    "plural": "Pages parentes",
+                    "notes": "Use 'Commentaire parent' in comment threading."
+                },
+                "es": {
+                    "singular": "Página superior",
+                    "plural": "Páginas superiores",
+                    "notes": "Use 'Comentario superior' in comment threading."
+                },
+                "ru": {
+                    "singular": "Родительская страница",
+                    "plural": "Родительские страницы",
+                    "notes": "Use 'Родительский комментарий' in comment threading."
+                }
+            },
+            "exact_matches": {
+                "Parent": {
+                    "tr": "Üst Sayfa",
+                    "de": "Übergeordnete Seite",
+                    "fr": "Page parente",
+                    "es": "Página superior",
+                    "ru": "Родительская страница"
+                }
+            },
+            "allow_by_textdomain": {
+                "Parent": {
+                    "wire--modules--process--processcommentsmanager--processcommentsmanager-module": [
+                        "Üst Yorum",
+                        "Übergeordneter Kommentar",
+                        "Commentaire parent",
+                        "Comentario superior",
+                        "Родительский комментарий"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "child",
+            "en": "Child / Children",
+            "forms": [
+                "Child",
+                "Children"
+            ],
+            "category": "content_model",
+            "meaning": "Sub-page(s) directly nested beneath a parent page in the ProcessWire page tree. Never translate literally as a human child.",
+            "translations": {
+                "tr": {
+                    "singular": "Alt Sayfa",
+                    "plural": "Alt Sayfalar"
+                },
+                "de": {
+                    "singular": "Unterseite",
+                    "plural": "Unterseiten"
+                },
+                "fr": {
+                    "singular": "Sous-page",
+                    "plural": "Sous-pages"
+                },
+                "es": {
+                    "singular": "Subpágina",
+                    "plural": "Subpáginas"
+                },
+                "ru": {
+                    "singular": "Дочерняя страница",
+                    "plural": "Дочерние страницы"
+                }
+            },
+            "exact_matches": {
+                "Children": {
+                    "tr": "Alt Sayfalar",
+                    "de": "Unterseiten",
+                    "fr": "Sous-pages",
+                    "es": "Subpáginas",
+                    "ru": "Дочерние страницы"
+                }
+            },
+            "forbidden": {
+                "tr": [
+                    "Çocuk Sayfa",
+                    "Çocuk Sayfalar",
+                    "çocuk sayfa",
+                    "çocuk sayfalar"
+                ],
+                "de": [
+                    "Kindseite",
+                    "Kindseiten"
+                ],
+                "fr": [
+                    "Enfant page",
+                    "Pages enfants"
+                ],
+                "es": [
+                    "Página hijo",
+                    "Páginas hijo"
+                ]
+            }
+        },
+        {
+            "id": "page_tree",
+            "en": "Page Tree / Page List",
+            "forms": [
+                "Page Tree",
+                "PageList",
+                "Page List"
+            ],
+            "category": "content_model",
+            "meaning": "The hierarchical admin navigation tree listing all pages and their children.",
+            "translations": {
+                "tr": {
+                    "singular": "Sayfa Ağacı / Sayfa Listesi"
+                },
+                "de": {
+                    "singular": "Seitenbaum / Seitenliste"
+                },
+                "fr": {
+                    "singular": "Arborescence des pages / Liste des pages"
+                },
+                "es": {
+                    "singular": "Árbol de páginas / Lista de páginas"
+                },
+                "ru": {
+                    "singular": "Дерево страниц / Список страниц"
+                }
+            }
+        },
+        {
+            "id": "trash",
+            "en": "Trash",
+            "forms": [
+                "Trash"
+            ],
+            "category": "content_model",
+            "meaning": "Soft-deletion container for discarded pages (or the action of moving a page into Trash).",
+            "translations": {
+                "tr": {
+                    "singular": "Çöp Kutusu",
+                    "notes": "Use 'Çöpe Taşı' for the action verb on PageList actions."
+                },
+                "de": {
+                    "singular": "Papierkorb",
+                    "notes": "Use 'In den Papierkorb' for PageList/PageTable action verbs."
+                },
+                "fr": {
+                    "singular": "Corbeille",
+                    "notes": "Use 'Mettre à la corbeille' for PageList/PageTable action verbs."
+                },
+                "es": {
+                    "singular": "Papelera",
+                    "notes": "Use 'Enviar a la papelera' for PageList/PageTable action verbs."
+                },
+                "ru": {
+                    "singular": "Корзина",
+                    "notes": "Use 'В корзину' for PageList/PageTable action verbs."
+                }
+            },
+            "exact_matches": {
+                "Trash": {
+                    "tr": "Çöp Kutusu",
+                    "de": "Papierkorb",
+                    "fr": "Corbeille",
+                    "es": "Papelera",
+                    "ru": "Корзина"
+                }
+            },
+            "allow_by_textdomain": {
+                "Trash": {
+                    "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module": [
+                        "Çöpe Taşı",
+                        "In den Papierkorb",
+                        "Mettre à la corbeille",
+                        "Enviar a la papelera",
+                        "В корзину"
+                    ],
+                    "wire--modules--process--processpagelist--processpagelistactions-php": [
+                        "Çöpe Taşı",
+                        "In den Papierkorb",
+                        "Mettre à la corbeille",
+                        "Enviar a la papelera",
+                        "В корзину"
+                    ],
+                    "wire--modules--process--processpagelist--processpagelistrender-php": [
+                        "Çöpe Taşı",
+                        "In den Papierkorb",
+                        "Mettre à la corbeille",
+                        "Enviar a la papelera",
+                        "В корзину"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "template",
+            "en": "Template / Templates",
+            "forms": [
+                "Template",
+                "Templates"
+            ],
+            "category": "schema_fields",
+            "meaning": "Content type definition assigning a set of fields (fieldgroup), access rules, and an optional PHP view file to pages.",
+            "translations": {
+                "tr": {
+                    "singular": "Şablon",
+                    "plural": "Şablonlar"
+                },
+                "de": {
+                    "singular": "Vorlage",
+                    "plural": "Vorlagen"
+                },
+                "fr": {
+                    "singular": "Modèle",
+                    "plural": "Modèles"
+                },
+                "es": {
+                    "singular": "Plantilla",
+                    "plural": "Plantillas"
+                },
+                "ru": {
+                    "singular": "Шаблон",
+                    "plural": "Шаблоны"
+                }
+            },
+            "exact_matches": {
+                "Template": {
+                    "tr": "Şablon",
+                    "de": "Vorlage",
+                    "fr": "Modèle",
+                    "es": "Plantilla",
+                    "ru": "Шаблон"
+                },
+                "Templates": {
+                    "tr": "Şablonlar",
+                    "de": "Vorlagen",
+                    "fr": "Modèles",
+                    "es": "Plantillas",
+                    "ru": "Шаблоны"
+                }
+            }
+        },
+        {
+            "id": "field",
+            "en": "Field / Fields",
+            "forms": [
+                "Field",
+                "Fields"
+            ],
+            "category": "schema_fields",
+            "meaning": "Reusable typed data column attached to one or more templates to store page content.",
+            "translations": {
+                "tr": {
+                    "singular": "Alan",
+                    "plural": "Alanlar"
+                },
+                "de": {
+                    "singular": "Feld",
+                    "plural": "Felder"
+                },
+                "fr": {
+                    "singular": "Champ",
+                    "plural": "Champs"
+                },
+                "es": {
+                    "singular": "Campo",
+                    "plural": "Campos"
+                },
+                "ru": {
+                    "singular": "Поле",
+                    "plural": "Поля"
+                }
+            },
+            "exact_matches": {
+                "Field": {
+                    "tr": "Alan",
+                    "de": "Feld",
+                    "fr": "Champ",
+                    "es": "Campo",
+                    "ru": "Поле"
+                },
+                "Fields": {
+                    "tr": "Alanlar",
+                    "de": "Felder",
+                    "fr": "Champs",
+                    "es": "Campos",
+                    "ru": "Поля"
+                }
+            }
+        },
+        {
+            "id": "fieldgroup",
+            "en": "Fieldgroup",
+            "forms": [
+                "Fieldgroup",
+                "Fieldgroups"
+            ],
+            "category": "schema_fields",
+            "meaning": "Ordered collection of fields assigned to a template.",
+            "translations": {
+                "tr": {
+                    "singular": "Alan Grubu",
+                    "plural": "Alan Grupları"
+                },
+                "de": {
+                    "singular": "Feldgruppe",
+                    "plural": "Feldgruppen"
+                },
+                "fr": {
+                    "singular": "Groupe de champs",
+                    "plural": "Groupes de champs"
+                },
+                "es": {
+                    "singular": "Grupo de campos",
+                    "plural": "Grupos de campos"
+                },
+                "ru": {
+                    "singular": "Группа полей",
+                    "plural": "Группы полей"
+                }
+            }
+        },
+        {
+            "id": "fieldtype",
+            "en": "Fieldtype / Fieldtypes",
+            "forms": [
+                "Fieldtype",
+                "Fieldtypes"
+            ],
+            "category": "schema_fields",
+            "meaning": "ProcessWire storage module defining how a field's data is stored in the database and loaded into memory.",
+            "translations": {
+                "tr": {
+                    "singular": "Alan Türü",
+                    "plural": "Alan Türleri"
+                },
+                "de": {
+                    "singular": "Feldtyp",
+                    "plural": "Feldtypen"
+                },
+                "fr": {
+                    "singular": "Type de champ",
+                    "plural": "Types de champs"
+                },
+                "es": {
+                    "singular": "Tipo de campo",
+                    "plural": "Tipos de campo"
+                },
+                "ru": {
+                    "singular": "Тип поля",
+                    "plural": "Типы полей"
+                }
+            }
+        },
+        {
+            "id": "inputfield",
+            "en": "Inputfield / Inputfields",
+            "forms": [
+                "Inputfield",
+                "Inputfields"
+            ],
+            "category": "schema_fields",
+            "meaning": "ProcessWire admin UI form control module used to render and process input for a field.",
+            "translations": {
+                "tr": {
+                    "singular": "Girdi Alanı",
+                    "plural": "Girdi Alanları"
+                },
+                "de": {
+                    "singular": "Eingabefeld",
+                    "plural": "Eingabefelder"
+                },
+                "fr": {
+                    "singular": "Champ de saisie",
+                    "plural": "Champs de saisie"
+                },
+                "es": {
+                    "singular": "Campo de entrada",
+                    "plural": "Campos de entrada"
+                },
+                "ru": {
+                    "singular": "Поле ввода",
+                    "plural": "Поля ввода"
+                }
+            }
+        },
+        {
+            "id": "text_formatter",
+            "en": "Text formatter / Text formatters",
+            "forms": [
+                "Text formatter",
+                "Text formatters"
+            ],
+            "category": "schema_fields",
+            "meaning": "Module that transforms or encodes a text field's value when output formatting is active.",
+            "translations": {
+                "tr": {
+                    "singular": "Metin Biçimlendirici",
+                    "plural": "Metin Biçimlendiriciler"
+                },
+                "de": {
+                    "singular": "Textformatierer",
+                    "plural": "Textformatierer"
+                },
+                "fr": {
+                    "singular": "Formateur de texte",
+                    "plural": "Formateurs de texte"
+                },
+                "es": {
+                    "singular": "Formateador de texto",
+                    "plural": "Formateadores de texto"
+                },
+                "ru": {
+                    "singular": "Форматировщик текста",
+                    "plural": "Форматировщики текста"
+                }
+            }
+        },
+        {
+            "id": "repeater",
+            "en": "Repeater / Repeaters",
+            "forms": [
+                "Repeater",
+                "Repeaters"
+            ],
+            "category": "schema_fields",
+            "meaning": "Repeatable group of fields stored as internal child items on a page.",
+            "translations": {
+                "tr": {
+                    "singular": "Yinelenen Alan",
+                    "plural": "Yinelenen Alanlar"
+                },
+                "de": {
+                    "singular": "Wiederholungsfeld",
+                    "plural": "Wiederholungsfelder"
+                },
+                "fr": {
+                    "singular": "Champ répétable",
+                    "plural": "Champs répétables"
+                },
+                "es": {
+                    "singular": "Campo repetible",
+                    "plural": "Campos repetibles"
+                },
+                "ru": {
+                    "singular": "Повторяемое поле",
+                    "plural": "Повторяемые поля"
+                }
+            },
+            "exact_matches": {
+                "Repeater": {
+                    "tr": "Yinelenen Alan",
+                    "de": "Wiederholungsfeld",
+                    "fr": "Champ répétable",
+                    "es": "Campo repetible",
+                    "ru": "Повторяемое поле"
+                }
+            }
+        },
+        {
+            "id": "fieldset",
+            "en": "Fieldset",
+            "forms": [
+                "Fieldset",
+                "Fieldsets"
+            ],
+            "category": "schema_fields",
+            "meaning": "Visual grouping container (box or tab) wrapping multiple fields in the page editor.",
+            "translations": {
+                "tr": {
+                    "singular": "Alan Kümesi",
+                    "plural": "Alan Kümeleri"
+                },
+                "de": {
+                    "singular": "Feldbereich",
+                    "plural": "Feldbereiche"
+                },
+                "fr": {
+                    "singular": "Ensemble de champs",
+                    "plural": "Ensembles de champs"
+                },
+                "es": {
+                    "singular": "Conjunto de campos",
+                    "plural": "Conjuntos de campos"
+                },
+                "ru": {
+                    "singular": "Набор полей",
+                    "plural": "Наборы полей"
+                }
+            }
+        },
+        {
+            "id": "page_table",
+            "en": "Page Table",
+            "forms": [
+                "Page Table"
+            ],
+            "category": "schema_fields",
+            "meaning": "Tabular field displaying and managing structured child or related pages.",
+            "translations": {
+                "tr": {
+                    "singular": "Sayfa Tablosu"
+                },
+                "de": {
+                    "singular": "Seitentabelle"
+                },
+                "fr": {
+                    "singular": "Tableau de pages"
+                },
+                "es": {
+                    "singular": "Tabla de páginas"
+                },
+                "ru": {
+                    "singular": "Таблица страниц"
+                }
+            }
+        },
+        {
+            "id": "decimal",
+            "en": "Decimal",
+            "forms": [
+                "Decimal"
+            ],
+            "category": "schema_fields",
+            "meaning": "Exact fixed-point decimal numeric field type.",
+            "translations": {
+                "tr": {
+                    "singular": "Ondalık Sayı"
+                },
+                "de": {
+                    "singular": "Dezimalzahl"
+                },
+                "fr": {
+                    "singular": "Nombre décimal"
+                },
+                "es": {
+                    "singular": "Número decimal"
+                },
+                "ru": {
+                    "singular": "Десятичное число"
+                }
+            },
+            "exact_matches": {
+                "Decimal": {
+                    "tr": "Ondalık Sayı",
+                    "de": "Dezimalzahl",
+                    "fr": "Nombre décimal",
+                    "es": "Número decimal",
+                    "ru": "Десятичное число"
+                }
+            }
+        },
+        {
+            "id": "float",
+            "en": "Float",
+            "forms": [
+                "Float"
+            ],
+            "category": "schema_fields",
+            "meaning": "Floating-point numeric field type (distinct from fixed-point Decimal).",
+            "translations": {
+                "tr": {
+                    "singular": "Kayan Noktalı Sayı"
+                },
+                "de": {
+                    "singular": "Gleitkommazahl"
+                },
+                "fr": {
+                    "singular": "Nombre à virgule flottante"
+                },
+                "es": {
+                    "singular": "Número de coma flotante"
+                },
+                "ru": {
+                    "singular": "Число с плавающей точкой"
+                }
+            },
+            "exact_matches": {
+                "Float": {
+                    "tr": "Kayan Noktalı Sayı",
+                    "de": "Gleitkommazahl",
+                    "fr": "Nombre à virgule flottante",
+                    "es": "Número de coma flotante",
+                    "ru": "Число с плавающей точкой"
+                }
+            }
+        },
+        {
+            "id": "integer",
+            "en": "Integer",
+            "forms": [
+                "Integer"
+            ],
+            "category": "schema_fields",
+            "meaning": "Whole number field type without decimals.",
+            "translations": {
+                "tr": {
+                    "singular": "Tam Sayı"
+                },
+                "de": {
+                    "singular": "Ganzzahl"
+                },
+                "fr": {
+                    "singular": "Nombre entier"
+                },
+                "es": {
+                    "singular": "Número entero"
+                },
+                "ru": {
+                    "singular": "Целое число"
+                }
+            }
+        },
+        {
+            "id": "toggle",
+            "en": "Toggle",
+            "forms": [
+                "Toggle"
+            ],
+            "category": "schema_fields",
+            "meaning": "Yes/No or On/Off switch field or UI open/close switch control.",
+            "translations": {
+                "tr": {
+                    "singular": "Anahtar",
+                    "notes": "Use 'Anahtar' for the Toggle field/switch; use 'Aç/kapat' for open/close action verbs."
+                },
+                "de": {
+                    "singular": "Umschalter"
+                },
+                "fr": {
+                    "singular": "Interrupteur"
+                },
+                "es": {
+                    "singular": "Interruptor"
+                },
+                "ru": {
+                    "singular": "Переключатель"
+                }
+            },
+            "exact_matches": {
+                "Toggle": {
+                    "tr": "Anahtar",
+                    "de": "Umschalter",
+                    "fr": "Interrupteur",
+                    "es": "Interruptor",
+                    "ru": "Переключатель"
+                }
+            }
+        },
+        {
+            "id": "tags",
+            "en": "Tags",
+            "forms": [
+                "Tag",
+                "Tags"
+            ],
+            "category": "schema_fields",
+            "meaning": "Labels used to categorize or group fields, templates, files, or images.",
+            "translations": {
+                "tr": {
+                    "singular": "Etiket",
+                    "plural": "Etiketler"
+                },
+                "de": {
+                    "singular": "Schlagwort",
+                    "plural": "Schlagwörter"
+                },
+                "fr": {
+                    "singular": "Étiquette",
+                    "plural": "Étiquettes"
+                },
+                "es": {
+                    "singular": "Etiqueta",
+                    "plural": "Etiquetas"
+                },
+                "ru": {
+                    "singular": "Метка",
+                    "plural": "Метки"
+                }
+            },
+            "exact_matches": {
+                "Tags": {
+                    "tr": "Etiketler",
+                    "de": "Schlagwörter",
+                    "fr": "Étiquettes",
+                    "es": "Etiquetas",
+                    "ru": "Метки"
+                }
+            }
+        },
+        {
+            "id": "autojoin",
+            "en": "Autojoin",
+            "forms": [
+                "Autojoin"
+            ],
+            "category": "schema_fields",
+            "meaning": "Field flag causing ProcessWire to preload a field's database value automatically whenever a page is loaded.",
+            "translations": {
+                "tr": {
+                    "singular": "Otomatik Yükle",
+                    "notes": "Use 'otomatik yükleme' when used as a lowercase noun in prose."
+                },
+                "de": {
+                    "singular": "Automatisch laden"
+                },
+                "fr": {
+                    "singular": "Chargement automatique"
+                },
+                "es": {
+                    "singular": "Carga automática"
+                },
+                "ru": {
+                    "singular": "Автозагрузка поля"
+                }
+            },
+            "exact_matches": {
+                "Autojoin": {
+                    "tr": "Otomatik Yükle",
+                    "de": "Automatisch laden",
+                    "fr": "Chargement automatique",
+                    "es": "Carga automática",
+                    "ru": "Автозагрузка поля"
+                }
+            },
+            "forbidden": {
+                "tr": [
+                    "“autojoin”",
+                    "\"autojoin\""
+                ]
+            }
+        },
+        {
+            "id": "global",
+            "en": "Global",
+            "forms": [
+                "Global"
+            ],
+            "category": "schema_fields",
+            "meaning": "Field flag making a field required on all templates across the site.",
+            "translations": {
+                "tr": {
+                    "singular": "Genel"
+                },
+                "de": {
+                    "singular": "Global"
+                },
+                "fr": {
+                    "singular": "Global"
+                },
+                "es": {
+                    "singular": "Global"
+                },
+                "ru": {
+                    "singular": "Глобальное"
+                }
+            },
+            "exact_matches": {
+                "Global": {
+                    "tr": "Genel",
+                    "de": "Global",
+                    "fr": "Global",
+                    "es": "Global",
+                    "ru": "Глобальное"
+                }
+            }
+        },
+        {
+            "id": "module",
+            "en": "Module / Modules",
+            "forms": [
+                "Module",
+                "Modules"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Installable ProcessWire plugin or core subsystem extending platform functionality.",
+            "translations": {
+                "tr": {
+                    "singular": "Modül",
+                    "plural": "Modüller"
+                },
+                "de": {
+                    "singular": "Modul",
+                    "plural": "Module"
+                },
+                "fr": {
+                    "singular": "Module",
+                    "plural": "Modules"
+                },
+                "es": {
+                    "singular": "Módulo",
+                    "plural": "Módulos"
+                },
+                "ru": {
+                    "singular": "Модуль",
+                    "plural": "Модули"
+                }
+            },
+            "exact_matches": {
+                "Module": {
+                    "tr": "Modül",
+                    "de": "Modul",
+                    "fr": "Module",
+                    "es": "Módulo",
+                    "ru": "Модуль"
+                },
+                "Modules": {
+                    "tr": "Modüller",
+                    "de": "Module",
+                    "fr": "Modules",
+                    "es": "Módulos",
+                    "ru": "Модули"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "en": "Process",
+            "forms": [
+                "Process"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Admin controller module assigned to an admin page to execute a backend screen or operation (Process* module).",
+            "translations": {
+                "tr": {
+                    "singular": "İşlem",
+                    "notes": "Refers to an admin Process module/controller, not an OS or business process."
+                },
+                "de": {
+                    "singular": "Prozess"
+                },
+                "fr": {
+                    "singular": "Processus"
+                },
+                "es": {
+                    "singular": "Proceso"
+                },
+                "ru": {
+                    "singular": "Процесс"
+                }
+            }
+        },
+        {
+            "id": "runtime",
+            "en": "Runtime",
+            "forms": [
+                "Runtime"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Live request execution phase when PHP/ProcessWire evaluates templates, modules, or checks dynamically.",
+            "translations": {
+                "tr": {
+                    "singular": "Çalışma Zamanı"
+                },
+                "de": {
+                    "singular": "Laufzeit"
+                },
+                "fr": {
+                    "singular": "Exécution"
+                },
+                "es": {
+                    "singular": "Tiempo de ejecución"
+                },
+                "ru": {
+                    "singular": "Время выполнения"
+                }
+            }
+        },
+        {
+            "id": "selector",
+            "en": "Selector / Selectors",
+            "forms": [
+                "Selector",
+                "Selectors"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "ProcessWire query expression string (e.g. template=article, limit=10) used to find or filter pages.",
+            "translations": {
+                "tr": {
+                    "singular": "Seçici",
+                    "plural": "Seçiciler"
+                },
+                "de": {
+                    "singular": "Selektor",
+                    "plural": "Selektoren"
+                },
+                "fr": {
+                    "singular": "Sélecteur",
+                    "plural": "Sélecteurs"
+                },
+                "es": {
+                    "singular": "Selector",
+                    "plural": "Selectores"
+                },
+                "ru": {
+                    "singular": "Селектор",
+                    "plural": "Селекторы"
+                }
+            }
+        },
+        {
+            "id": "hook",
+            "en": "Hook / Hooks",
+            "forms": [
+                "Hook",
+                "Hooks"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Event callback attached before, after, or replacing a hookable ProcessWire method.",
+            "translations": {
+                "tr": {
+                    "singular": "Kanca",
+                    "plural": "Kancalar"
+                },
+                "de": {
+                    "singular": "Einhängepunkt",
+                    "plural": "Einhängepunkte"
+                },
+                "fr": {
+                    "singular": "Point d'accroche",
+                    "plural": "Points d'accroche"
+                },
+                "es": {
+                    "singular": "Gancho",
+                    "plural": "Ganchos"
+                },
+                "ru": {
+                    "singular": "Хук",
+                    "plural": "Хуки"
+                }
+            },
+            "exact_matches": {
+                "Hooks": {
+                    "tr": "Kancalar",
+                    "de": "Einhängepunkte",
+                    "fr": "Points d'accroche",
+                    "es": "Ganchos",
+                    "ru": "Хуки"
+                }
+            }
+        },
+        {
+            "id": "autoload",
+            "en": "Autoload",
+            "forms": [
+                "Autoload"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Module boot behavior where ProcessWire automatically initializes the module on matching requests.",
+            "translations": {
+                "tr": {
+                    "singular": "Otomatik Yükleme"
+                },
+                "de": {
+                    "singular": "Automatisches Laden"
+                },
+                "fr": {
+                    "singular": "Chargement automatique"
+                },
+                "es": {
+                    "singular": "Carga automática"
+                },
+                "ru": {
+                    "singular": "Автозагрузка"
+                }
+            },
+            "exact_matches": {
+                "Autoload": {
+                    "tr": "Otomatik Yükleme",
+                    "de": "Automatisches Laden",
+                    "fr": "Chargement automatique",
+                    "es": "Carga automática",
+                    "ru": "Автозагрузка"
+                }
+            }
+        },
+        {
+            "id": "lazy_load",
+            "en": "Lazy load / Lazy loading",
+            "forms": [
+                "Lazy load",
+                "Lazy loading"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Deferred loading of images, editors, or assets until needed to improve page performance.",
+            "translations": {
+                "tr": {
+                    "singular": "Geç Yükleme"
+                },
+                "de": {
+                    "singular": "Verzögertes Laden"
+                },
+                "fr": {
+                    "singular": "Chargement différé"
+                },
+                "es": {
+                    "singular": "Carga diferida"
+                },
+                "ru": {
+                    "singular": "Отложенная загрузка"
+                }
+            },
+            "exact_matches": {
+                "Lazy load": {
+                    "tr": "Geç Yükleme",
+                    "de": "Verzögertes Laden",
+                    "fr": "Chargement différé",
+                    "es": "Carga diferida",
+                    "ru": "Отложенная загрузка"
+                }
+            },
+            "forbidden": {
+                "tr": [
+                    "Tembel Yükleme",
+                    "tembel yükleme",
+                    "Gecikmeli Yükleme",
+                    "gecikmeli yükleme"
+                ]
+            }
+        },
+        {
+            "id": "markup",
+            "en": "Markup",
+            "forms": [
+                "Markup"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Rendered HTML output produced by a field, template, or Markup module.",
+            "translations": {
+                "tr": {
+                    "singular": "İşaretleme"
+                },
+                "de": {
+                    "singular": "Auszeichnung"
+                },
+                "fr": {
+                    "singular": "Balisage"
+                },
+                "es": {
+                    "singular": "Marcado"
+                },
+                "ru": {
+                    "singular": "Разметка"
+                }
+            }
+        },
+        {
+            "id": "namespace",
+            "en": "Namespace",
+            "forms": [
+                "Namespace"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "PHP namespace declaration (e.g. ProcessWire) used by template and module files.",
+            "translations": {
+                "tr": {
+                    "singular": "Ad Alanı"
+                },
+                "de": {
+                    "singular": "Namensraum"
+                },
+                "fr": {
+                    "singular": "Espace de noms"
+                },
+                "es": {
+                    "singular": "Espacio de nombres"
+                },
+                "ru": {
+                    "singular": "Пространство имён"
+                }
+            }
+        },
+        {
+            "id": "output_formatting",
+            "en": "Output formatting",
+            "forms": [
+                "Output formatting"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Page state controlling whether field values are formatted for display (e.g. text formatters applied) or raw for API writes.",
+            "translations": {
+                "tr": {
+                    "singular": "Çıktı Biçimlendirmesi"
+                },
+                "de": {
+                    "singular": "Ausgabeformatierung"
+                },
+                "fr": {
+                    "singular": "Formatage de sortie"
+                },
+                "es": {
+                    "singular": "Formato de salida"
+                },
+                "ru": {
+                    "singular": "Форматирование вывода"
+                }
+            }
+        },
+        {
+            "id": "sanitizer",
+            "en": "Sanitizer / Sanitize",
+            "forms": [
+                "Sanitizer",
+                "Sanitize"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "ProcessWire input cleaning and validation utility removing unsafe characters or markup.",
+            "translations": {
+                "tr": {
+                    "singular": "Temizleyici / Temizle"
+                },
+                "de": {
+                    "singular": "Bereinigung / Bereinigen"
+                },
+                "fr": {
+                    "singular": "Nettoyeur / Nettoyer"
+                },
+                "es": {
+                    "singular": "Saneador / Sanear"
+                },
+                "ru": {
+                    "singular": "Очистка данных / Очистить"
+                }
+            }
+        },
+        {
+            "id": "textdomain",
+            "en": "Textdomain",
+            "forms": [
+                "Textdomain"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Identifier mapping a source PHP file to its ProcessWire JSON translation file.",
+            "translations": {
+                "tr": {
+                    "singular": "Metin Alanı"
+                },
+                "de": {
+                    "singular": "Textdomäne"
+                },
+                "fr": {
+                    "singular": "Domaine de texte"
+                },
+                "es": {
+                    "singular": "Dominio de texto"
+                },
+                "ru": {
+                    "singular": "Текстовый домен"
+                }
+            }
+        },
+        {
+            "id": "locale",
+            "en": "Locale",
+            "forms": [
+                "Locale"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "System language and regional formatting setting passed to PHP setlocale().",
+            "translations": {
+                "tr": {
+                    "singular": "Yerel Ayar"
+                },
+                "de": {
+                    "singular": "Gebietsschema"
+                },
+                "fr": {
+                    "singular": "Paramètre régional"
+                },
+                "es": {
+                    "singular": "Configuración regional"
+                },
+                "ru": {
+                    "singular": "Локаль"
+                }
+            }
+        },
+        {
+            "id": "url_segment",
+            "en": "URL segment / URL segments",
+            "forms": [
+                "URL segment",
+                "URL segments"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Additional path segments appended after a page's URL and handled dynamically by its template.",
+            "translations": {
+                "tr": {
+                    "singular": "URL Bölümü",
+                    "plural": "URL Bölümleri"
+                },
+                "de": {
+                    "singular": "URL-Segment",
+                    "plural": "URL-Segmente"
+                },
+                "fr": {
+                    "singular": "Segment d'URL",
+                    "plural": "Segments d'URL"
+                },
+                "es": {
+                    "singular": "Segmento de URL",
+                    "plural": "Segmentos de URL"
+                },
+                "ru": {
+                    "singular": "Сегмент URL",
+                    "plural": "Сегменты URL"
+                }
+            }
+        },
+        {
+            "id": "pagination",
+            "en": "Pagination / Page numbers",
+            "forms": [
+                "Pagination",
+                "Page numbers"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Splitting large page lists across numbered URL segments (e.g. /page2).",
+            "translations": {
+                "tr": {
+                    "singular": "Sayfalama / Sayfa Numaraları"
+                },
+                "de": {
+                    "singular": "Seitennummerierung"
+                },
+                "fr": {
+                    "singular": "Pagination"
+                },
+                "es": {
+                    "singular": "Paginación"
+                },
+                "ru": {
+                    "singular": "Постраничная навигация"
+                }
+            }
+        },
+        {
+            "id": "cache",
+            "en": "Cache",
+            "forms": [
+                "Cache"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Temporary storage of rendered template output or computed data to speed up subsequent requests.",
+            "translations": {
+                "tr": {
+                    "singular": "Önbellek"
+                },
+                "de": {
+                    "singular": "Zwischenspeicher"
+                },
+                "fr": {
+                    "singular": "Cache"
+                },
+                "es": {
+                    "singular": "Caché"
+                },
+                "ru": {
+                    "singular": "Кэш"
+                }
+            }
+        },
+        {
+            "id": "session",
+            "en": "Session",
+            "forms": [
+                "Session",
+                "Sessions"
+            ],
+            "category": "architecture_runtime",
+            "meaning": "Active server-side state tracking a logged-in or visiting user across requests.",
+            "translations": {
+                "tr": {
+                    "singular": "Oturum",
+                    "plural": "Oturumlar"
+                },
+                "de": {
+                    "singular": "Sitzung",
+                    "plural": "Sitzungen"
+                },
+                "fr": {
+                    "singular": "Session",
+                    "plural": "Sessions"
+                },
+                "es": {
+                    "singular": "Sesión",
+                    "plural": "Sesiones"
+                },
+                "ru": {
+                    "singular": "Сессия",
+                    "plural": "Сессии"
+                }
+            }
+        },
+        {
+            "id": "basics",
+            "en": "Basics",
+            "forms": [
+                "Basics"
+            ],
+            "category": "ui_admin",
+            "meaning": "Primary configuration tab in template and field editors containing core settings.",
+            "translations": {
+                "tr": {
+                    "singular": "Temel"
+                },
+                "de": {
+                    "singular": "Grundlagen"
+                },
+                "fr": {
+                    "singular": "Général"
+                },
+                "es": {
+                    "singular": "Básico"
+                },
+                "ru": {
+                    "singular": "Основные"
+                }
+            },
+            "exact_matches": {
+                "Basics": {
+                    "tr": "Temel",
+                    "de": "Grundlagen",
+                    "fr": "Général",
+                    "es": "Básico",
+                    "ru": "Основные"
+                }
+            }
+        },
+        {
+            "id": "actions",
+            "en": "Actions",
+            "forms": [
+                "Actions"
+            ],
+            "category": "ui_admin",
+            "meaning": "Tab or column listing available operations (clone, rename, delete, etc.) for an item.",
+            "translations": {
+                "tr": {
+                    "singular": "İşlemler"
+                },
+                "de": {
+                    "singular": "Aktionen"
+                },
+                "fr": {
+                    "singular": "Actions"
+                },
+                "es": {
+                    "singular": "Acciones"
+                },
+                "ru": {
+                    "singular": "Действия"
+                }
+            },
+            "exact_matches": {
+                "Actions": {
+                    "tr": "İşlemler",
+                    "de": "Aktionen",
+                    "fr": "Actions",
+                    "es": "Acciones",
+                    "ru": "Действия"
+                }
+            }
+        },
+        {
+            "id": "radios",
+            "en": "Radios",
+            "forms": [
+                "Radios"
+            ],
+            "category": "ui_admin",
+            "meaning": "Single-choice radio button group input control.",
+            "translations": {
+                "tr": {
+                    "singular": "Radyo Düğmeleri"
+                },
+                "de": {
+                    "singular": "Optionsfelder"
+                },
+                "fr": {
+                    "singular": "Boutons radio"
+                },
+                "es": {
+                    "singular": "Botones de opción"
+                },
+                "ru": {
+                    "singular": "Переключатели"
+                }
+            },
+            "exact_matches": {
+                "Radios": {
+                    "tr": "Radyo Düğmeleri",
+                    "de": "Optionsfelder",
+                    "fr": "Boutons radio",
+                    "es": "Botones de opción",
+                    "ru": "Переключатели"
+                }
+            }
+        },
+        {
+            "id": "email",
+            "en": "Email",
+            "forms": [
+                "Email",
+                "E-Mail"
+            ],
+            "category": "ui_admin",
+            "meaning": "Electronic mail address field or label.",
+            "translations": {
+                "tr": {
+                    "singular": "E-posta"
+                },
+                "de": {
+                    "singular": "E-Mail"
+                },
+                "fr": {
+                    "singular": "E-mail"
+                },
+                "es": {
+                    "singular": "Correo electrónico"
+                },
+                "ru": {
+                    "singular": "Эл. почта"
+                }
+            },
+            "exact_matches": {
+                "Email": {
+                    "tr": "E-posta",
+                    "de": "E-Mail",
+                    "fr": "E-mail",
+                    "es": "Correo electrónico",
+                    "ru": "Эл. почта"
+                },
+                "E-Mail": {
+                    "tr": "E-posta",
+                    "de": "E-Mail",
+                    "fr": "E-mail",
+                    "es": "Correo electrónico",
+                    "ru": "Эл. почта"
+                }
+            },
+            "forbidden": {
+                "tr": [
+                    "E-Posta"
+                ]
+            }
+        },
+        {
+            "id": "username",
+            "en": "Username",
+            "forms": [
+                "Username"
+            ],
+            "category": "ui_admin",
+            "meaning": "Unique login name of a ProcessWire user account.",
+            "translations": {
+                "tr": {
+                    "singular": "Kullanıcı Adı"
+                },
+                "de": {
+                    "singular": "Benutzername"
+                },
+                "fr": {
+                    "singular": "Nom d'utilisateur"
+                },
+                "es": {
+                    "singular": "Nombre de usuario"
+                },
+                "ru": {
+                    "singular": "Имя пользователя"
+                }
+            },
+            "exact_matches": {
+                "Username": {
+                    "tr": "Kullanıcı Adı",
+                    "de": "Benutzername",
+                    "fr": "Nom d'utilisateur",
+                    "es": "Nombre de usuario",
+                    "ru": "Имя пользователя"
+                }
+            }
+        },
+        {
+            "id": "none",
+            "en": "None",
+            "forms": [
+                "None"
+            ],
+            "category": "ui_admin",
+            "meaning": "Empty or disabled selection option in dropdowns and settings.",
+            "translations": {
+                "tr": {
+                    "singular": "Yok"
+                },
+                "de": {
+                    "singular": "Keine"
+                },
+                "fr": {
+                    "singular": "Aucun"
+                },
+                "es": {
+                    "singular": "Ninguno"
+                },
+                "ru": {
+                    "singular": "Нет"
+                }
+            },
+            "exact_matches": {
+                "None": {
+                    "tr": "Yok",
+                    "de": "Keine",
+                    "fr": "Aucun",
+                    "es": "Ninguno",
+                    "ru": "Нет"
+                }
+            }
+        },
+        {
+            "id": "modal",
+            "en": "Modal",
+            "forms": [
+                "Modal"
+            ],
+            "category": "ui_admin",
+            "meaning": "Overlay dialog window rendered on top of the current admin page.",
+            "translations": {
+                "tr": {
+                    "singular": "Açılır Pencere"
+                },
+                "de": {
+                    "singular": "Modalfenster"
+                },
+                "fr": {
+                    "singular": "Fenêtre modale"
+                },
+                "es": {
+                    "singular": "Ventana modal"
+                },
+                "ru": {
+                    "singular": "Модальное окно"
+                }
+            }
+        },
+        {
+            "id": "offcanvas",
+            "en": "Offcanvas",
+            "forms": [
+                "Offcanvas"
+            ],
+            "category": "ui_admin",
+            "meaning": "Slide-out side navigation drawer panel in the admin theme.",
+            "translations": {
+                "tr": {
+                    "singular": "Yan Çekmece"
+                },
+                "de": {
+                    "singular": "Seitenleiste"
+                },
+                "fr": {
+                    "singular": "Tiroir latéral"
+                },
+                "es": {
+                    "singular": "Panel lateral"
+                },
+                "ru": {
+                    "singular": "Боковая панель"
+                }
+            }
+        },
+        {
+            "id": "user",
+            "en": "User / Users",
+            "forms": [
+                "User",
+                "Users"
+            ],
+            "category": "access_workflow",
+            "meaning": "Registered account able to authenticate into the site or admin panel.",
+            "translations": {
+                "tr": {
+                    "singular": "Kullanıcı",
+                    "plural": "Kullanıcılar"
+                },
+                "de": {
+                    "singular": "Benutzer",
+                    "plural": "Benutzer"
+                },
+                "fr": {
+                    "singular": "Utilisateur",
+                    "plural": "Utilisateurs"
+                },
+                "es": {
+                    "singular": "Usuario",
+                    "plural": "Usuarios"
+                },
+                "ru": {
+                    "singular": "Пользователь",
+                    "plural": "Пользователи"
+                }
+            },
+            "exact_matches": {
+                "User": {
+                    "tr": "Kullanıcı",
+                    "de": "Benutzer",
+                    "fr": "Utilisateur",
+                    "es": "Usuario",
+                    "ru": "Пользователь"
+                },
+                "Users": {
+                    "tr": "Kullanıcılar",
+                    "de": "Benutzer",
+                    "fr": "Utilisateurs",
+                    "es": "Usuarios",
+                    "ru": "Пользователи"
+                }
+            }
+        },
+        {
+            "id": "role",
+            "en": "Role / Roles",
+            "forms": [
+                "Role",
+                "Roles"
+            ],
+            "category": "access_workflow",
+            "meaning": "Named group of permissions assigned to users to control access.",
+            "translations": {
+                "tr": {
+                    "singular": "Rol",
+                    "plural": "Roller"
+                },
+                "de": {
+                    "singular": "Rolle",
+                    "plural": "Rollen"
+                },
+                "fr": {
+                    "singular": "Rôle",
+                    "plural": "Rôles"
+                },
+                "es": {
+                    "singular": "Rol",
+                    "plural": "Roles"
+                },
+                "ru": {
+                    "singular": "Роль",
+                    "plural": "Роли"
+                }
+            },
+            "exact_matches": {
+                "Role": {
+                    "tr": "Rol",
+                    "de": "Rolle",
+                    "fr": "Rôle",
+                    "es": "Rol",
+                    "ru": "Роль"
+                },
+                "Roles": {
+                    "tr": "Roller",
+                    "de": "Rollen",
+                    "fr": "Rôles",
+                    "es": "Roles",
+                    "ru": "Роли"
+                }
+            }
+        },
+        {
+            "id": "permission",
+            "en": "Permission / Permissions",
+            "forms": [
+                "Permission",
+                "Permissions"
+            ],
+            "category": "access_workflow",
+            "meaning": "Granular capability (e.g. page-edit, page-delete) granted to roles.",
+            "translations": {
+                "tr": {
+                    "singular": "İzin",
+                    "plural": "İzinler"
+                },
+                "de": {
+                    "singular": "Berechtigung",
+                    "plural": "Berechtigungen"
+                },
+                "fr": {
+                    "singular": "Autorisation",
+                    "plural": "Autorisations"
+                },
+                "es": {
+                    "singular": "Permiso",
+                    "plural": "Permisos"
+                },
+                "ru": {
+                    "singular": "Право доступа",
+                    "plural": "Права доступа"
+                }
+            },
+            "exact_matches": {
+                "Permissions": {
+                    "tr": "İzinler",
+                    "de": "Berechtigungen",
+                    "fr": "Autorisations",
+                    "es": "Permisos",
+                    "ru": "Права доступа"
+                }
+            }
+        },
+        {
+            "id": "superuser",
+            "en": "Superuser",
+            "forms": [
+                "Superuser"
+            ],
+            "category": "access_workflow",
+            "meaning": "Unrestricted administrator role with full access to all pages, templates, fields, and modules.",
+            "translations": {
+                "tr": {
+                    "singular": "Süper Kullanıcı"
+                },
+                "de": {
+                    "singular": "Superbenutzer"
+                },
+                "fr": {
+                    "singular": "Super-administrateur"
+                },
+                "es": {
+                    "singular": "Superusuario"
+                },
+                "ru": {
+                    "singular": "Суперпользователь"
+                }
+            }
+        },
+        {
+            "id": "guest",
+            "en": "Guest",
+            "forms": [
+                "Guest"
+            ],
+            "category": "access_workflow",
+            "meaning": "Default unauthenticated visitor role applied to every user.",
+            "translations": {
+                "tr": {
+                    "singular": "Misafir"
+                },
+                "de": {
+                    "singular": "Gast"
+                },
+                "fr": {
+                    "singular": "Invité"
+                },
+                "es": {
+                    "singular": "Invitado"
+                },
+                "ru": {
+                    "singular": "Гость"
+                }
+            }
+        },
+        {
+            "id": "published",
+            "en": "Published / Unpublished",
+            "forms": [
+                "Published",
+                "Unpublished"
+            ],
+            "category": "access_workflow",
+            "meaning": "Page publication visibility state (live vs draft/unpublished).",
+            "translations": {
+                "tr": {
+                    "singular": "Yayında / Yayında Değil",
+                    "notes": "Use 'Yayınlandı' / 'Yayından kaldırıldı' for action feedback messages."
+                },
+                "de": {
+                    "singular": "Veröffentlicht / Unveröffentlicht"
+                },
+                "fr": {
+                    "singular": "Publié / Non publié"
+                },
+                "es": {
+                    "singular": "Publicado / No publicado"
+                },
+                "ru": {
+                    "singular": "Опубликовано / Не опубликовано"
+                }
+            }
+        },
+        {
+            "id": "hidden",
+            "en": "Hidden",
+            "forms": [
+                "Hidden"
+            ],
+            "category": "access_workflow",
+            "meaning": "Page status excluding a page from default lists and searches while still accessible by direct URL.",
+            "translations": {
+                "tr": {
+                    "singular": "Gizli"
+                },
+                "de": {
+                    "singular": "Versteckt"
+                },
+                "fr": {
+                    "singular": "Masqué"
+                },
+                "es": {
+                    "singular": "Oculto"
+                },
+                "ru": {
+                    "singular": "Скрыто"
+                }
+            }
+        },
+        {
+            "id": "locked",
+            "en": "Locked",
+            "forms": [
+                "Locked"
+            ],
+            "category": "access_workflow",
+            "meaning": "Page status preventing edits until unlocked.",
+            "translations": {
+                "tr": {
+                    "singular": "Kilitli",
+                    "notes": "Use 'Kilitlendi' for action feedback messages."
+                },
+                "de": {
+                    "singular": "Gesperrt"
+                },
+                "fr": {
+                    "singular": "Verrouillé"
+                },
+                "es": {
+                    "singular": "Bloqueado"
+                },
+                "ru": {
+                    "singular": "Заблокировано"
+                }
+            }
+        },
+        {
+            "id": "spam",
+            "en": "Spam",
+            "forms": [
+                "Spam"
+            ],
+            "category": "access_workflow",
+            "meaning": "Unsolicited or automated junk comments flagged by comment filters.",
+            "translations": {
+                "tr": {
+                    "singular": "Spam"
+                },
+                "de": {
+                    "singular": "Spam"
+                },
+                "fr": {
+                    "singular": "Spam"
+                },
+                "es": {
+                    "singular": "Spam"
+                },
+                "ru": {
+                    "singular": "Спам"
+                }
+            },
+            "exact_matches": {
+                "Spam": {
+                    "tr": "Spam",
+                    "de": "Spam",
+                    "fr": "Spam",
+                    "es": "Spam",
+                    "ru": "Спам"
+                }
+            }
+        }
+    ]
+}

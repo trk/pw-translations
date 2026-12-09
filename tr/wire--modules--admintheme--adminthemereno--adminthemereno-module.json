@@ -1,0 +1,63 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeReno/AdminThemeReno.module",
+    "textdomain": "wire--modules--admintheme--adminthemereno--adminthemereno-module",
+    "translations": {
+        "787989d17c5a57298dd6959fcc70ba1a": {
+            "text": "Tom Reno (Renobird) tarafından hazırlanan ProcessWire 2.5+ yönetim teması"
+        },
+        "f0a5fc96d36fdda66a2a10b79be6d7fb": {
+            "text": "Renk Seti"
+        },
+        "77b6e24f5b78b6eb0697aa8994ce15e9": {
+            "text": "Reno"
+        },
+        "d35b51b639528d580362ca7042de6a0e": {
+            "text": "Klasik"
+        },
+        "9594eec95be70e7b1710f730fdda33d9": {
+            "text": "Mavi"
+        },
+        "3e3780bdd59279494ba0eeed55f551d9": {
+            "text": "Kullanıcı Görselleri"
+        },
+        "bbe7b2d443c26552faeb0e0c7d4541fe": {
+            "text": "Bu özelliği kullanmak için kullanıcı şablonlarınızda bir görsel alanı bulunmalıdır. Kullanıcı şablonlarınızda görsel alanı yoksa, profil görseli varsayılan olarak bir simge şeklinde gösterilir. Varsayılan kullanıcı şablonuna görsel alanı eklemek için Kurulum > Şablonlar > Filtreler (Sistem Şablonlarını Göster) yolunu izleyin. \"user\" şablonu artık listede görünecektir. Ek veya alternatif bir kullanıcı şablonu oluşturduysanız, bu şablona bir görsel alanı ekleyerek özelliği etkinleştirebilirsiniz."
+        },
+        "b012c7da60d514a8d126979210fa1f8e": {
+            "text": "%s şablonu için görsel alanı"
+        },
+        "20db21c89b31fa16e87dc79c98dd4afb": {
+            "text": "Bu şablona atanmış görsel alanı yok"
+        },
+        "b30e371dcaa3d2b157ef7566aa157b8a": {
+            "text": "\"%s\" alanı, kullanıcının kendi profilinde düzenleyebileceği alanlara eklendi."
+        },
+        "c89a8fcd5422ef9d592d35af51ad242d": {
+            "text": "Kullanıcı Görünen Adları"
+        },
+        "713128d7e4e2ab180d2126b0cea259b9": {
+            "text": "Yönetim panelinde görünen ad olarak kullanılacak alanların virgülle ayrılmış listesi. (örnek: first_name, last_name)"
+        },
+        "ebb4a6d411a325b9c4d626f842cd6ed1": {
+            "text": "Bunlar yalnızca metin alanları olabilir. Diğer alan türleri yok sayılır."
+        },
+        "71151aa83128f4189875470f7e2a8d82": {
+            "text": "%s şablonu için görünen ad"
+        },
+        "8f67973007158337346584551b093be8": {
+            "text": "Simgeler"
+        },
+        "f69110441f08575ffbedd45591ddc4e1": {
+            "text": "Gezinti öğeleri için simgeleri belirleyin"
+        },
+        "0fe8dceda2440ee8d71e0ed8869f075d": {
+            "text": "Üst Gezinti: Bildirimler"
+        },
+        "a5cf3b1e924454eb5f3b0579e2f40830": {
+            "text": "Üst Gezinti: Ana Sayfayı Görüntüle"
+        },
+        "c87aacf5673fada1108c9f809d354311": {
+            "text": "Çıkış yap"
+        }
+    }
+}

@@ -1,0 +1,705 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessField.module",
+    "textdomain": "wire--modules--process--processfield--processfield-module",
+    "translations": {
+        "a4ca5edd20d0b5d502ebece575681f58": {
+            "text": "Campos"
+        },
+        "4b2bcb0478b24201a7d60fed561d1b42": {
+            "text": "Editar campos individuales que contienen datos de página"
+        },
+        "de6cabd848e9a9b758f636776675696d": {
+            "text": "Se requiere acceso de superusuario para administrar campos."
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Guardar"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Eliminar"
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Importar"
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Exportar"
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "Aceptar"
+        },
+        "0b6c421579ca54de1ee2d79df5df6f05": {
+            "text": "Nombre"
+        },
+        "83cfa166d441c1b47108e5d6b3f21cbe": {
+            "text": "Etiqueta"
+        },
+        "516a15631804c8878a63ecc155a067fa": {
+            "text": "Tipo"
+        },
+        "c101058e7ea21bbbf2a5ac893088e90b": {
+            "text": "Etiqueta"
+        },
+        "189f63f277cd73395561651753563065": {
+            "text": "Etiquetas"
+        },
+        "c145e5825899a7a53cf8a14b64e53639": {
+            "text": "Gestionar etiquetas"
+        },
+        "b342aa8cb5e92300b8b0bda3eaf8076d": {
+            "text": "Plantillas"
+        },
+        "1cdcfe223f7fb1cc15748a347bf161b2": {
+            "text": "Sí"
+        },
+        "b26a4731ede28b0686cf017804aa3574": {
+            "text": "No"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Mostrar todo"
+        },
+        "f3f43e30c8c7d78c6ac0173515e57a00": {
+            "text": "Filtros"
+        },
+        "f62aef3d1bcf85a63cf9af0e03a46c0f": {
+            "text": "Filtrar por plantilla"
+        },
+        "410267bd4e3c99784bab90c5e64b5209": {
+            "text": "Cuando se selecciona, solo se mostrarán los campos de una plantilla específica. Los campos integrados también se muestran al filtrar por plantilla. El asterisco (*) indica plantillas del sistema."
+        },
+        "363746a770985e537565b276b37c438e": {
+            "text": "Mostrando campos de la plantilla: %s"
+        },
+        "a81c2112e97c64099ff86d5b97cb13c6": {
+            "text": "Campos por plantilla"
+        },
+        "8870ba7044d8bb0fd95686ec955f9109": {
+            "text": "Filtrar por tipo"
+        },
+        "db2b4f5915e2053955edfec38776a17f": {
+            "text": "Si se especifica, solo se mostrarán los campos del tipo seleccionado. Los campos integrados también se muestran al filtrar por tipo de campo."
+        },
+        "cca90d2e0854b62dc0c77ad0e1679be4": {
+            "text": "Mostrando campos de tipo: %s"
+        },
+        "a922cb7ffa163fa26dfe9e44aaa24d32": {
+            "text": "¿Mostrar campos del sistema?"
+        },
+        "2a7b956033d031e555889f8ddd52754f": {
+            "text": "Si se marca, también se mostrarán los campos integrados. Estos incluyen campos del sistema y campos permanentes. Los campos del sistema son obligatorios para el sistema y no se pueden eliminar ni cambiar de nombre. Los campos permanentes son aquellos que no se pueden quitar de una plantilla. ProcessWire utiliza estos campos internamente."
+        },
+        "7db27839ce9f9208f2b52bb9a48220a9": {
+            "text": "Mostrando todos los campos, incluidos los campos integrados del sistema y los permanentes."
+        },
+        "4cca2a863deef0fc4de9115b9164537b": {
+            "text": "Sin etiquetas"
+        },
+        "6855bfdf44496210543dabeb8f88a1c0": {
+            "text": "Sistema"
+        },
+        "1bd8f22fdbf8e9e0ca28f3f1e276b085": {
+            "text": "Etiqueta: %s"
+        },
+        "d665a1b10e02b9de8f4115d5b7078976": {
+            "text": "Añadir nuevo campo"
+        },
+        "57020ebc4e816481c2fd141b4bcca835": {
+            "text": "El campo \"%s\" no se puede eliminar porque está actualmente en uso"
+        },
+        "497db2bfe73864055c60f55095d94707": {
+            "text": "Se eliminaron %d campo(s): %s"
+        },
+        "b9c496c6140fa0fd4855d0c51b75c41f": {
+            "text": "No se eliminó ningún campo."
+        },
+        "ce47594d53bbd0db00c2aed9a9e60694": {
+            "text": "Seleccione una o más casillas de campo para eliminar campos."
+        },
+        "f9757067733747aed406043e5915f1d7": {
+            "text": "Nombre de la etiqueta"
+        },
+        "5da3b0e9c19f86443f6ad42f6d0d1456": {
+            "text": "Seleccione todos los campos que deben tener esta etiqueta"
+        },
+        "2eea24744a636478929cd8cbbe444ded": {
+            "text": "¿Mostrar contraído en la lista de campos?"
+        },
+        "cd83a77df71e48e6273b925549e0af71": {
+            "text": "Para eliminar esta etiqueta, quite todos los campos de ella."
+        },
+        "ed4def612e69863794dc9c98db08b464": {
+            "text": "Se añadió la etiqueta “%1$s” al campo: %2$s"
+        },
+        "ab7c81ccbce2415afa58b092a3c58162": {
+            "text": "Se quitó la etiqueta “%1$s” del campo: %2$s"
+        },
+        "d80b6b9388a3f3767f80be5c2ab78976": {
+            "text": "Las etiquetas le permiten crear colecciones de campos para listarlos o buscarlos."
+        },
+        "718bd4be79fcb0bac1a4ff2e4528d45d": {
+            "text": "Advertencia: la etiqueta “%s” tiene el mismo nombre que un campo."
+        },
+        "9fc8691fab39cc1433cd39430edb0501": {
+            "text": "Añadir nueva etiqueta"
+        },
+        "0056888ec574ec487da813f9c577b27c": {
+            "text": "Puede usar letras, dígitos o guion bajo."
+        },
+        "288fc0452049b753c8a75464d299ffe3": {
+            "text": "Ningún campo coincide con su filtro"
+        },
+        "678cad4866392ed0961cbce7d6ff550d": {
+            "text": "carga automática"
+        },
+        "f1cb39a9250fe6002851375559d8bd85": {
+            "text": "global"
+        },
+        "f44c0dcd3537024ab1be348dffe383de": {
+            "text": "sistema"
+        },
+        "46c5d71a7ab758f0ce5b9124cd8c53a4": {
+            "text": "permanente"
+        },
+        "b1100a1a039c319674c740cdc6382e92": {
+            "text": "obligatorio"
+        },
+        "06dacbad9c7587cdace10537b20b43ca": {
+            "text": "mostrar si..."
+        },
+        "e2159a4c36a7a7881992637d1da6e379": {
+            "text": "acceso"
+        },
+        "0151b4b3cfa88e85b9387dc9490961cf": {
+            "text": "único"
+        },
+        "ab17e61adc90fe446ec49fe7cd795864": {
+            "text": "sobrescrituras/contextos"
+        },
+        "2e97680673e9f48756601bd5672b0d45": {
+            "text": "%d plantilla"
+        },
+        "f78cb52b393842a378dcbee7bd241ffe": {
+            "text": "%d plantillas"
+        },
+        "133027c82744d7b44344c6d2fdd3cd2e": {
+            "text": "(sin uso)"
+        },
+        "dcd217d86ebc19480f6602a1835f440d": {
+            "text": "Editar campo: %s"
+        },
+        "f98b1dd6f292ac2dfa3f8b0f9a8df9b0": {
+            "text": "Añadir nuevo campo"
+        },
+        "4b170345be16c4cee0984c08ab54614d": {
+            "text": "cuando se usa con: %s"
+        },
+        "aa4c25b56e75fc2bb56256932d820a04": {
+            "text": "cuando se usa con la plantilla “%1$s” en el contexto “%2$s”"
+        },
+        "113304cf8780906880d1e29935deab16": {
+            "text": "cuando se usa con la plantilla: %s"
+        },
+        "94f0fa1e6b7f766dc6432b4d8fd960ae": {
+            "text": "La comprobación del campo informó:"
+        },
+        "64348e0f887e58c6002080b6153add90": {
+            "text": "Se encontraron %d filas huérfanas en la tabla"
+        },
+        "4fd5d5323fc3d2535f351e46ba740d3c": {
+            "text": "...y así sucesivamente..."
+        },
+        "f46277b28f420e695210233a9f1401fc": {
+            "text": "Por favor, ejecute \"Acciones > Comprobar datos del campo\" en el campo %s"
+        },
+        "bd5aef6293f875aa908466a69c08a14a": {
+            "text": "No se encontraron problemas para el campo %s"
+        },
+        "cb4e4304ce3fbf227cdae7fecc193fbf": {
+            "text": "Alerta"
+        },
+        "8334c41e37dbbfb061177998028c6d0d": {
+            "text": "Propiedades desconocidas"
+        },
+        "50092a77c044bc5d91bb703429c29157": {
+            "text": "Se encontraron las siguientes propiedades en este campo sin ningún acceso durante la configuración. A veces esto puede indicar que las propiedades ya no están en uso. Marque la casilla junto a cada propiedad que desee eliminar. Si no está seguro, no hay inconveniente en dejarlas ahí."
+        },
+        "b2ab31c6f8fbc066d4840baa6c081821": {
+            "text": "Se encontraron posibles propiedades desconocidas en este campo. Consulte la pestaña \"Alerta\"."
+        },
+        "292694f229d9162dd0a6510ff0745d4f": {
+            "text": "¿Eliminar %d filas huérfanas de la tabla?"
+        },
+        "d94836b689b2cd95f920084c5f27e770": {
+            "text": "Se encontraron filas de datos en la tabla de este campo que no coinciden con ninguna página o que coinciden con páginas que no tienen este campo."
+        },
+        "cca387b459a5b38bdc63657a1c52c82b": {
+            "text": "Sobrescribir por plantilla"
+        },
+        "1f2b73286f18ea71c594652199e86dff": {
+            "text": "Cancelar"
+        },
+        "0ca08f8f4a8a19f7f1ae87c119494327": {
+            "text": "Sobrescrituras"
+        },
+        "b98e1358fd47b54afceecd12ace8e18c": {
+            "text": "Los siguientes ajustes están sobrescritos para este campo por la(s) plantilla(s) indicada(s). Marque la casilla a la derecha de cualquier fila para eliminar la sobrescritura del ajuste (restaurando el valor original)."
+        },
+        "be777931cbea33cf8f3a5f5cd994ea93": {
+            "text": "Sobrescrituras de configuración para el espacio de nombres del campo: %s"
+        },
+        "4eea024c6b0c3cd104fe2b37edf668f9": {
+            "text": "Sobrescrituras de configuración para la plantilla: %s"
+        },
+        "7d10eb77b41ac086ecfca9a7d417b1c6": {
+            "text": "Sobrescrituras de configuración por plantilla"
+        },
+        "62d09c342e50351059153e99a2fdbb47": {
+            "text": "Para editar un ajuste sobrescrito o sobrescribir otros ajustes, edite cualquier plantilla y haga clic en el nombre del campo en la lista de campos."
+        },
+        "f08b82b9bcde7ff240df5ed0057e7b08": {
+            "text": "Para ajustar qué configuraciones se permiten sobrescribir, consulte el campo siguiente."
+        },
+        "760b4bbc37693597edf00f9eeda38cd0": {
+            "text": "Actualmente no hay configuraciones sobrescritas por plantilla."
+        },
+        "47ee982b17f699a3dffff43c76df78ec": {
+            "text": "Plantilla"
+        },
+        "a360c947f7ea8bd51220987c073edf15": {
+            "text": "Ajuste"
+        },
+        "e036648db74b48abc2b6af1d56d4596c": {
+            "text": "Cambios"
+        },
+        "ecd6ac32b4369912ca3321c1dd169dc9": {
+            "text": "Ajustes permitidos para sobrescribir por plantilla"
+        },
+        "7710897a6218283716118180cd494f1e": {
+            "text": "Los ajustes marcados aparecerán como opciones de configuración al editar este campo dentro del contexto de una plantilla en particular."
+        },
+        "089ff074f0a08e950aae098cce20eff4": {
+            "text": "**ADVERTENCIA:** habilitar ajustes más allá de los especificados por el módulo Tipo de campo/Campo de entrada puede no funcionar siempre o causar problemas."
+        },
+        "8b55debf249cfc13cc6dc6791ee5d69f": {
+            "text": "Por ello, recomendamos probar primero cualquier modificación de estos ajustes en un entorno que no sea de producción (desarrollo)."
+        },
+        "a28cb5dda04811b1ee1749f8b7a5b51d": {
+            "text": "Tenga en cuenta:"
+        },
+        "cb69676cc6783d1f5bf44dc1680f6e2a": {
+            "text": "Los ajustes en **negrita** son aquellos que el módulo Tipo de campo/Campo de entrada ha designado como siempre permitidos para sobrescribir."
+        },
+        "efd28a1fcd7d855ff111e2f110ae0b20": {
+            "text": "Otros ajustes pueden funcionar o no para sobrescrituras de contexto."
+        },
+        "da23f7900566628f7658f3a693d6bfda": {
+            "text": "Debe desmarcar cualquier ajuste que vea que no funciona o que cause problemas."
+        },
+        "2babe53026309ed1bc4d26626dbaf9b3": {
+            "text": "Detalles:"
+        },
+        "c4e024e71ba191d41926d9fcfa7cde3a": {
+            "text": "Entrada:"
+        },
+        "4759b9b64d72e5a1a226e72b31ff919e": {
+            "text": "Edición en el front-end"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Instalar"
+        },
+        "b35a1460619c7aebb19fddf043d4953d": {
+            "text": "Instale el módulo editor de páginas en el front-end para habilitar la edición en el front-end para los campos. Después de instalarlo, recargue la página y vuelva aquí para ver más opciones."
+        },
+        "c64f8a38fc13441f6cc860a4cbae887a": {
+            "text": "Eliminar campo"
+        },
+        "8bcb61f8472471a1619f7bd55e2c9ad2": {
+            "text": "Este campo no está en uso y es seguro eliminarlo."
+        },
+        "1fa78a97c113bed4e867ec21d9ca918f": {
+            "text": "Este campo no se puede eliminar porque está en uso en una o más plantillas."
+        },
+        "a90b5efafea041e94da7fffd2bd530a3": {
+            "text": "Básico"
+        },
+        "9ea1f3769ad9c72e3ebf7de539b53aa1": {
+            "text": "Descripción"
+        },
+        "405231013da488699f3761636027e651": {
+            "text": "La descripción aparece aquí y se ve así."
+        },
+        "d421f74dd8c605a337e57a6224f23478": {
+            "text": "Información adicional que describe este campo o instrucciones sobre cómo introducir el contenido."
+        },
+        "a6f1b7f6b210b19d1d4ff7722c8fd790": {
+            "text": "Notas"
+        },
+        "64a747bce9561ce24781600d47b1cd66": {
+            "text": "Notas de uso o información adicional que aparece debajo del campo de entrada."
+        },
+        "d3528910cb9ca888a0c859b37fe3cb28": {
+            "text": "Las notas aparecen aquí y se ven así."
+        },
+        "db1620090ae1c6d74219a84f00a71360": {
+            "text": "Etiqueta de la pestaña"
+        },
+        "4cadbe25399aaee62e9d2f735703a5ec": {
+            "text": "Si el campo se muestra en su propia pestaña, especifique opcionalmente una etiqueta de pestaña alternativa si es diferente de la etiqueta del campo."
+        },
+        "9578890ecca660be2de225f2a4339c8d": {
+            "text": "Lo ideal es que la etiqueta de la pestaña sea muy corta, como de una sola palabra."
+        },
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Icono"
+        },
+        "263155881b5cd9ecb7fb0698bfe6aa20": {
+            "text": "Si desea asociar un icono al campo, seleccione uno a continuación. Use el cuadro de búsqueda para encontrar iconos por nombre o [explore la galería de iconos](https://fontawesome.com/v6/search?ic=free-collection)."
+        },
+        "c64518704ce0c0d5501a45763f464276": {
+            "text": "Uso"
+        },
+        "5b3a50aadfa94048d38820473b25ec57": {
+            "text": "Conjunto de campos"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texto"
+        },
+        "b2ee912b91d69b435159c7c3f6df7f5f": {
+            "text": "Número"
+        },
+        "f9ce9fb40f59e6e3f902d37ce9a6d869": {
+            "text": "Otros tipos del núcleo"
+        },
+        "27b392b00c460ef1af0f0607105eb198": {
+            "text": "Otros tipos no incluidos en el núcleo"
+        },
+        "4c70e4df2e78286835669f9b70900ba5": {
+            "text": "Aún no instalado"
+        },
+        "158b56553ee2e91623b2568e46a4fb82": {
+            "text": "Clonar campo existente"
+        },
+        "a698a809093ad1c25ea277ff03ae5fc7": {
+            "text": "Acciones"
+        },
+        "c32404a847502e9920d7582aa7fcd811": {
+            "text": "Añadir o quitar el campo de las plantillas"
+        },
+        "bd4e327785b1573fd5108da2d97210b5": {
+            "text": "Este campo está en uso en las plantillas marcadas a continuación."
+        },
+        "1abe66d94bd2d1029f681142e99454a3": {
+            "text": "Este campo no está actualmente en uso en ninguna plantilla."
+        },
+        "50a4257e8c785ebeb46a186bb2c3e08e": {
+            "text": "Puede añadir o quitar rápidamente este campo de las plantillas marcando o desmarcando las casillas correspondientes y haciendo clic en guardar."
+        },
+        "8e4fd886f63504810bb594b41a48d32b": {
+            "text": "Se le pedirá que confirme las incorporaciones y eliminaciones en la siguiente pantalla después de guardar."
+        },
+        "995ed8becc596409849c6a652fbf5cd4": {
+            "text": "Páginas con datos"
+        },
+        "ceb446e97d336c84d1f870ce7840e4ba": {
+            "text": "Filas de datos"
+        },
+        "5920c0593225b73a0d667fe26c95d0f7": {
+            "text": "No se muestran %d plantillas del sistema porque el modo avanzado está desactivado."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Plantilla"
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Etiqueta"
+        },
+        "4dd35391663d2adc8123a95b3d725399": {
+            "text": "Consulte la pestaña Acciones para añadirlo o quitarlo de las plantillas."
+        },
+        "f0165e158f427105fe57cb91d5fa53df": {
+            "text": "Este campo no está actualmente en uso."
+        },
+        "983f66857047c1e6fc8878e54c5c9939": {
+            "text": "¿Duplicar o clonar este campo?"
+        },
+        "4debafe5cde021385dce21b063054b59": {
+            "text": "Para clonar este campo, introduzca el nombre del nuevo campo que desea crear."
+        },
+        "ff0d9fae2d1ae47cb2e3c16ce883ed4e": {
+            "text": "Tenga en cuenta que pasará a editar la copia clonada después de enviar este formulario."
+        },
+        "011e30aea1ad8c8e81405e295f032cc8": {
+            "text": "Comprobar datos del campo"
+        },
+        "494bfa7cbe1a6aaf0e24e92c54664859": {
+            "text": "Compruebe si el campo tiene datos sin usar u otras posibles optimizaciones. Si se encuentra algún problema, tendrá la oportunidad de corregirlo desde la pestaña Alerta después de guardar."
+        },
+        "799ef6a367b3b36deb5be25ef8e7c91a": {
+            "text": "Acceso"
+        },
+        "65bd83537129be15c8027ec94bec5bd3": {
+            "text": "Control de acceso"
+        },
+        "430b7f8bb1e788c4a26b87cdb0e4e902": {
+            "text": "Este es un campo del sistema. No se recomienda habilitar el control de acceso para campos del sistema en sitios de producción. Para habilitar esta opción, añada %s a su archivo %s y vuelva a esta pestaña."
+        },
+        "94109d0b682a5ee9086924792ab5d349": {
+            "text": "¿Desea gestionar el control de acceso para este campo?"
+        },
+        "8c234d4afc42f71cef48c0093be30aa5": {
+            "text": "Cuando está habilitado, puede limitar el acceso de visualización y edición de este campo según el rol del usuario."
+        },
+        "545e847ceb606c0b8140374590f0bdc2": {
+            "text": "Este es un campo del sistema; NO se recomienda habilitar el control de acceso."
+        },
+        "146cec6f36689ef0531abb613c24f68d": {
+            "text": "¿Qué roles pueden ver o editar este campo?"
+        },
+        "f66ca574111495a45f458a04c77f3c03": {
+            "text": "Los usuarios también deben tener acceso de visualización o edición en la página donde existe el campo antes de que estos permisos sean aplicables."
+        },
+        "d39bf1bfbc9aef37bb8d6b935d73e53d": {
+            "text": "Cuando no hay ninguna casilla marcada, solo el superusuario puede ver o editar el contenido del campo."
+        },
+        "afd2f2d22bac5fd1faf1abf753685366": {
+            "text": "Rol"
+        },
+        "904c279e535c872896eab899b55e9c46": {
+            "text": "Ver"
+        },
+        "32bcbddae2df658b6d193932ab97720e": {
+            "text": "Editar"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(todos)"
+        },
+        "f41f3f2472b654b9853580182a36144a": {
+            "text": "Interruptores de acceso"
+        },
+        "2a154a6134b85f7f936aac0194df1bc0": {
+            "text": "Mostrar el campo en el editor de páginas si es visible pero no editable (el usuario puede verlo pero no modificarlo)"
+        },
+        "8a643d587e2bf89aa615d22c5e9efa6a": {
+            "text": "Hacer que el valor del campo sea accesible desde la API aunque no sea visible (véase abajo)*"
+        },
+        "517e6c314a1ee61caa35000768dca057": {
+            "text": "Cuando un campo no es visible (en el front-end con el formato de salida activado), el valor de $page->%s será una versión en blanco del tipo esperado, lo que impide que se muestre el valor."
+        },
+        "5dab87f5242c802765e397e82db0840b": {
+            "text": "Marque la casilla anterior para omitir este comportamiento, haciendo que el valor sea siempre accesible desde la API. Esto dejará cualquier comprobación de acceso bajo su responsabilidad."
+        },
+        "d96a1b8071d5f5f8eb8bc96839d85407": {
+            "text": "Puede comprobar el acceso de visualización desde la API para este campo de esta manera:"
+        },
+        "3be3efa6643b5a3f2af79ace0a5145c4": {
+            "text": "Avanzado"
+        },
+        "3df354a032179f36ea493c3df6643ce1": {
+            "text": "Si desea agrupar visualmente este campo con otros en la lista de campos, introduzca una etiqueta de una sola palabra. Introduzca la misma etiqueta en los otros campos con los que desea agruparlo. Para especificar varias etiquetas, sepárelas con un espacio. El uso de etiquetas puede resultar útil si su sitio tiene una gran cantidad de campos."
+        },
+        "c6e44f0384ed0d130e044f153e7b772f": {
+            "text": "Cada etiqueta debe ser una sola palabra (se permiten guiones bajos)."
+        },
+        "89e1299f98120a24c999cdffa860d2cb": {
+            "text": "Campo eliminado"
+        },
+        "7d09843a01448bd5ac4ad4bcfb2c388e": {
+            "text": "El nombre del campo es obligatorio"
+        },
+        "a9c97bb1362d6960df5b6489b9454678": {
+            "text": "El tipo de campo es obligatorio"
+        },
+        "584afda122df1e41e3a533afdc1b3f6e": {
+            "text": "Campo añadido"
+        },
+        "f173ffbd0f010d4e164484785d07b7c1": {
+            "text": "Propiedad no utilizada eliminada: %s"
+        },
+        "1d44463bf74c66ac465f0f51cee9a827": {
+            "text": "Se eliminaron %d filas huérfanas"
+        },
+        "d4a2d56009360cb3a587f17538631ce9": {
+            "text": "Campo guardado"
+        },
+        "acdd6513356b1414e6d7ec0181240672": {
+            "text": "Ahora está editando el campo que clonó."
+        },
+        "f2b83b9c6e7b4b10852e2920effd3433": {
+            "text": "Error al crear el clon de este campo"
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(copia)"
+        },
+        "2f449cde553921e24ebc7b252209b1dc": {
+            "text": "Campo clonado"
+        },
+        "48cf9aec9ee1cd5173596f31f65b83e5": {
+            "text": "El nombre del campo está vacío"
+        },
+        "4072bd91cd44efb5ae4ef51a319fbd79": {
+            "text": "Los nombres de campo solo pueden contener letras ASCII, dígitos o guion bajo."
+        },
+        "2d596b898eecf76afa1f7cca2490f219": {
+            "text": "El nombre de campo \"%s\" ya está en uso"
+        },
+        "d0de87a477316bfd58f0bf2b1ae2d40d": {
+            "text": "El nombre de campo \"%s\" es una palabra reservada"
+        },
+        "65016ddfb236155b595fb479c695866b": {
+            "text": "Los nombres de campo no pueden comenzar con \"_\" ni con dígitos"
+        },
+        "7d21b87f847b61b92648b2050c3c0529": {
+            "text": "El nombre del campo no puede coincidir con el nombre de un idioma"
+        },
+        "6ed7cdaf5655ad6feaf61425896fca0e": {
+            "text": "Error en la configuración “%s”"
+        },
+        "86cdc0e0ad458e6450b25153b0ca0248": {
+            "text": "(especificó “%s”)"
+        },
+        "ce1e5086faa587952093bfb31f7af1c1": {
+            "text": "No se pudo validar"
+        },
+        "07f32475d23721446e940087c7e26b53": {
+            "text": "Esto no funcionará porque los valores deben ser ID de página"
+        },
+        "71f8bd77c0780518e62960d62ebd72bd": {
+            "text": "Anulación de contexto eliminada"
+        },
+        "e49f1e280534321564ea8d40be20e4d0": {
+            "text": "Cambiar tipo para el campo: %s"
+        },
+        "a3d843d337eabebe3e81df9bfef414ea": {
+            "text": "Cambiar el tipo de campo de \"%1$s\" a \"%2$s\""
+        },
+        "7d04592612713885f95f51cca38d5708": {
+            "text": "Tenga en cuenta que cambiar el tipo de campo altera el esquema de la base de datos. Si el nuevo tipo de campo no es compatible con el anterior, o si contiene un esquema significativamente distinto, es posible que se pierdan datos. Por ello, se recomienda hacer una copia de seguridad de la base de datos antes de completar un cambio de tipo de campo."
+        },
+        "cc84c47ce264c6a27bd49ff004d4c555": {
+            "text": "Confirmar cambio de tipo de campo"
+        },
+        "c2311f219b7dc0a845a537a7a26fa8b3": {
+            "text": "Si está seguro de que desea cambiar el tipo de campo, marque la casilla siguiente y envíe este formulario."
+        },
+        "58425be3f17ffb9574fd3e5947653330": {
+            "text": "¿Mantener la configuración del campo?"
+        },
+        "7d912a6056deaad44add9eda5494d120": {
+            "text": "Marque esta casilla para conservar toda la configuración personalizada de este campo (de las pestañas Detalles y Entrada). Esto es recomendable si el nuevo tipo de campo tiene propiedades de configuración iguales o similares a las del tipo anterior. Sin embargo, también puede hacer que datos de configuración innecesarios o redundantes ocupen espacio en el campo. Siempre puede analizar esto más adelante desde: Avanzado > Comprobar datos del campo."
+        },
+        "c2fd10d6fa7d3e1e8bd7c83de24c4d95": {
+            "text": "Cambio de tipo de campo cancelado"
+        },
+        "b3dd3da27d2927b5c36e28d771388c7d": {
+            "text": "Tipo de campo cambiado"
+        },
+        "28eb476c70bc0a64840525602cc5ab69": {
+            "text": "Se requiere acceso de superusuario para importar campos."
+        },
+        "b9b9ac08c6bde335d1b5758d4dfcd1da": {
+            "text": "Eliminar el campo \"%1$s\" de la plantilla \"%2$s\""
+        },
+        "e84730e92daf0ff6f2ff21874c281f4e": {
+            "text": "Confirmar la eliminación del campo \"%1$s\" de la plantilla \"%2$s\""
+        },
+        "d3abfd9fce44bd366ad49c2614136c14": {
+            "text": "ADVERTENCIA: Esto provocará la eliminación permanente de los datos asociados al campo."
+        },
+        "c869dd452643fae1887833d527dc86d0": {
+            "text": "Esto también eliminará %d fila de datos."
+        },
+        "59da98ece56eec26f5f9edd6f051da0b": {
+            "text": "Esto también eliminará %d filas de datos."
+        },
+        "cdd2e54d443ebc672c6a53d756e682cd": {
+            "text": "Después de enviar, tenga paciencia, ya que esta operación puede tardar algún tiempo en completarse."
+        },
+        "501a7415f8881524421e7a19287a2c62": {
+            "text": "No parece haber ninguna fila de datos asociada con esta combinación de campo y plantilla"
+        },
+        "cbf08d0edf67562708d7ce679defc030": {
+            "text": "Marque la casilla para confirmar."
+        },
+        "4da66962948d7a922e24b9821417f14f": {
+            "text": "Plantilla: %s"
+        },
+        "8aa6cad0a41ed8f9776dd6a09805c5ae": {
+            "text": "Añadir el campo \"%1$s\" a la plantilla \"%2$s\""
+        },
+        "968c4c39df4617d7356ee14137658f3f": {
+            "text": "¿Dónde desea añadir \"%s\"?"
+        },
+        "6620d0d6ed9996e374e77091f72102be": {
+            "text": "Antes de %s"
+        },
+        "631a909b3eb785b8b3ae6d4d1a0ed886": {
+            "text": "Después de %s"
+        },
+        "57a9412e7a9b1f328ffef4cd468dabeb": {
+            "text": "Añadir como primer campo"
+        },
+        "c40f632e4b3c69bbd1af89f5c5f5c617": {
+            "text": "No añadir"
+        },
+        "7c88547fdcfb8db979ff8e01a8af3cab": {
+            "text": "Añadir o eliminar de plantilla(s)"
+        },
+        "c7d0e111bad6f0fd32c701944fb16475": {
+            "text": "Revise y ajuste o confirme sus cambios"
+        },
+        "368f6a2142a5d1f203ccd1a9bd8d974f": {
+            "text": "Campo \"%1$s\" añadido a la plantilla \"%2$s\" antes de \"%3$s\""
+        },
+        "43f591d56700e6bc6184a8457711d4ed": {
+            "text": "Campo \"%1$s\" añadido a la plantilla \"%2$s\" después de \"%3$s\""
+        },
+        "2dc7474fc7cd98da4c757c25d5acd451": {
+            "text": "Campo \"%1$s\" eliminado de la plantilla \"%2$s\""
+        },
+        "092a2d93903f42f67e257ba6fb82d6a2": {
+            "text": "Error al eliminar \"%1$s\" de la plantilla \"%2$s\""
+        },
+        "521c36a31c2762741cf0f8890cbe05e3": {
+            "text": "Activado"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Desactivado"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Todos"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[en blanco]"
+        },
+        "8db6f3dfa2f2e5da6a736ec49e54f6f9": {
+            "text": "Presentación/visibilidad del campo"
+        },
+        "722302e393e0ef80cae21af3a433fd64": {
+            "text": "Roles con permiso para ver este campo"
+        },
+        "7c5a8ae55e59746ba619775959127870": {
+            "text": "Roles con permiso para editar este campo"
+        },
+        "b1176bb4251df736f9046c88f2752937": {
+            "text": "Habilitar control de acceso"
+        },
+        "d8b6bdb4b7004ffa8118daf92c70085d": {
+            "text": "Eliminar control de acceso"
+        },
+        "4ed588740999fc9926706a97d3e6b3ff": {
+            "text": "Hacer que el valor del campo sea accesible desde la API aunque no sea visible"
+        },
+        "03161f60700feb1e18fcb34de842c31a": {
+            "text": "Hacer que el valor del campo NO sea accesible desde la API cuando no sea visible"
+        },
+        "23831f621c230fae228ca5bccd05b83e": {
+            "text": "Mostrar en el editor de páginas aunque no sea editable"
+        },
+        "7a3d219a780c47deeba29f396adfc6d0": {
+            "text": "Ocultar en el editor de páginas cuando no sea editable"
+        },
+        "7cdb55d0d84a64ee84c14621892d8e10": {
+            "text": "¿Volver a la lista de campos después de guardar un campo?"
+        },
+        "503eff76a9f0b3c0c78997aa4370e2f0": {
+            "text": "De forma predeterminada, permanecerá en el editor de campos después de guardar un campo. Si prefiere volver a la lista de campos, marque esta casilla."
+        }
+    }
+}

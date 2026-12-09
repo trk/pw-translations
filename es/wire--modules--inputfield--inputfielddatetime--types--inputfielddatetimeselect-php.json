@@ -1,0 +1,45 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/types/InputfieldDatetimeSelect.php",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--types--inputfielddatetimeselect-php",
+    "translations": {
+        "e45be5a84fb046a2901a141feca36774": {
+            "text": "Selectores separados para mes, día y año (y opcionalmente hora)"
+        },
+        "7cbb885aa1164b390a0bc050a64e1812": {
+            "text": "Mes"
+        },
+        "537c66b24ef5c83b7382cdc3f34885f2": {
+            "text": "Año"
+        },
+        "03727ac48595a24daed975559c944a44": {
+            "text": "Día"
+        },
+        "38d0bdaf4659579f129657667b2c9eca": {
+            "text": "La fecha no válida “%1$s” se cambió a “%2$s”"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        },
+        "8d7893980db01e78e3ca1cc8c9c5fdb2": {
+            "text": "(abreviado)"
+        },
+        "73a63277825cde533cd60a9f84349f20": {
+            "text": "Formato de selección de fecha a utilizar"
+        },
+        "f4b3993e8447bd72f668dd7b50c08475": {
+            "text": "Los nombres de los meses dependen del idioma y la configuración regional"
+        },
+        "01a0290039c2bbaa8b164a2f05e537a3": {
+            "text": "Formato de selección de hora a utilizar"
+        },
+        "d50069df39408c10d40fd64c39f501b6": {
+            "text": "Primer año seleccionable"
+        },
+        "99b44505fea9c1c1907b502024fa9dc8": {
+            "text": "Último año seleccionable"
+        },
+        "b5ca52e96e16f944580f12d90986d514": {
+            "text": "¿Limitar la selección a estos años?"
+        }
+    }
+}

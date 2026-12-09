@@ -1,0 +1,303 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelector/InputfieldSelector.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselector--inputfieldselector-module",
+    "translations": {
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Add Field",
+            "line": 207
+        },
+        "7acce3193127d4b71a6c2b140c22dc95": {
+            "text": "(1)",
+            "line": 213,
+            "comment": "group identifier"
+        },
+        "d81f0f02cd6a877358cde8fbdbad89a5": {
+            "text": "Y-m-d",
+            "line": 230,
+            "comment": "date format"
+        },
+        "dab4b1ae6ff4f4a6b0ae4a2ce2601794": {
+            "text": "yyyy-mm-dd",
+            "line": 231,
+            "comment": "date format placeholder (what users see)"
+        },
+        "1388e1432a93282ab487548dce4847d4": {
+            "text": "H:i",
+            "line": 232,
+            "comment": "time format"
+        },
+        "a5dc4a847828895f72a94ab5debe5c00": {
+            "text": "hh:mm",
+            "line": 233,
+            "comment": "time format placeholder (what users see)"
+        },
+        "f89b7999f24e670f71368f38ac517530": {
+            "text": "Not: %s",
+            "line": 380
+        },
+        "1bb628612045d3d012de22cb249f83fc": {
+            "text": "Ascending By",
+            "line": 399
+        },
+        "8ff3555e6aae7a100304c7b522bc350a": {
+            "text": "Descending By",
+            "line": 400
+        },
+        "9f9913233699a4b67524eaac55a5f973": {
+            "text": "Has",
+            "line": 401
+        },
+        "aaa93244710b294d585b015dbb9b0317": {
+            "text": "Does Not Have",
+            "line": 402
+        },
+        "78c143802119a85c9774c0459240085d": {
+            "text": "Is Empty",
+            "line": 403
+        },
+        "cbe0970a192d6df9999f4469f0854984": {
+            "text": "Is Not Empty",
+            "line": 404
+        },
+        "a61bbf7ad0ed153cb6c84fe3c8a9f2bb": {
+            "text": "Matches",
+            "line": 405
+        },
+        "9c52ccb297567646df342a0413de3b02": {
+            "text": "Does Not Match",
+            "line": 406
+        },
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Count",
+            "line": 469
+        },
+        "b3b60b7a5e7f9977461d42a94bf2c761": {
+            "text": "Created date",
+            "line": 474
+        },
+        "69d1da1f16cb2c86467b8ac7495acb25": {
+            "text": "Created by user",
+            "line": 479
+        },
+        "d7ba791417071ac5ec60f1cea2672faf": {
+            "text": "Custom (field=value)",
+            "line": 485
+        },
+        "c0272cbdf2353b9f2810944ae048b4a1": {
+            "text": "field=value",
+            "line": 487
+        },
+        "4b9c456267783c4e40e7da4a4a61e887": {
+            "text": "Has parent/ancestor",
+            "line": 491
+        },
+        "b718adec73e04ce3ec720dd11a06a308": {
+            "text": "ID",
+            "line": 496
+        },
+        "a4b7f1864cfdb47cd05b54eb10337506": {
+            "text": "Modified date",
+            "line": 501
+        },
+        "f5248dcc5755bb5124281da75c73b828": {
+            "text": "Modified by user",
+            "line": 506
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 512
+        },
+        "631e36e8090edcdfea8b0b6dfa4f75cc": {
+            "text": "Number of children",
+            "line": 518
+        },
+        "88464d864093c9ba9f6b6a4830398b7e": {
+            "text": "Children",
+            "line": 523,
+            "context": " children-with-subfield"
+        },
+        "d1a7ff19fe990b9467a4a64f01a09f4e": {
+            "text": "Parent",
+            "line": 527,
+            "context": "parent-only"
+        },
+        "8449d3ddcf7322067ea68d60a3098945": {
+            "text": "Parent",
+            "line": 533,
+            "context": " parent-with-subfield"
+        },
+        "72280ef3b155dee3c1a134b8184c08a5": {
+            "text": "Path/URL",
+            "line": 537
+        },
+        "4303f3a12b6405bb83d68a5438f1b6b8": {
+            "text": "Published date",
+            "line": 542
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Status",
+            "line": 547
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Hidden",
+            "line": 549,
+            "lines": [
+                549,
+                608
+            ]
+        },
+        "0774e163cd7df482edd2abd498189f8b": {
+            "text": "Unpublished",
+            "line": 550
+        },
+        "d0f2e5376298c880665077b565ffd7dd": {
+            "text": "Locked",
+            "line": 551
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Trash",
+            "line": 552
+        },
+        "9a438bd942f1f19e6a641028bcfb43ff": {
+            "text": "Temp",
+            "line": 553
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Template",
+            "line": 560
+        },
+        "d0e45878043844ffc41aac437e86b602": {
+            "text": "parent",
+            "line": 570
+        },
+        "f4d72a64acd8929c0cc9ed96a7a336cc": {
+            "text": "Include",
+            "line": 606
+        },
+        "765c9ab816a31bfd73ee87ce63960319": {
+            "text": "Hidden + Unpublished",
+            "line": 609
+        },
+        "b0db92ad2bbe61a11556a881e26ee82c": {
+            "text": "Hidden + Unpublished + Trash",
+            "line": 610
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "All",
+            "line": 611
+        },
+        "80d2677cf518f4d04320042f4ea6c146": {
+            "text": "Limit",
+            "line": 617
+        },
+        "6b46ae48421828d9973deec5fa9aa0c3": {
+            "text": "Sort",
+            "line": 622
+        },
+        "eff8a81807d9603beef4cfbf1943cf37": {
+            "text": "Selector counts are available to superusers only.",
+            "line": 793
+        },
+        "1a110fbdc786fe3100367f14c911a2da": {
+            "text": "(%d without limit)",
+            "line": 800
+        },
+        "b077806311238aeddd99b979570eb107": {
+            "text": "matches %d page",
+            "line": 803,
+            "plural": "singular"
+        },
+        "ea4311c5f366d55a9a6e38450d3bad9f": {
+            "text": "matches %d pages",
+            "line": 803,
+            "plural": "plural"
+        },
+        "1a2ecbf77cfe45069451c9954f74ea36": {
+            "text": "Pages that match your selector",
+            "line": 829
+        },
+        "a7dd12b1dab17d25467b0b0a4c8d4a92": {
+            "text": "show",
+            "line": 830
+        },
+        "ea66a0a3f3311a155d84ef03a56850ca": {
+            "text": "System fields",
+            "line": 912,
+            "context": "optgroup-label"
+        },
+        "b12aae296eaa3d0cb3191edcf8764117": {
+            "text": "Fields",
+            "line": 913,
+            "context": "optgroup-label"
+        },
+        "8a605787234086b5d0155715095a1c2a": {
+            "text": "Subfields",
+            "line": 914,
+            "context": "optgroup-label"
+        },
+        "997bf93bdd0a990a751b4b33749fb171": {
+            "text": "Fields matching same (1) item",
+            "line": 915,
+            "context": "optgroup-label"
+        },
+        "c3bd2ae49552f0fe2dd5927024fea5db": {
+            "text": "Modifiers",
+            "line": 916,
+            "context": "optgroup-label"
+        },
+        "700e1502327c4e2d38cef2f7c15b2f17": {
+            "text": "Adjustments",
+            "line": 917,
+            "context": "optgroup-label"
+        },
+        "befb04e123caaa28446ca8080a5fd836": {
+            "text": "Switch to field labels",
+            "line": 1029
+        },
+        "e3e67251cebf159d3549a0a91729605d": {
+            "text": "Switch to field names",
+            "line": 1030
+        },
+        "f0c49f49661670cb88d2fd060c4d6a68": {
+            "text": "Not Checked",
+            "line": 1410
+        },
+        "2627637e263ef687fa978b576580b8b1": {
+            "text": "Checked",
+            "line": 1411
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 1446
+        },
+        "ad666d19888133a3cebc428f7535f2af": {
+            "text": "Start typing...",
+            "line": 1460
+        },
+        "719cb425116d7d1c8b0c62c7064aaf9b": {
+            "text": "Check box to make this row OR rather than AND",
+            "line": 1499
+        },
+        "689202409e48743b914713f96d93947c": {
+            "text": "Value",
+            "line": 1548
+        },
+        "c7c76bcc877e95946d0158c1a0dd63a2": {
+            "text": "Match by ID (subselector)",
+            "line": 1659
+        },
+        "1d79542121869a6161bed167902ddc79": {
+            "text": "Each selector row above says: field must match value. These are called AND conditions. In cases where the same field or value appears in more than one row, an OR condition is possible. The presence of a checkbox at the end of the row indicates this. Check this box to make the row an OR condition rather than an AND condition.",
+            "line": 2101,
+            "comment": "Description of OR checkbox"
+        },
+        "63bfec5d508757f781c6e3aa5ca214b6": {
+            "text": "Selector Sandbox",
+            "line": 2254
+        },
+        "eae4975b49e9af4e0b024b1c44c7fe4f": {
+            "text": "This is here just in case you want to test out the functionality of this Inputfield.",
+            "line": 2255
+        }
+    }
+}

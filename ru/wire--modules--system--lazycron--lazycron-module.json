@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/System/LazyCron/LazyCron.module",
+    "textdomain": "wire--modules--system--lazycron--lazycron-module",
+    "translations": {
+        "2ffcab774025b23727162ab5003e9c2d": {
+            "text": "Только режим CLI (отключить запуск при HTTP-запросах)"
+        },
+        "16fba886aae60bb0ac8e54cfb3cbc99f": {
+            "text": "Для запуска из CLI используйте: `php index.php lazycron run`"
+        }
+    }
+}

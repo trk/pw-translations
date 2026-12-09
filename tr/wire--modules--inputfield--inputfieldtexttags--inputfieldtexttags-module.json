@@ -1,0 +1,135 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTextTags/InputfieldTextTags.module",
+    "textdomain": "wire--modules--inputfield--inputfieldtexttags--inputfieldtexttags-module",
+    "translations": {
+        "350efb22a387fd0b416e2835e7ddd4e8": {
+            "text": "Metin Etiketleri"
+        },
+        "28e1cc9b637fcfb04e136e18800240ff": {
+            "text": "Kullanıcının kendi etiketlerini girmesini veya önceden tanımlı etiketleri seçmesini sağlar."
+        },
+        "ec211f7c20af43e742bf2570c3cb84f9": {
+            "text": "Ekle"
+        },
+        "5ada8a9286e44da2221cd82e3ec857be": {
+            "text": "Geçersiz etiket değeri kaldırıldı: %s"
+        },
+        "fcf2ecb6c5c5991e49690fd12f0950dd": {
+            "text": "Seçilebilir seçenekler/etiketler kaynağı"
+        },
+        "a1d8d28cd17bc9713cb6d9bf779b1422": {
+            "text": "Burada belirtin"
+        },
+        "2d4026ab7ebafbc34d0c0cee4bc6a8f9": {
+            "text": "Belirttiğiniz URL adresinden yükle (AJAX)"
+        },
+        "6b1b91dab4876004505181d49ae7bc27": {
+            "text": "AJAX seçenekleri/sayfaları kullanılsın mı?"
+        },
+        "e793cb635b6f498edd8f78ecaa4f1cc3": {
+            "text": "Etkinleştirildiğinde otomatik tamamlama gibi çalışır; kullanıcı yazmaya başladığında eşleşen sayfalar için bir URL sorgulanır."
+        },
+        "26644aceea0417eed7cc9b89b5d217fe": {
+            "text": "Sorguyu gerçekleştirmek için ayrıca bir “Ajax URL” (“Evet” seçildiğinde aşağıda gösterilir) belirtmeniz gerekir. Çalışan örnek kod aşağıda yer almaktadır."
+        },
+        "113e5eb7479e4757efe217b2b4df3a9c": {
+            "text": "Etkinleştirilmediğinde tüm seçilebilir seçenekler çalışma zamanında yüklenir."
+        },
+        "860b7a69d838e2a510f79123bb657026": {
+            "text": "Seçilebilecek sayfa sayısı fazla olduğunda AJAX seçeneklerini/sayfalarını kullanmak yararlıdır."
+        },
+        "9cba2db480057b2c65e239915198a3bc": {
+            "text": "Seçilebilecek yüzlerce veya binlerce (ya da daha fazla) sayfa olduğunda bu yöntemi tercih edin."
+        },
+        "8d303ccb1721972ffbf890a84a24c7a5": {
+            "text": "Önceden tanımlı seçenekler/etiketler listesi"
+        },
+        "dcf387ef8e5f3f0bbd745b1855a2a9a5": {
+            "text": "Önceden tanımlı etiketleri her satıra 1 tane gelecek şekilde girin. Etiket için ayrı değer ve etiket tanımlamak isterseniz satırda `value=label` biçimini kullanın."
+        },
+        "b23854b10090d03184c424927a1c221f": {
+            "text": "Etiket değerleri aşağıda seçilen ayırıcıyı içeremez ancak etiket metinleri içerebilir."
+        },
+        "3f29cea14274476fd290ab2357acf53b": {
+            "text": "Her dil için ayrı etiket metni tanımlamak amacıyla, `value` (değer) aynı kalıp `label` (etiket) değişecek şekilde her dilde `value=label` biçiminde yeniden girin."
+        },
+        "863a617186799199c167888e3f858ed7": {
+            "text": "%2$s adresi için %1$s dosyasındaki URL işleyici örneği"
+        },
+        "0e3fd3cf510a091336f62cffa8fed928": {
+            "text": "Aşağıdaki örneği kullanmak istiyorsanız bu URL adresini kopyalayıp yukarıdaki alana yapıştırın."
+        },
+        "ae43497613e9bce166e79c93a3a3288f": {
+            "text": "Ajax URL"
+        },
+        "578b189f9605804a55dec2f726107836": {
+            "text": "Bir URL girdiğinizde, kullanıcı girdisiyle eşleşen öğeler için otomatik tamamlama biçiminde sorgulanır."
+        },
+        "3094591b42aeeae0f6f5743dd58ff360": {
+            "text": "Girilen URL içinde bir yerde `{q}` yer tutucusu bulunmalıdır; bu ifade kullanıcının yazdığı metinle değiştirilir."
+        },
+        "6de08d5e99d2f49b707fbe84bf2babc4": {
+            "text": "Tam bir http/https URL adresi veya göreli bir URL belirtebilirsiniz."
+        },
+        "b9b2836d05319756a7f9b1797166d2c5": {
+            "text": "Göreli bir URL (protokol/sunucu olmadan) belirtirseniz çalışma zamanında mevcut protokol, sunucu ve kök URL başına eklenir."
+        },
+        "3d68dddcd3aa8f6a61b89149dc3cd5ac": {
+            "text": "Ayrıca aşağıdaki örnekte gösterildiği gibi bir URL işleyici tanımlamanız gerekir."
+        },
+        "c55228ab9fb65392d44a1ad232555e5b": {
+            "text": "`%s` URL yolu yalnızca bir örnektir, dilediğiniz yolla değiştirebilirsiniz."
+        },
+        "61900119c9b2f987bb0f2784d219d460": {
+            "text": "Bu örnek etiket olarak kullanmak üzere sayfa başlıklarını bulur, ancak istediğiniz herhangi bir veri kaynağını kullanabilirsiniz."
+        },
+        "a4ead355e5bbbd25f264cae5a69d5d72": {
+            "text": "sayfa bulma seçicinizi buraya yazın"
+        },
+        "1505f61747adf41e94a27b064a284b40": {
+            "text": "“Seçilebilir sayfalar” veya “Etiket alanı” ayarlarınızı değiştirirseniz URL işleyici kodunuzu da buna göre güncellemeniz gerekeceğini lütfen unutmayın."
+        },
+        "6aa01c4fdc82ff85bc6299056ef15167": {
+            "text": "Ajax URL adresinizin bir yerinde “{q}” yer tutucusu bulunmalıdır."
+        },
+        "4c38a85c32ea7ee51ac917693c988269": {
+            "text": "Kullanıcının kendi etiketlerini girmesine izin verilsin mi?"
+        },
+        "f03041db1e5b27242c249d020d997331": {
+            "text": "Her seçimden sonra açılır liste kapatılsın mı?"
+        },
+        "e077077fcf3ef41f3ad162f4cc681209": {
+            "text": "(tek kelimeli etiketler için)"
+        },
+        "826be3095514fef3d79e6f899b887ecc": {
+            "text": "(çok kelimeli etiketler için)"
+        },
+        "dfb1a97826511d6e6732545b6e536bd5": {
+            "text": "Etiket ayırıcı"
+        },
+        "d511f8439ecde36647437fbba67a4394": {
+            "text": "Boşluk"
+        },
+        "58be47db9455679e6a44df2eff9c9fa6": {
+            "text": "Virgül"
+        },
+        "2ab1f3f893823298751fdf60b4e0365a": {
+            "text": "Dikey Çizgi (|)"
+        },
+        "4192f616db902e9df5391f247482d3b8": {
+            "text": "En fazla etiket/seçenek sayısı"
+        },
+        "66553e3b94c6fdf004b777c7e8187afd": {
+            "text": "Sınır olmaması için 0 girin veya kullanıcının seçebileceği ya da girebileceği en fazla seçenek/etiket sayısını belirtin."
+        },
+        "fd9b78d0ec0b8004cc27a0872e531698": {
+            "text": "1 girildiğinde girdi alanının metin kutusundan ziyade seçim kutusu gibi görüneceğini unutmayın."
+        },
+        "910370309c0af1e93df0ae98ff8cfe5a": {
+            "text": "Yer tutucu metin"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Alan boşken içinde görünen isteğe bağlı yer tutucu metin."
+        }
+    }
+}

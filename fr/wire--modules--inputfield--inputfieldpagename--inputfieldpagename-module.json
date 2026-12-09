@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageName/InputfieldPageName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagename--inputfieldpagename-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Nom"
+        },
+        "152cfcb2150e04c8533d86e9d7642b11": {
+            "text": "Toute combinaison de lettres (a-z), de chiffres (0-9), de tirets ou de tirets bas (sans espaces)."
+        },
+        "5e6587062568e96fc604e79a948a7460": {
+            "text": "La configuration des remplacements de caractères est désactivée car $config->pageNameCharset est défini sur UTF8."
+        },
+        "f48a4577939e2ab65867848e6b439a81": {
+            "text": "Remplacements de caractères"
+        },
+        "9d250aded0473671ec3f113407f9809c": {
+            "text": "Indiquez les remplacements qui s'effectueront lorsqu'un utilisateur saisit des caractères dans un champ de nom de page. Saisissez un remplacement par ligne au format clé=valeur. Autrement dit, sur chaque nouvelle ligne, indiquez le ou les caractères à remplacer suivis d'un signe égal « = » et du ou des caractères ASCII de remplacement."
+        },
+        "9bc6bf958fcb86296c17a2b2db2a00a6": {
+            "text": "La valeur de remplacement pour chacun doit comporter un ou plusieurs des caractères suivants : a-z, 0-9, tiret, tiret bas ou point."
+        }
+    }
+}

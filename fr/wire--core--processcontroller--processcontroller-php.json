@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/ProcessController/ProcessController.php",
+    "textdomain": "wire--core--processcontroller--processcontroller-php",
+    "translations": {
+        "31995c9b1f232566ef6f2a67f38c2bd0": {
+            "text": "Vous ne disposez pas de l'autorisation « %s »"
+        },
+        "6601d3519d05136fab89bdd02f4470dc": {
+            "text": "Vous n'avez pas l'autorisation d'exécuter ce processus"
+        }
+    }
+}

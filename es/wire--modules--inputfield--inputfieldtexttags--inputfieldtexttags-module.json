@@ -1,0 +1,135 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTextTags/InputfieldTextTags.module",
+    "textdomain": "wire--modules--inputfield--inputfieldtexttags--inputfieldtexttags-module",
+    "translations": {
+        "350efb22a387fd0b416e2835e7ddd4e8": {
+            "text": "Etiquetas de texto"
+        },
+        "28e1cc9b637fcfb04e136e18800240ff": {
+            "text": "Permite introducir etiquetas ingresadas por el usuario o seleccionar etiquetas predefinidas."
+        },
+        "ec211f7c20af43e742bf2570c3cb84f9": {
+            "text": "Añadir"
+        },
+        "5ada8a9286e44da2221cd82e3ec857be": {
+            "text": "Se eliminó el valor de etiqueta no válido: %s"
+        },
+        "fcf2ecb6c5c5991e49690fd12f0950dd": {
+            "text": "Origen de opciones/etiquetas seleccionables"
+        },
+        "a1d8d28cd17bc9713cb6d9bf779b1422": {
+            "text": "Especificarlas aquí"
+        },
+        "2d4026ab7ebafbc34d0c0cee4bc6a8f9": {
+            "text": "Cargar desde una URL especificada (ajax)"
+        },
+        "6b1b91dab4876004505181d49ae7bc27": {
+            "text": "¿Usar opciones/páginas mediante ajax?"
+        },
+        "e793cb635b6f498edd8f78ecaa4f1cc3": {
+            "text": "Cuando está habilitado, se comportará como un autocompletado donde el usuario empieza a escribir y consulta una URL para buscar páginas coincidentes."
+        },
+        "26644aceea0417eed7cc9b89b5d217fe": {
+            "text": "También deberá proporcionar una «URL de Ajax» (mostrada abajo al seleccionar «Sí») para realizar la consulta. Se incluye código de ejemplo funcional."
+        },
+        "113e5eb7479e4757efe217b2b4df3a9c": {
+            "text": "Cuando no está habilitado, todas las opciones seleccionables se cargarán en tiempo de ejecución."
+        },
+        "860b7a69d838e2a510f79123bb657026": {
+            "text": "Usar opciones/páginas mediante ajax es útil cuando la cantidad potencial de páginas seleccionables es grande."
+        },
+        "9cba2db480057b2c65e239915198a3bc": {
+            "text": "Considérelo cuando haya varios cientos o miles (o más) de páginas que puedan seleccionarse."
+        },
+        "8d303ccb1721972ffbf890a84a24c7a5": {
+            "text": "Lista de opciones/etiquetas predefinidas"
+        },
+        "dcf387ef8e5f3f0bbd745b1855a2a9a5": {
+            "text": "Introduzca etiquetas predefinidas, 1 por línea. Para definir un valor y una etiqueta separados para la etiqueta, especifique `value=label` en la línea."
+        },
+        "b23854b10090d03184c424927a1c221f": {
+            "text": "Las etiquetas no pueden contener el delimitador seleccionado abajo, pero los rótulos sí."
+        },
+        "3f29cea14274476fd290ab2357acf53b": {
+            "text": "Para definir rótulos separados por idioma, vuelva a introducir cada etiqueta `value=label` para cada idioma, donde el `value` sea el mismo en cada uno mientras que el `label` difiera."
+        },
+        "863a617186799199c167888e3f858ed7": {
+            "text": "Ejemplo de controlador de URL en el archivo %s para la URL %s"
+        },
+        "0e3fd3cf510a091336f62cffa8fed928": {
+            "text": "Copie y pegue esta URL en el campo superior si desea usar el ejemplo siguiente."
+        },
+        "ae43497613e9bce166e79c93a3a3288f": {
+            "text": "URL de Ajax"
+        },
+        "578b189f9605804a55dec2f726107836": {
+            "text": "Al introducir una URL, se consultará para obtener elementos que coincidan con lo que escriba el usuario mediante autocompletado."
+        },
+        "3094591b42aeeae0f6f5743dd58ff360": {
+            "text": "La URL indicada debe incluir en alguna parte el marcador `{q}`, que se reemplazará por el texto que escriba el usuario."
+        },
+        "6de08d5e99d2f49b707fbe84bf2babc4": {
+            "text": "Puede especificar una URL completa con http/https o una URL relativa."
+        },
+        "b9b2836d05319756a7f9b1797166d2c5": {
+            "text": "Si especifica una URL relativa (sin esquema ni host), se antepondrán el esquema, el host y la URL raíz actuales en tiempo de ejecución."
+        },
+        "3d68dddcd3aa8f6a61b89149dc3cd5ac": {
+            "text": "También deberá definir un controlador de URL como en el ejemplo que se muestra a continuación."
+        },
+        "c55228ab9fb65392d44a1ad232555e5b": {
+            "text": "La ruta de URL `%s` es solo un ejemplo; puede reemplazarla por la que prefiera."
+        },
+        "61900119c9b2f987bb0f2784d219d460": {
+            "text": "Este ejemplo busca títulos de páginas para usarlos como etiquetas, pero puede utilizar cualquier fuente de datos que desee."
+        },
+        "a4ead355e5bbbd25f264cae5a69d5d72": {
+            "text": "su selector de búsqueda de páginas aquí"
+        },
+        "1505f61747adf41e94a27b064a284b40": {
+            "text": "Tenga en cuenta que, si cambia los ajustes de “Páginas seleccionables” o “Campo de etiqueta”, también deberá actualizar el código de su controlador de URL."
+        },
+        "6aa01c4fdc82ff85bc6299056ef15167": {
+            "text": "El marcador “{q}” es obligatorio en alguna parte de su URL de Ajax."
+        },
+        "4c38a85c32ea7ee51ac917693c988269": {
+            "text": "¿Permitir que el usuario introduzca sus propias etiquetas?"
+        },
+        "f03041db1e5b27242c249d020d997331": {
+            "text": "¿Cerrar el desplegable después de cada selección?"
+        },
+        "e077077fcf3ef41f3ad162f4cc681209": {
+            "text": "(para etiquetas de una sola palabra)"
+        },
+        "826be3095514fef3d79e6f899b887ecc": {
+            "text": "(para etiquetas de varias palabras)"
+        },
+        "dfb1a97826511d6e6732545b6e536bd5": {
+            "text": "Delimitador de etiquetas"
+        },
+        "d511f8439ecde36647437fbba67a4394": {
+            "text": "Espacio"
+        },
+        "58be47db9455679e6a44df2eff9c9fa6": {
+            "text": "Coma"
+        },
+        "2ab1f3f893823298751fdf60b4e0365a": {
+            "text": "Barra vertical"
+        },
+        "4192f616db902e9df5391f247482d3b8": {
+            "text": "Máximo de etiquetas/opciones"
+        },
+        "66553e3b94c6fdf004b777c7e8187afd": {
+            "text": "Use 0 para no establecer límite o introduzca el número máximo de opciones o etiquetas que el usuario puede seleccionar o escribir."
+        },
+        "fd9b78d0ec0b8004cc27a0872e531698": {
+            "text": "Tenga en cuenta que introducir 1 hace que el campo parezca más un selector desplegable que un campo de texto."
+        },
+        "910370309c0af1e93df0ae98ff8cfe5a": {
+            "text": "Texto de marcador de posición"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Texto de marcador de posición opcional que aparece en el campo cuando está vacío."
+        }
+    }
+}

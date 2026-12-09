@@ -1,0 +1,158 @@
+{
+    "file": "wire/modules/Page/PageFrontEdit/PageFrontEditConfig.php",
+    "textdomain": "wire--modules--page--pagefrontedit--pagefronteditconfig-php",
+    "translations": {
+        "2e3924cdf708580effa1682a30cc024c": {
+            "text": "Before using front-end editing, please review the [front-end editing help](%s).",
+            "line": 26
+        },
+        "728f08c6a5722017ce7fb9747da7bac3": {
+            "text": "Inline editor settings",
+            "line": 41
+        },
+        "180efa8a9b1cfee25988715f7d673dbc": {
+            "text": "Option A: front-edit editable fields",
+            "line": 49
+        },
+        "6e8a63eb8616bdb680f111e0b1a5bea3": {
+            "text": "These text-based fields will become editable on the front-end, directly in the page, simply by checking the boxes below.",
+            "line": 51
+        },
+        "d0526ac74110f73ee2926fd2d650c4a9": {
+            "text": "**Be careful with this option:** If you are outputting the value of a field in more than one place on a page, you should instead use [Option B, C or D](https://processwire.com/api/modules/front-end-editing/).",
+            "line": 52
+        },
+        "78badcbc932189f3c876e9f2f55350cd": {
+            "text": "(not recommended)",
+            "line": 56
+        },
+        "f16845125537677cf6b52cc53b2e1ee7": {
+            "text": "Option A: editor scope",
+            "line": 65
+        },
+        "5fd733ebd21770ef2dff6a0382db2117": {
+            "text": "When the checked fields above are output, where should they be editable?",
+            "line": 66
+        },
+        "2fac3d64842df30df607c68da216acd7": {
+            "text": "Fields editable only if they are from the page being rendered (recommended)",
+            "line": 67
+        },
+        "aa27ca4492b42802705a21889bb9a27e": {
+            "text": "Fields editable regardless of page",
+            "line": 68
+        },
+        "8b0326c326b1dddbdc4bf7b3519c02f6": {
+            "text": "Save/cancel buttons",
+            "line": 74
+        },
+        "046d8235ad520c64afae23d7aaa4ffcc": {
+            "text": "Buttons location",
+            "line": 81
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Auto",
+            "line": 82
+        },
+        "a4d0d101d6a34bf80ffeee601c3ff84a": {
+            "text": "Top left",
+            "line": 83
+        },
+        "d3708546a929dfcf66eaeaba794486eb": {
+            "text": "Top right",
+            "line": 84
+        },
+        "b67554192c50f4f6a4c1bd4797f6c3f8": {
+            "text": "Bottom left",
+            "line": 85
+        },
+        "5968e3c37145f57587afcba727d2b120": {
+            "text": "Bottom right",
+            "line": 86
+        },
+        "61a4338583e41efc9ecde01cc622f21c": {
+            "text": "Buttons type",
+            "line": 93
+        },
+        "de39b6da18c671eec0524a2bfc0da0c2": {
+            "text": "Auto (icons and text for desktop, icons for touch devices)",
+            "line": 94
+        },
+        "fb8bc05d9bb7a27307aff0d799f995fd": {
+            "text": "Icons and text",
+            "line": 95
+        },
+        "e01d2e7e85c1522149ddd1abead1167f": {
+            "text": "Text only",
+            "line": 96
+        },
+        "bf1079a9cc453b4caaa03e1b4d3c41d7": {
+            "text": "Icons only",
+            "line": 97
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "More",
+            "line": 107
+        },
+        "fdf8ef9fa133d1852bef33c7c85144cb": {
+            "text": "There are a few different ways you can enable front-end editing for this field. Regardless of which option you choose, front-end editing will only appear when the user has appropriate permissions to the page and field.",
+            "line": 111
+        },
+        "4cb305eca1333573edc880819fc7c977": {
+            "text": "Required permissions are [page-edit](%s) and [page-edit-front](%s).",
+            "line": 112
+        },
+        "5e7f95d663a3711b9965a6fa8707ef6f": {
+            "text": "When a field is editable, hovering it shows a context mouse pointer rather than a regular pointer. To edit the field on the front-end, you must **double click** it.",
+            "line": 116
+        },
+        "17dc7a031f9540dbeb3cf9e10a7a1ebf": {
+            "text": "This option is not supported for this field.",
+            "line": 119
+        },
+        "5f858c76077c44036b1442243b30ac34": {
+            "text": "Option A: Automatic editing",
+            "line": 123
+        },
+        "88dad1b60aca7105bd5e7e185fa221ec": {
+            "text": "When the formatted value of the field is retrieved from a $page, it will be editable without you having to write any markup/code for it. This is assuming the user has permission to edit it.",
+            "line": 128
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Configure",
+            "line": 133
+        },
+        "c214147662040e46e52c3cd0006a1122": {
+            "text": "This option is currently ENABLED for this field.",
+            "line": 135
+        },
+        "c4755719068ffa0049bab373cee32aef": {
+            "text": "Option B: API method call",
+            "line": 144
+        },
+        "b4da834069eb28c98cdf74c0dd7179d3": {
+            "text": "Use $page->edit(\"%s\"); rather than $page->%s; when you want to output the value.",
+            "line": 158
+        },
+        "a88ea479a9d66a019262dbfd5b4879b7": {
+            "text": "Any of the following syntax options are supported (choose one). The \"1001\" may be any page ID or path, and the \"...\" may be any markup or code, typically where you output your field value.",
+            "line": 167
+        },
+        "48f403566075715027bd7fc9e1902cbc": {
+            "text": "Option C: Add HTML edit tags to create an editable region",
+            "line": 170
+        },
+        "ee885b8843c6c111129d0eaca536bbbe": {
+            "text": "Option D: Add HTML edit attributes to existing markup tag to create editable region",
+            "line": 182
+        },
+        "0e060a7eca98daf0e3c2e5280319e907": {
+            "text": "The div tag shown below may be any existing HTML tag that wraps your editable region.",
+            "line": 184
+        },
+        "5c23fae6f3e37e699b6663a4fa6dbf08": {
+            "text": "Note that when using edit attributes, the modal editor is always used. All the other options will use the inline editor when supported.",
+            "line": 190
+        }
+    }
+}

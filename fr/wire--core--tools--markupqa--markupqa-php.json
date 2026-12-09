@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Tools/MarkupQA/MarkupQA.php",
+    "textdomain": "wire--core--tools--markupqa--markupqa-php",
+    "translations": {
+        "2c8c8cc955bc953e099536d83ba3f9be": {
+            "text": "il est dans la corbeille"
+        },
+        "246a94be559f0335084685fddb9debf3": {
+            "text": "pointe vers l'administration"
+        },
+        "bb07bf84b3c2188ebdc8883e128685f8": {
+            "text": "Impossible de résoudre le lien sur la page %1$s dans le champ « %2$s » : %3$s"
+        },
+        "82767b749996ed727738e156e277919f": {
+            "text": "Variante d'image recréée"
+        },
+        "e7f0084e8dc972e4cd7d238f17f5cbce": {
+            "text": "Impossible de recréer la variante d'image"
+        }
+    }
+}

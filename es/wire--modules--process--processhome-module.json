@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Process/ProcessHome.module",
+    "textdomain": "wire--modules--process--processhome-module",
+    "translations": {
+        "56cc559d234df2ffabc88b8926592264": {
+            "text": "Inicio de administración"
+        },
+        "3555f18b32d499274ee3fcfb73c15558": {
+            "text": "Actúa como Proceso marcador de posición para la raíz de administración. Garantiza el control de flujo adecuado tras iniciar sesión."
+        }
+    }
+}

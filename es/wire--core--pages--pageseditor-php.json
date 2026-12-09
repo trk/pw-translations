@@ -1,0 +1,27 @@
+{
+    "file": "wire/core/Pages/PagesEditor.php",
+    "textdomain": "wire--core--pages--pageseditor-php",
+    "translations": {
+        "9ba12390dc16d0bb6b897e136830b4e4": {
+            "text": "Página sin título"
+        },
+        "659a129a2ef73cd3628cdb82dd2ecfb7": {
+            "text": "La página que utiliza la plantilla “%s” no se puede mover."
+        },
+        "de2497c4afe885df1cae702f984bc35d": {
+            "text": "La página superior seleccionada “%1$s” utiliza la plantilla “%2$s”, que no permite subpáginas."
+        },
+        "054467106726884f49f1059fa63c12a7": {
+            "text": "No se puede mover “%1$s” porque la plantilla “%2$s” utilizada por la página “%3$s” no permite subpáginas que utilicen la plantilla “%4$s”."
+        },
+        "39f8623f438de062026d1508751a5e3d": {
+            "text": "No se puede mover “%1$s” porque la plantilla “%2$s” utilizada por la nueva página superior “%3$s” no está permitida por la plantilla de la página movida “%4$s”."
+        },
+        "f99ff7a362ba2a69eb85a3e3f2bfe1e4": {
+            "text": "La página superior seleccionada “%1$s” ya tiene una página llamada “%2$s”."
+        },
+        "f7b20059533e8267e92eecda0b6eee8e": {
+            "text": "Error al guardar el campo \"%s\""
+        }
+    }
+}

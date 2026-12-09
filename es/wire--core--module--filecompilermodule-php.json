@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/Module/FileCompilerModule.php",
+    "textdomain": "wire--core--module--filecompilermodule-php",
+    "translations": {
+        "e774dc32721ed4babc1996a83868058f": {
+            "text": "Orden en tiempo de ejecución"
+        },
+        "26ca6e7fb5ade62330c73e93dc083cab": {
+            "text": "Orden en que se ejecuta este módulo en relación con otros módulos FileCompiler. Los números más bajos se ejecutan primero."
+        }
+    }
+}

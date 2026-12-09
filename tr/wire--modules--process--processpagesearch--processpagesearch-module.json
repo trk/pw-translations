@@ -1,0 +1,117 @@
+{
+    "file": "wire/modules/Process/ProcessPageSearch/ProcessPageSearch.module",
+    "textdomain": "wire--modules--process--processpagesearch--processpagesearch-module",
+    "translations": {
+        "4ecb0055aa1e66535afeaf6093585618": {
+            "text": "Arama"
+        },
+        "1da914fe3f639d8b3d977a006d2b0c69": {
+            "text": "Şu seçici ile %1$d sayfa bulundu: %2$s"
+        },
+        "dc87414810d43e27f63b89feabadc943": {
+            "text": "Şu seçici ile %1$d sayfa bulundu: %2$s"
+        },
+        "2c44229630ad7e2758a89bd14435a31b": {
+            "text": "Arama belirtilmedi"
+        },
+        "f802f85dd1eb6a1b3fb0591c682807e9": {
+            "text": "Şu alanlarda ara:"
+        },
+        "52b9d143876d2754dd01be52587b1de8": {
+            "text": "Arama türü:"
+        },
+        "75ecaaafd1f677d07360709be6528768": {
+            "text": "Aranacak ifade:"
+        },
+        "9e230fa5487a0172264f31c0a1b08b61": {
+            "text": "Şablonla sınırla:"
+        },
+        "6f9d01a14011f05fffe48559583fc609": {
+            "text": "Sıralama ölçütü:"
+        },
+        "fa4e2f0cea3ceef82c840df64fecb9e4": {
+            "text": "Ters sıralansın mı?"
+        },
+        "1e9c565e43a1f652a2718003bbad887e": {
+            "text": "Gösterilecek alanlar:"
+        },
+        "d27c07f4c0dd15e39cedd91c19cb279f": {
+            "text": "Ara"
+        },
+        "b4805a9af05d82889758dda70003cfc6": {
+            "text": "Arama Seçenekleri"
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Gelişmiş"
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "düzenle"
+        },
+        "8aa55d906b86496efeb66b0eae7d75ce": {
+            "text": "Sayfalar"
+        },
+        "03164877c3d4b788308e3fbfe3199751": {
+            "text": "Yönetim canlı araması"
+        },
+        "d1032e06eff58a781d56ae06b0ebeb85": {
+            "text": "Arama sırası"
+        },
+        "e8159c4a91a92ac26a6c03ef7aaf6dac": {
+            "text": "Bunlar yönetim canlı araması sırasında gerçekleştirilecek arama türleridir."
+        },
+        "e6325f7d83769dd875f667c2dbcd5fd7": {
+            "text": "Arama sonuçlarının listelenmesini istediğiniz sıraya göre sürükleyin."
+        },
+        "94d8d93a863e2724dc409c7b5771bf76": {
+            "text": "(hariç tutuldu)"
+        },
+        "8cf4111a5e458360994845128c2b07b3": {
+            "text": "Hariç tutulacak arama türleri"
+        },
+        "fbb4e524dc820fa07f82c23211611ad9": {
+            "text": "Canlı aramadan hariç tutmak istediğiniz arama türlerini seçin. Bunlar sıkça aramanız gerekmeyen türler olabilir."
+        },
+        "cee52fb451f657b046988a3535ad9fad": {
+            "text": "Ne kadar çok tür hariç tutulursa canlı arama o kadar hızlı çalışır."
+        },
+        "1b803e4573be96837e8a286f9ba111c4": {
+            "text": "Seçilen türler, aramada özellikle belirtildiğinde yine de aranabilir."
+        },
+        "5b2201bc8bf61333c472ab98b9f3b2c3": {
+            "text": "Örneğin “trash” türünü hariç tutsanız bile, aramanızın başına “trash=hello” gibi “trash=” öneki ekleyerek bu türde arama yapabilirsiniz."
+        },
+        "608da9c856f25abd4d2a774f9c5aa9a0": {
+            "text": "(sayfalar türü için ayarlar)"
+        },
+        "e1eee8c1f21fe51aa15f3006cd6419f4": {
+            "text": "Aranacak sayfa alanları"
+        },
+        "14521e8e790db172e8c476f9d77291c0": {
+            "text": "Bu ayar yalnızca “pages” (sayfalar) ve “trash” (çöp kutusu) arama sonuçları için geçerlidir."
+        },
+        "4f745aea666e6efcb5ff18f1d9275693": {
+            "text": "Canlı aramanın hızlı çalışmasını sağlamak için bunu en fazla 1 veya 2 alanla sınırlamanızı öneririz. Genellikle yalnızca “title” alanını aramanız yeterlidir."
+        },
+        "719994663f2fff9ce4cd0935acc6c6a5": {
+            "text": "Kullanıcı arama kutusunda “enter” tuşuna bastığında aranacak sayfa alanları"
+        },
+        "50570447523d04b47c7c79f8c135a3ae": {
+            "text": "Bu genellikle yukarıdakiyle aynıdır, ancak ek alanlar da eklemek isteyebilirsiniz."
+        },
+        "72dc6e522da22345e91fd3dde26d792e": {
+            "text": "Örneğin yalnızca “title” alanında arama yapmak yerine “body” alanında da arama yapmak isteyebilirsiniz."
+        },
+        "f9702fc01ddd6b314fe6d74ac54995b6": {
+            "text": "Tek kelimelik ve kısmi kelime aramaları için varsayılan arama operatörü"
+        },
+        "bbeff731bf48359f60959f600e6240c2": {
+            "text": "Çok kelimeli (ifade) aramalar için varsayılan arama operatörü"
+        },
+        "2d29cf36f3ebbd5bab570d70070e5102": {
+            "text": "Arama sonuçlarında gösterilecek varsayılan alan adları"
+        },
+        "6cfd6f09104bdac467bb40624aae4e9c": {
+            "text": "Birden fazla alan belirtiyorsanız her birini boşlukla ayırın."
+        }
+    }
+}

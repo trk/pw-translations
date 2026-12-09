@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportPageNames.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportpagenames-module",
+    "translations": {
+        "ae739a236065a45c64ad51aacb19498c": {
+            "text": "Aktiv?"
+        },
+        "d5af3f8c985a3592422462cce67bc86c": {
+            "text": "Eine gleichgeordnete Seite (id=%1$d) verwendet bereits den Namen \"%2$s\" für die Sprache: %3$s"
+        },
+        "35b837a5674ea74e192fc0fa8b68f46c": {
+            "text": "Seitenzahl-Präfix für die Seitennummerierung"
+        },
+        "68d765216e3092d42524f9f6f14ce93c": {
+            "text": "Die Seitenzahl wird in URLs mit Seitennummerierung für diese Sprache an dieses Wort angehängt. Wenn nichts angegeben ist, wird \"%s\" verwendet."
+        },
+        "5b5fec43bb1313c56d2e944d9567cd96": {
+            "text": "Entspricht die Startseiten-URL der Standardsprache der Stamm-URL?"
+        },
+        "6fbae724946d15c837d8d88af35ed18c": {
+            "text": "Wählen Sie **Ja**, wenn die Startseite Ihrer Standardsprache über die Stamm-URL **/** ausgeliefert werden soll (empfohlen). Wählen Sie **Nein**, wenn Ihre Stamm-URL eine Weiterleitung auf **/name/** durchführen soll (wobei /name/ der Name Ihrer Startseite in der Standardsprache ist)."
+        },
+        "fccde8e7592dffb93fe985bc462771c0": {
+            "text": "Diese Einstellung betrifft nur das Verhalten der Startseite. Wenn Sie Nein wählen, müssen Sie außerdem sicherstellen, dass für Ihre Startseite ein Name in der Standardsprache festgelegt ist."
+        },
+        "ff88cd079dc8d2fb836b8807f5d266a4": {
+            "text": "Ja – Stamm-URL liefert die Startseite der Standardsprache aus (empfohlen)"
+        },
+        "f1bd84fbcee1b287fe538f7df1cbd700": {
+            "text": "Nein – Stamm-URL führt eine Weiterleitung durch auf: /name/"
+        },
+        "47a71e39bf348953dfdfb22317c3e29c": {
+            "text": "Verhalten, wenn die Seite in der angeforderten Sprache nicht verfügbar ist (jedoch in der Standardsprache)"
+        },
+        "fdee766baf806159afbcd542efbe9b3d": {
+            "text": "Diese Einstellung gilt nicht, wenn die Seite vom Benutzer bearbeitet werden kann, da sie dann immer zu Vorschauzwecken verfügbar ist."
+        },
+        "34529e0f7f3dd583b0aed3b8a46bff6e": {
+            "text": "Einen 404-Fehler (Seite nicht gefunden) auslösen – Standardverhalten"
+        },
+        "395c201c2729d5c7c5e9c1c6cbc2889b": {
+            "text": "Darstellung für diese Sprache trotzdem zulassen (bei direktem Aufruf über die URL)"
+        },
+        "ac7c3f2fbc9e8f4fa1d719d6319ee58b": {
+            "text": "Eine 301-Weiterleitung (dauerhaft) auf die Seite in der Standardsprache durchführen"
+        },
+        "483bb77bebead8ed45f75192b8ea3d78": {
+            "text": "Eine 302-Weiterleitung (temporär) auf die Seite in der Standardsprache durchführen"
+        }
+    }
+}

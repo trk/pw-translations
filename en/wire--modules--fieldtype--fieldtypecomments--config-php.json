@@ -1,0 +1,307 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--config-php",
+    "translations": {
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 18
+        },
+        "b39a035a995fc6597c8eb942210d1527": {
+            "text": "Behavior",
+            "line": 22
+        },
+        "0c6e8a761530efc7ecfe773a5b5a6f7e": {
+            "text": "None - Comments posted immediately",
+            "line": 30
+        },
+        "4f214f3246f03a94773427de4f2e7699": {
+            "text": "All - All comments must be approved by user with page edit access",
+            "line": 31
+        },
+        "d3a76eec189143c6945282d37bd81bb5": {
+            "text": "Only New - Only comments from users without prior approved comments require approval",
+            "line": 32
+        },
+        "c98106d2a3b2a0a14016f73894f59d10": {
+            "text": "Comment moderation",
+            "line": 34
+        },
+        "18800239150e923984ade45f5e961fbd": {
+            "text": "This determines when a newly posted comment will appear on your site.",
+            "line": 35
+        },
+        "b7f00c1afdf69f32c12c300c02ac1da7": {
+            "text": "Redirect after comment post?",
+            "line": 44
+        },
+        "cea2870f162b18b9ab95c8c84da6d05a": {
+            "text": "When checked, ProcessWire will issue a redirect after the comment is posted in order to prevent double submissions. Recommended.",
+            "line": 45
+        },
+        "e90234905413e689d67361b8f618b63f": {
+            "text": "Quiet save?",
+            "line": 55
+        },
+        "d2c1e7bd67d4253ff76376ed718cf94f": {
+            "text": "When checked, the page modification time and user will not be updated when a comment is added.",
+            "line": 57
+        },
+        "152cae5f743b4ea655ef70fab6684593": {
+            "text": "Notification Type",
+            "line": 64
+        },
+        "1df95d9b624496ecb2f4158676c98825": {
+            "text": "Do not send notifications",
+            "line": 65
+        },
+        "eac16a1e6e640d0fd649262cc154287d": {
+            "text": "Send notifications to specific email address",
+            "line": 66
+        },
+        "56c6193a67167dcdd8befdc1cf3f7958": {
+            "text": "Send notifications to user that created the page",
+            "line": 67
+        },
+        "176686fd5ea38cce85007c58bc91861a": {
+            "text": "Send notifications to specific user",
+            "line": 68
+        },
+        "a274f4d4670213a9045ce258c6c56b80": {
+            "text": "Notifications",
+            "line": 77
+        },
+        "e3b1a956fff16a2f9b781479bcbea925": {
+            "text": "Admin notification email",
+            "line": 86
+        },
+        "f895a3cb718c7d7cacdf08e19c72a19b": {
+            "text": "E-mail address to be notified when a new comment is posted. Separate multiple email addresses with commas or spaces.",
+            "line": 87
+        },
+        "e793b132f67e3437dae254ad00e2cc48": {
+            "text": "Users receiving this email will have the ability to approve or deny posts directly from links in the email.",
+            "line": 88
+        },
+        "abf48974ca61ec74f073f2359c29da03": {
+            "text": "In addition to (or instead of) email addresses, you may also use one or more of the following:",
+            "line": 90
+        },
+        "d0ffa91c19a6c97eac905834065a48a4": {
+            "text": "1. Enter **user:karen** to email a specific user, replacing \"karen\" with the name of the actual user.",
+            "line": 91
+        },
+        "e703c4cbaf0b1030f389f7a3f4c91f34": {
+            "text": "2. Enter **field:email** to pull the email from a field on the page, replacing \"email\" with name of field containing email address.",
+            "line": 92
+        },
+        "0cf8830f9d1aaf42ad9e178f9af4f3d0": {
+            "text": "3. Enter **123:email** to pull the email from an given page ID and field name, replacing \"123\" with the page ID and \"email\" with name of field containing email address.",
+            "line": 93
+        },
+        "be4676f05d7147b99e5addd2b27b6889": {
+            "text": "4. Enter **/path/to/page:email** to pull the email from an given page path and field name, replacing \"/path/to/page\" with the page path and \"email\" with name of field containing email address.",
+            "line": 94
+        },
+        "f6fdd0b4b152fc4fb6fa144eb7718873": {
+            "text": "Notifications from email",
+            "line": 102
+        },
+        "a5356041796dfb51e1131f9557cf7225": {
+            "text": "Optional e-mail address that notifications will appear from. Leave blank to use the default server email.",
+            "line": 103
+        },
+        "0ad4c8b2b43eb0c8cfa21dd7571401b5": {
+            "text": "Send e-mail notification on spam?",
+            "line": 113
+        },
+        "ec8fbd0794fa6fafb9061431f9bffa03": {
+            "text": "When checked, ProcessWire will still send you an e-mail notification even if the message is identified as spam.",
+            "line": 114
+        },
+        "031de71d8bede5de985c354bbd23cdc6": {
+            "text": "Allow commenter e-mail notifications?",
+            "line": 122
+        },
+        "dc8c7869896eed885ca7b7cc73de8e0a": {
+            "text": "This option enables anyone that posts a comment to receive email notifications of new comments.",
+            "line": 123
+        },
+        "0ad051f48ed2ca988a4b60689eb13ad5": {
+            "text": "Users can receive email notifications of replies to their comment only",
+            "line": 125
+        },
+        "4795eaf7300ae848d67ca8c64cfa357f": {
+            "text": "Users can receive email notifications for all new comments on the page",
+            "line": 126
+        },
+        "13bf9d7a10643fcd246e4c242499f945": {
+            "text": "Allow comment text in notifications?",
+            "line": 137
+        },
+        "898ded7b2375a02a2642e39971e59cd3": {
+            "text": "When checked, the entire comment text will also appear in the notification emails, rather than just a link to it.",
+            "line": 138
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam",
+            "line": 147
+        },
+        "694c233e3c1cf5b97224bd5fcbebb340": {
+            "text": "Use Akismet Spam Filter Service?",
+            "line": 157
+        },
+        "13df57b389c6175fd742098a67385895": {
+            "text": "This service will automatically identify most spam. Before using it, please ensure that you have entered an Akismet API key under Modules > Comment Filter: Akismet.",
+            "line": 158
+        },
+        "bf31492fe5d4821b483bc7cb8cfe07a3": {
+            "text": "Number of days after which to delete spam",
+            "line": 169
+        },
+        "72fe450a750c9f11bf0531e5395e6e75": {
+            "text": "After the number of days indicated, spam will be automatically deleted.",
+            "line": 170
+        },
+        "29c2c02a361c9d7028472e5d92cd4a54": {
+            "text": "Output",
+            "line": 178
+        },
+        "9e6530a34353d7610fd5455767b28df4": {
+            "text": "Reply depth",
+            "line": 187
+        },
+        "1f33bbe656fa140ce52347fb0af13a18": {
+            "text": "Specify 0 for traditional flat chronological comments. For threaded comments (replies appear with comment being replied to) specify the maximum depth allowed for replies (0 to 4 recommended).",
+            "line": 188
+        },
+        "9bf3d3d959883d38b84f1990340bff84": {
+            "text": "Sort newest to oldest?",
+            "line": 198
+        },
+        "0c9743be855a9e62ab36d4d4eb321932": {
+            "text": "By default, comments will sort chronologically (oldest to newest). To reverse that behavior check this box.",
+            "line": 199
+        },
+        "cba07fe99979c9f01d9c61a39aae3045": {
+            "text": "Use website field in comment form?",
+            "line": 209
+        },
+        "bb28b3686215b773129c8259cf0e6525": {
+            "text": "When checked, the comment submission form will also include a website field.",
+            "line": 210
+        },
+        "b3dc4b8696a26f0852afc3df1785ce24": {
+            "text": "Date/time format (for comment list)",
+            "line": 219
+        },
+        "d8b14b9294abd99cef7ccd468f92282e": {
+            "text": "Enter the date/time format you want the default comment list output to use.",
+            "line": 221
+        },
+        "033acb4cf2bad26f8dc0a9263c3bbe40": {
+            "text": "May be a PHP [date](%s) or [strftime](%s) format.",
+            "line": 223
+        },
+        "9b627919cf0a2a80c2feaa17bac8f299": {
+            "text": "May also be \"relative\" for relative date format.",
+            "line": 227
+        },
+        "9fbc91b8ace5ac4afdc754d6d81d1f28": {
+            "text": "Allow comment voting?",
+            "line": 235
+        },
+        "3ffa920a9c00477904f187e62f9d8582": {
+            "text": "Comment voting enables visitors to upvote and/or downvote comments. Vote counts are displayed alongside each comment. Only one upvote and/or downvote is allowed per comment, per IP address, per hour.",
+            "line": 236
+        },
+        "2d020e5cbf014a734c83323e430afce0": {
+            "text": "Voting off",
+            "line": 237
+        },
+        "e344d6ca196c888a521047effab607b3": {
+            "text": "Allow upvoting",
+            "line": 238
+        },
+        "3404fab8f99ccde53b123699711e6b6c": {
+            "text": "Allow upvoting and downvoting",
+            "line": 239
+        },
+        "40e8db84e220fe9c816eb334d1b42a70": {
+            "text": "Use stars rating?",
+            "line": 248
+        },
+        "00837cdf48d92331ec9c355847ed9ef5": {
+            "text": "Star ratings enable the commenter to rate the subject they are commenting on, using a scale of 1 to 5 stars.",
+            "line": 249
+        },
+        "924daa0b046449bd4fb99af3c97b5f2b": {
+            "text": "To change default star used for output (HTML is okay too):",
+            "line": 250
+        },
+        "1f2f44c370f66e4d06d25042e93e39c1": {
+            "text": "Disabled",
+            "line": 251,
+            "context": "star-rating"
+        },
+        "359310b90581d6b9baa3cdccc10607b2": {
+            "text": "Yes (star rating optional)",
+            "line": 252
+        },
+        "806e88271605e15a20e9d6d47673f42e": {
+            "text": "Yes (star rating required)",
+            "line": 253
+        },
+        "b70aad8c6cb77fde247be00630d7f5ef": {
+            "text": "G: Suitable for display on all websites with any audience type.",
+            "line": 263
+        },
+        "8e25a98f71c3244890fa8ecf2230fe18": {
+            "text": "PG: May contain rude gestures, provocatively dressed individuals, the lesser swear words, or mild violence.",
+            "line": 264
+        },
+        "2900074213d129e33d5d4b6e74076f29": {
+            "text": "R: May contain such things as harsh profanity, intense violence, nudity, or hard drug use.",
+            "line": 265
+        },
+        "043cab853d189bb505d101c3c7ab3176": {
+            "text": "X: May contain hardcore sexual imagery or extremely disturbing violence.",
+            "line": 266
+        },
+        "a4949d12f429ca4af2feb4e30c1e84e4": {
+            "text": "Use Gravatar?",
+            "line": 268
+        },
+        "c5fce56aee82d2bc007cbf213998945b": {
+            "text": "This service provides an avatar image with each comment (unique to the email address). To enable, select the maximum gravatar rating. These are the same as movie ratings, where G is the most family friendly and X is not.",
+            "line": 269
+        },
+        "e9f6051c655ca4a6773af3f2d8458815": {
+            "text": "Rating descriptions provided by [Gravatar](https://en.gravatar.com/site/implement/images/).",
+            "line": 270
+        },
+        "b672f52ade975e864ae6b58722c03689": {
+            "text": "Implementation",
+            "line": 277
+        },
+        "309ccca9b8ae5408ee15a28c2bd2c9c2": {
+            "text": "This section is here to help you get started with outputting comments on the front-end of your site. Everything here is optional.",
+            "line": 279
+        },
+        "c0cf19f012781de14679b0d857fe4cbd": {
+            "text": "If using a cache for output, configure it to bypass the cache when the GET variable \"comment_success\" is present.",
+            "line": 280
+        },
+        "e2ee73419f58949b9fdfb97f23a8a6ac": {
+            "text": "PHP code to output comments",
+            "line": 285
+        },
+        "2b961475041b8a085eae4ed1a597f76a": {
+            "text": "CSS for front-end comments output",
+            "line": 294
+        },
+        "4a08db526853d7aa35400a97c968e60d": {
+            "text": "JS for front-end comments output",
+            "line": 305
+        }
+    }
+}

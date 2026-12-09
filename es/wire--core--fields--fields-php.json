@@ -1,0 +1,18 @@
+{
+    "file": "wire/core/Fields/Fields.php",
+    "textdomain": "wire--core--fields--fields-php",
+    "translations": {
+        "e1658097cf747de4696d2515e2e8b9a0": {
+            "text": "página por página"
+        },
+        "68d1cb3da7a618bf1997d9d5149ae24a": {
+            "text": "consulta única"
+        },
+        "95174709ea432bbeb2a0ec8d9862b8a5": {
+            "text": "Se eliminaron los datos del campo \"%1$s\" en %2$d fila(s) de %3$d página(s) que usan la plantilla \"%4$s\"."
+        },
+        "f9de29a177673a5d7f9bfe31fb3d94f3": {
+            "text": "Error al eliminar los datos del campo \"%1$s\", %2$d fila(s), %3$d página(s) que usan la plantilla \"%4$s\"."
+        }
+    }
+}

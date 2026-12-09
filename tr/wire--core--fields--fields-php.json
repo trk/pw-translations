@@ -1,0 +1,18 @@
+{
+    "file": "wire/core/Fields/Fields.php",
+    "textdomain": "wire--core--fields--fields-php",
+    "translations": {
+        "e1658097cf747de4696d2515e2e8b9a0": {
+            "text": "sayfa sayfa"
+        },
+        "68d1cb3da7a618bf1997d9d5149ae24a": {
+            "text": "tek sorgu"
+        },
+        "95174709ea432bbeb2a0ec8d9862b8a5": {
+            "text": "\"%4$s\" şablonunu kullanan %3$d sayfadaki %2$d satırdan \"%1$s\" alanı verileri silindi."
+        },
+        "f9de29a177673a5d7f9bfe31fb3d94f3": {
+            "text": "\"%4$s\" şablonunu kullanan %3$d sayfadaki %2$d satırdan \"%1$s\" alanı verileri silinirken hata oluştu."
+        }
+    }
+}

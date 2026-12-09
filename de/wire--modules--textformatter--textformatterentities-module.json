@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterEntities.module",
+    "textdomain": "wire--modules--textformatter--textformatterentities-module",
+    "translations": {
+        "895d280780a54e8c5561dea1f6a4b34d": {
+            "text": "HTML-Entitäten-Kodierer (htmlspecialchars)"
+        },
+        "9bb1720cc990c910fd69b4b3690cfbce": {
+            "text": "Kodiert kaufmännische Und-Zeichen, einfache und doppelte Anführungszeichen sowie Größer-als-/Kleiner-als-Zeichen als Entitäten mittels htmlspecialchars(str, ENT_QUOTES). Es wird empfohlen, dies für alle Text- und Textbereichsfelder zu verwenden, außer bei Feldern mit Rich-Text-Editor oder einer Auszeichnungssprache wie Markdown."
+        }
+    }
+}

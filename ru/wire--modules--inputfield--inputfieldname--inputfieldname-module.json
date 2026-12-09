@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldName/InputfieldName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldname--inputfieldname-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Имя"
+        },
+        "e5e43bcb90e7ae502c28ecb1089b3aa7": {
+            "text": "Текстовое поле с проверкой по правилам системного имени ProcessWire"
+        },
+        "a04db16158cda2989364540920140f87": {
+            "text": "Латинские буквы, цифры, подчёркивания, дефисы и точки. Пробелы и неподдерживаемые символы преобразуются в подчёркивания."
+        }
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePage/FieldtypePage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepage--fieldtypepage-module",
+    "translations": {
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Nombre"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Modèle"
+        },
+        "7b438db8547ac1c9ab6c7ba6cb1532db": {
+            "text": "Pages multiples (PageArray)"
+        },
+        "a24fcc695edbc57c60c768a732d2f30d": {
+            "text": "Page unique (Page) ou booléen false si aucune n’est sélectionnée"
+        },
+        "94a53712b9a34f922a776fc5aa68d31f": {
+            "text": "Page unique (Page) ou page vide (NullPage) si aucune n’est sélectionnée"
+        },
+        "b163d440906ff7e0a02262fb1406e123": {
+            "text": "Type de valeur du champ Page"
+        },
+        "e28f86b62065207ceeb0b5057eb98537": {
+            "text": "Si votre champ doit contenir plusieurs pages, sélectionnez la première option (PageArray). Si votre champ ne doit contenir qu’une seule page, sélectionnez l’une des options de page unique (en cas de doute, sélectionnez la dernière option)."
+        },
+        "be288f506d4d5100260d915b396a83be": {
+            "text": "Exemples d’utilisation de l’API"
+        },
+        "c563103ae743ad1643e5f3e49a2c89d5": {
+            "text": "Identique à ci-dessus avec une syntaxe alternative"
+        },
+        "0a7cd2620545065d49a8ca58f5fc0b28": {
+            "text": "En savoir plus sur la méthode %s."
+        },
+        "7d5f7f76b51ac880e91da28dbc52df35": {
+            "text": "Autoriser les pages non publiées ?"
+        },
+        "147ca86a29ed518210e0864f1e0d49ad": {
+            "text": "Si cette option est cochée, les pages non publiées peuvent être sélectionnées lors de la saisie et sont autorisées dans la valeur *non formatée* du champ. Elles restent dans tous les cas exclues de la valeur *formatée* du champ."
+        },
+        "f27e587cf6b142a23b8250e3c9875595": {
+            "text": "Références aux pages dans la corbeille"
+        },
+        "4891c03248527fcc79540b24cae31be3": {
+            "text": "Choisissez si les références restent enregistrées tant que la page référencée est dans la corbeille. Les références supprimées sont restaurées si la page est restaurée."
+        },
+        "15bf991e18ec67bca81eb2db098aed15": {
+            "text": "Conserver les références (par défaut)"
+        },
+        "fb38bbbb4dede584639f5f1bad207b55": {
+            "text": "Supprimer les références tant que la page référencée est dans la corbeille"
+        },
+        "393e717c8215abdbe581b21180abfa2b": {
+            "text": "Impossible de trouver la page"
+        },
+        "34a56e6d474c258bb9f4553aae0c7b81": {
+            "text": "Impossible de trouver le modèle"
+        },
+        "2d6565614947b2a6daba1a06515124da": {
+            "text": "Rechercher et nettoyer les références de pages orphelines"
+        },
+        "f7e35a334f1501cc0365458563f90cf5": {
+            "text": "Cette action corrige un problème d’anciennes versions de ProcessWire qui pouvait laisser des références de pages orphelines pour des pages supprimées. Si vos recherches de pages donnent des résultats inexacts (en particulier avec des sélecteurs utilisant pageref.count), vous devriez exécuter cette opération."
+        },
+        "35a326c72a6584f3c7d70109b5cd45f1": {
+            "text": "Avertissement : par mesure de sécurité, vous devez sauvegarder votre base de données avant d’exécuter cette opération."
+        },
+        "081c14de091c8761b82f930fd59c8f16": {
+            "text": "Recherche et nettoyage..."
+        }
+    }
+}

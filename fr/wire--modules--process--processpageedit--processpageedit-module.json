@@ -1,0 +1,432 @@
+{
+    "file": "wire/modules/Process/ProcessPageEdit/ProcessPageEdit.module",
+    "textdomain": "wire--modules--process--processpageedit--processpageedit-module",
+    "translations": {
+        "7ba9fe21b073af37b16f989e23112967": {
+            "text": "Page inconnue"
+        },
+        "b8e75fd085c6615286cee6fdc4e880ec": {
+            "text": "Cette page est verrouillée en modification"
+        },
+        "386397f000925f7d90c87a913a678eed": {
+            "text": "Vous n'avez pas l'autorisation de modifier"
+        },
+        "19959897b0f9d04ebbea294594c10f5d": {
+            "text": "Cette page contient peut-être un ou plusieurs champs incomplets (essayez d'enregistrer ou de publier pour plus d'informations)"
+        },
+        "a9581db07856efb481fddef1b3e168f8": {
+            "text": "Aucune page trouvée"
+        },
+        "16e56a7f64aa21e73cf55bd8a6334cf8": {
+            "text": "%s + Quitter"
+        },
+        "1040873c1bf94b1995201c648a15989d": {
+            "text": "%s + Voir"
+        },
+        "407911b74ab384304ea0190675a00894": {
+            "text": "%s + Ajouter"
+        },
+        "cc231fc91e42d1e391bbce1fc541959f": {
+            "text": "%s + Suivant"
+        },
+        "25ed18e06e982b711a80310caf119563": {
+            "text": "Aperçu de la page"
+        },
+        "43aaebd9ba4408c30e8e5164b4860ae6": {
+            "text": "Panneau"
+        },
+        "c772431f8a16790370305c86f948c6f5": {
+            "text": "Fenêtre modale"
+        },
+        "c97f398820bf360b28776372f47a115a": {
+            "text": "Nouvelle fenêtre / onglet"
+        },
+        "7e7b8eaf9921d2a698937d925748e85b": {
+            "text": "Quitter + Voir"
+        },
+        "109f29a4bda4c9b4a00ffd5452fe9515": {
+            "text": "Êtes-vous sûr ? Un téléversement est en cours et risque d'être perdu si vous continuez."
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Enregistrer"
+        },
+        "425fb24086db3ce13f4db8b65c055e11": {
+            "text": "Cette page possède par erreur le statut de corbeille, veuillez « enregistrer » pour corriger cela"
+        },
+        "a1c508c8dcf832bde214942a479c63e5": {
+            "text": "Cette page est dans la corbeille"
+        },
+        "404dd23de1c6c7edc7927e5262b93a1b": {
+            "text": "Enregistrer + Laisser non publiée"
+        },
+        "110a4b01beabd53b661a47d4b44bd7a8": {
+            "text": "Publier"
+        },
+        "f15c1cae7882448b3fb0404682e17e61": {
+            "text": "Contenu"
+        },
+        "64e4aca4297806247f62a7b5f8cbd3df": {
+            "text": "Sous-pages"
+        },
+        "9b30437c5e1e966fa90525c93356fd3f": {
+            "text": "Sous-pages"
+        },
+        "b5c4bc5ddd4b490f3e2bf5abc0945f1d": {
+            "text": "Il n'y a actuellement aucune sous-page sous cette page."
+        },
+        "fcdd8c7fe4647ee6186ea45dd69d425d": {
+            "text": "Les sous-pages sont triées par « %s », selon le paramètre du modèle."
+        },
+        "a13cc55582da47cab1f7cc7518700c6e": {
+            "text": "Ajouter une nouvelle page ici"
+        },
+        "7e92f49c92e3f91ed88f03063fc34748": {
+            "text": "Paramètres de tri"
+        },
+        "ea1a60a080fc428d2c18d9e6d33ded08": {
+            "text": "Si vous souhaitez que toutes les sous-pages actuelles et futures soient triées automatiquement selon un champ spécifique, sélectionnez ce champ ci-dessous et cochez éventuellement la case « inverser » pour un tri décroissant. Laissez le champ de tri vide si vous voulez pouvoir réorganiser par glisser-déposer."
+        },
+        "7ddc881b8c4b63699dd8487273384a38": {
+            "text": "Les sous-pages sont triées par"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "20a90cbb1d0984f5ecf4fe0cf01fe47e": {
+            "text": "Glisser-déposer manuel"
+        },
+        "591acadb8502cd6db313b718df45a6f4": {
+            "text": "Champs natifs"
+        },
+        "833956a760d996ae61ea8b385e9fb6f0": {
+            "text": "Champs personnalisés"
+        },
+        "d49042595c2674084c92d561b714d522": {
+            "text": "Inverser le sens du tri ?"
+        },
+        "f4f70727dc34561dfde1a3c529b6205c": {
+            "text": "Paramètres"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Modèle"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Page parente"
+        },
+        "1ad359c38781f8fc924a380559d60c42": {
+            "text": "Créée par l'utilisateur"
+        },
+        "e4d5ce77afa1ac8b139234c7e641d5cd": {
+            "text": "Quelles pages pointent vers cette page ?"
+        },
+        "b9c25fdc76ccaff0426b33dc56852e77": {
+            "text": "Non listable"
+        },
+        "60c6e03c99253b3bca28a08aa5102fdc": {
+            "text": "%d autre(s) page(s) trouvée(s) pointant vers celle-ci dans des champs Page ou des liens href."
+        },
+        "bd3cc7d2c61580ec64f4225eae3a330e": {
+            "text": "(dans un champ Page)"
+        },
+        "ccab4e644acf8e1bc8a9bef59f811803": {
+            "text": "(dans un lien href)"
+        },
+        "ea31b3f98bd7b1a8e71fad1f47ab4bae": {
+            "text": "%d pages supplémentaires non affichées."
+        },
+        "3b3ad8a776bd0a0e7498a58c538a95b9": {
+            "text": "Aucune autre page pointant vers celle-ci n'a été trouvée dans des champs Page ou des liens href."
+        },
+        "3efee15199d0046c4a68bd6c96c66800": {
+            "text": "Quelles autres URL redirigent vers cette page ?"
+        },
+        "c665039391ab01a70f17f05adcc566df": {
+            "text": "Lorsqu'une page est déplacée ou que son nom change, son emplacement précédent est conservé pour les redirections."
+        },
+        "d9a0149000506e68eb258bab1ef93e2f": {
+            "text": "Voici la liste des URL (chemins) qui redirigent automatiquement vers cette page (via une redirection permanente 301)."
+        },
+        "bc84a6916935bff7a425f45f894a18a6": {
+            "text": "Vous pouvez supprimer des chemins/URL ou en ajouter manuellement de nouveaux."
+        },
+        "ea1056a7e305406e5662eb74ed8eb9f1": {
+            "text": "Supprimer"
+        },
+        "c28806887f7038aa8c83cef389bfcec6": {
+            "text": "URL"
+        },
+        "a413997b3fa1374648ebd250435071c5": {
+            "text": "Quand"
+        },
+        "5ee35a979708ef27ee71dcc13f862da0": {
+            "text": "Langue"
+        },
+        "1443a205d4656be20da9f81a5b7a5da9": {
+            "text": "Actuel"
+        },
+        "1324a129fbb956748409f981833c0736": {
+            "text": "Aucun chemin de redirection"
+        },
+        "9d76aca60838d896fb7754d4a890eb9d": {
+            "text": "Pas encore"
+        },
+        "593d4b34403b76f5c134df5b3c033420": {
+            "text": "Redirection supprimée pour l'URL précédente : %s"
+        },
+        "2623934b184a9c5b44a0c9992499b5f6": {
+            "text": "Page parente"
+        },
+        "ca2593b9cdd313f5fc57d68fb0e94470": {
+            "text": "Ajouter de nouvelles URL de redirection"
+        },
+        "71fc4eb5d7649ced69d2936060e7774c": {
+            "text": "Saisissez des chemins ou URL supplémentaires (un par ligne) qui doivent rediriger vers cette page."
+        },
+        "1715e12396d2512d6a079d39809bd855": {
+            "text": "Saisissez uniquement le chemin de l'URL (par exemple « /hello/world/ »), n'incluez PAS le protocole, le domaine, le port, les paramètres de requête ni les fragments."
+        },
+        "05977549ad6511429ee4d274f710771d": {
+            "text": "Les chemins sont relatifs à la racine du site, n'incluez donc PAS le sous-répertoire %s au début."
+        },
+        "b74adc728406a06b4e47a2bcfd534281": {
+            "text": "Pour spécifier une langue pour la redirection, saisissez le chemin ou l'URL sur une ligne précédée du nom de la langue :"
+        },
+        "beb808c0ab58b957ea0350e633392cee": {
+            "text": "/votre/%s/url/"
+        },
+        "ab2435deb08297062617b30c57c0ef9e": {
+            "text": "(pour %s)"
+        },
+        "e638e85311e9a6c568c715cb46e7ac01": {
+            "text": "Redirection ajoutée : %s"
+        },
+        "4ece098a04808389cd88f5e62f8a6fa0": {
+            "text": "Impossible d'ajouter la redirection %s, car elle semble entrer en conflit avec un autre chemin"
+        },
+        "567d412904b379e49382b6e3b90881ca": {
+            "text": "Créée par %1$s le %2$s"
+        },
+        "1dec6a532601f755520b9567091e1bf8": {
+            "text": "Dernière modification par %1$s le %2$s"
+        },
+        "0b7b79dc6ffa228f9e59cecc61c4efb6": {
+            "text": "Publiée le %s"
+        },
+        "4059b0251f66a18cb56f544728796875": {
+            "text": "Informations"
+        },
+        "353fd9c25db4b85b975e2248cd165618": {
+            "text": "Classe d'objet de la page : %s"
+        },
+        "5c3e31837320d9c2e9bf33224985ee6c": {
+            "text": "Métadonnées (%d)"
+        },
+        "8c81c7ed5763b0128bc201e43f76922a": {
+            "text": "Pour activer la modification des métadonnées, consultez la [configuration](%s) du module d'édition de page."
+        },
+        "fde804c5a8064267f627f04b171486e3": {
+            "text": "Les métadonnées ne sont actuellement accessibles qu'aux super-administrateurs."
+        },
+        "5eff9a4d2744aee530397babaaca9b24": {
+            "text": "Pour activer l'affichage ou la modification des métadonnées de page (pour le super-administrateur), consultez la [configuration](%s) du module d'édition de page."
+        },
+        "b6755d218d5f4e1cef9cce9cc39aeda9": {
+            "text": "Métadonnées"
+        },
+        "621778cc3b883e89aa8347f48ed97328": {
+            "text": "Que sont les métadonnées de page ?"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Statut"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Supprimer"
+        },
+        "aa47bb0913144619a0a9abc59d59d6ed": {
+            "text": "Supprimer définitivement"
+        },
+        "7a289ea949902e8fa53efb4b3b4ccea0": {
+            "text": "Mettre à la corbeille"
+        },
+        "62a92c8e1a013dc0c9a67f2769642e9f": {
+            "text": "Cochez la case pour confirmer cette action."
+        },
+        "70d9be9b139893aa6c69b5e77e614311": {
+            "text": "Confirmer"
+        },
+        "6e2e3de95055596f315a073f771342e3": {
+            "text": "Cette page ne peut pas être supprimée pour le moment"
+        },
+        "2bd339d85ee3b33e513359ce781b60cc": {
+            "text": "Restaurer"
+        },
+        "0f9445b68a3d6fffc41f65efa9711f6e": {
+            "text": "Sortir de la corbeille et restaurer à l'emplacement d'origine"
+        },
+        "514327d866bf40803bfdf3a678af92ba": {
+            "text": "Cochez la case pour confirmer que vous souhaitez restaurer cette page."
+        },
+        "d8514ace7bcb47e0d419377402b13142": {
+            "text": "La page sera restaurée vers : **%s**."
+        },
+        "e6c6e3f3e972de9c735faefa037529ab": {
+            "text": "Le nom d'origine sera modifié de **%1$s** à **%2$s** afin qu'il soit unique."
+        },
+        "4351cfebe4b61d8aa5efa1d020710005": {
+            "text": "Afficher"
+        },
+        "d2387a51d9f67d60dfc2cbb23bd04af2": {
+            "text": "Qui peut accéder à cette page ?"
+        },
+        "bbbabdbe1b262f75d99d62880b953be1": {
+            "text": "Rôle"
+        },
+        "36c2b914f293a142343cba0f3157d748": {
+            "text": "Ce qu'ils peuvent faire"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(tout le monde)"
+        },
+        "e76ea9d62d4a434a98238f3ec7932075": {
+            "text": "toutes"
+        },
+        "802d4ac742bc4c352f14d68f10856b2d": {
+            "text": "L'accès est défini par le modèle de cette page : %s"
+        },
+        "890e4f4dd63b6c580cbf534f25914565": {
+            "text": "L'accès est hérité de la page « %1$s » et défini par le modèle : %2$s"
+        },
+        "be308063778a2b4976cb94b0e8c7ee84": {
+            "text": "Consultable par son URL si la page disposait d'un fichier de modèle (ce n'est pas le cas actuellement)."
+        },
+        "241162af8106d33b2ef6c095a2af444a": {
+            "text": "Vos modifications n'ont pas été enregistrées car le formulaire soumis n'a pas pu être vérifié."
+        },
+        "df74a326081d841aef061c999c7979f3": {
+            "text": "Modification : %s"
+        },
+        "c71458ba699635fcdbc6a15dd2b81c4c": {
+            "text": "Statut signalé retiré car aucune erreur n'a été signalée lors de l'enregistrement"
+        },
+        "265dabf958cffe4bf96d445dcddf8678": {
+            "text": "%d modification"
+        },
+        "4e5878c0e4b4e901ee96c19e7fd05914": {
+            "text": "%d modifications"
+        },
+        "c0df350b3d4fe22546834d74cdc77023": {
+            "text": "Page publiée : %s"
+        },
+        "9ce0bc0d85071636f750e39ea86f86c0": {
+            "text": "Page enregistrée : %s"
+        },
+        "421318b075c43ddcd5426197f778c43c": {
+            "text": "Impossible de publier tant que les erreurs ne sont pas corrigées"
+        },
+        "91ce4ed84b455bf383570b705a732cd6": {
+            "text": "La page ne peut pas être restaurée tant que des erreurs sont présentes"
+        },
+        "e4da3fa39ff5ce0fd581bc97389b5cdf": {
+            "text": "Page restaurée : %s"
+        },
+        "e8691f66b2ae08756dac17d0e3b91eb2": {
+            "text": "Erreur lors de la restauration de la page"
+        },
+        "30b78fb546fe9686f84a740a5e5524a3": {
+            "text": "Le nom d'URL de la page a été remplacé par « %s », car le nom demandé était déjà pris."
+        },
+        "4c2915288e6804dd4b1adf9819439b19": {
+            "text": "Il n'y a aucune page suivante modifiable."
+        },
+        "e1ccd342c70dde8fd239432c69aa55e0": {
+            "text": "Valeur précédente restaurée"
+        },
+        "f3e0ef028ad1fda84b2b567684c67846": {
+            "text": "Page retirée de la publication car le champ « %s » est obligatoire"
+        },
+        "17f8097b4af11ef352554fc7dd416c34": {
+            "text": "Le modèle « %s » n'est pas autorisé"
+        },
+        "f5fafb7927ee3b6486882051f8f1c9b4": {
+            "text": "Statut ajouté : %s"
+        },
+        "a8e9b386531e893ec224b5712121f1fe": {
+            "text": "Statut retiré : %s"
+        },
+        "8add0d1d53fb4f5b1c160acd454e6244": {
+            "text": "Statut de corbeille retiré"
+        },
+        "c4101b17a6f3bb8ffbe40eb9edef2347": {
+            "text": "Cette page ne peut pas être supprimée"
+        },
+        "827884bd1b673b7e58def7d09bf59b8b": {
+            "text": "Page supprimée : %s"
+        },
+        "a419fb9d9fe259c36eb1e4a99462bd1f": {
+            "text": "Page mise à la corbeille : %s"
+        },
+        "6c86eb040dbb20b1c6e1e891774b27ac": {
+            "text": "Impossible de mettre la page à la corbeille"
+        },
+        "11daf8e4f72e87c440ed3e0cac443157": {
+            "text": "Confirmer le changement de modèle"
+        },
+        "8f1db4fbdd736bfc472e99f61be9e56f": {
+            "text": "Changer le modèle de « %1$s » vers « %2$s »"
+        },
+        "48af63aeec834982fcf91e325aaea998": {
+            "text": "Attention, le changement de modèle supprimera les champs suivants :"
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "Êtes-vous sûr ?"
+        },
+        "e4c2fcbaac781d00fe1e192a4d94c0e9": {
+            "text": "Veuillez confirmer que vous comprenez ce qui précède en cochant la case ci-dessous."
+        },
+        "d4ad7f8661990f191def1fb3a6accbd9": {
+            "text": "Modèle changé vers « %s »"
+        },
+        "0fdd10ee950975e58b122abb2de3a49b": {
+            "text": "Non publié : non visible sur le site"
+        },
+        "cacab211629daeffac10e13574e49d9e": {
+            "text": "Masqué : exclu des listes et des recherches"
+        },
+        "ab4b835121255016ef73bea7f4ea45a7": {
+            "text": "Verrouillé : non modifiable"
+        },
+        "9d4409be42bd401755ef515b91df93bc": {
+            "text": "(dans la langue par défaut uniquement)"
+        },
+        "0bcdea7c9e6f5289b7cf4c51e001a8fa": {
+            "text": "Unique : exiger que le nom de page « %s » soit globalement unique"
+        },
+        "7b9bb8a9e6b0d2b64837e652485e11c9": {
+            "text": "Modifier la page : %s"
+        },
+        "90a2c610d9bb43ef59bc60c944c7633f": {
+            "text": "Emplacement / action par défaut pour « Voir »"
+        },
+        "d6b9987fabd38f232ada46d046aa4f88": {
+            "text": "Le type d'action par défaut utilisé lors d'un clic sur l'onglet « Voir » dans l'éditeur de page."
+        },
+        "6693f0637fd269d6dc92f48127cd664e": {
+            "text": "Activer les métadonnées de page dans l'onglet Paramètres ?"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Désactivé"
+        },
+        "9f2834d49c9989d7a09ec8f0923ebaab": {
+            "text": "Lecture seule"
+        },
+        "26a09af249233d78f7e42753ba7e199d": {
+            "text": "Modification et affichage"
+        },
+        "ada6df2863cfba5c94a5674acd6f470f": {
+            "text": "Ce paramètre s'applique uniquement au super-administrateur."
+        },
+        "b9bd5ea88dc84a279914234f91d9f018": {
+            "text": "Les utilisateurs qui ne sont pas super-administrateurs ne peuvent ni consulter ni modifier les métadonnées de page dans l'administration."
+        }
+    }
+}

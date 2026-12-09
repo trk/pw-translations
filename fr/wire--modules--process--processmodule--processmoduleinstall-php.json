@@ -1,0 +1,87 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModuleInstall.php",
+    "textdomain": "wire--modules--process--processmodule--processmoduleinstall-php",
+    "translations": {
+        "38933d5ecc7b9e5ac7859a9b6a1de7eb": {
+            "text": "Option d'installation de module « %s »"
+        },
+        "ccb108ad977122d69f8bbc7758997ff2": {
+            "text": "Assurez-vous que le répertoire /site/assets/cache/ est accessible en écriture pour PHP."
+        },
+        "cfe1ee62b0efc597562d0b78c5196d47": {
+            "text": "Assurez-vous que le répertoire des modules de votre site (/site/modules/) est accessible en écriture pour PHP."
+        },
+        "34484ec9b680d2670f6c0d0a6ea5cb5a": {
+            "text": "La classe ZipArchive est requise et votre installation PHP ne semble pas en disposer."
+        },
+        "d83612969f53282acff312397c6d8fa8": {
+            "text": "Extrait : %s"
+        },
+        "43b2e82a51daa1adee20374e35b3caa9": {
+            "text": "%d fichier extrait"
+        },
+        "aeb9dc1c219e430958416b2390306776": {
+            "text": "%d fichiers extraits"
+        },
+        "af32834e6517e929e3993eb018b46ac0": {
+            "text": "Impossible de trouver des fichiers de module"
+        },
+        "2a3cd9a18eaf3b274b4fa40068fff003": {
+            "text": "Fichiers copiés avec succès vers le nouveau répertoire :"
+        },
+        "5bb84f541cde4c248e5f6f58ae92c49e": {
+            "text": "Impossible de copier les fichiers vers le nouveau répertoire :"
+        },
+        "5a3527463defe3c1e1ab721c4942f331": {
+            "text": "Impossible de créer le répertoire :"
+        },
+        "a7e401f040fc37065b5d7a8b01e5a592": {
+            "text": "Impossible de copier les fichiers du module :"
+        },
+        "82d70ccfc2a2e0bb66507a3f90c4690e": {
+            "text": "Impossible de supprimer le répertoire du module en échec :"
+        },
+        "04abd66e622f247f079329fcbc51b97c": {
+            "text": "Veuillez noter que %s était un lien symbolique et a été converti en répertoire normal"
+        },
+        "0e30f791217cbeee87323db58731e58f": {
+            "text": "%s existant sauvegardé"
+        },
+        "34e8dc0a73d373618c591be38800cd3c": {
+            "text": "Sauvegarde de %s restaurée"
+        },
+        "21b1483780050057a84adbf35ec57c05": {
+            "text": "Impossible de terminer le téléversement"
+        },
+        "e7df9a3e1460bdfcaabe5b2e451a6594": {
+            "text": "Aucun téléversement trouvé"
+        },
+        "a4e29333ef852fef776eecdb5b3ac6a1": {
+            "text": "URL de téléchargement spécifiée invalide"
+        },
+        "c8d7cc9fd8f6298a8ee52a937c29c97d": {
+            "text": "Votre chemin %s n'est actuellement pas accessible en écriture."
+        },
+        "58c9ef751665d75133cd9f06c2e99f71": {
+            "text": "Il doit être accessible en écriture pour ProcessWire avant de pouvoir activer cette option d'installation de module."
+        },
+        "5fcb2e65954f268db4a5e500f8187817": {
+            "text": "pour activer en permanence"
+        },
+        "5e13c331fbe3baf04626f93b56d7fb30": {
+            "text": "temporairement"
+        },
+        "a1af683d99a3a6a621a2c27ec9e468fb": {
+            "text": "pour activer uniquement en mode débogage"
+        },
+        "060aa54c407428fd1b33c89d00abb0db": {
+            "text": "Pour l'activer, modifiez le fichier %1$s et spécifiez : %2$s …ou… %3$s"
+        },
+        "7c67236ffb79ce4bb59a4ec3b5a3de0e": {
+            "text": "Cette option d'installation est configurée pour être disponible uniquement en mode débogage."
+        },
+        "3d32978a99cfd1c17aa9effcace86b1c": {
+            "text": "Cette option d'installation est actuellement désactivée."
+        }
+    }
+}

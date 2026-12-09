@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeUikit/themes/default/ask.php",
+    "textdomain": "wire--modules--admintheme--adminthemeuikit--themes--default--ask-php",
+    "translations": {
+        "d33d4bb3fe9e914f64f1dd384a2d5279": {
+            "text": "Thème mis à jour vers Konkat Default"
+        },
+        "5780c62ec55362fac70d8fe8b1982b56": {
+            "text": "Essayer maintenant"
+        },
+        "c8a59e7135a20b362f9c768b09454fdb": {
+            "text": "Ignorer"
+        },
+        "0002d3932b237bbc03f838470d9c9998": {
+            "text": "Si vous souhaitez l'essayer plus tard, allez sélectionner le thème de style Uikit dans :"
+        },
+        "7126f74d01ac6745edf24517892f6734": {
+            "text": "Modules > Configurer > AdminThemeUikit"
+        },
+        "600d4140530b93b96eaf41009bf100ac": {
+            "text": "Bienvenue dans ProcessWire"
+        },
+        "a3d5593c10a85b344431c2c95f5a302d": {
+            "text": "Cette version de ProcessWire est livrée avec une nouvelle apparence facultative pour le thème d'administration Uikit, conçue par %s."
+        },
+        "7a7afe9f2984c03584ea1f120c089b6a": {
+            "text": "Elle propose un design moderne avec des modes clair et sombre, une barre de navigation principale fixe, une barre de recherche améliorée, des couleurs principales personnalisables, et bien plus encore."
+        },
+        "61772b2d0733e6e0a9c36e7b8b8362f0": {
+            "text": "Vous pouvez modifier ce paramètre à tout moment dans : Modules > Configurer > AdminThemeUikit"
+        }
+    }
+}

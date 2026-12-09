@@ -1,0 +1,48 @@
+{
+    "file": "wire/modules/Session/SessionHandlerDB/ProcessSessionDB.module",
+    "textdomain": "wire--modules--session--sessionhandlerdb--processsessiondb-module",
+    "translations": {
+        "a9c4b6c9fbd990849d1f128dfc4ed3e7": {
+            "text": "Oturumlar"
+        },
+        "7d48386aa0c37cae93a89ad878847b0a": {
+            "text": "Etkin veritabanı oturumlarına göz atmanızı sağlar."
+        },
+        "e37d52373bb6cfceb4f1985b2fd76db6": {
+            "text": "Son bir dakikada etkin olan oturumlar"
+        },
+        "4ba03014e35e3b0b49352b059fb7309e": {
+            "text": "Son %d dakikada etkin olan oturumlar"
+        },
+        "cd86d5313ca52208459b6bc0cfbe9fbb": {
+            "text": "Dakika sayısı"
+        },
+        "a76d4ef5f3f6a672bbfab2865563e530": {
+            "text": "Zaman"
+        },
+        "8f9bfe9d1345237cb3b2b205864da075": {
+            "text": "Kullanıcı"
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Sayfa"
+        },
+        "32dc37d4cb3662c77f3415b48673af02": {
+            "text": "IP Adresi"
+        },
+        "dfb790522fdea3859af206d32916fe77": {
+            "text": "Kullanıcı İstemcisi"
+        },
+        "96e3fa0d1eb9be568924ee1c73b5594d": {
+            "text": "Etkin oturum yok"
+        },
+        "14db3637a09c9b2ca9c1338171285965": {
+            "text": "%d etkin oturum"
+        },
+        "a29ecfb237834699193ba759c9af8efe": {
+            "text": "%d etkin oturum"
+        },
+        "63a6a88c066880c5ac42394a22803ca6": {
+            "text": "Yenile"
+        }
+    }
+}

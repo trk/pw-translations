@@ -1,0 +1,174 @@
+{
+    "file": "wire/modules/LanguageSupport/ProcessLanguageTranslator.module",
+    "textdomain": "wire--modules--languagesupport--processlanguagetranslator-module",
+    "translations": {
+        "4e6dc4bdaf134f7fad78b433b1939a65": {
+            "text": "Dil Çevirmeni"
+        },
+        "1fee8873d9207b652a71dd813056be96": {
+            "text": "ProcessWire çekirdeği ve modülleri için dil çevirisi özellikleri sağlar."
+        },
+        "2df236e737fce3ea9b2aafd92aefabf8": {
+            "text": "Bilinmeyen/geçersiz dil"
+        },
+        "c739fa5cd3140c5f6d9c874c9f7f0c06": {
+            "text": "Bu dili düzenleme izniniz yok"
+        },
+        "8c34ba0c56e244ea1276950be05e92a9": {
+            "text": "dosya"
+        },
+        "d701be1df4973dc762ea09d103d876e4": {
+            "text": "ifadeler"
+        },
+        "2de802188057514240806136db489f15": {
+            "text": "son değişiklik"
+        },
+        "1cadf174f70d643ae126661933c29496": {
+            "text": "Bu dilde %s alanı için dosya bulunmuyor"
+        },
+        "cf9b6034d657b9e496cf2507c0ed54b2": {
+            "text": "Dosya Seçin"
+        },
+        "97b4a79a9a82063ffc66201622b97961": {
+            "text": "Yeni %s çeviri dosyaları oluşturmak için bir (veya birden fazla) dosya seçip Gönder düğmesine tıklayın."
+        },
+        "7f4f03f8ce0547dc27519ec6aaba5274": {
+            "text": "%s dizinindeki çevrilebilir dosyalar"
+        },
+        "f6da161610e69fd47285a4fb73023161": {
+            "text": "Çeviri dosyası mevcut"
+        },
+        "9310f3093e8580c52cbbadc2e4298018": {
+            "text": "Çeviri dosyası mevcut değil"
+        },
+        "2c1b934717b59076f55e53b7a097efbb": {
+            "text": "Çevrilecek dosyayı girin"
+        },
+        "ad5156526794edff80df65b5362dd4c1": {
+            "text": "Çevrilecek dosyanın yolunu ve adını girin. Bu yol, site kurulum kök dizinine göre göreceli olarak girilmelidir."
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Örnek:"
+        },
+        "9a7e6c43d5ae842c6aff819f4853ef76": {
+            "text": "Dosya Listesini Yenile"
+        },
+        "b259a9c95331e8ade9dca22c5fb2062c": {
+            "text": "%s eklendi"
+        },
+        "d0a467da1b045cff8ba333833df858bd": {
+            "text": "%s bulundu"
+        },
+        "56ebdb7fbca39f9ec77bf8e994b127ae": {
+            "text": "Bu dosya zaten sistemde mevcut"
+        },
+        "4ff5d8112871bb3d23262bb8611f507b": {
+            "text": "Bu dosyada çevrilebilir ifade bulunmuyor"
+        },
+        "e8edb193e1cb171a17efe2765d72af71": {
+            "text": "Dosya mevcut değil"
+        },
+        "201cd1463929afbbd095c4803262ceae": {
+            "text": "Yedek karşılık: Çevrilmediğinde, “%2$s” metninden çevrilmiş olan “%1$s” metni kullanılır."
+        },
+        "b2d2f26148deb14bf22ab1fcd1d231a1": {
+            "text": "Herhangi bir metin girilmezse ortak çeviri olan “**%s**” kullanılacaktır."
+        },
+        "54380879a24d554e549d4d18f998dfa9": {
+            "text": "Bu alanı çevrilmiş olarak işaretlemek için yukarıya tek bir artı işareti “**+**” da girebilirsiniz."
+        },
+        "c5bd6d3cb3eba13bfb553d4f6cd34d84": {
+            "text": "Aşağıdaki kullanılmayan çeviriler bulundu. Bu durum, orijinal metnin değiştirildiği veya silindiği anlamına gelir. Yeni bir çeviriye kopyalayıp yapıştırmak amacıyla saklamanız gerekmiyorsa kullanılmayan çevirileri silmeniz önerilir."
+        },
+        "1b296d99ce0be35a6e13ff0465794ea0": {
+            "text": "[boş]"
+        },
+        "786a3ffbf64dbd32b887357bfb981ab3": {
+            "text": "Silinsin mi?"
+        },
+        "35cce6ee9c7d52816335cd71a8cc8bdd": {
+            "text": "%d kullanılmayan çeviri"
+        },
+        "5f26b7cdb0df95ffde976ce9b5aa776c": {
+            "text": "%d kullanılmayan çeviri"
+        },
+        "efa359764bf5df35c0cf83f31bae2b03": {
+            "text": "Dosya Seçin"
+        },
+        "cea7ade6fb9d07ee7e46b6c003d3ea0a": {
+            "text": "Metin alanı yüklenemedi"
+        },
+        "96847fc3fd81c6824a46038486c7a966": {
+            "text": "Dosya mevcut değil:"
+        },
+        "620c3d12b2ebf6fba6fc8ca8bd7d5f7e": {
+            "text": "(çeviri dosyasına gerek kalmamış olabilir mi? metin alanı: %s)"
+        },
+        "048378af50897cd55a4fba47686151da": {
+            "text": "%1$s dosyasını %2$s diline çevir"
+        },
+        "cc3280a236d930bb719b4bbd4e60618b": {
+            "text": "Aşağıdaki girdi alanlarının her biri çevrilecek bir metin bloğunu temsil eder."
+        },
+        "2373d8c961aba6c7a710d9e28796fc94": {
+            "text": "Her girdi alanının hemen üzerinde gösterilen metin, %s diline çevrilmesi gereken metindir."
+        },
+        "2201c8e27207f315872b8dade43506d6": {
+            "text": "Bir girdi alanını boş bırakırsanız çevrilmemiş orijinal metin kullanılır."
+        },
+        "28879280857d9ccc118fbd72fc972ad0": {
+            "text": "Çeviri orijinal metinle aynı olacaksa çeviri alanına tek bir \"=\" (eşittir işareti) girebilirsiniz; böylece alan çevrilmiş olarak işaretlenir."
+        },
+        "24e75fc33422e42d84ba0fc01cdc8579": {
+            "text": "Ayrıca bu çevirileri içeren bir CSV dosyasını [indirebilir](%1$s) veya [görüntüleyebilir](%2$s), düzenledikten sonra [buradan yükleyebilirsiniz](%3$s)."
+        },
+        "45f6644c6b04fc718813131f29eb414f": {
+            "text": "Bu dosyanın metin alanı: %s"
+        },
+        "936fa205069d0afdfda6096184e8479d": {
+            "text": "Yalnızca henüz çevrilmemiş blokları göster"
+        },
+        "d5778a8b84efb3233d070016adb93326": {
+            "text": "Kaydet"
+        },
+        "4ec2fa1aa32d93e6fd11a255fc3507bc": {
+            "text": "Kaydet + Çık"
+        },
+        "fbf51b23dec9d964dea27ac78b55f042": {
+            "text": "Kaydet + Sonraki"
+        },
+        "1a8046c237a8b5598bdbe32fab01c78a": {
+            "text": "%d çeviri değiştirildi"
+        },
+        "d551aba9d90e56853a0f2b1c19e57ad1": {
+            "text": "%d çeviri değiştirildi"
+        },
+        "958a564da0596b34819d36e7a4c27b0a": {
+            "text": "%d kullanılmayan çeviri kaldırıldı"
+        },
+        "cdaca5c503d1eb7163af5ec57f2e5bc9": {
+            "text": "%d kullanılmayan çeviri kaldırıldı"
+        },
+        "6f90a6f3d4f23a403a3ce6988c1ee05b": {
+            "text": "%s kaydedildi"
+        },
+        "77ee287e7787dda03867ac2f9b312990": {
+            "text": "Düzenlenecek sonraki dosya yok."
+        },
+        "b817c7fc9a774b9a22172e59c228a9cb": {
+            "text": "%s mevcut değil veya bir dizin değil"
+        },
+        "c5e313f97cfed8076c6f3700a1ebb121": {
+            "text": ", '$this->_n(', '$this->_x("
+        },
+        "569502b1966b126a6efe0caa41995ea1": {
+            "text": "Arama ifadesi dizini oluşturuldu"
+        },
+        "c65348dab3dac8d8eea9c3d8839ce5c6": {
+            "text": "Çevrilebilir dosyalar için desteklenen dosya uzantıları"
+        },
+        "dbb38b2c4ea4d2a790c90d6ab74b145d": {
+            "text": "Boşlukla ayrılmış dosya uzantıları listesini girin (`php` ve `module` zorunludur)."
+        }
+    }
+}

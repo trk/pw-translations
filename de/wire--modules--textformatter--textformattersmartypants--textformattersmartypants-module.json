@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterSmartypants/TextformatterSmartypants.module",
+    "textdomain": "wire--modules--textformatter--textformattersmartypants--textformattersmartypants-module",
+    "translations": {
+        "25311c7902557e01bc00f49ff049bcd5": {
+            "text": "UTF-8-Zeichen statt HTML-Entitäten für Ersetzungen verwenden?"
+        },
+        "0c5d2b49bcf5a803467880b04e70010d": {
+            "text": "Standardmäßig fügt SmartyPants Zeichen mithilfe von HTML-Entitäten hinzu oder aktualisiert sie."
+        },
+        "1db1fb23d15114bebcd0b4c9451753ff": {
+            "text": "Wenn Probleme mit doppelter Kodierung auftreten, sollten Sie stattdessen UTF-8-Ersetzungen verwenden."
+        },
+        "34ba6fe92bd3442e28614da7804133f7": {
+            "text": "Nein (Standard)"
+        },
+        "438be7072bafe2bb92897edc240e45ae": {
+            "text": "Ja (einige)"
+        },
+        "8265970592705983b3983796fe0bb408": {
+            "text": "Ja (alle)"
+        },
+        "3dbbad2a19b63578a38458d5c9b08980": {
+            "text": "Beachten Sie, dass die Option „Alle“ die folgenden Zeichen (sofern als Entität kodiert) auch dann dekodiert, wenn sie nicht von SmartyPants eingefügt wurden:"
+        }
+    }
+}

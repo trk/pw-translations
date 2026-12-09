@@ -1,0 +1,243 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "Das Wiederholungsfeld „%s“ verwendet die Abhängigkeitseinstellung „Nur erforderlich, wenn“, die in Wiederholungsfeldern nicht unterstützt wird."
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Bitte fügen Sie diesem Wiederholungsfeld im Tab „Details“ Felder hinzu."
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Felder des Wiederholungsfelds"
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Legen Sie die Felder fest, die von diesem Wiederholungsfeld verwendet werden. Sie können die Felder auch per Drag-and-Drop in die gewünschte Reihenfolge ziehen."
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Feld hinzufügen"
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Elementbeschriftungen des Wiederholungsfelds"
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Geben Sie den Feldnamen ein, der im Seiteneditor für die Beschriftungen im Wiederholungsfeld verwendet werden soll, oder lassen Sie das Feld für eine automatische Generierung leer."
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "Um mehrere Felder zu verwenden oder eine eigene Formatzeichenkette anzugeben, schließen Sie Feldnamen in {geschweifte Klammern} ein."
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "Um jeder Beschriftung eine fortlaufende Indexnummer hinzuzufügen, fügen Sie an beliebiger Stelle in Ihrer Formatzeichenkette „#n“ ein."
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Beispiel: #n: {title}"
+        },
+        "adaafad29d53a9d0cd52885adf34e542": {
+            "text": "Ebenen/Einrückungen im Wiederholungsfeld"
+        },
+        "d0deefb333b608453cbec94b81a136de": {
+            "text": "Elementtiefe"
+        },
+        "e316c9556c1be5b536576ce4b27d0575": {
+            "text": "Um Elemente mit Verschachtelungstiefe zu unterstützen, geben Sie die maximal zulässige Tiefe ein, oder lassen Sie das Feld zum Deaktivieren leer."
+        },
+        "ea3a2c41fc47d9150f65147b030a3ad8": {
+            "text": "Beim Bearbeiten eines Wiederholungsfelds können Sie die Elementtiefe ändern, indem Sie auf die Ziehpfeile des Elements klicken und es nach rechts oder links ziehen."
+        },
+        "c8a9e54dcabe5cdebed9c5bd1fa334d4": {
+            "text": "Tiefen beginnen bei null, das heißt eine Tiefe von 3 erlaubt die Tiefen 0, 1, 2 und 3."
+        },
+        "8b3964c39c4eb2db458965c40689f5a0": {
+            "text": "Die Tiefe lässt sich bei einem Wiederholungselement über `$item->depth` abrufen."
+        },
+        "b88543bf2626f096ed455b862390b4e3": {
+            "text": "Hierarchische Elementtiefe verwenden?"
+        },
+        "9b7bbf35ecde2744bc2b120d7a19e425": {
+            "text": "Mit dieser Einstellung behandelt der Seiteneditor im Adminbereich die Elementtiefe als Beziehung zwischen über- und untergeordneten Elementen."
+        },
+        "fc26899013e5130bf0f035bcb6645e36": {
+            "text": "Das bedeutet, dass beim Verschieben oder Sortieren eines Elements auch dessen untergeordnete Elemente mitverschoben werden."
+        },
+        "239509c1f5621ac1d950faf5de9d9111": {
+            "text": "Außerdem wird verhindert, dass ein untergeordnetes Element auf eine Tiefe gezogen wird, die die seines übergeordneten Elements um mehr als 1 überschreitet."
+        },
+        "0c5235bde3e119593538bdd38e7d7e9f": {
+            "text": "„Ja“ wird empfohlen."
+        },
+        "329e08faaa82f435d1570a807a5d07de": {
+            "text": "Elemente gemeinsam als Hierarchie öffnen/schließen?"
+        },
+        "683cefb3e294cd3ddcf26b334b6dd982": {
+            "text": "Wenn aktiviert, öffnet (oder schließt) das Öffnen (oder Schließen) eines Wiederholungselements auch die nachfolgenden Elemente, die diesem visuell untergeordnet sind."
+        },
+        "011b09153e93ecdf827b80eedee84b74": {
+            "text": "Dies lässt sich am besten mit dem Modus für hierarchische Elementtiefe kombinieren."
+        },
+        "8b0903520e5aa78b9cb3e5627016d562": {
+            "text": "Beachten Sie, dass diese Einstellung nicht mit dem Akkordeon-Modus kompatibel ist."
+        },
+        "1037c53410252db4ea92a9851015c46b": {
+            "text": "Editor-Einstellungen des Wiederholungsfelds"
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Beschriftung zum Hinzufügen eines neuen Elements"
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "Geben Sie die gewünschte Beschriftung für den Text bzw. die Schaltfläche „Neues Element hinzufügen“ ein, oder lassen Sie das Feld für den Standardwert leer."
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Sichtbarkeit der Wiederholungselemente im Editor"
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Wiederholungselemente können geöffnet oder eingeklappt (per Klick zu öffnen) dargestellt werden. Der eingeklappte Modus ist praktischer zum Sortieren und für die Gesamtübersicht aller Elemente."
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "Neue Elemente geöffnet, vorhandene eingeklappt (für die meisten Fälle empfohlen)"
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Elemente immer geöffnet (deaktiviert dynamisches Laden für vorhandene Elemente)"
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Elemente immer eingeklappt"
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Dynamisches Laden (AJAX) im Editor für Wiederholungsfelder"
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "Welche Elemente sollen im Seiteneditor dynamisch per AJAX geladen werden? Falls Ihr Wiederholungsfeld ein Feld verwendet, das nicht mit dynamischem Laden funktioniert, muss diese Funktion möglicherweise deaktiviert werden."
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Vorhandene und neue Elemente (empfohlen, insbesondere für Wiederholungsfelder mit SEHR VIELEN Elementen)"
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "Nur neue Elemente (geeignet für Wiederholungsfelder mit nur WENIGEN Elementen)"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Aus"
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "Geöffnete Wiederholungselemente merken?"
+        },
+        "193b66f657e8f7ca202b160e8e701923": {
+            "text": "Wenn aktiviert, bleiben geöffnete Wiederholungselemente nach dem Speichern oder Neuladen im Seiteneditor geöffnet (sofern der Benutzer sie nicht schließt)."
+        },
+        "fc47b04d62211ce6992143d1e92e2fbe": {
+            "text": "Akkordeon-Modus verwenden?"
+        },
+        "d0244dd7d1408e009350fb0bef887af2": {
+            "text": "Wenn aktiviert, ist immer nur ein Wiederholungselement gleichzeitig geöffnet."
+        },
+        "aefc9b4c2d25085021b0a1df54aeff00": {
+            "text": "Wann Bedienelemente/Aktionen für Wiederholungselemente angezeigt werden"
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Immer"
+        },
+        "eee0168be69b854c20621fc6f01cc3fc": {
+            "text": "Beim Überfahren"
+        },
+        "6799fc53119a06c09eecac05d013dbf3": {
+            "text": "Die Option „Beim Überfahren“ sorgt für eine übersichtlichere Oberfläche, indem Aktionen und Steuerelemente von Wiederholungsfeld-Einträgen (Duplizieren, Einfügen, Löschen usw.) nur beim Überfahren der Kopfzeile des Eintrags angezeigt werden."
+        },
+        "9e6025a2fc5d0a32028e42373c622d66": {
+            "text": "Beachten Sie, dass Steuerelemente auf Touch-Geräten unabhängig von dieser Einstellung immer angezeigt werden."
+        },
+        "248e638a0f93c14ffe8c5b5d623ff1fe": {
+            "text": "Beim Hinzufügen zum neuen Eintrag scrollen?"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Deaktiviert"
+        },
+        "00d23a76e43b46dae9ec7aa9dcbebb32": {
+            "text": "Aktiviert"
+        },
+        "90ed744894b90ce9c561d6a428cad4ee": {
+            "text": "Maximale Anzahl an Einträgen"
+        },
+        "528f529d4617eb805a332c782f8666fe": {
+            "text": "Falls Sie die zulässige Anzahl an Einträgen begrenzen möchten, geben Sie hier das Limit ein (0=kein Limit)."
+        },
+        "f504e6acf8424e003e90434b8f4ada08": {
+            "text": "Minimale Anzahl an Einträgen"
+        },
+        "d167f14d9682362265c133aca323b335": {
+            "text": "So viele Einträge sind immer geöffnet und bearbeitungsbereit (0=kein Minimum)."
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Wiederholungsfeld-Typ"
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "Bei der Einstellung 'angehängt' verwaltet das Wiederholungsfeld seine eigene Vorlage und übergeordnete Seite automatisch, ohne dass Sie sich darum kümmern müssen."
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "Bei der Einstellung 'losgelöst' können Sie die übergeordnete Seite und Vorlage des Wiederholungsfelds nach Belieben verschieben und ändern."
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Beachten Sie, dass ProcessWire nach dem Loslösen weder die übergeordnete Seite noch die Vorlage löscht, wenn das Feld entfernt wird."
+        },
+        "ee6e6bb07faa02ed6526f941bc76b535": {
+            "text": "Speicherung des Wiederholungsfelds"
+        },
+        "a9bc2694fa474ffcd7962d6f71a90f08": {
+            "text": "Weniger Seiten für die Speicherung verwenden?"
+        },
+        "4f0061e295e09ef19a1f549c23b04d0c": {
+            "text": "Wenn diese Option aktiviert ist, werden übergeordnete Seiten des Wiederholungsfelds erst erstellt, wenn mindestens ein untergeordneter Wiederholungsfeld-Eintrag existiert."
+        },
+        "80bb7f5b0c8adda2dbafd0c186d3d162": {
+            "text": "Darüber hinaus werden übergeordnete Seiten des Wiederholungsfelds ohne Einträge bei Bedarf entfernt."
+        },
+        "ea27ba365637d101a399ee5ee91c95b3": {
+            "text": "Derzeit eine experimentelle Option zum Testen (lazyParents), die später zum Standard wird."
+        },
+        "d99d7ccd3f9f6604af4c37a3368dcac3": {
+            "text": "%d nicht benötigte Seiten löschen?"
+        },
+        "fe38bd0bebd8cb2322a5fbced275bcc5": {
+            "text": "Folgende nicht benötigte Seiten gefunden:"
+        },
+        "847ec015263f8b4dc8f6065f6b7c3909": {
+            "text": "%d nicht benötigte übergeordnete Seiten des Wiederholungsfelds gefunden, die entweder 0 Wiederholungsfeld-Einträge oder keine zugehörige Seite hatten."
+        },
+        "07077b028489c0f29f7433928bb27c32": {
+            "text": "Erstellen Sie vor Massenlöschungen immer eine Datensicherung."
+        },
+        "96508e17d64d763df5bc4f802b25e99b": {
+            "text": "%d nicht benötigte übergeordnete Seiten des Wiederholungsfelds gefunden"
+        },
+        "8e281790c58e48326e41a303674aab12": {
+            "text": "Keine nicht benötigten Seiten gefunden"
+        },
+        "57939466ad1ae6358cadab32c9b04c15": {
+            "text": "Maximum von %d Einträgen pro Anfrage erreicht; führen Sie diesen Vorgang erneut aus."
+        },
+        "88574909be3f083f32ba1fa6a0e4dcf1": {
+            "text": "%d nicht benötigte Seiten gelöscht"
+        },
+        "421b560a931ce0e4ec1b8018d0205b8e": {
+            "text": "Nicht benötigte Seiten suchen und optional löschen?"
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "Alte oder ungenutzte Wiederholungsfeld-Einträge löschen?"
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "Es gibt **%d** alte/ungenutzte Wiederholungsfeld-Einträge; aktivieren Sie dieses Kontrollkästchen, um sie zu löschen."
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "Ein Wiederholungsfeld-Eintrag gilt als alt, wenn er mindestens 3 Tage alt ist und noch nicht befüllt oder veröffentlicht wurde."
+        },
+        "c79558badd020f417f148d0a7751e6e4": {
+            "text": "Feld \"%1$s\" zu \"%2$s\" hinzugefügt"
+        },
+        "5222d983bada8088d0a86ac0ff1e5871": {
+            "text": "Feld \"%1$s\" aus \"%2$s\" entfernt"
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "%d alte/ungenutzte Wiederholungsfeld-Einträge gelöscht"
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "Die übergeordnete Seite %s ist jetzt losgelöst und kann verschoben oder geändert werden."
+        }
+    }
+}

@@ -1,0 +1,156 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessFieldExportImport.php",
+    "textdomain": "wire--modules--process--processfield--processfieldexportimport-php",
+    "translations": {
+        "71eaa2b13692809e39c2f0c36e7f1d7f": {
+            "text": "Wählen Sie die Felder aus, die Sie exportieren möchten"
+        },
+        "ad32e604e17467fc435538334fbddf3e": {
+            "text": "NAME"
+        },
+        "6f434c508ad901b8667ed22f713e52bb": {
+            "text": "BEZEICHNUNG"
+        },
+        "948495146facadfe8859789036313d79": {
+            "text": "TYP"
+        },
+        "e5d07991c975607a12edce23c0da9824": {
+            "text": "Umschalt+Klick für eine fortlaufende Mehrfachauswahl. Strg+Klick (oder Cmd+Klick) für eine einzelne Mehrfachauswahl. Strg+A (oder Cmd+A), um alle auszuwählen."
+        },
+        "19b7fb53a85de3c8ba85672a91a7398b": {
+            "text": "Exportieren"
+        },
+        "2f1fb3d9f25082e7fdb0befdad16da5f": {
+            "text": "Exportdaten"
+        },
+        "6af8cf07d769a110f0b2483692ef424c": {
+            "text": "Kopieren Sie diese Daten und fügen Sie sie in das Feld \"Importieren\" einer anderen Installation ein."
+        },
+        "9d823cda278191490c2a99bbb912cc9d": {
+            "text": "Klicken Sie irgendwo in das Feld, um alle Exportdaten auszuwählen. Kopieren Sie die ausgewählten Daten anschließend mit STRG-C oder CMD-C."
+        },
+        "722034114c47bfa859a1be8200469fcf": {
+            "text": "OK"
+        },
+        "e37dfad06455f0c5d79778a5020d946d": {
+            "text": "Importieren"
+        },
+        "dce8c8fe6bdf804f2a98384dedea1360": {
+            "text": "Daten aus einem Export einfügen."
+        },
+        "139ef19d3b2f902827257b2ebc33d708": {
+            "text": "Kopieren Sie die Exportdaten aus einer anderen Installation und fügen Sie sie dann mit STRG-V oder CMD-V in das obige Feld ein."
+        },
+        "31fde7b05ac8952dacf4af8a704074ec": {
+            "text": "Vorschau"
+        },
+        "22af645d1859cb5ca6da0c484f1f37ea": {
+            "text": "neu"
+        },
+        "c112bb3542e98308d12d5ecb10a67abc": {
+            "text": "Änderungen"
+        },
+        "5ad234cb2cde4266195252a23ca7d84e": {
+            "text": "Eigenschaft"
+        },
+        "56f05ff480907494bd933f4ad4faf9e2": {
+            "text": "Alter Wert"
+        },
+        "943f335b83ec6549ef45388ececff4e1": {
+            "text": "Neuer Wert"
+        },
+        "939704657d1c6c48005bdb67bc14ee75": {
+            "text": "Wir empfehlen, den Typ dieses Feldes manuell auf \"%s\" zu ändern und dann hierher zurückzukehren, um weitere Änderungen anzuwenden."
+        },
+        "c3005b0d579421afe9654e94b7f60c41": {
+            "text": "%d Fehler"
+        },
+        "2169b4627df97333ed94d1e30a9b8148": {
+            "text": "%d Fehler"
+        },
+        "8ba486983cfbf272f154102c788863e6": {
+            "text": "%d anzuwendende Eigenschaft gefunden."
+        },
+        "dbda450b59595e4fd37fd581d205334f": {
+            "text": "%d anzuwendende Eigenschaften gefunden."
+        },
+        "34eb90456e45e06048e287f649c4fba0": {
+            "text": "Keine ausstehenden Änderungen."
+        },
+        "c4fd77379e1e463339786fbbc671068c": {
+            "text": "Dieses Feld ändern?"
+        },
+        "2f4ddf245d305802ffed479ba3b88451": {
+            "text": "Dieses Feld erstellen?"
+        },
+        "a7820bfdb5b31eb4ee4165f2c8bef779": {
+            "text": "Ja"
+        },
+        "1354eb301e2c7c55f79a7f13adb363e3": {
+            "text": "Nein"
+        },
+        "83e14aace19687fe9e1fbb8f913bf569": {
+            "text": "klicken Sie auf Ja, um Änderungen anzuzeigen"
+        },
+        "47a35a358887cc2c9994fb517d6a2b0b": {
+            "text": "Manchmal sind zwei Übernahmen erforderlich, bis alle Änderungen angewendet sind. Bitte prüfen Sie alle ausstehenden Änderungen unten und übernehmen Sie diese bei Bedarf."
+        },
+        "b2ba5835eaaa55607da59f696dcd4a87": {
+            "text": "Bitte prüfen Sie die folgenden Änderungen und übernehmen Sie sie, sobald Sie bereit sind. Wenn Sie bestimmte Änderungen nicht anwenden möchten, deaktivieren Sie die entsprechenden Kontrollkästchen."
+        },
+        "b604e6f64e19eea098f6d87c63552c53": {
+            "text": "Änderungen übernehmen"
+        },
+        "16babeb0401a3e00da9891b97e94d6fe": {
+            "text": "Ihre Änderungen wurden angewendet!"
+        },
+        "15055fb4c054396bf293c21c12c578be": {
+            "text": "Keine Änderungen gefunden"
+        },
+        "9e06b5dbfb31f1828888bca905c2e88e": {
+            "text": "In %d Feld wurden Fehler gefunden"
+        },
+        "68949530f08adb8c1a98b2a452c25604": {
+            "text": "In %d Feldern wurden Fehler gefunden"
+        },
+        "98e916ede6d185f77336fd8e0c08bfe0": {
+            "text": "%d neues hinzuzufügendes Feld gefunden"
+        },
+        "9bdf5048d07cd31f11ccd839cc2d077a": {
+            "text": "%d neue hinzuzufügende Felder gefunden"
+        },
+        "927d189873b1f34075deb20406d33644": {
+            "text": "%d vorhandenes zu aktualisierendes Feld gefunden"
+        },
+        "5cc06b731a19a2b34a1e3a0e79e35690": {
+            "text": "%d vorhandene zu aktualisierende Felder gefunden"
+        },
+        "426de2596501a3cff8977e60c271889c": {
+            "text": "Gespeichert:"
+        },
+        "22e3e6ff427708ffbb7a54e2e91bc99e": {
+            "text": "Feld hinzugefügt"
+        },
+        "9de8e0c21384ddfd634fd87a48f6b3b2": {
+            "text": "Feld geändert"
+        },
+        "99dc52a2961a9de2d42d6dbd498b0103": {
+            "text": "%d Feld hinzugefügt"
+        },
+        "46b6c6eede6b98b8ac580770f6215f35": {
+            "text": "%d Felder hinzugefügt"
+        },
+        "0ecf1cc5ca067272faabd8c0900efe68": {
+            "text": "%d Feld geändert"
+        },
+        "18e7924633aa136c8b5ba3827b3f7058": {
+            "text": "%d Felder geändert"
+        },
+        "c9185726324b2953e521ff596b287f25": {
+            "text": "%d Feld übersprungen"
+        },
+        "0cf5f939a615a083962e96f06b8ed6ea": {
+            "text": "%d Felder übersprungen"
+        }
+    }
+}

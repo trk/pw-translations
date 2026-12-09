@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageListSelect/InputfieldPageListSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagelistselect--inputfieldpagelistselect-module",
+    "translations": {
+        "9f3f3426fca77479498742b32c7d5d31": {
+            "text": "Page List Select",
+            "line": 27,
+            "comment": "Module Title"
+        },
+        "a140a80c76193cb5a6bd75c2f9a13393": {
+            "text": "Selection of a single page from a ProcessWire page tree list",
+            "line": 28,
+            "comment": "Module Summary"
+        },
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Change",
+            "line": 37
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 38
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Select",
+            "line": 39
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Unselect",
+            "line": 40
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "More",
+            "line": 41
+        }
+    }
+}

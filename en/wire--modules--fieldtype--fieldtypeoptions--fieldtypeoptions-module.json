@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/FieldtypeOptions.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--fieldtypeoptions-module",
+    "translations": {
+        "33568d5ff03072672cce95681df20964": {
+            "text": "Select Options",
+            "line": 17
+        },
+        "440494bea619acd17c0a19326d9030fd": {
+            "text": "Field that stores single and multi select options.",
+            "line": 18
+        },
+        "69b3176dd209b9a908446d55ceb0cfd2": {
+            "text": "Configured pre-selection not populated since value is not always required. Please correct this field configuration.",
+            "line": 135
+        },
+        "b78a3223503896721cca1303f776159b": {
+            "text": "Title",
+            "line": 480
+        },
+        "d88cb87988c18a5b8e9652d49d857d4c": {
+            "text": "Value text",
+            "line": 486
+        },
+        "aee44a384657fe502a5b91c94fbc7713": {
+            "text": "Import of options is not yet implemented. Though they can easily be imported from one site to another by copy/paste directly from the field edit screen.",
+            "line": 559
+        },
+        "aa4c3e66841030399406dbc07e179a86": {
+            "text": "Single option:",
+            "line": 645
+        },
+        "490c0cb936421cca0433ef4af53158c1": {
+            "text": "Multiple options:",
+            "line": 646
+        },
+        "446be6c9a3b09c4af5a9f6a8d70fb186": {
+            "text": "Multiple sortable options:",
+            "line": 647
+        }
+    }
+}

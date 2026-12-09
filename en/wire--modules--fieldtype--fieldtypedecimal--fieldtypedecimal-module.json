@@ -1,0 +1,46 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeDecimal/FieldtypeDecimal.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypedecimal--fieldtypedecimal-module",
+    "translations": {
+        "937504f318f04eaf0f1d701df4c4d7f3": {
+            "text": "Decimal",
+            "line": 20
+        },
+        "c9abe09f2a14ec066fadf2954ea16aa6": {
+            "text": "Field that stores a decimal number",
+            "line": 21
+        },
+        "0f26309b1be1b637d35f604c298b57df": {
+            "text": "Updated field “%1$s” schema: %2$s => %3$s",
+            "line": 201
+        },
+        "506c2c0c7f5b70af3df68c45c46f45a7": {
+            "text": "For example:",
+            "line": 240
+        },
+        "a495e52f576ff7677bb1ebe793e5cc9e": {
+            "text": "Total number of supported digits",
+            "line": 245
+        },
+        "6bc3814dd7bc238bb8c0f906e323d4d7": {
+            "text": "Includes digits both before and after the decimal point.",
+            "line": 246
+        },
+        "7a12767f99c7a4fcac27286992c2030f": {
+            "text": "999.99 is 5 digits total so would require a value of 5 or higher.",
+            "line": 252
+        },
+        "7d06ba10369f702102235f72dc0f34c8": {
+            "text": "Number of digits present after decimal",
+            "line": 258
+        },
+        "0e2cec5723266f020033868d628d6061": {
+            "text": "This value will be less than (or in some cases equal to) the total number of digits.",
+            "line": 259
+        },
+        "6acc82c74212c97024e366c4c20d7e3c": {
+            "text": "999.99 and 100.00 have 2 digits after the decimal",
+            "line": 260
+        }
+    }
+}

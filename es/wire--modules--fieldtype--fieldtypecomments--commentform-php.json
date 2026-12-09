@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentForm.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentform-php",
+    "translations": {
+        "55db28530640e9fb41ebf71ea8afce72": {
+            "text": "Publicar comentario"
+        },
+        "614cffa523202658a898e34a5d94d05e": {
+            "text": "Su nombre"
+        },
+        "cd5b60538fc5fdd7a7280d67e4a12089": {
+            "text": "Su correo electrónico"
+        },
+        "f359c2373cfa104cd9be66f79047deb5": {
+            "text": "URL de su sitio web"
+        },
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Comentarios"
+        },
+        "a4d3b161ce1309df1c4e25df28694b7b": {
+            "text": "Enviar"
+        },
+        "8dd3177b8d343a6b39f8e817f528f3db": {
+            "text": "Por favor, seleccione una valoración con estrellas"
+        },
+        "a3676fa92ee7acc9486a220da4580c7e": {
+            "text": "Gracias, su envío ha sido guardado."
+        },
+        "5443970b690d94d32a481cac5cf31cb6": {
+            "text": "Su comentario ha sido enviado y aparecerá una vez que sea aprobado por el moderador."
+        },
+        "af54d31f765138998bf8d2903d4095ce": {
+            "text": "Su envío no se pudo guardar debido a uno o más errores. Por favor, compruebe que ha completado todos los campos antes de volver a enviarlo."
+        },
+        "5256dc211b8fc0ac5ea5e2418e18bf98": {
+            "text": "Notificaciones por correo electrónico:"
+        },
+        "8cc46df5ae23686a6fbb8e132f4aaf26": {
+            "text": "Respuestas"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Todas"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Desactivadas"
+        },
+        "6f207f8b5dfe1eebac63467930df5189": {
+            "text": "h3"
+        }
+    }
+}

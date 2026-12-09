@@ -1,0 +1,1541 @@
+{
+    "file": "wire/modules/Process/ProcessTemplate/ProcessTemplate.module",
+    "textdomain": "wire--modules--process--processtemplate--processtemplate-module",
+    "translations": {
+        "7df96b18c230f90ada0a9e2307226338": {
+            "text": "Templates",
+            "line": 54,
+            "lines": [
+                54,
+                116
+            ]
+        },
+        "31a0330754505f0778be18e7b4dbc661": {
+            "text": "List and edit the templates that control page output",
+            "line": 55
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 92
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 93,
+            "lines": [
+                93,
+                2478
+            ]
+        },
+        "5124b02da7ffa5ef666dc8bde11cd10d": {
+            "text": "Either / does not matter",
+            "line": 94
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "Are you sure?",
+            "line": 95
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Export",
+            "line": 96
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Import",
+            "line": 97
+        },
+        "b16492fba46029659b0d16ce05bab82f": {
+            "text": "Add New Template",
+            "line": 98,
+            "context": "list-button"
+        },
+        "860024d803b29185e2cb90399cc73599": {
+            "text": "This template is used by %d page",
+            "line": 100,
+            "plural": "singular"
+        },
+        "d26c2f7eb253b0202c2769f3dd232d96": {
+            "text": "This template is used by %d pages",
+            "line": 100,
+            "plural": "plural"
+        },
+        "1f1e0f35a65380b2fb521f45ebe074d4": {
+            "text": "Template names may use letters (a-z A-Z), numbers (0-9), hyphens and underscores.",
+            "line": 105
+        },
+        "121b570925fe79a1a61a5af3597db410": {
+            "text": "Lowercase is optional but recommended.",
+            "line": 106
+        },
+        "f2b378843f03d80972622754302da574": {
+            "text": "Do not include a file extension.",
+            "line": 107
+        },
+        "f24acee881db1337b08b7890e294f358": {
+            "text": "Do not use only digits.",
+            "line": 108
+        },
+        "9cc59ab6a716c29aa5e36e79f150552c": {
+            "text": "Template name does not match required format.",
+            "line": 109
+        },
+        "690d663be740c77b16476dfd06a4a4b7": {
+            "text": "The name \"%s\" is already in use",
+            "line": 110
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 111
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Label",
+            "line": 112
+        },
+        "a1fa27779242b4902f7ae3bdd5c6d508": {
+            "text": "Type",
+            "line": 113
+        },
+        "189f63f277cd73395561651753563065": {
+            "text": "Tags",
+            "line": 114,
+            "lines": [
+                114,
+                1554
+            ]
+        },
+        "9b2692fa9c25a63ff93341c03734c067": {
+            "text": "Manage tags",
+            "line": 115
+        },
+        "4cca2a863deef0fc4de9115b9164537b": {
+            "text": "Untagged",
+            "line": 189,
+            "comment": "Tag applied to untagged fields"
+        },
+        "6855bfdf44496210543dabeb8f88a1c0": {
+            "text": "System",
+            "line": 190,
+            "context": "tag",
+            "comment": "Tag applied to the group of built-in/system fields"
+        },
+        "f3f43e30c8c7d78c6ac0173515e57a00": {
+            "text": "Filters",
+            "line": 329,
+            "comment": "Template list filters headline"
+        },
+        "d52ab043aebc166d5bbf3b73e0bffb0f": {
+            "text": "Filter by field",
+            "line": 339
+        },
+        "602717d1b0adbf6ff41366d6371e375d": {
+            "text": "Select a field and only templates using that field will be shown.",
+            "line": 340,
+            "comment": "Filter by Field, description"
+        },
+        "e08a48beb01151e3dbd6c4b01d14d641": {
+            "text": "Show All",
+            "line": 341,
+            "context": "filter-select"
+        },
+        "3f8255a0588417dee11d58e2b92c59b4": {
+            "text": "Templates with field: %s",
+            "line": 362
+        },
+        "487cc58bb37a22e2cfc4d04c92267fee": {
+            "text": "Show system templates?",
+            "line": 369
+        },
+        "19a3fc9f896f1ef86f69f782be122c37": {
+            "text": "By default, system/internal templates are not shown. Click 'Yes' to have them included in the templates list below.",
+            "line": 370,
+            "comment": "Show system templates, description"
+        },
+        "2da33125162e59b2ff307fb050040ead": {
+            "text": "Name",
+            "line": 427,
+            "context": "list-thead"
+        },
+        "0934f0c8ef59c46cd3f23477dc242642": {
+            "text": "Label",
+            "line": 428,
+            "context": "list-thead"
+        },
+        "6468942ecc94c202802ee17efdbda184": {
+            "text": "Fields",
+            "line": 429,
+            "context": "list-thead"
+        },
+        "adc3250d7ccf9a0303cc0b44d70917d6": {
+            "text": "Pages",
+            "line": 430,
+            "context": "list-thead"
+        },
+        "9aa8f6fc386e155886938a352548a81c": {
+            "text": "Modified",
+            "line": 431,
+            "context": "list-thead"
+        },
+        "bd1ab8d7a2147046de89d54d6d03f39d": {
+            "text": "system",
+            "line": 461,
+            "context": "list-note"
+        },
+        "7de04564993d28e2b32be513c1575777": {
+            "text": "access",
+            "line": 466,
+            "context": "list-note"
+        },
+        "b81ec9ff37dd594fd51bb7b72bc82e34": {
+            "text": "no-file",
+            "line": 471,
+            "context": "list-note"
+        },
+        "ce74097d91e1181f033e39e38736dd5a": {
+            "text": "cache",
+            "line": 476,
+            "context": "list-note"
+        },
+        "2b76a5ea71d797b2e9b2b4a0c0eeaf29": {
+            "text": "ProCache",
+            "line": 481,
+            "context": "list-note"
+        },
+        "0630333bf0b09b371182fe756dec526a": {
+            "text": "URL segments",
+            "line": 486,
+            "context": "list-note"
+        },
+        "289abb71620e21f484c91df47d263eec": {
+            "text": "Page numbers",
+            "line": 491,
+            "context": "list-note"
+        },
+        "86ec8350e4740a4cc47328ee7c984d40": {
+            "text": "Add New Templates",
+            "line": 567
+        },
+        "21c9aab0c5b8085a7b4a9267c6db3820": {
+            "text": "Template name “%s” not added because it contains only digits.",
+            "line": 630
+        },
+        "ff6be05386ed6fc79ccf24b5eb9432ac": {
+            "text": "Added template and fieldgroup: %s",
+            "line": 661
+        },
+        "0dea25b9c7f4d4afbe59f7f9b2741d29": {
+            "text": "Templates found in: %s",
+            "line": 717
+        },
+        "66c97c50054d31c710d96c0073ec4c78": {
+            "text": "The following new templates were found. Check the box next to each template you want to add.",
+            "line": 718,
+            "comment": "Templates found, description"
+        },
+        "f392144a3652c7daf4ee4f0377497709": {
+            "text": "No new template files were found in: %s",
+            "line": 729,
+            "comment": "Error message when no new templates found"
+        },
+        "01582c3e65dc06c2cf178a0bdce2b4dd": {
+            "text": "Create a new template without a file",
+            "line": 736
+        },
+        "524fe63ba99d979ba854d38529c9abc1": {
+            "text": "If you want to create a new template even though there is currently no file associated with it, enter the name of the template here.",
+            "line": 738,
+            "comment": "Create template with no file, description"
+        },
+        "0e2511c51c799246bc640afd3b4cc07b": {
+            "text": "You may enter multiple template names by separating each with a space.",
+            "line": 739
+        },
+        "e37f4fc0441c524ee5a89453f12178c8": {
+            "text": "Add Template",
+            "line": 751,
+            "plural": "singular"
+        },
+        "0f12f2b440ad104a1ee7cb027aba8b18": {
+            "text": "Add Templates",
+            "line": 751,
+            "plural": "plural"
+        },
+        "24a144ffc0e6aae299d3a23c2152e7fa": {
+            "text": "Edit Template: %s",
+            "line": 785,
+            "comment": "Headline when editing a template"
+        },
+        "545d923164ab07a1b18e48e526f51259": {
+            "text": "Pages using this template are not viewable because the template file (%s) does not exist [no-file].",
+            "line": 816
+        },
+        "a90b5efafea041e94da7fffd2bd530a3": {
+            "text": "Basics",
+            "line": 823,
+            "context": "tab"
+        },
+        "799ef6a367b3b36deb5be25ef8e7c91a": {
+            "text": "Access",
+            "line": 830,
+            "context": "tab"
+        },
+        "0daea515bb26aec31f4e6ebbee953cd7": {
+            "text": "Family",
+            "line": 841,
+            "context": "tab"
+        },
+        "21ddd66d87bebbaaf6bba5319e5b7f97": {
+            "text": "URLs",
+            "line": 849,
+            "context": "tab"
+        },
+        "323686db2bb70f95c6bedc86d5c3387d": {
+            "text": "Files",
+            "line": 857,
+            "context": "tab"
+        },
+        "ff2e33d2066471fd192bf41c39322cd1": {
+            "text": "Cache",
+            "line": 865,
+            "context": "tab"
+        },
+        "3be3efa6643b5a3f2af79ace0a5145c4": {
+            "text": "Advanced",
+            "line": 873,
+            "context": "tab"
+        },
+        "08b4ed72628b718cbe3158eb2eaf10a2": {
+            "text": "System",
+            "line": 882,
+            "context": "tab"
+        },
+        "a698a809093ad1c25ea277ff03ae5fc7": {
+            "text": "Actions",
+            "line": 892,
+            "context": "tab"
+        },
+        "d5778a8b84efb3233d070016adb93326": {
+            "text": "Save",
+            "line": 907,
+            "context": "button"
+        },
+        "b3a57cf1770883844c8e986675546d20": {
+            "text": "If you just added fields above, save first and then return here to select them.",
+            "line": 945
+        },
+        "2a138a3c1a54958a39f65b80e666b643": {
+            "text": "Label",
+            "line": 958,
+            "context": "field-label"
+        },
+        "a6cdf6c364498c02bdaa499492780445": {
+            "text": "An optional label to describe this template.",
+            "line": 959
+        },
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Icon",
+            "line": 975
+        },
+        "439ea74fc66859cc2af469a7ee9d51f8": {
+            "text": "Select an icon that will be associated with this template and pages using this template (in the admin). Use the search box to find icons by name, or [browse the icon gallery](https://fontawesome.com/v6/search?ic=free-collection).",
+            "line": 976
+        },
+        "c64518704ce0c0d5501a45763f464276": {
+            "text": "Usage",
+            "line": 989
+        },
+        "9fa7e7b76dafb5ffcb0b9bfbba9a65fd": {
+            "text": "%d page",
+            "line": 990,
+            "plural": "singular"
+        },
+        "207ab96f9895f87f78f6c6162f323a4f": {
+            "text": "%d pages",
+            "line": 990,
+            "plural": "plural"
+        },
+        "0d4ca2b82aa1381b25348c8509009839": {
+            "text": "Delete template",
+            "line": 1037
+        },
+        "833914963b9e76310195f43171e185a6": {
+            "text": "This template may not be deleted",
+            "line": 1053
+        },
+        "af6397fe799c6883d32c1904e226a176": {
+            "text": "Not available for reason listed below",
+            "line": 1054
+        },
+        "f7c9b4730186dec196b0eaf4be43f530": {
+            "text": "System templates cannot be deleted",
+            "line": 1058
+        },
+        "14bcc27345b2325a5e492384a734c1aa": {
+            "text": "Template is used by 1 page",
+            "line": 1066,
+            "plural": "singular",
+            "comment": "Template can't be deleted because it's in use"
+        },
+        "957ba77c721f931f1ad38ed47b98fd0d": {
+            "text": "Template is used by %d pages",
+            "line": 1066,
+            "plural": "plural",
+            "comment": "Template can't be deleted because it's in use"
+        },
+        "482957b0d6d5c5d4c8de3dd316750d04": {
+            "text": "This template’s fieldgroup is used by 1 other template",
+            "line": 1076,
+            "plural": "singular",
+            "comment": "Template can't be deleted because it's fieldgroup is in use"
+        },
+        "19403f055f2e2c7f03b5dab680880b3d": {
+            "text": "This template’s fieldgroup is used by %d other templates",
+            "line": 1076,
+            "plural": "plural",
+            "comment": "Template can't be deleted because it's fieldgroup is in use"
+        },
+        "f89bc18e7afb05b3ac03300bec624b63": {
+            "text": "Confirm deletion",
+            "line": 1082
+        },
+        "890f96a8e633d19ff700b360949982af": {
+            "text": "Note that deleting the template only removes it from the database, it does not delete the template file on disk.",
+            "line": 1083,
+            "comment": "Note about template files not being deleted"
+        },
+        "03a481d8869ea4aa815e15943c4577dd": {
+            "text": "Fieldgroup",
+            "line": 1104,
+            "context": "field-label"
+        },
+        "0968f67bf85224770756cc134016da2b": {
+            "text": "By default, each template manages it's own group of fields. If you want to have this template use the fields from another template, select it here.",
+            "line": 1109,
+            "comment": "Fieldgroup description"
+        },
+        "6f8d1b93e4aad53511c85e29ed36b3d0": {
+            "text": "(default)",
+            "line": 1115,
+            "comment": "Label appended to default fieldgroup name in select box"
+        },
+        "2bcb87bddf14231177c0d5a7be879871": {
+            "text": "Fields",
+            "line": 1151,
+            "context": "field-label (non-default fieldgroup)"
+        },
+        "6a0219d2a4cc5325013a373b1da9fa8f": {
+            "text": "For your reference, this is a list of fields used by this template. This template gets its fields from the “%s” template.",
+            "line": 1153,
+            "comment": "Description of where the template's fields come from"
+        },
+        "c900d3e459e4a6e87b601d950c86a3bb": {
+            "text": "Fields",
+            "line": 1190,
+            "context": "field-label"
+        },
+        "78f0addb345c31ce3601b53076e87281": {
+            "text": "Define the custom fields for “%s”. It is not necessary to configure anything else here.",
+            "line": 1194
+        },
+        "1ee7f0f967f1817a4d0df8dac4105ebc": {
+            "text": "Select the fields that are used by this template and drag/drop to the desired order.",
+            "line": 1199
+        },
+        "2e5b330cc3f63247217f9a7aff0ba468": {
+            "text": "You may also click field name or label to edit in the context of this template, click/drag the percent indicator to adjust width, or [create a new field](%s).",
+            "line": 1201
+        },
+        "5b55d084858290c6852cb1b0bd6be400": {
+            "text": "Save this template to make newly added fields editable here.",
+            "line": 1204
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Add Field",
+            "line": 1210
+        },
+        "044c72d21891e006e09a78d32a1e3226": {
+            "text": "Close and Add",
+            "line": 1211
+        },
+        "8ad0889e260991fdddd4730a35287dad": {
+            "text": "Click and drag to adjust field width",
+            "line": 1271
+        },
+        "710392d799626a77535d30648716ddd3": {
+            "text": "Save template before adjusting width of new field",
+            "line": 1277
+        },
+        "6d54a6464afb9baefe6dc9b5bb9407ba": {
+            "text": "Rename template",
+            "line": 1311
+        },
+        "f1a2199b60e95006b3d66f9eb5a9e621": {
+            "text": "The name used to refer to this template. This is also the default filename of the template file (with .php extension) in /site/templates/.",
+            "line": 1312,
+            "comment": "Rename template, description"
+        },
+        "04f22e1af73c705475a4cc38a5c89ae3": {
+            "text": "The template filename is writable and will be renamed as well.",
+            "line": 1317,
+            "comment": "Rename template, filename writable, description"
+        },
+        "8d5a5a7af810d2ef80cf02082615c9dd": {
+            "text": "The template file is not writable so you will have to rename it manually (instructions will be provided after you save).",
+            "line": 1319,
+            "comment": "Rename template, filename not writable, description"
+        },
+        "50b8391d080056ff0fef83460aec05c2": {
+            "text": "Duplicate/clone this template",
+            "line": 1334
+        },
+        "4b5a4101eef9107a93653ecef0418ed1": {
+            "text": "Enter the name of the new template you want to create. The clone will be created when you save. If your templates directory is writable and the template has a file, it will also be cloned.",
+            "line": 1335,
+            "comment": "Clone template, description"
+        },
+        "6a40b08ae62e68a7c0d75fbe482422bb": {
+            "text": "Copy fields from another template",
+            "line": 1359
+        },
+        "8daeee7ba24747388991aebbef424aca": {
+            "text": "If you want to copy fields used by another template, select it here. Fields already present in this template will be left alone.",
+            "line": 1360,
+            "comment": "Duplicate fields, description"
+        },
+        "c5abeb6189c82d5b9d81bbcac604408b": {
+            "text": "Cache Status",
+            "line": 1395
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 1397
+        },
+        "399c72ebbb8b618eeb11aab334a88369": {
+            "text": "Enabled (template cache)",
+            "line": 1398
+        },
+        "6d490a96685b13339b51530ee05a7c9a": {
+            "text": "Enabled (ProCache, configured here)",
+            "line": 1401
+        },
+        "404deca0459b84d7308fb7c434301657": {
+            "text": "Pages using this template are currently cached in ProCache, but configured directly in ProCache. To configure the ProCache settings for this template here, choose the ProCache option above.",
+            "line": 1405,
+            "comment": "notes for ProCache option"
+        },
+        "3542eba15a5738faa3ec20dac5e8c2b1": {
+            "text": "Cache Time",
+            "line": 1424,
+            "context": "field-label"
+        },
+        "0f62a8abd379b96004d8118b0d9a2399": {
+            "text": "To cache the output of this template, enter the time (in seconds) that the output should be cached. Caching can help significantly with page render time on resource-heavy pages. But caching should not be used on templates that need to process constantly changing data, like from forms or sessions. Also note that URL segments are cachable, but GET and POST vars are not.",
+            "line": 1426,
+            "comment": "Cach time description"
+        },
+        "e71a260bc8db16e30f2dedeba9440a25": {
+            "text": "For example: 60 = 1 minute, 600 = 10 minutes, 3600 = 1 hour, 86400 = 1 day, 604800 = 1 week, 2419200 = 1 month.",
+            "line": 1427,
+            "comment": "Cache time notes/examples"
+        },
+        "fa15c33b6ad59f9f8183f1b3c68ab082": {
+            "text": "Page Save / Cache Expiration",
+            "line": 1438
+        },
+        "7ff5f438d6cc10c5f333e97329c72daa": {
+            "text": "When a page using this template is saved, what should happen to the cache?",
+            "line": 1439
+        },
+        "fe4a994d36e75cfb408bdf0b5dd7af09": {
+            "text": "Clear cache for the saved page only (default)",
+            "line": 1440
+        },
+        "e83d2e6601e2f724159034563ad4fde0": {
+            "text": "Clear cache for entire site*",
+            "line": 1441,
+            "comment": "Clear cache for entire site // Note you should include the '*' to relate this item to the Cache expiration notes"
+        },
+        "3bba41317ab3da84fd247ebaa32ea821": {
+            "text": "Clear cache for the saved page and parents (including homepage)",
+            "line": 1442
+        },
+        "f841b3150a439220f669e77e12ea0bda": {
+            "text": "Clear cache for the saved page and other pages that I specify...",
+            "line": 1443
+        },
+        "70445e42e2f9089020b0ba1c23063287": {
+            "text": "Clear cache for the saved page and other pages matching selector...",
+            "line": 1444
+        },
+        "cd88ce600576fcc630878b5e374835a5": {
+            "text": "Do nothing",
+            "line": 1445
+        },
+        "cac7796ca8e88c31d8b23733cb7aaf03": {
+            "text": "*To maximize performance, cache files are all expired as a group rather than cleared individually.",
+            "line": 1447,
+            "comment": "Cache expiration notes // This explains the 'Clear cache for entire site*' option"
+        },
+        "7ebdcad871020558be972578bdf46a10": {
+            "text": "Specify the other pages that should have their cache cleared",
+            "line": 1456
+        },
+        "501a09415d30cab1819195e5566a0c0d": {
+            "text": "When pages using this template are saved, their cache files will be cleared. Select the other pages that should also have their cache files cleared below.",
+            "line": 1457,
+            "comment": "Specified cache clear pages, description"
+        },
+        "f62b09e2a4c1eb3583afe9c213b981c8": {
+            "text": "Selector to find the other pages that should have their cache cleared.",
+            "line": 1470
+        },
+        "dcbec326309994892030ce4aa6f72f75": {
+            "text": "Save this template and then come back here to configure your selector.",
+            "line": 1475
+        },
+        "711aef464118d5be216c2879591fbb5a": {
+            "text": "Cache expiration selector",
+            "line": 1478
+        },
+        "d6b522c2ed20093505dfa63be2ba0454": {
+            "text": "Cache when rendering pages for these users",
+            "line": 1487
+        },
+        "787f82b093280bcb87901ea228d7b083": {
+            "text": "Guests only",
+            "line": 1488
+        },
+        "8a8e700d3ef2487708d671db81ed8ce3": {
+            "text": "Guests and logged-in users",
+            "line": 1489
+        },
+        "8d5e98c594942c49efea1af30c90efe5": {
+            "text": "Note that the cache is always disabled for pages where the user has edit access, regardless of what you select here.",
+            "line": 1491,
+            "comment": "Cache for guest/loggin-in user notes"
+        },
+        "d1db89af3df82862d45c9755e9aa0075": {
+            "text": "Cache disabling GET variables",
+            "line": 1497
+        },
+        "ad63801f30d93a9f54257aa637d5ed89": {
+            "text": "Cache disabling POST variables",
+            "line": 1498
+        },
+        "dcc07e185c0c88ca7c4439fbaa56e4cb": {
+            "text": "When your template output is cached, variables of this type are ignored by default. You can optionally specify one or more variable names that will disable the cache for that request, causing the page to be rendered sans cache.",
+            "line": 1499,
+            "comment": "Disable cache, GET/POST vars, description"
+        },
+        "f32d42af055544c46a989bceee851733": {
+            "text": "Optionally enter one or more variable names. If entering more than one, separate each by a space.",
+            "line": 1500,
+            "comment": "Disable cache, GET/POST vars, notes"
+        },
+        "fc5817e1bd14f3acbf2266635b0e30ed": {
+            "text": "To disable cache when any variable is present, enter just an asterisk: * (recommended)",
+            "line": 1501
+        },
+        "5cb36b26303f4abb0dea36f9bb96887f": {
+            "text": "If you want to visually group this template with others in the templates list, enter a one-word tag. Enter the same tag on other templates you want to group with. To specify multiple tags, separate each with a space. Use of tags may be worthwhile if your site has a large number of templates.",
+            "line": 1558,
+            "comment": "Description for field tags"
+        },
+        "7f511c25eccff9ce7127eecfb136f443": {
+            "text": "Each tag must be one word (hyphenation is okay).",
+            "line": 1559
+        },
+        "3050063a3917b13308a0470879b3259f": {
+            "text": "Label for Content tab",
+            "line": 1568,
+            "context": "field-label"
+        },
+        "f578ef5a7330291e151dc6052fe85bfe": {
+            "text": "Optionally override the default \"Content\" tab label.",
+            "line": 1569
+        },
+        "7b5a26bd066cf9716b38372f73408f10": {
+            "text": "Label for Children tab",
+            "line": 1583,
+            "context": "field-label"
+        },
+        "5fda5af59d211bd673998a69f051c3f2": {
+            "text": "Optionally override the default \"Children\" tab label.",
+            "line": 1584
+        },
+        "13138fdee141d39a065f3fe82c0e0676": {
+            "text": "Label for Page Name property",
+            "line": 1598,
+            "context": "field-label"
+        },
+        "4a49f761ce504d9c073de20eba6ca069": {
+            "text": "Optionally override the default \"Name\" property label.",
+            "line": 1599
+        },
+        "4a290c3c1090e21dd600de5f741fa083": {
+            "text": "Required field action",
+            "line": 1614
+        },
+        "413c8d36faee24af361553c804386428": {
+            "text": "What action should be taken when an already published page is saved with a missing required field?",
+            "line": 1615
+        },
+        "6aa324ce3baf41a239eaa440caba0a51": {
+            "text": "Alert user of the error (default)",
+            "line": 1616
+        },
+        "df169cc44c2c05b1bc4f79938c03405b": {
+            "text": "Restore previous value (when available)",
+            "line": 1617
+        },
+        "90ffa24b83a6a28137f9063f7e6cdc4b": {
+            "text": "Unpublish the page (when allowed)",
+            "line": 1618
+        },
+        "7328590933d4202f89220d6b435b0e8f": {
+            "text": "List of fields to display in the admin Page List",
+            "line": 1632
+        },
+        "61b468c296e8ff1ed4c18bd86392e1cc": {
+            "text": "Enter one or more field names assigned to this template to display in the admin Page List when listing pages using this template. If left blank, the fields specified on the ProcessPageList module configuration will be used instead. Field names should be separated by a space and/or comma. Blank fields will be ignored.",
+            "line": 1634,
+            "comment": "Page list fields, description"
+        },
+        "9a4127b29b0b6c40638af21074829f0e": {
+            "text": "You may also use your own format (and any additional punctuation/characters) by specifying field names in brackets, i.e. {name}, {categories.title}, etc.",
+            "line": 1635,
+            "comment": "Page list fields, description 2"
+        },
+        "b1a8a50c7276f36aeca631c5f4d18c9d": {
+            "text": "You may enter one or more of these fields:",
+            "line": 1642
+        },
+        "9c16eb3042fbf6c2b73a21dea122d19e": {
+            "text": "To specify a property of a field, surround the field in brackets and enter {field_name.property}, for example: {categories.title}.",
+            "line": 1643
+        },
+        "8f0944546d02e3fd7de73e9418494b3b": {
+            "text": "Template Toggles",
+            "line": 1652
+        },
+        "249d044ac9d6d23ba96d1515cc4717e4": {
+            "text": "You should generally leave these toggles unchecked unless you have a specific need covered here.",
+            "line": 1654
+        },
+        "6be7133083e1d91f772589bf24aa5e48": {
+            "text": "specify 0 to disable",
+            "line": 1657
+        },
+        "b919a5aafc6740109c0c58fe51916178": {
+            "text": "Don't allow pages to change their template?",
+            "line": 1662
+        },
+        "6bb5af6d5240fb8b1d720a7e5bec4497": {
+            "text": "When checked, pages using this template will be unable to change to another template.",
+            "line": 1663,
+            "comment": "noChangeTemplate option, description"
+        },
+        "29f47bc61ea7a6f45ee3d36da3a3feff": {
+            "text": "Don't allow unpublished pages",
+            "line": 1679
+        },
+        "94c9fe9ddbd9380ceb726bef40232ea3": {
+            "text": "When checked, pages using this template may only exist in a published state and may not be unpublished.",
+            "line": 1680,
+            "comment": "noUnpublish option, description"
+        },
+        "6064635b0dec3189859052c02adc0fc5": {
+            "text": "Allow the 'created user' to be changed on pages?",
+            "line": 1696
+        },
+        "16a657e6bf4576ef101f1bcca129694c": {
+            "text": "When checked, pages using this template will have an option to change the 'created by user' (for superusers only). It will also enable the $page->createdUser or $page->created_users_id fields to be saved via the API.",
+            "line": 1697,
+            "comment": "allowChangeUser option, description"
+        },
+        "42a6e7a5ed0d0ae111fa88a2ccf1aca2": {
+            "text": "Don't allow pages to be moved?",
+            "line": 1713
+        },
+        "518270f594c5488ff1f8de2ac0429f0e": {
+            "text": "If you want to prevent pages using this template from being moved (changing parent) then check this box.",
+            "line": 1714,
+            "comment": "noMove option, description"
+        },
+        "4250b64aabe2bd1f7764377c2f5380c4": {
+            "text": "Disable multi-language support for this template?",
+            "line": 1731
+        },
+        "109da571222f1c753257a9ea7d9c0f23": {
+            "text": "When checked, pages using this template will only use the default language.",
+            "line": 1732
+        },
+        "dc8ce981931b1e9b1f784c57730a67c1": {
+            "text": "Please note that all of these system settings are intended for ProcessWire system development (not site development). Use them at your own risk.",
+            "line": 1764,
+            "comment": "System tab notes"
+        },
+        "3920cc9a9feba6acfae659a68688f13c": {
+            "text": "System Flag?",
+            "line": 1771
+        },
+        "e92f2f24e876c414f6cca0e1ed3bfa73": {
+            "text": "If checked, this template will be defined as for the system and it won't be deleteable. Once the system flag is enabled, it can only be removed via the API (flagSystemOverride).",
+            "line": 1772,
+            "comment": "System flag, description"
+        },
+        "86c66b6c28f25016de70be40475eb881": {
+            "text": "API: $template->flagSystem = 1; // or 0 to disable",
+            "line": 1773,
+            "comment": "System flag, API notes"
+        },
+        "0b81495a48a77b7743e0a20fa02e6af9": {
+            "text": "Page Class Name",
+            "line": 1787
+        },
+        "cfab2e7a62a89871220c3ebac5367331": {
+            "text": "The name of the PHP class that will be used to create pages that use this template. By default pages will be created from the Page class. You should leave this blank unless you have another Page-derived class that you want to use.",
+            "line": 1788,
+            "comment": "Page class, description"
+        },
+        "9278bd133a7f5cd50f24a5a253f8ac9b": {
+            "text": "API: $template->pageClass = \"ClassName\";",
+            "line": 1789,
+            "comment": "Page class, API notes"
+        },
+        "85ac227eb16808008afaf07f66cf0f7e": {
+            "text": "Disregard Global Fields?",
+            "line": 1800
+        },
+        "fd83133f05e8bacf7eb368a2d95de8fe": {
+            "text": "By default, when a field is marked 'global' it will be required on all templates (and automatically added to any templates that don't have it). If this template has a special purpose where 'global' fields wouldn't apply, you can check this box to make this template disregard 'global' fields.",
+            "line": 1801,
+            "comment": "Global flag, description"
+        },
+        "381e3cba7a92b2d007d0d534a58b17ff": {
+            "text": "API: $template->noGlobal = 1; // or 0 to disable",
+            "line": 1802,
+            "comment": "Global flag, API notes"
+        },
+        "0176d878928026caefe7c81262335e1d": {
+            "text": "Display 'name' field in content tab?",
+            "line": 1818
+        },
+        "61788997b579a9bcfe17e394d394ad01": {
+            "text": "By default, the built-in 'name' field appears in the page editor 'settings' tab. If you would rather have it appear in the 'content' tab check this box.",
+            "line": 1819,
+            "comment": "Name in content tab, description"
+        },
+        "e864c0d94cbc5dc0faf1ce78d9021e63": {
+            "text": "API: $template->nameContentTab = 1; // or 0 to disable",
+            "line": 1820,
+            "comment": "Name in content tab, API notes"
+        },
+        "19a460b1edf9cc0616cd0ce03e9a0ddf": {
+            "text": "Disable Trash Option?",
+            "line": 1836
+        },
+        "38354c9531a0d7056f7f98de8810a2f1": {
+            "text": "When checked, pages using this template will not have the option of being sent to the trash.",
+            "line": 1837,
+            "comment": "noTrash option, description"
+        },
+        "69385004eb4f22d17482beb09e549453": {
+            "text": "API: $template->noTrash = 1; // or 0 to disable",
+            "line": 1838,
+            "comment": "noTrash option, API notes"
+        },
+        "a7c1ec59b9f4fea9e41e1ca799437193": {
+            "text": "Disable Settings Tab?",
+            "line": 1854
+        },
+        "abad59d4cf5691fd0506cb650dff0f5b": {
+            "text": "When checked, pages using this template will not have a 'settings' tab appear in the editor.",
+            "line": 1855,
+            "comment": "noSettings option, description"
+        },
+        "6a90024dcca935af3329542c3f346229": {
+            "text": "API: $template->noSettings = 1; // or 0 to disable",
+            "line": 1856,
+            "comment": "noSettings option, API notes"
+        },
+        "a8d7050d17168bae58f775f20d56eeba": {
+            "text": "May pages using this template have children?",
+            "line": 1893
+        },
+        "0f79346b34fe5a07bf9ad38ef37e1723": {
+            "text": "Can this template be used for new pages?",
+            "line": 1906
+        },
+        "6ab8ac5b13a48347d2ca00a38bb06f94": {
+            "text": "An example of a template that you wouldn't want to be used for new pages is your 'homepage' template.",
+            "line": 1907,
+            "comment": "noParents option, description"
+        },
+        "06c2cea18679d64399783748fa367bdd": {
+            "text": "One",
+            "line": 1910
+        },
+        "b4a25e0860ab98f8476c6339abbb773b": {
+            "text": "no more allowed",
+            "line": 1914
+        },
+        "1e791aefe4014d2551110c4348279487": {
+            "text": "Allowed template(s) for children",
+            "line": 1935
+        },
+        "fcdd2e278208618dfa795ed85ba1eb06": {
+            "text": "Select the template(s) that will be allowed for children of pages using this template. Use this only if you specifically want to restrict placement of pages using this template.",
+            "line": 1938,
+            "comment": "childTemplates option, description"
+        },
+        "9927f70231db8b53612513d00b934a7c": {
+            "text": "If none are selected then any are allowed, within the user's access limits. An example usage could be a 'news-list' template that is only allowed to have children using 'news-item' or 'press-release' templates.",
+            "line": 1939,
+            "comment": "childTemplates option, notes"
+        },
+        "ad1d924dc261c8945b07d271c9cd5888": {
+            "text": "Templates indicated with %s also need to be configured to allow this template as a parent. Click any selected template as a shortcut to configure allowed parents.",
+            "line": 1967,
+            "comment": "childTemplates family conflict, notes"
+        },
+        "81d8cfa67d7f3fa526cff71bd27238c5": {
+            "text": "Templates indicated with a %s are already configured to allow this template as a parent.",
+            "line": 1968
+        },
+        "1b50b9bdfa1846ef031dc3cc190267d6": {
+            "text": "Allowed template(s) for parents",
+            "line": 1980
+        },
+        "8d3a827d5474c79dc3434e5e29f7a80f": {
+            "text": "Select the template(s) that will be allowed as parents for pages using this template. Use this only if you specifically want to restrict placement of pages using this template.",
+            "line": 1982,
+            "comment": "parentTemplates option, description"
+        },
+        "dc70febc65985c326b6d7a85502ddc0a": {
+            "text": "If none are selected then any parent template is allowed, within the user's access limits. An example usage could be an 'employee' template that is only allowed to have a parent page using a 'company-directory' template.",
+            "line": 1983,
+            "comment": "parentTemplates option, notes"
+        },
+        "fb3f093ab0572a059120f2c7c680da3c": {
+            "text": "Templates indicated with %s also need to be configured to allow this template for children. Click any selected template as a shortcut to configure allowed children.",
+            "line": 2011,
+            "comment": "parentTemplates family conflict, notes"
+        },
+        "173fc4509c54323d4c0da3ffea41742c": {
+            "text": "Templates indicated with a %s are already configured to allow this template as a child.",
+            "line": 2012
+        },
+        "92fe79a8aa59b037f5f6e2b43f89fea8": {
+            "text": "Name format for children",
+            "line": 2024
+        },
+        "5cf485ae4559df60232a5ff0f87783cb": {
+            "text": "Optionally specify a format for page names used when a new child page is added. This enables the \"Page Add\" step to be skipped when adding a new page. In order to work, a single (1) template must be selected for the \"Allowed template(s) for children\" field above.",
+            "line": 2025,
+            "comment": "Page name format, description"
+        },
+        "9fbbf36953078c8761263aac49cbcc76": {
+            "text": "Leave blank to disable. Enter “title” (without quotes) to auto-generate the name from the page title. [More options](%s) including custom fields and date formats are available as well.",
+            "line": 2027,
+            "comment": "Page name format notes"
+        },
+        "de4914b2943f3cfce0232ae281a8b155": {
+            "text": "Show in the add-page shortcut menu?",
+            "line": 2041
+        },
+        "eaf9115aadc503ff009e4c769963a877": {
+            "text": "When checked, this template is eligible to appear on the \"add new page\" shortcut button/menu that appears on the main Pages screen. This assumes all other conditions are met (see below).",
+            "line": 2043
+        },
+        "9351544406147e2f9a081ce279e7f687": {
+            "text": "To adjust the order that templates appear in the shortcuts menu, see the [PageAdd module settings](%s).",
+            "line": 2045
+        },
+        "91426b7105692d7c29b6307385ea99d1": {
+            "text": "**Conditions required for this to work**",
+            "line": 2049
+        },
+        "635a2459897d3f0072993713558c84b0": {
+            "text": "1. You must select a parent template (see: \"allowed templates for parents\" above). If more than 1 is selected, only the first will be used.",
+            "line": 2050
+        },
+        "b14d306525e8d6e9927d577a59064048": {
+            "text": "2. The selected parent template must have defined this template as one allowed for children.",
+            "line": 2051
+        },
+        "67c0041f81951ac9b6b46dd2311fb9aa": {
+            "text": "Sort settings for children",
+            "line": 2064
+        },
+        "2a233a750cca4cc7bde0dcc7f8a2c4ec": {
+            "text": "If you want children to automatically sort by a specific field, select it here. Otherwise select \"None\" to let this be set per-page instead. This overrides the page setting, so if you select anything other than \"None\", the sort option will not appear for pages using this template.",
+            "line": 2066
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "More",
+            "line": 2090
+        },
+        "fd80e24b28f66f7a579ced68340fd3fa": {
+            "text": "Allow Page Numbers?",
+            "line": 2095
+        },
+        "991dba5ecf8a850b42ffc2e6d0697c2b": {
+            "text": "If checked, pages using this template will support pagination.",
+            "line": 2104
+        },
+        "fb72654fb51cb493c6d0123505d9e596": {
+            "text": "Should page number URLs have a trailing slash?",
+            "line": 2113
+        },
+        "3a426f05b968cc7c6022ac1388e7d8e7": {
+            "text": "Allow URL Segments?",
+            "line": 2128
+        },
+        "4295c2949c604273ad18a82924a06684": {
+            "text": "If checked, pages using this template will support custom URL segments after the page URL.",
+            "line": 2132
+        },
+        "bbd5238aeedba403b7977656d2f132fc": {
+            "text": "Should URL segments end with a trailing slash?",
+            "line": 2148
+        },
+        "85eb71c20f7740fc3bdbf7dfdee2636b": {
+            "text": "Which URL segments do you want to allow?",
+            "line": 2161
+        },
+        "db2a37c1bdec2b30f0c7c9d789b3bfcc": {
+            "text": "Enter one allowed segment, segment path or regular expression per line, or leave blank to allow any.",
+            "line": 2163,
+            "comment": "Description for allow URL segments"
+        },
+        "d5bf40c0f8c27c98db4d65ebc8cdc0c7": {
+            "text": "Should page URLs end with a slash?",
+            "line": 2176
+        },
+        "60cb362641cd33525562c9d62d0f8d18": {
+            "text": "If 'Yes', pages using this template will always have URLs that end with a trailing slash '/'. And if the page is loaded from a URL without the slash, it will be redirected to it. If you select 'No', the non-slashed version will be enforced instead. Note that this setting does not enforce this behavior on URL segments or page numbers, only actual page URLs. If you don't have a preference, it is recommended that you leave this set to 'Yes'.",
+            "line": 2180,
+            "comment": "URLs end with slash, description"
+        },
+        "2d234a37f1f09a868ff9e51cbec93c0a": {
+            "text": "Scheme/Protocol",
+            "line": 2191
+        },
+        "249e45d525f325778f98cdd90eaf0b32": {
+            "text": "HTTP or HTTPS",
+            "line": 2193
+        },
+        "d50c90d8cbe8ba3ac7178aeb59f93b68": {
+            "text": "HTTPS only (SSL encrypted)",
+            "line": 2194
+        },
+        "ea43e91e88d8e9dd3cd46d5470fb71d6": {
+            "text": "HTTP only",
+            "line": 2195
+        },
+        "ecb1f1de9e0f813e37e40e2aa016c008": {
+            "text": "If your site has an SSL certificate and is accessible by HTTPS, you may make pages using this template accessible only via HTTPS or HTTP. For example, if you select 'HTTPS only' below, and a request for a page using this template comes in through HTTP, it will be automatically redirected to the HTTPS version. By default, ProcessWire allows connection from either HTTP or HTTPS.",
+            "line": 2197,
+            "comment": "Scheme/Protocol, description"
+        },
+        "3797b58404902683867d788211ac5ce2": {
+            "text": "Use Compiled File?",
+            "line": 2227
+        },
+        "e139846cbe34d9fe671e7b5975d367ba": {
+            "text": "Enables ProcessWire to update your template file for the ProcessWire namespace and apply any installed FileCompiler modules.",
+            "line": 2230
+        },
+        "d539c03bba4a77f2fb76ab46fa9b93f1": {
+            "text": "Recommend at least for template files that do not use a ProcessWire namespace (like those originating from PW 2.x sites).",
+            "line": 2231
+        },
+        "adab801f8cca3e7d6f780fe4853eb55f": {
+            "text": "If you are not sure, choose \"Auto\".",
+            "line": 2232
+        },
+        "cacd642e8d383be621123210fa6d9d74": {
+            "text": "(disables compiler)",
+            "line": 2233
+        },
+        "a441d0ada5c25b0aaf68585c3cd98609": {
+            "text": "Auto (compile when file has no namespace)",
+            "line": 2234
+        },
+        "422d6e51e28831664b5c0b701b6c6182": {
+            "text": "(template file only)",
+            "line": 2235
+        },
+        "ad6d587b4370281434a47d58aaf1e5a5": {
+            "text": "(template file and files included from it)",
+            "line": 2236
+        },
+        "1d926a6b89b4bc848e3f4ffa3e1bd67d": {
+            "text": "Detected template file namespace is \"%s\".",
+            "line": 2241
+        },
+        "0b506a8d05b70f0f99d7843e1e7ce9c2": {
+            "text": "Compile recommended.",
+            "line": 2243
+        },
+        "9b404a9b5976b30bf436e218068b3d4d": {
+            "text": "Compile not necessary unless needed for modules or includes.",
+            "line": 2245
+        },
+        "dc105ac52c237f9f09c74b0767f64f74": {
+            "text": "Content-Type",
+            "line": 2256
+        },
+        "65cee0d2556f206faa5e315e2f165551": {
+            "text": "Header to send with template file output. If none selected, ProcessWire will not send a content-type header and in most cases text/html is assumed. Selecting a content-type is recommended when output will be something other than html.",
+            "line": 2257,
+            "comment": "Description for content-type option"
+        },
+        "6540057c786960e596930c3041771293": {
+            "text": "To add more content types see *contentTypes* in /wire/config.php (and add them in /site/config.php).",
+            "line": 2258
+        },
+        "e9c90e0ba4fdd701df9d4ff73c82dc3e": {
+            "text": "Alternate Template Filename",
+            "line": 2280
+        },
+        "f8faba0e1d9c277a84bb16a48f9d57f6": {
+            "text": "The template's filename, if different from: %s",
+            "line": 2282
+        },
+        "217ca16c1e160b229a71c244512c3d4d": {
+            "text": "Template files are assumed to be in directory: %s",
+            "line": 2284
+        },
+        "043008c261f9d0e109c03ab63e047bcd": {
+            "text": "Template file extension is assumed to be: %s",
+            "line": 2285
+        },
+        "52ca64db1f0ca50831b3af91db6cd643": {
+            "text": "Prepend File",
+            "line": 2297
+        },
+        "58a0dd4014386dd156c47a6d69cdd5f8": {
+            "text": "File to prepend to template file during page render. Must be relative to /site/templates/.",
+            "line": 2298,
+            "comment": "prependFile description"
+        },
+        "0f7b5e8d336c577672820ac8d848fb4f": {
+            "text": "Append File",
+            "line": 2307
+        },
+        "9c33f36534809a059d32ae185a28ad0e": {
+            "text": "File to append to template file during page render. Must be relative to /site/templates/.",
+            "line": 2308,
+            "comment": "appendFile description"
+        },
+        "ab6b38f8849f9837a2fbb24721ab5e99": {
+            "text": "Disable automatic prepend of file: %s",
+            "line": 2319
+        },
+        "95dac43782405c335b194c4f4ff28436": {
+            "text": "Disable automatic append of file: %s",
+            "line": 2330
+        },
+        "707380d7bcc2ece9eead5a5879fb1c22": {
+            "text": "Do you want to manage view and edit access for pages using this template?",
+            "line": 2369,
+            "comment": "Use Roles?"
+        },
+        "22ac5f69365966a7ce509e349b23539a": {
+            "text": "If you select 'Yes' you can define what roles have access to pages using this template. If you select 'No' then pages using this template will inherit access from their parent pages.",
+            "line": 2371,
+            "comment": "Use Roles, description"
+        },
+        "26b6d64574e88f30f407e16212dc4d57": {
+            "text": "What to do when user attempts to view a page and has no access?",
+            "line": 2395
+        },
+        "e13c4cbb7f089450e12b10561001f9e1": {
+            "text": "If a user attempts to access a page using this template, and doesn't have access to the page, what should it do?",
+            "line": 2396,
+            "comment": "What to do when no access, description"
+        },
+        "998806f5cd0395d2ea2c406b57463397": {
+            "text": "Show a 404 Page",
+            "line": 2397
+        },
+        "1adb25e12d2b0d06683c3dc04e833631": {
+            "text": "Show the Login page: %s",
+            "line": 2398
+        },
+        "491b2e7db94dabf054ee83c101755e87": {
+            "text": "Redirect to another URL or render a page by ID",
+            "line": 2399
+        },
+        "9f461848426762d3cf5e46a83b9f2657": {
+            "text": "Login redirect URL or page ID to render",
+            "line": 2413
+        },
+        "ba5068f94547142a71a790f6dedc9a77": {
+            "text": "Enter the URL you want to redirect to OR the page ID you want to render when a user does not have access.",
+            "line": 2415
+        },
+        "9f0e0bbab28d57fef318155ea51c6d68": {
+            "text": "If specifying a page ID, please note the resulting page will be rendered for the user whether they have view permission or not.",
+            "line": 2416
+        },
+        "1fa93855c234c32d0a9451ce1ef4fa6c": {
+            "text": "This is useful in cases where your login page might itself be access protected.",
+            "line": 2417
+        },
+        "793e0cc1771feadd7a91c0031e7ad663": {
+            "text": "This setting is applicable only if you selected option “C” in the field above.",
+            "line": 2418
+        },
+        "2f2055affca16d8404e278fc1d6c3a07": {
+            "text": "Optional: In your URL, you can include the tag '{id}' (perhaps as a GET variable), and it will be replaced by the requested page's ID number, if you want it.",
+            "line": 2423,
+            "comment": "Redirect URL, notes"
+        },
+        "77b116ba76d6cad7420de0729f5437cb": {
+            "text": "Should pages be searchable when user has no access?",
+            "line": 2431
+        },
+        "6ceb6814781363fa5e58fc38fe5910a1": {
+            "text": "When a user doesn't have access to view a page using this template, what should happen in searches and page lists?",
+            "line": 2432,
+            "comment": "Guest searchable, description"
+        },
+        "9afb9f536d5471f188308f8e160a555c": {
+            "text": "Yes - Pages may appear in searches/lists even if the user doesn't have access to view them",
+            "line": 2433
+        },
+        "ac32650de5a87d0e83f088edcefbc9a8": {
+            "text": "No - Pages may NOT not appear in searches/lists unless the user has access to view them",
+            "line": 2434
+        },
+        "724da4546b6908025f8a9fa99885297f": {
+            "text": "API Note: This setting affects the results returned by $pages->find(), $page->children() and other functions that return PageArrays.",
+            "line": 2437,
+            "comment": "Guest searchable, notes"
+        },
+        "ba9f2559a3fd0e360488de130ff7ab73": {
+            "text": "Allow edit-related access to inherit to children?",
+            "line": 2445
+        },
+        "ef4a1860dd8847a43619b6ca5f26e638": {
+            "text": "By default, all access settings on this template inherit through the page tree until a page using another access controlled template overrides it.",
+            "line": 2447,
+            "comment": "Description 2 for the noInherit option"
+        },
+        "6aee0c8c870a84f930c97c2eb1427c8d": {
+            "text": "Choose the \"No\" option here if you want to prevent edit-related access from being inherited beyond pages using this template. View access will continue to inherit either way.",
+            "line": 2448,
+            "comment": "Description 2 for the noInherit option"
+        },
+        "2678dd0fb63b2adfb38fe14f66d6c6b5": {
+            "text": "Allow edit-related access to inherit to children that are not access controlled",
+            "line": 2449
+        },
+        "1dee747820c27fbdc81384045a54c8c3": {
+            "text": "Limit edit-related access to pages using this template only",
+            "line": 2450
+        },
+        "cd0cf5a5ee30d30f0261238f5875a33b": {
+            "text": "Prevent direct access to file assets owned by pages using this template?",
+            "line": 2469
+        },
+        "e29fbd4b3ab93bd36ba02701195f7267": {
+            "text": "When direct access to a file in [u]/site/assets/files/[/u] is blocked, ProcessWire can manage delivery of the file, rather than Apache.",
+            "line": 2472
+        },
+        "f0e7c1fdf80a62ce6751727bdba68f47": {
+            "text": "This enables the file to be access controlled in the same manner as the page that owns it, while still using the original file URL.",
+            "line": 2473
+        },
+        "cb3c9250730efdee741ff650f807d56a": {
+            "text": "Note that it takes more overhead to deliver a file this way, so only choose the “Yes always” option if you need it.",
+            "line": 2474
+        },
+        "09af5db524e775b4a1f701ef67479387": {
+            "text": "Always test that the access control is working how you expect by attempting to access the protected file(s) in your browser.",
+            "line": 2476
+        },
+        "825eaff6cfdbcc09fd32758d056e4742": {
+            "text": "Do this for when you expect to have access (logged-in) and when you do not (logged-out).",
+            "line": 2477
+        },
+        "eae07a5d655bbc5b0b66030482669d7b": {
+            "text": "(uses site-wide configuration instead)",
+            "line": 2479
+        },
+        "60b7601149e4f71061b2518b1fb1369f": {
+            "text": "Yes when page is unpublished, in the trash, or not publicly accessible",
+            "line": 2480
+        },
+        "d761f031894f4f6b20d02ac34d62daa7": {
+            "text": "Yes always, regardless of page status or access control",
+            "line": 2481
+        },
+        "e91c9dce55b792f0254aeb69ba314f17": {
+            "text": "What roles can access pages using this template (and those inheriting from it)?",
+            "line": 2510
+        },
+        "8b961334d86b2e4afdb29a825b7537f5": {
+            "text": "Note: the edit/create/add options are disabled for roles that do not currently have page-edit permission.",
+            "line": 2511
+        },
+        "afd2f2d22bac5fd1faf1abf753685366": {
+            "text": "Role",
+            "line": 2518,
+            "context": "access-thead"
+        },
+        "30a75d09489b9f6a393c3885b81ec0b1": {
+            "text": "View Pages",
+            "line": 2519,
+            "context": "access-thead"
+        },
+        "a42aa7fb5a74afbdcaf92c44bd99bd3c": {
+            "text": "Edit Pages",
+            "line": 2520,
+            "context": "access-thead"
+        },
+        "e431e1335b3c843758bbed8b021eeee9": {
+            "text": "Create Pages",
+            "line": 2521,
+            "context": "access-thead"
+        },
+        "46c22ba22392809d478c6f312de87f62": {
+            "text": "Add Children",
+            "line": 2522,
+            "context": "access-thead"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(everyone)",
+            "line": 2536
+        },
+        "34aeb942ccc5860ae5af2885bf346a5d": {
+            "text": "Additional edit permissions and overrides",
+            "line": 2580
+        },
+        "5cd4a0ea4859ae8a1371ded392cfff3b": {
+            "text": "Optionally add or revoke permissions assigned to each role when requested for a page using this template (or inheriting access from it).",
+            "line": 2582
+        },
+        "f0ec91a2ccc29fee4de702e940b186a8": {
+            "text": "The options available here are determined by your choices for \"Edit Pages\" above. As a result, you should save this template and come back here after making changes to roles with \"Edit Pages\" access above.",
+            "line": 2583
+        },
+        "b50d7f1673d8d8694f84094c093718df": {
+            "text": "Options are shown in the format \"role: permission\". For a description of what each permission does, see the [permissions reference](%s).",
+            "line": 2585
+        },
+        "a1066ecb03f6d2dfa02c658ba45dc08a": {
+            "text": "Add permissions by role",
+            "line": 2596
+        },
+        "3d7582ad0b178e43f075e25248efdc12": {
+            "text": "Revoke permissions by role",
+            "line": 2641
+        },
+        "211addf77f182a8c4e3b0911eb82e05f": {
+            "text": "Deleted template",
+            "line": 2791
+        },
+        "f048d404737b6fafd4849b8cd850e983": {
+            "text": "Warning, file does not exist",
+            "line": 2970
+        },
+        "e2cbec4ffca6b29170e0a79d38d2b6dd": {
+            "text": "Skipped template rename - please complete that after the current action.",
+            "line": 3080
+        },
+        "ce79a399cbe0a2128106c428d5f5227c": {
+            "text": "Saved template: %s",
+            "line": 3098
+        },
+        "0ce8e11f27f5cff906b08ff533da5567": {
+            "text": "Created clone of template \"%1$s\" named \"%2$s\".",
+            "line": 3123
+        },
+        "dbb2a9bf7f53894204e7b75a4a323fa2": {
+            "text": "Error creating clone of this template",
+            "line": 3126
+        },
+        "1ac66e7a4aef92762b695f5d268e693e": {
+            "text": "Renamed %d page file path(s) for change to secure files option",
+            "line": 3140
+        },
+        "06ac19612d34194fee5bcab738cefe62": {
+            "text": "Your change to the secure files option will be applied as file/image fields on each of the %d affected pages are accessed.",
+            "line": 3143
+        },
+        "b2c26a5234b7fb3fa549883f7c211bd3": {
+            "text": "Note that this may take some time. To apply to all now, execute the following API code from a template file:",
+            "line": 3144
+        },
+        "a9b81f1f8d87e20c79d70ad42cc924e3": {
+            "text": "Duplicated fields from \"%1$s\" to \"%2$s\"",
+            "line": 3192
+        },
+        "a2b2765c9702ca543cd769b157062377": {
+            "text": "Field \"%s\" may not be removed because it is globally required by all fieldgroups",
+            "line": 3236
+        },
+        "363b220544077dba6890921e123486dc": {
+            "text": "Error with placement of fieldset/tab \"%s\" - please fix and save again",
+            "line": 3258
+        },
+        "6e82edd479b2b5c07f250031d13a9b92": {
+            "text": "Saved fieldgroup: %s",
+            "line": 3273
+        },
+        "fddc330c21a2e3fa08c9af7307dd2046": {
+            "text": "Fields that will be deleted",
+            "line": 3327
+        },
+        "c69da3a709ad376098eb517be436a12b": {
+            "text": "You have requested to change the Fieldgroup from \"%1$s\" to \"%2$s\".",
+            "line": 3330
+        },
+        "0cd878f5f6c3ecd2d309d74c608cf0e3": {
+            "text": "The following fields will be permanently deleted on pages using this template:",
+            "line": 3334
+        },
+        "794ed990b58e042f53c8e1b0f9c48b77": {
+            "text": "Please confirm that you understand the above and that you want to change the fieldgroup by checking the box and submitting this form.",
+            "line": 3343,
+            "comment": "Confirm fieldgroup, description"
+        },
+        "a7e26a26319b0fc9973181a9d9c1baaa": {
+            "text": "Continue",
+            "line": 3355,
+            "context": "submit-fieldgroup"
+        },
+        "1a1e5b08d1538484177a49ce2168b297": {
+            "text": "Please confirm that you want to change the Fieldgroup from \"%1$s\" to \"%2$s\"",
+            "line": 3359
+        },
+        "95faabcca5ce9361cfbbfdac564540a6": {
+            "text": "Change Fieldgroup for Template: %s",
+            "line": 3363
+        },
+        "48a72eabb7f3f13f0d942bb2cdfe9811": {
+            "text": "Fieldgroup change aborted",
+            "line": 3389
+        },
+        "62596dd3b1918d492b97f5945dc8aea8": {
+            "text": "Changed template fieldgroup to: %s",
+            "line": 3396
+        },
+        "b58b1fada0411080ca80b5199d2e56ce": {
+            "text": "Remove Fields from Template: %s",
+            "line": 3451
+        },
+        "b82a3ccab15c9f7ea79ccae4fb4b7c3a": {
+            "text": "Remove fields from template",
+            "line": 3462
+        },
+        "297401f75a53c46e41a44c9d91738f1e": {
+            "text": "You have asked to remove one or more fields from the template. This will result in data associated with the fields below being permanently deleted. If the fields that are removed contain a lot of data, it may take time for this operation to complete after you confirm and submit this form. Please confirm that you understand this and want to delete the field(s) by checking the boxes below.",
+            "line": 3465
+        },
+        "b9b9ac08c6bde335d1b5758d4dfcd1da": {
+            "text": "Remove field \"%1$s\" from template \"%2$s\"",
+            "line": 3481
+        },
+        "af497bbd8d42241e09e0f593a8550aa3": {
+            "text": "Remove Fields",
+            "line": 3490,
+            "context": "submit-remove"
+        },
+        "3617ad2fed81de1357bb35b0459bf8b8": {
+            "text": "This template cannot be renamed because it is a system template",
+            "line": 3519
+        },
+        "7b2365f3c03bbf66c17531b39af975f9": {
+            "text": "Renamed template \"%1$s\" to \"%2$s\"",
+            "line": 3569
+        },
+        "348267a4dada558acc9b2cd1b68ad41e": {
+            "text": "Renamed template file \"%1$s\" to \"%2$s\"",
+            "line": 3574
+        },
+        "ea24ff7efc7e185e1c6f8d52266fefdc": {
+            "text": "Unable to rename \"%1$s\" to \"%2$s\" in directory \"%3$s\". You must rename the file manually on your file system.",
+            "line": 3576
+        },
+        "cbb29209ccd6a869e389572e793b1f1b": {
+            "text": "The template file \"%1$s\" was not found in directory \"%2$s\". You must rename the file \"%3$s\" to \"%1$s\" manually on your file system.",
+            "line": 3580
+        },
+        "d40a1614c5e9e10db2d5d9f94a0482bb": {
+            "text": "Rename template \"%1$s\" to \"%2$s\"",
+            "line": 3592
+        },
+        "f7c1d3ba270aa43fe36e00ee3a1e9718": {
+            "text": "Please confirm that you want to rename this template by checking the box below.",
+            "line": 3599
+        },
+        "82ae9be0c318ed67592703448c77d4d6": {
+            "text": "Template file \"%s\" appears to be writable so we will attempt to rename it when you click submit.",
+            "line": 3605
+        },
+        "df3f89873c6527f24453345a6b7f263f": {
+            "text": "Template file \"%1$s\" is not writable. Please rename that file to \"%2$s\" before clicking submit.",
+            "line": 3610
+        },
+        "29a2d50c9d90354a16943888d8e700da": {
+            "text": "Removed field \"%1$s\" from template/fieldgroup \"%2$s\"",
+            "line": 3634
+        },
+        "da49c8bb3f9748634bedc77fac9221f9": {
+            "text": "Added field \"%1$s\" to template/fieldgroup \"%2$s\"",
+            "line": 3645
+        },
+        "dfc8d5536f8f6acda95097c2abe1819a": {
+            "text": "Superuser access is required to import templates.",
+            "line": 3656
+        },
+        "f9757067733747aed406043e5915f1d7": {
+            "text": "Tag name",
+            "line": 3730
+        },
+        "8b3a3179c770d5cda3e5d38d7eb45ca2": {
+            "text": "Select all templates that should have this tag",
+            "line": 3740
+        },
+        "cb1828d1114a1e3b73c8ffd78723339c": {
+            "text": "Display as collapsed in templates list?",
+            "line": 3759
+        },
+        "cdffd81250dc6c457665e79016900133": {
+            "text": "To delete this tag, remove all templates from it.",
+            "line": 3768
+        },
+        "8958860efca6192ab40af3a1f2e17d48": {
+            "text": "Added tag “%1$s” to template: %2$s",
+            "line": 3790
+        },
+        "7a53b43fab8ccbe670792e7832ef2588": {
+            "text": "Removed tag “%1$s” from template: %2$s",
+            "line": 3794
+        },
+        "b8bda8719893c4a385d4025c60c78ec2": {
+            "text": "Tags enable you to create collections of templates for listing.",
+            "line": 3813
+        },
+        "9fc8691fab39cc1433cd39430edb0501": {
+            "text": "Add new tag",
+            "line": 3833
+        },
+        "91f0d9531bc0864da763086363af90e5": {
+            "text": "You may use letters, digits, hyphens, underscores.",
+            "line": 3834
+        },
+        "8ce07bc265e6bec0335b8d17460ff715": {
+            "text": "%d field",
+            "line": 3915,
+            "plural": "singular"
+        },
+        "f31f5e50313e32f1b8a1d38913e26023": {
+            "text": "%d fields",
+            "line": 3915,
+            "plural": "plural"
+        }
+    }
+}

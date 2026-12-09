@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageList.module",
+    "textdomain": "wire--modules--process--processpagelist--processpagelist-module",
+    "translations": {
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Çöp Kutusu"
+        },
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Değiştir"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Seç"
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Seçimi Kaldır"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Daha Fazla"
+        },
+        "d95deddfb80310ff0d1d63013611777c": {
+            "text": "Taşımak için tıklayıp sürükleyin"
+        },
+        "5ca370c3b4f85b5c8308b75ea46984cb": {
+            "text": "Ağ hatası, lütfen daha sonra tekrar deneyin"
+        },
+        "024dae797f407f0f2bd724f6301999a1": {
+            "text": "Bilinmeyen hata, lütfen daha sonra tekrar deneyin"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Tümünü Göster"
+        },
+        "9f8ce5c6cbebc34795f4241c8932573a": {
+            "text": "(%d sayfa)"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Yeni Ekle"
+        },
+        "411cec7236cb829a791512f1b67a0cc8": {
+            "text": "Bu sayfaları sayfa listelerinde gizle"
+        },
+        "41df189ac4766e373988ce9c915491bc": {
+            "text": "Sayfa listelerinde görünmesini istemediğiniz bir veya daha fazla sayfayı seçin."
+        },
+        "7b4ae78013cd06d78b6b04f15dcbf69c": {
+            "text": "Şu durumlar hariç (VE koşulu)"
+        },
+        "d60116abe437a67aba5ba11a37144d33": {
+            "text": "Sistem hata ayıklama modundayken"
+        },
+        "03ab4ed39b0a2c874ec38105730cad72": {
+            "text": "Sistem gelişmiş moddayken"
+        },
+        "0f574db5ad2d196b7b0714fb2344a865": {
+            "text": "Mevcut kullanıcı süper kullanıcıyken"
+        },
+        "e834b638a7a5df6f0de0c57b1d6ac901": {
+            "text": "Süper kullanıcı olmayan editörlerin Çöp Kutusu'nu kullanmasına izin verilsin mi?"
+        },
+        "6288d796be4065eb3b00cf1fe1f7b613": {
+            "text": "İşaretlendiğinde, kullanıcılar çöp kutusundaki sayfaları (yalnızca erişim izni olanları) görebilir."
+        },
+        "98ee3deee3a12fa7795a82801d19a020": {
+            "text": "Bu seçenek ayrıca erişim denetiminin izin verdiği yerlerde “Çöpe Taşı” ve “Geri Yükle” işlemlerini de etkinleştirir."
+        },
+        "157fa6b945671169a76bc677977f368d": {
+            "text": "Gösterilecek sayfa alanının adı"
+        },
+        "bdfca484a650a86abab2578865834ac3": {
+            "text": "Sayfa Listesi'ndeki her sayfa, genellikle başlık veya üst başlık alanı olan bir etiketle tanımlanır. Burada hangi alanın kullanılacağını belirtebilirsiniz. Birden fazla alan belirtmek için her alan adını boşlukla ayırın ya da alan adlarını {süslü_parantez} içine alarak kendi biçim dizginizi kullanın. Alan bir nesneye (örneğin başka bir sayfaya) çözümleniyorsa özelliği nokta ile belirtin; örn. {anotherpage.title}. Belirttiğiniz biçim boş bir değer döndürürse ProcessWire sayfanın \"name\" alanını kullanacaktır."
+        },
+        "8593fb74b02478b2734e442f86507d7b": {
+            "text": "Bu ayarı isteğe bağlı olarak her şablonun \"gelişmiş\" ayarlarından şablon bazında geçersiz kılabilirsiniz."
+        },
+        "7f46e875eed0badd2516b23657f4f320": {
+            "text": "Sayfa işlemleri fareyle üzerine gelindiğinde mi gösterilsin?"
+        },
+        "04f8c71ea1d550c45b3c987978fe56b3": {
+            "text": "Varsayılan olarak (en azından varsayılan yönetim temasında) bir sayfaya ait işlemler tıklandıktan sonra görünür. Bunun yerine fareyle üzerine gelindiğinde görünmesini sağlamak için bu kutuyu işaretleyin."
+        },
+        "bcf77f341a0ec5189588bdad819c9ee7": {
+            "text": "Buradaki diğer seçenekler için /wire/config.php dosyasındaki $config->pageList ayarına bakın. Bu ayarları /site/config.php dosyasına kopyalayarak geçersiz kılabilirsiniz."
+        },
+        "eceb8bf0921f19bb3ae6972e7902c887": {
+            "text": "Varsayılan değer: %d."
+        },
+        "f0ebf50a114d563bc9bd51eb8df08f5a": {
+            "text": "Varsayılan değerde bırakılırsa bu ayar $config->pageList dizisinde de belirtilebilir."
+        },
+        "43da4fffe875f34908241df94ccb535b": {
+            "text": "Sayfalamadan önce gösterilecek sayfa sayısı"
+        },
+        "94d3f06b64640bda750ee1d7c7527fe4": {
+            "text": "Animasyon Hızı (ms cinsinden)"
+        },
+        "453420e78223c3c2ff7a28bfc3a44dde": {
+            "text": "Sayfa ağacındaki her bir dalın yukarı veya aşağı açılıp kapanma animasyon hızıdır. Küçük sayılar daha hızlı ancak daha az görünürdür. Animasyon olmaması için 0 girin."
+        },
+        "a8a530c941af87d6dc1d0d907cd4ee3f": {
+            "text": "Alt sayfa sayısı gösterim türü"
+        },
+        "f472347ec718962a0e4560a410768cf1": {
+            "text": "Sayfa listesinde, uygun olduğunda her sayfanın yanında alt sayfa sayısı gösterilir. Hangi tür sayı gösterilsin?"
+        },
+        "8c06d8c7bf685599eb5de83ad4d79d08": {
+            "text": "Alt soy sayfalar gösterilirken bu sayı, kullanıcı tarafından listelenebilir olup olmadığına bakılmaksızın tüm alt soy sayfaları kapsar."
+        },
+        "1cf8145a75b3d3d0f52759b1808c9cac": {
+            "text": "Doğrudan alt sayfalar (varsayılan)"
+        },
+        "f9e98f3e587cf5da4ddb460f0aa52437": {
+            "text": "Tüm alt soy: alt sayfalar, torun sayfalar ve daha alt düzeyler…"
+        },
+        "3f842a2d7d72a4f7fb3e400a5b569f0b": {
+            "text": "Her ikisi: alt sayfalar / tüm alt soy"
+        },
+        "d86d2e0723883a6f48c9c0c05d3584b6": {
+            "text": "Her ikisi: tüm alt soy / alt sayfalar"
+        },
+        "69ff054adc667458622b780aabe13d60": {
+            "text": "Bunun yerine Sayfa ID numarasını göster"
+        }
+    }
+}

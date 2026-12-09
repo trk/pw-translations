@@ -1,0 +1,54 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeText/FieldtypeText.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetext--fieldtypetext-module",
+    "translations": {
+        "d8519baaabde7d5b04b001afff86b1c9": {
+            "text": "Text settings",
+            "line": 220
+        },
+        "41d534244071f567ec8887353f125f86": {
+            "text": "Text formatters",
+            "line": 227
+        },
+        "9bf6e7e02fcf9320c882455021560f5b": {
+            "text": "If you want to apply any automatic formatting to the field when it is prepared for output, select one or more text formatters here.",
+            "line": 238
+        },
+        "8b77c2ae8c7851a0bbc6c4a7914815c2": {
+            "text": "If you select more than one, drag them into the order they should be applied.",
+            "line": 239
+        },
+        "7c09c7fa6cd2ade15be9247528c4d4e9": {
+            "text": "Find more in the [text formatter modules directory](%s).",
+            "line": 240
+        },
+        "ed0f8be4615cf14dc76c1bb2629edf41": {
+            "text": "For plain text fields that will not contain HTML or markup, we recommend selecting the **HTML Entity Encoder** option above.",
+            "line": 242
+        },
+        "6fb98d2426f4f6bbaf507e9033c89d5b": {
+            "text": "This field currently allows Markup/HTML in formatted output.",
+            "line": 262
+        },
+        "47fd39f8a1299b77e81a238129154c95": {
+            "text": "If you do not intend to allow Markup/HTML, please select the “HTML Entity Encoder” for “Text formatters”.",
+            "line": 263
+        },
+        "7a1920d61156abc05a60135aefe8bc67": {
+            "text": "Default",
+            "line": 270
+        },
+        "8642da31c9c6a7ef78514cac2276dac9": {
+            "text": "Input module",
+            "line": 273
+        },
+        "9f66b905cac6adfee97389b0d11b2db2": {
+            "text": "Save after changing this as it may affect what settings are available on the “Input” tab.",
+            "line": 274
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text",
+            "line": 275
+        }
+    }
+}

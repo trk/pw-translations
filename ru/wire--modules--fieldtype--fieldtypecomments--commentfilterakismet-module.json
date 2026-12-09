@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentFilterAkismet.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentfilterakismet-module",
+    "translations": {
+        "4f56cc1383c1e4170dfe1e715a97f5d6": {
+            "text": "Фильтр комментариев: Akismet"
+        },
+        "c6fbad5a67362793950bf96bd0e6dad5": {
+            "text": "Использует сервис Akismet для выявления спама в комментариях. Модуль-плагин для типа поля комментариев."
+        },
+        "00fee5e9143358a3b00c985f3ed3c43e": {
+            "text": "Ключ Akismet"
+        },
+        "69dccaed52b0f6af3c11c97b72d0b963": {
+            "text": "Если вы хотите, чтобы комментарии автоматически распознавались как спам, тип поля комментариев может использовать для этого сервис Akismet. Чтобы воспользоваться им, необходимо ввести ключ API Akismet, полученный на сайте akismet.com. Использование этого сервиса необязательно, но рекомендуется."
+        }
+    }
+}

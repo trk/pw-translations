@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentFilterAkismet.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentfilterakismet-module",
+    "translations": {
+        "4f56cc1383c1e4170dfe1e715a97f5d6": {
+            "text": "Filtro de comentarios: Akismet"
+        },
+        "c6fbad5a67362793950bf96bd0e6dad5": {
+            "text": "Utiliza el servicio Akismet para identificar el spam en los comentarios. Complemento del tipo de campo de comentarios."
+        },
+        "00fee5e9143358a3b00c985f3ed3c43e": {
+            "text": "Clave de Akismet"
+        },
+        "69dccaed52b0f6af3c11c97b72d0b963": {
+            "text": "Si desea que los comentarios se identifiquen automáticamente como spam, el tipo de campo de comentarios puede utilizar el servicio Akismet para hacerlo. Para usarlo, debe introducir una clave API de Akismet obtenida en akismet.com. El uso de este servicio es opcional, pero recomendable."
+        }
+    }
+}

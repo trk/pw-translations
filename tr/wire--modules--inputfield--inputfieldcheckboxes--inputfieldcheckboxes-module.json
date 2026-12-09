@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCheckboxes/InputfieldCheckboxes.module",
+    "textdomain": "wire--modules--inputfield--inputfieldcheckboxes--inputfieldcheckboxes-module",
+    "translations": {
+        "7bcfe5241d76d75be6c2edd188a3c8d4": {
+            "text": "Seçenek sütun genişliği"
+        },
+        "7eb9cb961fc6bd6179e41f543c3d7551": {
+            "text": "Seçeneklerin ekran genişliğine göre yan yana dizilen veya daralan sabit genişlikli sütunlar halinde görüntülenmesi için bu ayarı kullanın."
+        },
+        "f1a23bf1974a4b1cbbeaddc284117fd9": {
+            "text": "Örneğin `100px` veya `10em` gibi bir CSS genişlik değeri ve birimi girin. Birim belirtilmezse `px` (piksel) varsayılır."
+        },
+        "434bbaa0ab37f1ebd26e7509715e1aa3": {
+            "text": "Çalışma zamanında uygun genişliğin otomatik olarak hesaplanması için `1` sayısını girin."
+        },
+        "e2698e70a4505aa9809823dda815aaa0": {
+            "text": "En iyi görünüm için en uzun seçeneğin satır kaydırmadan sığabileceği bir genişlik girin veya otomatik genişlik için `1` yazın."
+        },
+        "730f32bc95f78291755d63422278eea6": {
+            "text": "Seçenek sütun sayısı"
+        },
+        "4628aba09e517657ce64b1604e3156c5": {
+            "text": "Seçeneklerin sütunlar halinde görüntülenmesini istiyorsanız kullanmak istediğiniz sütun sayısını girin (en fazla 10)."
+        },
+        "197eb3e7501c01299bce92e0abaace6c": {
+            "text": "Seçenekleri satır içinde yan yana görüntülemek için `1` sayısını girin."
+        },
+        "9593e6f3bc34b5f5866e4f69f54ac96f": {
+            "text": "Duyarlı (mobil uyumlu) görünüm için “seçenek sütun genişliği” ayarının tercih edilmesi önerilir."
+        }
+    }
+}

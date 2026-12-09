@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Process/ProcessList.module",
+    "textdomain": "wire--modules--process--processlist-module",
+    "translations": {
+        "4ee29ca12c7d126654bd0e5275de6135": {
+            "text": "List",
+            "line": 21,
+            "comment": "getModuleInfo title"
+        },
+        "11edaf952ae49a89083e2f6ed973c774": {
+            "text": "Lists the Process assigned to each child page of the current",
+            "line": 22,
+            "comment": "getModuleInfo summary"
+        },
+        "5b4883d0e89e3d445d1cd1ccad668cf1": {
+            "text": "The process module assigned to this page does not appear to be installed.",
+            "line": 91
+        },
+        "9040adb9c035d31a6f59c34259371121": {
+            "text": "No description available",
+            "line": 97
+        }
+    }
+}

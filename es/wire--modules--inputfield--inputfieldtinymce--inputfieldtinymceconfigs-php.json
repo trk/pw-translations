@@ -1,0 +1,561 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTinyMCE/InputfieldTinyMCEConfigs.php",
+    "textdomain": "wire--modules--inputfield--inputfieldtinymce--inputfieldtinymceconfigs-php",
+    "translations": {
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Ejemplo:"
+        },
+        "e5f7f63d66023847e693fd34bea09d41": {
+            "text": "Predeterminado:"
+        },
+        "d5c9769aa46da4eae9db3661e9b8e07e": {
+            "text": "Especifique `default` para usar el valor predeterminado."
+        },
+        "8b9035807842a4e4dbe009f3f1478127": {
+            "text": "personalizado"
+        },
+        "1cb251ec0d568de6a929b520c4aed8d1": {
+            "text": "texto"
+        },
+        "8c7dd922ad47494fc02c388e12c00eac": {
+            "text": "archivo"
+        },
+        "324003a4dfcaf85c9e0824eef031764b": {
+            "text": "TinyMCE"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Más"
+        },
+        "3ec365dd533ddb7ef3d1c111186ce872": {
+            "text": "Detalles"
+        },
+        "ef05c8098cdb2b34e39c80515fc037bd": {
+            "text": "Barra de herramientas"
+        },
+        "f694e073eb9e67f37e64b4f92bd462ec": {
+            "text": "Habilita la barra de herramientas de iconos que dan acceso a la mayoría de las funciones de edición de texto enriquecido."
+        },
+        "50c2e8e0ce3810a576d145650a60bfdc": {
+            "text": "Barra de menús"
+        },
+        "6e80e432881c796d50f54a87dd726cfb": {
+            "text": "Habilita una barra de menús independiente con menús desplegables y etiquetas de texto, situada encima de la barra de herramientas."
+        },
+        "e1d8009677f826c92600706adf4315c8": {
+            "text": "Puede usarse opcionalmente junto con la barra de herramientas o en su lugar."
+        },
+        "624639e9b35ac69c68613b2dc8685127": {
+            "text": "Barra de estado"
+        },
+        "abe0d9304ce091d84da37d901a0138af": {
+            "text": "La barra de estado aparece en la parte inferior del editor y muestra el elemento actual, sus elementos superiores seleccionables y el control para cambiar el tamaño del editor."
+        },
+        "3462a6118d45197dc629efde57ec89d4": {
+            "text": "También muestra un contador de palabras cuando el complemento wordcount está habilitado."
+        },
+        "d83ff1fe83b7c45fce50406799a063dc": {
+            "text": "Obligatorio para el editor normal, opcional para el editor en línea."
+        },
+        "ad6292f4a1df9a0929e5c7bd7c9be778": {
+            "text": "Barras fijas"
+        },
+        "14af37aa37254a0dcabb802c7be40170": {
+            "text": "Acopla la barra de herramientas y la barra de menús en la parte superior de la pantalla al desplazarse hasta que el editor deja de ser visible."
+        },
+        "a33b45232be3f1e357d94772a3eaa4f1": {
+            "text": "Corrector ortográfico"
+        },
+        "5f59bbdce5eaa63a0d2c0e71e33a7ecb": {
+            "text": "La función de corrección ortográfica del navegador subraya (en rojo) las palabras mal escritas o no reconocidas mientras escribe."
+        },
+        "bda62012057b9ddaf62c5aeae3a6275a": {
+            "text": "Purificador"
+        },
+        "9e75732767f6994561dbec1d2989952c": {
+            "text": "Purifica el HTML/marcado introducido mediante [htmlpurifier](%s)."
+        },
+        "866f42febaba4acc2a839512df2cf011": {
+            "text": "Ayuda a evitar el guardado de HTML potencialmente peligroso y previene vulnerabilidades XSS."
+        },
+        "762356662ec1c462f1fc1ff4f5e7e9fd": {
+            "text": "No obstante, aumenta la posibilidad de interferir con parte del marcado previsto."
+        },
+        "f7a34228a921543d1889dae31a6d1f80": {
+            "text": "Se recomienda encarecidamente habilitar esta opción, salvo que todos los usuarios actuales y futuros sean de plena confianza."
+        },
+        "cf6f1b3647a1c6ff036edabab75fa820": {
+            "text": "Desactívelo bajo su propia responsabilidad."
+        },
+        "0945359809dad1fbf3dea1c95a0da951": {
+            "text": "Documento"
+        },
+        "60e4d5009ff6f1a557dd190cbc61538a": {
+            "text": "Anula el estilo de contenido predeterminado del editor para usar el estilo de contenido de documento."
+        },
+        "9ff9a9ddf963999bea4689881a50871a": {
+            "text": "Tiene el aspecto de una hoja de papel, similar a cómo se vería en un procesador de textos."
+        },
+        "bee5b0207812bb9c218a68cc27568b0a": {
+            "text": "Subida de imágenes"
+        },
+        "88ec884112a58f66c778a7fce270a22a": {
+            "text": "Permite subir imágenes automáticamente arrastrándolas y soltándolas en el editor."
+        },
+        "1cae0a5855580eedd8a4d772200601a0": {
+            "text": "Requiere que la página que se está editando tenga un campo de imágenes."
+        },
+        "9d723d04c40bfd81835c0766a698cf63": {
+            "text": "Redimensionar"
+        },
+        "c9840f8df0795a01571e8710d9701046": {
+            "text": "Crea automáticamente archivos de imagen optimizados cuando se redimensionan las imágenes arrastrando sus tiradores de tamaño."
+        },
+        "7850329ddaac44bd91ceb775daa322a9": {
+            "text": "Si no está activado, las imágenes aún pueden redimensionarse arrastrando sus controladores de tamaño, pero no se generan nuevos archivos de imagen."
+        },
+        "bf3f06eae0ae8d538bbf2c6a6cfc6e7c": {
+            "text": "También puede usar el cuadro de diálogo emergente de imagen para crear tamaños y recortes de imagen de cualquier manera."
+        },
+        "4f1ced2092b8f0c040d240eb40279a98": {
+            "text": "Filtro de pegado"
+        },
+        "9738758347c7e43e1f0c17015eb1527b": {
+            "text": "Reduce la mayor parte del contenido pegado a su HTML semántico básico para evitar que terminen en el editor etiquetas y atributos desordenados al pegar."
+        },
+        "ffab43041f34145c09f677c53f958962": {
+            "text": "Los elementos y atributos permitidos se pueden configurar en los ajustes del módulo InputfieldTinyMCE."
+        },
+        "675041c0688049e3611aeb5a830a0749": {
+            "text": "El filtro de pegado solo se aplica al contenido copiado externamente, desde fuera del campo de TinyMCE."
+        },
+        "d5c48f937a78ecb3d8a9ef88e04f0eaf": {
+            "text": "Ajustes del editor TinyMCE"
+        },
+        "6e50a47cad93f586976e7433498d8348": {
+            "text": "Campo del cual heredar los ajustes de TinyMCE"
+        },
+        "16f547f7396586718c4ccf855bc3784b": {
+            "text": "Si selecciona un campo aquí, se usarán los ajustes del campo seleccionado en lugar de los configurados aquí."
+        },
+        "daeea6fec3b4998f276dfd0423f284fd": {
+            "text": "Después de cambiar su selección, guarde antes de realizar más cambios, ya que esto modificará los campos que aparecen debajo."
+        },
+        "d6717f8e8af4b13dee9fe7e9d8af3079": {
+            "text": "Ninguno (configurar este campo aquí)"
+        },
+        "dcf7506e0509678fa1ddf71866c8c164": {
+            "text": "Este campo requiere un campo TinyMCE existente del cual usar los ajustes, y actualmente no hay otros campos TinyMCE."
+        },
+        "4c2f9712147b8f95ef0f6a549899582f": {
+            "text": "Cree un campo de ProcessWire de tipo «textarea», seleccione TinyMCE como tipo de campo de entrada y configúrelo."
+        },
+        "bb2c9c0028e85b422410bd52618a3ec8": {
+            "text": "Luego regrese aquí para seleccionar ese campo y usarlo para los ajustes de este campo."
+        },
+        "890174328c0bc96cc8ed0cd6016822de": {
+            "text": "Ninguno disponible"
+        },
+        "5999529acab095d8dc9fa1c358b5b7b5": {
+            "text": "Si no se realiza ninguna selección, se usarán los ajustes predeterminados."
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Editor en línea"
+        },
+        "554235d2e24e6887643f1c49c54b5b6d": {
+            "text": "Editor normal"
+        },
+        "419bc6a87d20fed089e1941146458220": {
+            "text": "Modo del editor"
+        },
+        "ab62958a7864050dd48529e0ac77414e": {
+            "text": "(altura flexible, redimensionable por el usuario)"
+        },
+        "db14ee6e62f1566d37f19f75a4a34a19": {
+            "text": "(altura variable que se ajusta al contenido)"
+        },
+        "ff9262141579df9d787973a84f1ca39d": {
+            "text": "(altura fija que usa el ajuste de altura)"
+        },
+        "bed749367db56fed396ab1dd2f65df3d": {
+            "text": "Cuando se usa el editor en línea, el editor no se cargará (ni mostrará su barra de herramientas) hasta que haga clic en el texto."
+        },
+        "9d2703cba0eaafb89d14b59cc36bac01": {
+            "text": "Cuando se usa el editor normal, puede seleccionar opcionalmente una opción de carga diferida a continuación."
+        },
+        "80a2ee51249ba53e2d890653da6e9e97": {
+            "text": "El editor normal incluye una barra de estado y un controlador de tamaño, mientras que el editor en línea no."
+        },
+        "9c26c480b685e7c751a5640d394ee760": {
+            "text": "Altura del editor"
+        },
+        "ad6f1afff50a6c3af1744f29ffece370": {
+            "text": "Introduzca la altura inicial del editor en píxeles."
+        },
+        "845a6b1ca72e21100718c7ef9402945d": {
+            "text": "¿Cuándo cargar e inicializar el editor normal?"
+        },
+        "403106ad9c41fc4b528c39f7511a1205": {
+            "text": "Usar la carga diferida puede mejorar significativamente el rendimiento, especialmente cuando hay múltiples editores en la misma página."
+        },
+        "4ba794c8b8ab662e51506626cafdc772": {
+            "text": "carga diferida desactivada"
+        },
+        "e3aa7546e8069428115c0f67c4181512": {
+            "text": "Cargar el editor cuando se carga la página"
+        },
+        "c191b9a529da2038800a9edc8eec3db2": {
+            "text": "Cargar el editor cuando se vuelve visible"
+        },
+        "771b26639d188e429d74f6d0aaf4831f": {
+            "text": "Cargar el editor cuando se hace clic en él"
+        },
+        "98f770b0af18ca763421bac22b4b6805": {
+            "text": "Funciones"
+        },
+        "727fbf96c43ce67d19204f1aea52088c": {
+            "text": "Introduzca los nombres de las herramientas a usar en la barra de herramientas, separados por un espacio."
+        },
+        "48fd51d2d4be9cfcd7ed4eb03b588e50": {
+            "text": "Para separar herramientas, utilice el carácter de barra vertical «|»."
+        },
+        "77bb2cc12fa6815bffc81c73c1c09367": {
+            "text": "requiere el complemento «%s»"
+        },
+        "b986144e3eb545524992cbdedc4036e3": {
+            "text": "Opciones de la barra de herramientas:"
+        },
+        "6d4e9f06ef68ff507b976faf516f5c97": {
+            "text": "Barra de herramientas predeterminada:"
+        },
+        "91dd313aed212cc085d401f0be1280c7": {
+            "text": "Seleccione o escriba los nombres de las herramientas a usar en la barra de herramientas del editor."
+        },
+        "bb317d81f568f6fcacf58060c2295bf3": {
+            "text": "Al añadir nuevas herramientas, tenga en cuenta que algunas requieren activar complementos más adelante en estos ajustes."
+        },
+        "d83e13e6168c53db445ff5b4a0794734": {
+            "text": "Pase el cursor (o haga clic) sobre los nombres de herramientas enlazados al final de este campo para obtener más detalles sobre cada herramienta, incluidos los complementos requeridos."
+        },
+        "fb1e3a1f4f04bfa91a845ed918bacb66": {
+            "text": "Detalles de la barra de herramientas:"
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Complementos"
+        },
+        "fd6b3b2419adfcbc4d540ea5ec43839c": {
+            "text": "Seleccione los complementos que desea activar. Muchos complementos habilitan herramientas específicas que puede añadir a su barra de herramientas arriba."
+        },
+        "409c1892b68cb394799262ac57f6d4f1": {
+            "text": "Complemento"
+        },
+        "b5a7adde1af5c87d7fd797b6245c2a39": {
+            "text": "Descripción"
+        },
+        "8625e1de7be14c39b1d14dc03d822497": {
+            "text": "Herramientas"
+        },
+        "f23c5f6001b935da226312ad26369232": {
+            "text": "MÁS"
+        },
+        "81611afcc41daeec2bfd32acac782252": {
+            "text": "Esto es lo que determina la altura inicial del editor."
+        },
+        "7dd3e2b5cd28a3bbc14668fcc346ccf7": {
+            "text": "Complementos externos para activar"
+        },
+        "e89eb3751260ffaa56754d09930568fb": {
+            "text": "Los complementos externos se pueden añadir desde los ajustes de este módulo y luego activarse aquí para este campo."
+        },
+        "91776d10c5debdc34f167525cd49d4da": {
+            "text": "Actualmente no hay complementos externos para activar"
+        },
+        "f28634ecbf7fcc9dfd37c17f4a0991f5": {
+            "text": "Advertencia: este ajuste está siendo sobrescrito por un ajuste JSON del módulo."
+        },
+        "fe46c03ecd18cad6379dfa2c0bed93f5": {
+            "text": "Actualmente se está añadiendo contenido a este ajuste mediante un ajuste JSON del módulo."
+        },
+        "4938a75a37a9ee512d5103bf1e38f411": {
+            "text": "Interruptores de marcado"
+        },
+        "32cc16dc542ee6932e069e95ad6bbaea": {
+            "text": "Controla los ajustes aplicados al marcado durante el procesamiento de la entrada."
+        },
+        "c512ee8dd684ae9dd667495bb0980f97": {
+            "text": "¿Convertir las etiquetas `<div>` en etiquetas `<p>` al guardar?"
+        },
+        "e47eb0774916df1e1666a833fd3dd408": {
+            "text": "¿Eliminar las etiquetas `<p>` vacías al guardar?"
+        },
+        "fa5e53120347848173834acad24d6700": {
+            "text": "¿Eliminar los espacios de no separación al guardar?"
+        },
+        "88a4a86e13c0cab2f3a1c49d60cf8550": {
+            "text": "Eliminar los atributos `style` de todos los elementos"
+        },
+        "4c4054e6dee9fb06480a824ba5b8d1f5": {
+            "text": "JSON de ajustes personalizados"
+        },
+        "98d30d5ee02966f55d1378d7cc8544cf": {
+            "text": "Texto JSON"
+        },
+        "7a2630e3476fa14deec546f6cb6afb2f": {
+            "text": "Introduzca el JSON de cualquier ajuste personalizado adicional que desee añadir y que no esté indicado en los ajustes anteriores."
+        },
+        "f7baa074492456ff7e544f2f5e57d4bc": {
+            "text": "Introduzca la ruta a un archivo JSON de ajustes personalizados relativa al directorio raíz de la instalación de ProcessWire."
+        },
+        "833c16bba39931a6c9533a0f04c41f59": {
+            "text": "Use esto para especificar ajustes personalizados más allá de los admitidos anteriormente."
+        },
+        "9faa9c6ff7f2e2246b90d81c587dd296": {
+            "text": "Vea un ejemplo de archivo JSON de ajustes aquí: [defaults.json](%s)."
+        },
+        "ece58438a06945588aa745177f15057b": {
+            "text": "La URL debe ser relativa a la raíz de la instalación de ProcessWire."
+        },
+        "8ee4a159dda38aeaed9db79550ba41a1": {
+            "text": "Estilo/apariencia de la interfaz"
+        },
+        "37912708697e6de284062c710f3c8d3d": {
+            "text": "Seleccione el estilo a usar para la barra de herramientas, barra de menús, barra de estado, etc."
+        },
+        "814d03603746c1272bef4eb9edca9068": {
+            "text": "No todas las combinaciones de interfaz de usuario y estilo de contenido funcionan necesariamente bien juntas, así que haga pruebas."
+        },
+        "08294acd89b62706142a1b32ff006d2b": {
+            "text": "Introduzca una URL/ruta a un directorio que contenga su apariencia personalizada."
+        },
+        "7536edf6387debaf13a451e9a1b67f0a": {
+            "text": "Este es el directorio que contiene un archivo `skin.css` y otros archivos CSS."
+        },
+        "ef3d96134230c972b02c17e47386bab1": {
+            "text": "Puede utilizar la [herramienta de apariencias de TinyMCE 5](%s), que también funciona con TinyMCE 6."
+        },
+        "4ce001f5457c140d0f3576e788f84463": {
+            "text": "Estilo de contenido"
+        },
+        "603516585841c9a1c4a29523ebd97186": {
+            "text": "Seleccione el estilo que se utilizará para el texto/marcado del editor que edite."
+        },
+        "6692e5c04e439358dcae17a5d538f8d5": {
+            "text": "Introduzca una URL/ruta a un archivo CSS de contenido personalizado."
+        },
+        "84c50f0685b8852960c905c787fb9bbd": {
+            "text": "Puede encontrar ejemplos en %s."
+        },
+        "dc51902a83c02999001bfa29f742dc83": {
+            "text": "Archivos de complementos externos"
+        },
+        "e00cfc353f54caf41f405272c96577b8": {
+            "text": "Utilice esta opción para que los complementos personalizados/externos estén disponibles en sus campos de TinyMCE."
+        },
+        "3e55e64bae0899b6fc24f061ca6a9eee": {
+            "text": "Introduzca las URL a archivos .js separadas por saltos de línea y relativas a la raíz de instalación de ProcessWire."
+        },
+        "f65510b3bfc928ea7b78e9a60452798b": {
+            "text": "Una vez añadidos los complementos aquí, también tendrá que habilitarlos en cada campo donde desee utilizarlos."
+        },
+        "bc8ab58bd5bd3b4ca1c467f18bb55c25": {
+            "text": "Añadir o eliminar un complemento desde la API:"
+        },
+        "7c1b13883e21b27a3e9982bab00f7acc": {
+            "text": "Llame a addPlugin() una vez al instalar y a removePlugin() una vez al desinstalar."
+        },
+        "679eeb3c83a6b824c286ca2fe94ae314": {
+            "text": "Ajustes opcionales configurables por campo"
+        },
+        "4baeec3de4ad9f77fc653b33dca4ef7a": {
+            "text": "Marque las casillas de los ajustes adicionales que desee configurar de forma individual para *cada campo de TinyMCE.*"
+        },
+        "395900dfe509cff583cee6792a59e552": {
+            "text": "Los ajustes NO marcados se configuran aquí (en esta pantalla) y sus valores se aplican a todos los campos de TinyMCE."
+        },
+        "f9ba843c63e3449d2613142a2723913c": {
+            "text": "Después de cambiar sus selecciones aquí, debe guardar los cambios, ya que esto ocultará o mostrará campos adicionales a continuación."
+        },
+        "0d09b61e85fce5fa7f12769b653a3bee": {
+            "text": "Ajustes JSON personalizados"
+        },
+        "95297633d89ae74530071225aadc43c6": {
+            "text": "Le permite añadir ajustes personalizados para cada campo mediante un archivo o una cadena JSON."
+        },
+        "c68f14d84cd668b3c2faf336ea93780a": {
+            "text": "Estilos CSS adicionales"
+        },
+        "cd4b018d4326e26cf85657ea7246d88f": {
+            "text": "Introduzca cualquier estilo CSS adicional que desee aplicar en todos los editores."
+        },
+        "cd50f451cf2e2c61661b11ef653c695e": {
+            "text": "Esto simplemente añade CSS adicional al editor. No define estilos seleccionables en la barra de herramientas ni en la barra de menús."
+        },
+        "5d6c3ca4e04158624c3a8f1b9003b188": {
+            "text": "Lista blanca de Pastefilter"
+        },
+        "d7933954ef4ad07470b66f9c0382e150": {
+            "text": "Cadena de reglas separadas por comas para definir una lista blanca de etiquetas (y, opcionalmente, atributos) que se conservarán al pegar."
+        },
+        "916dbff7faf436832332bcfc7f72dba3": {
+            "text": "Este ajuste se utiliza cuando la función “Pastefilter” está seleccionada para un campo determinado y el usuario pega texto con formato."
+        },
+        "c18b1909828f7a6f7da401eb60d058f1": {
+            "text": "Introduzca la cadena `default` para usar la configuración predeterminada del filtro de pegado. Introduzca la cadena `text` para pegar como texto sin formato."
+        },
+        "805bd42c7566daeb972b0bb87f58f052": {
+            "text": "O especifique varias reglas separadas por comas como las siguientes."
+        },
+        "fa520b273b01467697bb1266d9295b3e": {
+            "text": "Especifique `tag` para permitir una etiqueta sin atributos, `tag[attribute]` para permitir una etiqueta con un atributo o `tag[attribute1|attribute2|etc]` para permitir una etiqueta con varios atributos."
+        },
+        "429b9d4cad6f0a56d1bfe0da001400b4": {
+            "text": "Especifique `tag[attribute=value]` para permitir una etiqueta que tenga un atributo con un valor específico, o `tag[attribute=a|b|c]` para permitir una etiqueta cuyo atributo tenga cualquiera de varios valores."
+        },
+        "2162fd6359bee89941e74bcb16720b49": {
+            "text": "Especifique `foo=bar` para reemplazar la etiqueta `foo` por la etiqueta `bar`; por ejemplo, `b=strong` e `i=em` son casos habituales."
+        },
+        "eee218db103007d8634ca32578dcefbf": {
+            "text": "Lista blanca predeterminada de Pastefilter:"
+        },
+        "a155aae3bff568df077c41236fbc2b37": {
+            "text": "Si desea forzar que un ajuste sobrescriba un ajuste de campo, añádale el prefijo “replace_”, por ejemplo, `{ \"replace_toolbar\": \"styles bold italic\" }`."
+        },
+        "a41472eb18fca6e146cb246a9be83e1a": {
+            "text": "Si desea añadir valores a un ajuste de campo existente, añada el prefijo “add_” al nombre del ajuste, por ejemplo, `{ \"add_toolbar\": \"undo redo\" }`"
+        },
+        "d7bd6bb99cf37edac9fb5438b1aae797": {
+            "text": "Consulte la [documentación de TinyMCE](%s) para obtener detalles sobre todos los ajustes, teniendo en cuenta que también puede utilizar los prefijos “replace_” o “add_”."
+        },
+        "fdcf3e4e97fb93482564297a19351a7c": {
+            "text": "Consulte el archivo JSON predeterminado aquí: [defaults.json](%s)."
+        },
+        "4786876dd2c2279b89ec4c19d8cd04a9": {
+            "text": "JSON de anulación de ajustes predeterminados"
+        },
+        "db5ff1bdcc20bddb51e416af708dc4f5": {
+            "text": "Introduzca el JSON de cualquier ajuste predeterminado que desee sobrescribir respecto a los valores predeterminados del módulo."
+        },
+        "97e54351cbe4f5410bc8a9cd6f597d72": {
+            "text": "Introduzca la ruta a un archivo JSON de valores predeterminados personalizado relativa al directorio raíz de instalación de ProcessWire."
+        },
+        "86832d7241a2e254ebf8735dc352a9cb": {
+            "text": "Traducciones de idioma de TinyMCE"
+        },
+        "877ce32fb4f6539cc61412d5d330ad7c": {
+            "text": "Seleccione el paquete de traducción que se utilizará para cada idioma."
+        },
+        "68aa813212a96727dbffca2b46d4d633": {
+            "text": "¿Modo de depuración?"
+        },
+        "396efe1d6802c9285b67b343ea8f21f8": {
+            "text": "Cuando está habilitado, InputfieldTinyMCE.js mostrará mensajes detallados en console.log() para depuración o desarrollo."
+        },
+        "6870ae548d25a30a2cf3081ce46864c8": {
+            "text": "CSS de formatos de estilo personalizados"
+        },
+        "757236dd33dc836e66aa0bd0f2a8b85c": {
+            "text": "Esto le permite añadir elementos adicionales al menú desplegable “Estilos” de la barra de herramientas como clases CSS."
+        },
+        "af63d4a2ea431651682475b2ec6fddbd": {
+            "text": "Opcionalmente, anteponga `#Headings`, `#Blocks`, `#Inline`, `#Align` o su propio `#Id` para añadirlo a un submenú del desplegable Estilos."
+        },
+        "03ca409b57152c928209533c8a6889a3": {
+            "text": "Puede utilizar un comentario CSS para indicar la etiqueta del menú, por ejemplo, `/\\* Red Text \\*/`."
+        },
+        "37533ad352e22760bfcb3e7b948a7898": {
+            "text": "Puede omitir la clase (y opcionalmente los estilos) si solo desea que el elemento esté disponible en el menú desplegable Estilos, por ejemplo, `ins {}`."
+        },
+        "03a686a25a819b4a21095155a5169466": {
+            "text": "Puede especificar cualquier estilo en MAYÚSCULAS para forzarlo también como estilo en línea en el marcado, por ejemplo, `span.alert { COLOR: red; }`."
+        },
+        "7be896cea420ed53a067ce3158b6fdaf": {
+            "text": "Para eliminar todos los elementos que tienen el mismo grupo superior (como todos los de “Align”), introduzca `#Align { display:none }`."
+        },
+        "0b6b54402d8e1b6fea7c2c720859f3e9": {
+            "text": "O para eliminar solo “Align > Center” (por ejemplo), introduzca `#Align (Center) { display:none }`."
+        },
+        "91dc21e12b539c20d3f45ee703d1e770": {
+            "text": "Utilice clases CSS para crear estilos personalizados y añadirlos al menú desplegable “Estilos”."
+        },
+        "b3fb5872180828949e9a0895da33be9b": {
+            "text": "Tenga en cuenta que esto es solo para el editor."
+        },
+        "05140c46e7f91e85fd2b65da37c04357": {
+            "text": "Es probable que desee añadir clases CSS similares (sin los #ID) a la hoja de estilos de la parte pública de su sitio, a menos que fuerce estilos en línea."
+        },
+        "e74e55d9cf66793e0f5384a6fc69af6b": {
+            "text": "Estilos no válidos"
+        },
+        "a08a8bd6b50ddbbd38083e8b7e27d60b": {
+            "text": "Lista separada por espacios, saltos de línea o comas de estilos en línea que no deben permitirse en los atributos de estilo del marcado."
+        },
+        "3419deb55e1e99da40c72112ac2c7317": {
+            "text": "Cada estilo se desactiva para todos los elementos."
+        },
+        "6ee573771283310bd80ba372642f8639": {
+            "text": "Para desactivar estilos en elementos o etiquetas específicos, utilice el formato %s o %s."
+        },
+        "49cb3afc67961951bceeea20806376da": {
+            "text": "Especifique qué estilos en línea no están permitidos en el marcado (por ejemplo, line-height, font-size, etc.)."
+        },
+        "92b7e4f56512a2c11e06c436d1b73419": {
+            "text": "El uso de comas o saltos de línea es opcional."
+        },
+        "bb4e6e3259950f60940f366145d48925": {
+            "text": "Menús desplegables de la barra de menús"
+        },
+        "25c3936c0382b51a9b6be8f0937e39fc": {
+            "text": "Especifique qué herramientas deben aparecer en los menús desplegables de la barra de menús."
+        },
+        "5f0a0bb8122fc7d6416715d0c272729d": {
+            "text": "Los elementos desplegables de nivel superior que se mostrarán en la barra de menús."
+        },
+        "1d5b3ae20af924c8b98bec14feddf585": {
+            "text": "Herramientas que eliminar de la barra de menús"
+        },
+        "19d14dc54ad27e3ae935d568768f6992": {
+            "text": "Especifique qué herramientas deben eliminarse de la barra de menús (cuando se utilice)."
+        },
+        "55976f368f2aedb064e23afe0a596f46": {
+            "text": "La barra de menús se construye según los ajustes predeterminados del módulo y los complementos instalados."
+        },
+        "026e84317d978baed6a1b51efd7cfd11": {
+            "text": "Si hay herramientas que no desea mostrar en la barra de menús, introduzca sus nombres aquí."
+        },
+        "4a1071b7145a51fc978399f397c5fea9": {
+            "text": "Herramientas del menú contextual"
+        },
+        "62d69c683a3a6f4253665d93d3cf6f3f": {
+            "text": "Especifique qué herramientas deben aparecer en un menú contextual al hacer clic derecho sobre un elemento."
+        },
+        "e1924e74f4a8e1afb1e993466fad4fff": {
+            "text": "Herramientas que se mostrarán en el menú contextual que aparece al hacer clic derecho sobre un elemento."
+        },
+        "17892d841d3e2e983601a24b88f21e8f": {
+            "text": "Al hacer clic derecho solo se mostrarán las herramientas relevantes para el elemento."
+        },
+        "1ee7adf80343edf6b4a14542b0195491": {
+            "text": "Opciones de encabezados"
+        },
+        "a75b8263ff0af3c105247bb530a2595a": {
+            "text": "Seleccione qué encabezados deben estar disponibles en los menús desplegables “blocks” y/o “styles”."
+        },
+        "2a5892045fc6e7efb0dd9146545a4c4a": {
+            "text": "Campos de imagen para ImgUpload"
+        },
+        "1025eca1f57299c5f86462ab71f9ebb4": {
+            "text": "Seleccione qué campos de imagen son compatibles (para subidas) cuando se arrastra una imagen al editor."
+        },
+        "43fd41c39ed3325cf0eed70bb658e6d9": {
+            "text": "Si no se selecciona ningún campo, se elegirá automáticamente un campo de imágenes disponible en tiempo de ejecución."
+        },
+        "735a7b09d4c797c0801ae198bd08fe6e": {
+            "text": "Si se selecciona la opción “Ninguno”, la función se desactivará."
+        },
+        "6cebed5235cc421e425e099a1e8afb2b": {
+            "text": "Si coinciden varios campos de imagen en una página determinada, se aplica el orden de las selecciones anteriores."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        }
+    }
+}

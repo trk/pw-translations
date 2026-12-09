@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelect/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect--inputfieldselect-module",
+    "translations": {
+        "7c63f89ebf4832b00f3e7365c794b642": {
+            "text": "Pour définir une ou plusieurs valeurs par défaut présélectionnées, saisissez les valeurs d'options (une par ligne) ci-dessous."
+        },
+        "032f6def0f9076885bcd8366ce324178": {
+            "text": "Pour définir une valeur par défaut présélectionnée, saisissez la valeur d'option ci-dessous."
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Valeur par défaut"
+        },
+        "d1fd1babab2eaee3f04bcbc5278193d2": {
+            "text": "Pour la sélection d'une page par défaut, la valeur doit correspondre à l'identifiant (ID) de la page."
+        },
+        "5c6d4a4ac74797a290100dc74f6cd79d": {
+            "text": "IMPORTANT : la valeur par défaut n'est utilisée que si le champ est obligatoire (voir la case à cocher « obligatoire » sur cet écran)."
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Options"
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Saisissez les options pouvant être sélectionnées, une par ligne."
+        },
+        "be1ae5e510797cd29556ba58e16bb3cd": {
+            "text": "Pour utiliser des libellés d'options multilingues, veuillez consulter les instructions sous ce champ."
+        },
+        "e1d42070d11f4e125dd41933a7931336": {
+            "text": "Instructions :"
+        },
+        "c3a5b7cc9aad41a355971c9da775b523": {
+            "text": "Indiquez une option par ligne."
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "Pour dissocier la valeur et le libellé, séparez-les par un signe égal. Exemple : value=Mon option"
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "Pour faire précéder votre liste d'une option vide, saisissez simplement un signe égal « = » comme première option."
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "Pour présélectionner une option, faites-la précéder d'un signe plus. Exemple : +Mon option"
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "Pour créer un optgroup (groupe d'options), indentez les options du groupe avec au moins 3 espaces."
+        },
+        "cc56b7dd49d4042aa921e44a93428c3f": {
+            "text": "Pour ajouter une ligne horizontale, saisissez au moins 3 tirets sur une ligne sans rien d'autre. Exemple : ---"
+        },
+        "318d7ecad4ade4ae80008273a964b97d": {
+            "text": "Instructions multilingues :"
+        },
+        "f189fffae88b8e320c77d585dda388d4": {
+            "text": "Nous recommandons d'utiliser `value=label`, où `value` reste identique d'une langue à l'autre et `label` est traduit."
+        },
+        "276062e72d8dad493a3c12ee48129c09": {
+            "text": "Définissez d'abord les options dans la langue par défaut, puis copiez-collez-les dans les autres langues et traduisez les libellés."
+        },
+        "1de150b2c32ea78f720ed5680ede3e36": {
+            "text": "Les options sélectionnées et les optgroups sont définis dans la langue par défaut ; les autres champs de saisie ne servent qu'à traduire les libellés."
+        },
+        "6fad098a8ac595a164cf68a53d2669ec": {
+            "text": "Les libellés non traduits héritent du libellé de la langue par défaut."
+        },
+        "f645f1e738bbb01f10d1fdbdc5ca2d5f": {
+            "text": "Les libellés des groupes d'options peuvent être traduits dans les autres langues sous la forme `Libellé par défaut=Libellé traduit`"
+        }
+    }
+}

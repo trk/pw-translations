@@ -1,0 +1,72 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePage/FieldtypePage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepage--fieldtypepage-module",
+    "translations": {
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Sayı"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Şablon"
+        },
+        "7b438db8547ac1c9ab6c7ba6cb1532db": {
+            "text": "Birden fazla sayfa (PageArray)"
+        },
+        "a24fcc695edbc57c60c768a732d2f30d": {
+            "text": "Tek sayfa (Page) veya hiçbiri seçilmediğinde mantıksal false"
+        },
+        "94a53712b9a34f922a776fc5aa68d31f": {
+            "text": "Tek sayfa (Page) veya hiçbiri seçilmediğinde boş sayfa (NullPage)"
+        },
+        "b163d440906ff7e0a02262fb1406e123": {
+            "text": "Sayfa alanı değer türü"
+        },
+        "e28f86b62065207ceeb0b5057eb98537": {
+            "text": "Alanınız birden fazla sayfa içerecekse ilk seçeneği (PageArray) seçmelisiniz. Alanınızın yalnızca tek bir sayfa içermesi gerekiyorsa tekil Page seçeneklerinden birini seçin (hangisini seçeceğinizden emin değilseniz son seçeneği seçin)."
+        },
+        "be288f506d4d5100260d915b396a83be": {
+            "text": "API kullanım örnekleri"
+        },
+        "c563103ae743ad1643e5f3e49a2c89d5": {
+            "text": "Alternatif sözdizimiyle yukarıdakiyle aynı işlem"
+        },
+        "0a7cd2620545065d49a8ca58f5fc0b28": {
+            "text": "%s metodu hakkında daha fazla bilgi."
+        },
+        "7d5f7f76b51ac880e91da28dbc52df35": {
+            "text": "Yayında olmayan sayfalara izin verilsin mi?"
+        },
+        "147ca86a29ed518210e0864f1e0d49ad": {
+            "text": "İşaretlendiğinde, yayında olmayan sayfalar girdi olarak seçilebilir ve *biçimlendirilmemiş* alan değerinde yer alabilir. Ancak her iki durumda da *biçimlendirilmiş* alan değerinin dışında tutulmaya devam eder."
+        },
+        "f27e587cf6b142a23b8250e3c9875595": {
+            "text": "Çöp kutusundaki sayfalara olan referanslar"
+        },
+        "4891c03248527fcc79540b24cae31be3": {
+            "text": "Referans verilen sayfa çöp kutusundayken referansların saklanmaya devam edip etmeyeceğini seçin. Kaldırılan referanslar, sayfa geri yüklendiğinde yeniden geri yüklenir."
+        },
+        "15bf991e18ec67bca81eb2db098aed15": {
+            "text": "Referansları koru (varsayılan)"
+        },
+        "fb38bbbb4dede584639f5f1bad207b55": {
+            "text": "Referans verilen sayfa çöp kutusundayken referansları kaldır"
+        },
+        "393e717c8215abdbe581b21180abfa2b": {
+            "text": "Sayfa bulunamadı"
+        },
+        "34a56e6d474c258bb9f4553aae0c7b81": {
+            "text": "Şablon bulunamadı"
+        },
+        "2d6565614947b2a6daba1a06515124da": {
+            "text": "Sahipsiz sayfa referanslarını bul ve temizle"
+        },
+        "f7e35a334f1501cc0365458563f90cf5": {
+            "text": "Bu işlem, ProcessWire'ın eski sürümlerinde silinen sayfalar için sahipsiz sayfa referansları kalmasına neden olabilen bir sorunu temizler. Sayfa bulma işlemlerinden (özellikle pageref.count kullanan seçicilerde) hatalı sonuçlar alıyorsanız bunu çalıştırmak isteyebilirsiniz."
+        },
+        "35a326c72a6584f3c7d70109b5cd45f1": {
+            "text": "Uyarı: Güvenliğiniz için bunu çalıştırmadan önce veritabanınızı yedeklemelisiniz."
+        },
+        "081c14de091c8761b82f930fd59c8f16": {
+            "text": "Bulunuyor ve temizleniyor..."
+        }
+    }
+}

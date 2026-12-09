@@ -1,0 +1,41 @@
+name: 🗣️ New Language Request
+description: Request or propose a new ProcessWire core language pack
+labels: ["enhancement", "new-language"]
+
+body:
+  - type: input
+    id: language-code
+    attributes:
+      label: Language code (ISO 639-1)
+      placeholder: e.g. de, fr, es, ru, nl
+    validations:
+      required: true
+  - type: input
+    id: language-name
+    attributes:
+      label: Language name (English and native)
+      placeholder: e.g. German (Deutsch)
+    validations:
+      required: true
+  - type: input
+    id: locale
+    attributes:
+      label: PHP locale string
+      placeholder: e.g. de_DE.UTF-8, de_DE.utf8, de_DE, de-DE
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Text direction
+      options:
+        - ltr
+        - rtl
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Optional notes on regional variants, terminology preferences, or contributor availability.

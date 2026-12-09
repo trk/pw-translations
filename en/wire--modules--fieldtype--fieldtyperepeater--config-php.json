@@ -1,0 +1,324 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "Repeater field \"%s\" has a \"required only if\" dependency setting, and this is not supported in Repeaters.",
+            "line": 67
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Please add fields to this repeater from the \"details\" tab.",
+            "line": 73
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Repeater fields",
+            "line": 96,
+            "context": "field-label"
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Define the fields that are used by this repeater. You may also drag and drop fields to the desired order.",
+            "line": 98,
+            "comment": "Fields definition, description"
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Add Field",
+            "line": 101
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Repeater item labels",
+            "line": 138
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Enter the field name to use for repeater labels in the page editor, or leave blank to auto-generate.",
+            "line": 141
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "To use multiple fields, or to specify your own format string, surround field names in {brackets}.",
+            "line": 142
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "To include a repeater index number with each label, add \"#n\" somewhere in your format string.",
+            "line": 143
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Example: #n: {title}",
+            "line": 144
+        },
+        "adaafad29d53a9d0cd52885adf34e542": {
+            "text": "Repeater depths/indents",
+            "line": 152
+        },
+        "d0deefb333b608453cbec94b81a136de": {
+            "text": "Item depth",
+            "line": 164
+        },
+        "e316c9556c1be5b536576ce4b27d0575": {
+            "text": "To support items with depth, enter the max allowed depth, or leave blank to disable.",
+            "line": 165
+        },
+        "ea3a2c41fc47d9150f65147b030a3ad8": {
+            "text": "When editing a repeater, you can change item depth by clicking the repeater item drag arrows and dragging the item right or left.",
+            "line": 166
+        },
+        "c8a9e54dcabe5cdebed9c5bd1fa334d4": {
+            "text": "Depths are zero-based, meaning a depth of 3 allows depths 0, 1, 2 and 3.",
+            "line": 167
+        },
+        "8b3964c39c4eb2db458965c40689f5a0": {
+            "text": "Depth can be accessed from a repeater page item via `$item->depth`.",
+            "line": 168
+        },
+        "b88543bf2626f096ed455b862390b4e3": {
+            "text": "Use family-friendly item depth?",
+            "line": 175
+        },
+        "9b7bbf35ecde2744bc2b120d7a19e425": {
+            "text": "This setting makes the admin page editor treat item depth as a parent/child relationship.",
+            "line": 177
+        },
+        "fc26899013e5130bf0f035bcb6645e36": {
+            "text": "This means that moving/sorting an item includes child items too.",
+            "line": 178
+        },
+        "239509c1f5621ac1d950faf5de9d9111": {
+            "text": "It also prevents a child item from being dragged to have a depth that exceeds its parent by more than 1.",
+            "line": 179
+        },
+        "0c5235bde3e119593538bdd38e7d7e9f": {
+            "text": "“Yes” recommended.",
+            "line": 180
+        },
+        "329e08faaa82f435d1570a807a5d07de": {
+            "text": "Open/close items as a family?",
+            "line": 188
+        },
+        "683cefb3e294cd3ddcf26b334b6dd982": {
+            "text": "When enabled, opening (or closing) a repeater item also opens (or closes) the next items that are visually children of it.",
+            "line": 190
+        },
+        "011b09153e93ecdf827b80eedee84b74": {
+            "text": "This is best combined with family-friendly item depth mode.",
+            "line": 191
+        },
+        "8b0903520e5aa78b9cb3e5627016d562": {
+            "text": "Note that this setting is not compatible with accordion mode.",
+            "line": 193
+        },
+        "1037c53410252db4ea92a9851015c46b": {
+            "text": "Repeater editor settings",
+            "line": 201
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Label for adding new item",
+            "line": 214
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "Enter the label you want to use for the \"Add New Item\" text/button, or leave blank for the default.",
+            "line": 217
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Repeater item visibility in editor",
+            "line": 232
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Repeater items can be open or collapsed (requiring a click to open). Collapsed mode is more convenient for sorting and seeing all your items together.",
+            "line": 233
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "New items open, existing items collapsed (recommended for most cases)",
+            "line": 235
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Items always open (disables dynamic loading for existing items)",
+            "line": 236
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Items always collapsed",
+            "line": 237
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Repeater dynamic loading (AJAX) in editor",
+            "line": 248
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "Which items should be dynamically loaded with AJAX in the page editor? If you find your repeater uses a field that does not work with dynamic loading, it may be necessary to turn this feature off.",
+            "line": 249
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Existing and new items (recommended, especially for repeaters that might have LOTS of items)",
+            "line": 250
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "New items only (good for repeaters that will have only a FEW items)",
+            "line": 251
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Off",
+            "line": 252
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "Remember which repeater items are open?",
+            "line": 268
+        },
+        "193b66f657e8f7ca202b160e8e701923": {
+            "text": "When enabled, opened repeater items remain open after saving or reloading from the page editor (unless the user closes them).",
+            "line": 269
+        },
+        "fc47b04d62211ce6992143d1e92e2fbe": {
+            "text": "Use accordion mode?",
+            "line": 279
+        },
+        "d0244dd7d1408e009350fb0bef887af2": {
+            "text": "When enabled, only one repeater item will be open at a time.",
+            "line": 280
+        },
+        "aefc9b4c2d25085021b0a1df54aeff00": {
+            "text": "When to show repeater item controls/actions",
+            "line": 290
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Always",
+            "line": 292
+        },
+        "eee0168be69b854c20621fc6f01cc3fc": {
+            "text": "Hover",
+            "line": 293
+        },
+        "6799fc53119a06c09eecac05d013dbf3": {
+            "text": "The hover option can reduce clutter in the interface by showing the repeater item actions/controls (clone, insert, delete, etc.) only when the item header is hovered.",
+            "line": 294
+        },
+        "9e6025a2fc5d0a32028e42373c622d66": {
+            "text": "Note that controls are always shown for touch devices regardless of this setting.",
+            "line": 295
+        },
+        "248e638a0f93c14ffe8c5b5d623ff1fe": {
+            "text": "Scroll to new item when added?",
+            "line": 305
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Disabled",
+            "line": 307
+        },
+        "00d23a76e43b46dae9ec7aa9dcbebb32": {
+            "text": "Enabled",
+            "line": 308
+        },
+        "90ed744894b90ce9c561d6a428cad4ee": {
+            "text": "Maximum number of items",
+            "line": 322
+        },
+        "528f529d4617eb805a332c782f8666fe": {
+            "text": "If you need to limit the number of items allowed, enter the limit here (0=no limit).",
+            "line": 323
+        },
+        "f504e6acf8424e003e90434b8f4ada08": {
+            "text": "Minimum number of items",
+            "line": 333
+        },
+        "d167f14d9682362265c133aca323b335": {
+            "text": "This many items will always be open and ready-to-edit (0=no minimum).",
+            "line": 334
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Repeater Type",
+            "line": 353
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "When 'attached' the repeater will manage it's own template and parent page without you having to see or think about it.",
+            "line": 355
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "When 'detached' you may move and modify the repeater parent page and template as you see fit.",
+            "line": 356
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Note that once detached, ProcessWire will not delete the parent or template when/if the field is deleted.",
+            "line": 357
+        },
+        "ee6e6bb07faa02ed6526f941bc76b535": {
+            "text": "Repeater storage",
+            "line": 378
+        },
+        "a9bc2694fa474ffcd7962d6f71a90f08": {
+            "text": "Use fewer pages for storage?",
+            "line": 387
+        },
+        "4f0061e295e09ef19a1f549c23b04d0c": {
+            "text": "When checked, repeater page parents will not be created until at least one child repeater item exists.",
+            "line": 390
+        },
+        "80bb7f5b0c8adda2dbafd0c186d3d162": {
+            "text": "In addition, repeater page parents with no repeater items will be removed when appropriate.",
+            "line": 391
+        },
+        "ea27ba365637d101a399ee5ee91c95b3": {
+            "text": "Currently an experimental option for testing (lazyParents), but will later become default.",
+            "line": 393
+        },
+        "d99d7ccd3f9f6604af4c37a3368dcac3": {
+            "text": "Delete %d unnecessary pages?",
+            "line": 414
+        },
+        "fe38bd0bebd8cb2322a5fbced275bcc5": {
+            "text": "Found the following unnecessary pages:",
+            "line": 421
+        },
+        "847ec015263f8b4dc8f6065f6b7c3909": {
+            "text": "Found %d unnecessary repeater parents that either had 0 repeater items or had no owning page.",
+            "line": 423
+        },
+        "07077b028489c0f29f7433928bb27c32": {
+            "text": "Always backup before performing mass deletions.",
+            "line": 425
+        },
+        "96508e17d64d763df5bc4f802b25e99b": {
+            "text": "Found %d unnecessary repeater parent pages",
+            "line": 426
+        },
+        "8e281790c58e48326e41a303674aab12": {
+            "text": "No unnecessary pages found",
+            "line": 429
+        },
+        "57939466ad1ae6358cadab32c9b04c15": {
+            "text": "Max of %d items per request reached, you will want to run this again.",
+            "line": 441
+        },
+        "88574909be3f083f32ba1fa6a0e4dcf1": {
+            "text": "Deleted %d unnecessary pages",
+            "line": 446
+        },
+        "421b560a931ce0e4ec1b8018d0205b8e": {
+            "text": "Find and optionally delete unnecessary pages?",
+            "line": 450
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "Delete old/unused repeater items?",
+            "line": 463
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "There are **%d** old/unused repeater item(s), check this box to delete them.",
+            "line": 464
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "A repeater item is considered old if it is at least 3 days and not yet been populated or published.",
+            "line": 465
+        },
+        "c79558badd020f417f148d0a7751e6e4": {
+            "text": "Added Field \"%1$s\" to \"%2$s\"",
+            "line": 492
+        },
+        "5222d983bada8088d0a86ac0ff1e5871": {
+            "text": "Removed Field \"%1$s\" from \"%2$s\"",
+            "line": 499
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "Deleted %d old/unused repeater item(s)",
+            "line": 508
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "Parent page %s is now detached and may be moved or modified.",
+            "line": 518
+        }
+    }
+}

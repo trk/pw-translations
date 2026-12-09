@@ -1,0 +1,72 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePage/FieldtypePage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepage--fieldtypepage-module",
+    "translations": {
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Anzahl"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Vorlage"
+        },
+        "7b438db8547ac1c9ab6c7ba6cb1532db": {
+            "text": "Mehrere Seiten (PageArray)"
+        },
+        "a24fcc695edbc57c60c768a732d2f30d": {
+            "text": "Einzelne Seite (Page) oder boolesches false, wenn keine ausgewählt ist"
+        },
+        "94a53712b9a34f922a776fc5aa68d31f": {
+            "text": "Einzelne Seite (Page) oder leere Seite (NullPage), wenn keine ausgewählt ist"
+        },
+        "b163d440906ff7e0a02262fb1406e123": {
+            "text": "Werttyp des Seitenfeldes"
+        },
+        "e28f86b62065207ceeb0b5057eb98537": {
+            "text": "Wenn Ihr Feld mehrere Seiten enthalten soll, wählen Sie die erste Option (PageArray). Wenn Ihr Feld nur eine einzelne Seite enthalten soll, wählen Sie eine der Optionen für einzelne Seiten (falls Sie unsicher sind, wählen Sie die letzte Option)."
+        },
+        "be288f506d4d5100260d915b396a83be": {
+            "text": "Beispiele für die API-Verwendung"
+        },
+        "c563103ae743ad1643e5f3e49a2c89d5": {
+            "text": "Wie oben, mit alternativer Syntax"
+        },
+        "0a7cd2620545065d49a8ca58f5fc0b28": {
+            "text": "Mehr über die Methode %s."
+        },
+        "7d5f7f76b51ac880e91da28dbc52df35": {
+            "text": "Unveröffentlichte Seiten zulassen?"
+        },
+        "147ca86a29ed518210e0864f1e0d49ad": {
+            "text": "Wenn aktiviert, sind unveröffentlichte Seiten bei der Eingabe auswählbar und im *unformatierten* Feldwert zulässig. Im *formatierten* Feldwert bleiben sie in jedem Fall ausgeschlossen."
+        },
+        "f27e587cf6b142a23b8250e3c9875595": {
+            "text": "Verweise auf Seiten im Papierkorb"
+        },
+        "4891c03248527fcc79540b24cae31be3": {
+            "text": "Wählen Sie, ob Verweise gespeichert bleiben, solange sich die referenzierte Seite im Papierkorb befindet. Entfernte Verweise werden wiederhergestellt, wenn die Seite wiederhergestellt wird."
+        },
+        "15bf991e18ec67bca81eb2db098aed15": {
+            "text": "Verweise behalten (Standard)"
+        },
+        "fb38bbbb4dede584639f5f1bad207b55": {
+            "text": "Verweise entfernen, solange sich die referenzierte Seite im Papierkorb befindet"
+        },
+        "393e717c8215abdbe581b21180abfa2b": {
+            "text": "Seite konnte nicht gefunden werden"
+        },
+        "34a56e6d474c258bb9f4553aae0c7b81": {
+            "text": "Vorlage konnte nicht gefunden werden"
+        },
+        "2d6565614947b2a6daba1a06515124da": {
+            "text": "Verwaiste Seitenverweise suchen und bereinigen"
+        },
+        "f7e35a334f1501cc0365458563f90cf5": {
+            "text": "Dies behebt ein Problem älterer ProcessWire-Versionen, bei dem verwaiste Seitenverweise für gelöschte Seiten zurückbleiben konnten. Wenn Sie bei der Seitensuche ungenaue Ergebnisse erhalten (insbesondere bei Selektoren mit pageref.count), sollten Sie diese Funktion ausführen."
+        },
+        "35a326c72a6584f3c7d70109b5cd45f1": {
+            "text": "Warnung: Zur Sicherheit sollten Sie vor der Ausführung eine Sicherungskopie Ihrer Datenbank erstellen."
+        },
+        "081c14de091c8761b82f930fd59c8f16": {
+            "text": "Wird gesucht und bereinigt..."
+        }
+    }
+}

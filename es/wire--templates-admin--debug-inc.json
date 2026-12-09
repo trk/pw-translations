@@ -1,0 +1,63 @@
+{
+    "file": "wire/templates-admin/debug.inc",
+    "textdomain": "wire--templates-admin--debug-inc",
+    "translations": {
+        "7421d68c70dfc346497573bf4e08acc5": {
+            "text": "Herramientas del modo de depuración"
+        },
+        "b9a880607682d7ff74c39ef4cdefca90": {
+            "text": "Páginas cargadas"
+        },
+        "dc62e13d18c4cec89567255a0bbd8a67": {
+            "text": "Variables de la API"
+        },
+        "71c7ae294b7abd866b3fb295b3b9e4a4": {
+            "text": "Sesión"
+        },
+        "f929d2763e272dc4669d972bae9708e0": {
+            "text": "Módulos cargados"
+        },
+        "554c5efaf6a3411ec0c56132825ce0f1": {
+            "text": "%d módulos cargados"
+        },
+        "5e9171024adf23f0e7e7f298f251a935": {
+            "text": "%d no cargados"
+        },
+        "35ad48797a780091740cbcf14ebc094d": {
+            "text": "Ganchos"
+        },
+        "62483fbc1d13ed84612061e24f6e72fb": {
+            "text": "Consultas PDO ($database)"
+        },
+        "92dd35cc61ffc41d02defdcef071856d": {
+            "text": "Temporizadores"
+        },
+        "951102c6edd76f552294869d42635888": {
+            "text": "Consultas MySQLi ($db) - Obsoleto"
+        },
+        "8f9bfe9d1345237cb3b2b205864da075": {
+            "text": "Usuario"
+        },
+        "5351e7d8b45acb7070fc165ce3b738c6": {
+            "text": "Roles del usuario actual"
+        },
+        "1b272e451c327dcb796367163a2c403b": {
+            "text": "Permisos del usuario actual"
+        },
+        "e386ede4750a227397715b73b7727273": {
+            "text": "Permisos del usuario actual en esta página"
+        },
+        "ab0cf104f39708eabd07b8cb67e149ba": {
+            "text": "Caché"
+        },
+        "3d7ce213fb1c2bec707c0fac7b1999e2": {
+            "text": "Carga automática"
+        },
+        "38e5588953e5e25cfc5e821ff1128514": {
+            "text": "Carga diferida"
+        },
+        "38dee61bfa5e86e18c76e272c4c830fa": {
+            "text": "No deje activado el modo de depuración en entornos reales o de producción (consulte $config->debug en el archivo /site/config.php)."
+        }
+    }
+}

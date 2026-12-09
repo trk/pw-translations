@@ -1,0 +1,87 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModuleInstall.php",
+    "textdomain": "wire--modules--process--processmodule--processmoduleinstall-php",
+    "translations": {
+        "38933d5ecc7b9e5ac7859a9b6a1de7eb": {
+            "text": "Modul-Installationsoption „%s“"
+        },
+        "ccb108ad977122d69f8bbc7758997ff2": {
+            "text": "Stellen Sie sicher, dass das Verzeichnis /site/assets/cache/ für PHP beschreibbar ist."
+        },
+        "cfe1ee62b0efc597562d0b78c5196d47": {
+            "text": "Stellen Sie sicher, dass Ihr Verzeichnis für Website-Module (/site/modules/) für PHP beschreibbar ist."
+        },
+        "34484ec9b680d2670f6c0d0a6ea5cb5a": {
+            "text": "Die Klasse ZipArchive ist erforderlich und scheint in Ihrer PHP-Installation nicht vorhanden zu sein."
+        },
+        "d83612969f53282acff312397c6d8fa8": {
+            "text": "Entpackt: %s"
+        },
+        "43b2e82a51daa1adee20374e35b3caa9": {
+            "text": "%d Datei entpackt"
+        },
+        "aeb9dc1c219e430958416b2390306776": {
+            "text": "%d Dateien entpackt"
+        },
+        "af32834e6517e929e3993eb018b46ac0": {
+            "text": "Es konnten keine Moduldateien gefunden werden"
+        },
+        "2a3cd9a18eaf3b274b4fa40068fff003": {
+            "text": "Dateien erfolgreich in das neue Verzeichnis kopiert:"
+        },
+        "5bb84f541cde4c248e5f6f58ae92c49e": {
+            "text": "Dateien konnten nicht in das neue Verzeichnis kopiert werden:"
+        },
+        "5a3527463defe3c1e1ab721c4942f331": {
+            "text": "Verzeichnis konnte nicht erstellt werden:"
+        },
+        "a7e401f040fc37065b5d7a8b01e5a592": {
+            "text": "Moduldateien konnten nicht kopiert werden:"
+        },
+        "82d70ccfc2a2e0bb66507a3f90c4690e": {
+            "text": "Fehlgeschlagenes Modulverzeichnis konnte nicht gelöscht werden:"
+        },
+        "04abd66e622f247f079329fcbc51b97c": {
+            "text": "Bitte beachten Sie, dass %s ein symbolischer Link war und in ein reguläres Verzeichnis umgewandelt wurde"
+        },
+        "0e30f791217cbeee87323db58731e58f": {
+            "text": "Vorhandenes %s gesichert"
+        },
+        "34e8dc0a73d373618c591be38800cd3c": {
+            "text": "Sicherung von %s wiederhergestellt"
+        },
+        "21b1483780050057a84adbf35ec57c05": {
+            "text": "Hochladen konnte nicht abgeschlossen werden"
+        },
+        "e7df9a3e1460bdfcaabe5b2e451a6594": {
+            "text": "Keine Uploads gefunden"
+        },
+        "a4e29333ef852fef776eecdb5b3ac6a1": {
+            "text": "Ungültige Download-URL angegeben"
+        },
+        "c8d7cc9fd8f6298a8ee52a937c29c97d": {
+            "text": "Ihr Pfad %s ist derzeit nicht beschreibbar."
+        },
+        "58c9ef751665d75133cd9f06c2e99f71": {
+            "text": "Diese muss für ProcessWire beschreibbar gemacht werden, bevor Sie diese Option zur Modulinstallation aktivieren können."
+        },
+        "5fcb2e65954f268db4a5e500f8187817": {
+            "text": "zum dauerhaften Aktivieren"
+        },
+        "5e13c331fbe3baf04626f93b56d7fb30": {
+            "text": "vorübergehend"
+        },
+        "a1af683d99a3a6a621a2c27ec9e468fb": {
+            "text": "zum Aktivieren nur im Debug-Modus"
+        },
+        "060aa54c407428fd1b33c89d00abb0db": {
+            "text": "Zum Aktivieren bearbeiten Sie die Datei %1$s und geben Folgendes an: %2$s …oder… %3$s"
+        },
+        "7c67236ffb79ce4bb59a4ec3b5a3de0e": {
+            "text": "Diese Installationsoption ist so konfiguriert, dass sie nur im Debug-Modus verfügbar ist."
+        },
+        "3d32978a99cfd1c17aa9effcace86b1c": {
+            "text": "Diese Installationsoption ist derzeit deaktiviert."
+        }
+    }
+}

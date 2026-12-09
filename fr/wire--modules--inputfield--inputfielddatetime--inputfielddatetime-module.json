@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetime.module",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetime-module",
+    "translations": {
+        "a1af5f0718bfae275ce162362d0e43c5": {
+            "text": "Date et heure"
+        },
+        "d27357121209bd712604d8af46cd2460": {
+            "text": "Champ de saisie acceptant une date et éventuellement une heure"
+        },
+        "a749642e2afeea63aac9d550e51abf64": {
+            "text": "Type de saisie"
+        },
+        "13f25c1325ea96579dff3ca9b5c408de": {
+            "text": "Utiliser la date du jour par défaut ?"
+        },
+        "1feebee2f4ca4af215e8b47f37695f99": {
+            "text": "Si cette case est cochée, ce champ contiendra la date actuelle lorsqu'aucune valeur n'est saisie."
+        }
+    }
+}

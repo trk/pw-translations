@@ -1,0 +1,136 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/InputfieldRepeater.module",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--inputfieldrepeater-module",
+    "translations": {
+        "7264d8c26ac9671a31cd3eb3ddd4a447": {
+            "text": "This item will become editable after you save.",
+            "line": 200
+        },
+        "03c2e7e41ffc181a4e84080b4710e81e": {
+            "text": "New",
+            "line": 203
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Delete",
+            "line": 459
+        },
+        "6b46ae48421828d9973deec5fa9aa0c3": {
+            "text": "Sort",
+            "line": 467
+        },
+        "675056ad1441b6375b2c5abd48c27ef1": {
+            "text": "Depth",
+            "line": 475
+        },
+        "4ee8d3067ffde7991e2c009f775ceb75": {
+            "text": "Warning: only the first %d item(s) will be used.",
+            "line": 667
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 786
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Paste",
+            "line": 791
+        },
+        "84b9f1e68847c185ca36db3bc2f8de18": {
+            "text": "Click to delete this item, or double-click to delete all",
+            "line": 877,
+            "context": "repeater-item-action"
+        },
+        "9a04ad51e71ca7e14841c880abe89a44": {
+            "text": "Delete all items?",
+            "line": 878,
+            "context": "repeater-item-action"
+        },
+        "485c9b5a61ede20a8ccc332f120da1f9": {
+            "text": "Click to turn item on/off, or double-click to open/collapse all items",
+            "line": 879,
+            "context": "repeater-item-action"
+        },
+        "b08aa2661c47b855f0d19241bbcd533d": {
+            "text": "Clone/copy/paste actions",
+            "line": 880,
+            "context": "repeater-item-action"
+        },
+        "2ca001ee3992ee08c53099d65cbde4eb": {
+            "text": "Show settings?",
+            "line": 881,
+            "context": "repeater-item-action"
+        },
+        "b5fab487adaf66b676d31b8fd16af85b": {
+            "text": "Open all items?",
+            "line": 882,
+            "context": "repeater-item-action"
+        },
+        "d7280b1cbbae6481f050a9184b8fa445": {
+            "text": "Collapse all items?",
+            "line": 883,
+            "context": "repeater-item-action"
+        },
+        "28deaa9cdfe4f45e2a939dc59571818f": {
+            "text": "Insert new item before this one",
+            "line": 884,
+            "context": "repeater-item-action"
+        },
+        "393953d8fb0ef2812c824d0289a6374f": {
+            "text": "Insert new item after this one",
+            "line": 885,
+            "context": "repeater-item-action"
+        },
+        "202f13dbe40c7bc01cc962912fdd9947": {
+            "text": "Insert new item here",
+            "line": 886,
+            "context": "repeater-item-action"
+        },
+        "44a3084a1ce251fb76ba7fe540a18863": {
+            "text": "This action is disabled per min and/or max item settings.",
+            "line": 887
+        },
+        "2020359603b0f865a5403d499d17cd63": {
+            "text": "Select an action for this item ",
+            "line": 888,
+            "context": "dialog-header"
+        },
+        "12f7a820373a9eaf83b664efcd81cf5b": {
+            "text": "COPY this item in memory to paste elsewhere",
+            "line": 889,
+            "context": "repeater-item-action"
+        },
+        "f56fa1882f668e5cd2b2eedcc372a4cc": {
+            "text": "Item in copy/paste memory",
+            "line": 890,
+            "context": "dialog-note"
+        },
+        "1be669e51975cbb293eb0f681a8231f2": {
+            "text": "CLONE this item and insert ABOVE this",
+            "line": 891,
+            "context": "repeater-item-action"
+        },
+        "e99d82e0ea1ce2a652c0f37bd32535dc": {
+            "text": "CLONE this item and insert BELOW this",
+            "line": 892,
+            "context": "repeater-item-action"
+        },
+        "644415464da017bcc4ee5387c90f98b6": {
+            "text": "PASTE copied item ABOVE this",
+            "line": 893,
+            "context": "repeater-item-action"
+        },
+        "36e5afb31c8d93603a1f4a38ae05c342": {
+            "text": "PASTE copied item BELOW this",
+            "line": 894,
+            "context": "repeater-item-action"
+        },
+        "b374d8e1bbf5987f273d3e5c49b1086b": {
+            "text": "CLEAR copy/paste memory",
+            "line": 895,
+            "context": "repeater-item-action"
+        },
+        "be3fb8f18ddcd8f47b92e020f1474b1b": {
+            "text": "Errors in “%s” item %d",
+            "line": 1104
+        }
+    }
+}

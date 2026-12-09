@@ -1,0 +1,114 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePageTable/FieldtypePageTable.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module",
+    "translations": {
+        "56d29e2358c489ca2ba085412d22b543": {
+            "text": "Select one or more templates for items",
+            "line": 702
+        },
+        "23eb7651d596fbeec11e64a6c67925d9": {
+            "text": "These are the templates that will be used by pages managed from this field. You may wish to create a new template specific to the needs of this field.",
+            "line": 711,
+            "comment": "Templates selection description"
+        },
+        "cc338cc1f9035c657183288e8a8679c4": {
+            "text": "Please hit Save after selecting a template and the remaining configuration on the Input tab will contain more context.",
+            "line": 712,
+            "comment": "Templates selection notes"
+        },
+        "280bdbf9e514764e2b558c5a45b03ba3": {
+            "text": "Select a parent for items",
+            "line": 717
+        },
+        "0aa782b2995bb478abdc16ebbb4a3e12": {
+            "text": "All items created and managed from this field will live under the parent you select here.",
+            "line": 718
+        },
+        "5243227b5f4a58e7cc1be6b30f4bbce8": {
+            "text": "If no parent is selected, then items will be placed as children of the page being edited.",
+            "line": 719
+        },
+        "7a25f2fb1df8b415ae376a1bc744ddc1": {
+            "text": "Page behaviors",
+            "line": 725
+        },
+        "f80a4ad87fee7c9fdc19b7769495fdb5": {
+            "text": "Nothing",
+            "line": 730
+        },
+        "4cfd1fcdeecdd1e6acb46393d787316c": {
+            "text": "Trash them",
+            "line": 731
+        },
+        "6ac9a034dc3a8b4cf5a3902d2b7755d4": {
+            "text": "Delete them",
+            "line": 732
+        },
+        "eb2f5e1930872f2aed78a2ffca4af260": {
+            "text": "Unpublish them",
+            "line": 733
+        },
+        "8840e48a3c2b71738f5a52d5ae1e084f": {
+            "text": "Hide them",
+            "line": 734
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Delete",
+            "line": 739
+        },
+        "88ab1471027561ff02fc8cfbd073ebc2": {
+            "text": "What should happen to \"%s\" items when the containing page is permanently deleted?",
+            "line": 740
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Trash",
+            "line": 751
+        },
+        "bdea0eb389c61e57930d661c74b21423": {
+            "text": "What should happen to \"%s\" items when the containing page is trashed?",
+            "line": 752
+        },
+        "181e9a13059454fb2212f1bf10f394ac": {
+            "text": "Unpublish",
+            "line": 762
+        },
+        "22b094a7d09fdb1839dbfe384a0f4fac": {
+            "text": "What should happen to \"%s\" items when the containing page is unpublished?",
+            "line": 763
+        },
+        "113931420c7a2560f63fcd9af198df3f": {
+            "text": "Sort fields",
+            "line": 773
+        },
+        "b72b1e7470d1bbec8cb9ae2eb8843131": {
+            "text": "Enter the field name that you want your table to sort by. For a descending sort, precede the field name with a hyphen, i.e. \"-date\" rather than \"date\".",
+            "line": 774,
+            "comment": "sort description 1"
+        },
+        "bad3d943c1f7443d2205de6edd995d6e": {
+            "text": "You may specify multiple sort fields by separating each with a comma, i.e. \"last_name, first_name, -birthday\".",
+            "line": 775,
+            "comment": "sort description 2"
+        },
+        "8198f788c0d53d819605c0dcdfdfe413": {
+            "text": "Leave this blank for manual drag-and-drop sorting (default).",
+            "line": 776
+        },
+        "45d73190974ac3630e646d1171fc39ed": {
+            "text": "Join fields",
+            "line": 783
+        },
+        "add6aa65011565f0ae1ae3cc01b4841c": {
+            "text": "Enter the names of fields to load with the items, separated by commas, i.e. \"summary, date\".",
+            "line": 784
+        },
+        "1cf699ef3a54f8f4c12842d712379426": {
+            "text": "This avoids an additional query per item for each of these fields when iterating the items and accessing them.",
+            "line": 785
+        },
+        "610d5ab39c987ccd3390df5a61a41912": {
+            "text": "Sort fields are always loaded with the items, as are fields with the “autojoin” option enabled.",
+            "line": 786
+        }
+    }
+}

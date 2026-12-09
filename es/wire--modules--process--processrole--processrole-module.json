@@ -1,0 +1,99 @@
+{
+    "file": "wire/modules/Process/ProcessRole/ProcessRole.module",
+    "textdomain": "wire--modules--process--processrole--processrole-module",
+    "translations": {
+        "a5cd3ed116608dac017f14c046ea56bf": {
+            "text": "Roles"
+        },
+        "e5e77ccf470959bc6be60127730908b5": {
+            "text": "Gestionar los roles de usuario y los permisos asociados"
+        },
+        "73a0430d4108945b73c1d27c8d048339": {
+            "text": "¿Qué tipos de páginas puede ver este rol?"
+        },
+        "1c572404150327a35e463b4638740073": {
+            "text": "¿Qué tipos de páginas puede editar este rol?"
+        },
+        "b2295468aae810dba114aeafc6affecc": {
+            "text": "¿A qué tipos de páginas puede añadir subpáginas este rol?"
+        },
+        "a94285c99473e5cb477bfebd41f5b479": {
+            "text": "¿Qué tipos de páginas puede crear este rol?"
+        },
+        "2121718f2638e1afe762097a7981ea3c": {
+            "text": "Si desea añadir {permission} solo a plantillas específicas, marque a continuación las casillas de las plantillas a las que desea añadirlo y deje sin marcar el permiso {permission}."
+        },
+        "308b65bff5801587885912db1a2aacdf": {
+            "text": "El permiso {permission} está marcado, por lo que se aplica a todas las plantillas editables para el rol. Para revocar el permiso {permission} de plantillas específicas, marque las casillas siguientes. Para añadir este permiso solo a plantillas específicas, desmarque primero el permiso {permission}."
+        },
+        "0cb74f3f98993beb92d1fa5e9dbdeb64": {
+            "text": "Tenga en cuenta que el rol también debe tener el permiso page-edit para cualquiera de las plantillas marcadas arriba."
+        },
+        "46e843d341c23fcc923e4057f2011f5e": {
+            "text": "La mayoría de los permisos que se pueden asignar por plantilla también requieren que el usuario tenga el permiso page-edit en la plantilla. Si una plantilla que necesita no aparece en la lista, primero debe habilitar el control de acceso para ella (consulte la pestaña “Acceso” al editar una plantilla)."
+        },
+        "bd6e3218368542ea8b8ec79e212960c3": {
+            "text": "A diferencia de la mayoría de los demás permisos, el permiso page-edit en una plantilla no es un requisito previo para este permiso."
+        },
+        "2c32a8fe6caf47e8f89b0929211639df": {
+            "text": "Las plantillas con un asterisco (*) están configuradas para que los permisos relacionados con la edición también se hereden a las subpáginas y a través del árbol de páginas, a menos que una página los sobrescriba usando una plantilla diferente con control de acceso."
+        },
+        "1900cd4f8e202940060d2129a70df995": {
+            "text": "Este permiso también se hereda a las subpáginas y a través del árbol de páginas, a menos que una página lo sobrescriba usando una plantilla diferente con control de acceso."
+        },
+        "10928cc0ee4f4ca5cd54b8f7d90fe439": {
+            "text": "Nota: el rol de superusuario siempre tiene todos los permisos, por lo que no se muestra el campo de permisos."
+        },
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "Permisos"
+        },
+        "e0c8b59640bc35bac606431203d2d9b0": {
+            "text": "Para obtener descripciones detalladas de estos permisos, consulte la [referencia de permisos](%s)."
+        },
+        "e92cdb67062c4b4fa95179b9130677a9": {
+            "text": "nombre|descripción| "
+        },
+        "dc3abfaff3190368a09f01d6589eeeea": {
+            "text": "Añadir subpáginas a páginas que usen la plantilla"
+        },
+        "9c281188158fc34cf5afc9d2820a761c": {
+            "text": "Crear páginas que usen la plantilla"
+        },
+        "bdeb3e0cbe3d8f44757a86e8da219abc": {
+            "text": "Este permiso solo se puede asignar por plantilla."
+        },
+        "9bfb6e6af6e6793bfa9387e728187c87": {
+            "text": "(obligatorio)"
+        },
+        "3cac60e98937c01a72ef6e6cfe66f90f": {
+            "text": "Este permiso es obligatorio para todos los roles."
+        },
+        "1def073965e264ae40ae1d9877290fd3": {
+            "text": "se aplica a todas las plantillas editables"
+        },
+        "26c77f67debae46ee5b0a12626817076": {
+            "text": "%1$s añadido por la plantilla %2$s, haga clic para editar"
+        },
+        "37ef521112472af77d381e834922a7af": {
+            "text": "%1$s revocado por la plantilla %2$s, haga clic para editar"
+        },
+        "1754bfdd544e98486c2ed46753ca8edd": {
+            "text": "Al marcar esta casilla se añade el permiso para todas las plantillas editables, pero este permiso ya se aplica por separado en una o más plantillas. Para mantener todo ordenado, sugerimos quitar el permiso de esas plantillas antes de habilitarlo para todas. ¿Está seguro de que desea habilitarlo ahora?"
+        },
+        "596d1c90537af3c3c588dceedde6bf03": {
+            "text": "(obligatorio porque se hereda del rol invitado)"
+        },
+        "76ea2cfb7138b9f6db1ca5385ffd6bec": {
+            "text": "Añadir a: %s"
+        },
+        "484a603504d7ed70ae95310674989236": {
+            "text": "Revocar de: %s"
+        },
+        "862ca20a14a289ffa53aa7b458c0f288": {
+            "text": "Haga clic para abrir o cerrar los ajustes de permisos por plantilla"
+        },
+        "4106d43df925487225450293085f8bad": {
+            "text": "El permiso “%1$s” para la plantilla “%2$s” no está permitido (requiere el permiso “%3$s”)"
+        }
+    }
+}

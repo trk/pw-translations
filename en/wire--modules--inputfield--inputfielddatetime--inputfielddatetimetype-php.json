@@ -1,0 +1,14 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetimeType.php",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetimetype-php",
+    "translations": {
+        "a3ef9f5df1011cd91de192594a183ccc": {
+            "text": "Invalid date/time. Please use this format: %s",
+            "line": 185
+        },
+        "0f0ec93d2b3910d9ac6a59f49cc32271": {
+            "text": "Invalid date/time %1$s. Please use this format: %2$s",
+            "line": 191
+        }
+    }
+}

@@ -1,0 +1,141 @@
+{
+    "file": "wire/modules/Process/ProcessPageEditLink/ProcessPageEditLink.module",
+    "textdomain": "wire--modules--process--processpageeditlink--processpageeditlink-module",
+    "translations": {
+        "0f1d07df1a82d22e187c72bacabc1117": {
+            "text": "Choisir une page"
+        },
+        "97e7c9a7d06eac006a28bf05467fcc8b": {
+            "text": "Lien"
+        },
+        "63a11faa3a692d4e00fa8e03bbe8a0d6": {
+            "text": "Texte du lien"
+        },
+        "f6f7f0f8aa1ef94fdf01a81f1cb24e7a": {
+            "text": "Lien vers une URL"
+        },
+        "c1ea9d15a4b45722e553d5227d2a68ec": {
+            "text": "Saisissez une URL, une adresse e-mail, une ancre ou des mots pour rechercher une page."
+        },
+        "16fc67b7eaa1e52e2ad1ecd9d42917bc": {
+            "text": "Sélectionner une ancre"
+        },
+        "b7a5bb32ec6b8bdd7933e1aed1226051": {
+            "text": "Ancres trouvées dans le texte que vous modifiez."
+        },
+        "99e7707748ae048e17c5810fad119e0b": {
+            "text": "Sélectionner une page"
+        },
+        "d98192e3cb911892e861fde0f812f062": {
+            "text": "Sélectionner une sous-page"
+        },
+        "034cc05920524f811060e035664d50a6": {
+            "text": "Identique à « Sélectionner une page » ci-dessus, mais peut être plus rapide pour créer un lien vers les sous-pages de la page actuelle."
+        },
+        "287234a1ff35a314b5b6bc4e5828e745": {
+            "text": "Attributs"
+        },
+        "b78a3223503896721cca1303f776159b": {
+            "text": "Titre"
+        },
+        "26175e18932f5310229ab78e3acdee97": {
+            "text": "Texte supplémentaire pour décrire le lien."
+        },
+        "c41a31890959544c6523af684561abe5": {
+            "text": "Cible"
+        },
+        "918dfcbd7b97a5aa266ceb37a76c3dee": {
+            "text": "Où ce lien s'ouvrira."
+        },
+        "eba991d56b1be0b940d722211bab87bc": {
+            "text": "Rel"
+        },
+        "d9167711e3727337c3e12dbaaac4511f": {
+            "text": "Relation entre le lien et le document."
+        },
+        "9bd81329febf6efe22788e03ddeaf0af": {
+            "text": "Classe"
+        },
+        "dcbd7beee5b5739c187b51f6305c7639": {
+            "text": "Classes supplémentaires pouvant modifier l'apparence ou le comportement du lien."
+        },
+        "22d6eb83c9e9109699daa15ef964e88f": {
+            "text": "Vous pouvez personnaliser les attributs disponibles affichés ci-dessus dans les paramètres du module %s."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "d7e5b64c4aa7c174c3b8e7c013f57891": {
+            "text": "ouvrir dans une nouvelle fenêtre"
+        },
+        "14ca6a0caadcbfe73ca835d810b6efe5": {
+            "text": "indiquer aux moteurs de recherche de ne pas suivre"
+        },
+        "1aa14e9f377b528b5537d70fbd35c6a2": {
+            "text": "Sélectionner un fichier"
+        },
+        "518c59a47fc797ac7a43040c96b8e2e2": {
+            "text": "Affichage des fichiers de la page :"
+        },
+        "c5f771f4ab4f2373fd1466d0713df329": {
+            "text": "Choisissez le fichier de cette page vers lequel vous souhaitez créer un lien."
+        },
+        "0fc76f2ae9061248b25a11b099e80fd6": {
+            "text": "Pour sélectionner un fichier sur une autre page, cliquez sur « Sélectionner une page » ci-dessus et choisissez la page contenant le fichier souhaité."
+        },
+        "6c7999851a00aff2df139ead430fac5c": {
+            "text": "Options d'attributs"
+        },
+        "61cafe4d184180188afc6ae4ec17f4a3": {
+            "text": "Saisissez une option par ligne au format `value`, `value=label` ou `value=\"label\"` (voir les notes pour plus de détails)."
+        },
+        "5bc6b41974c85a4c0c1294baa5c1df6b": {
+            "text": "L'utilisateur pourra sélectionner ces options lors de l'ajout de liens."
+        },
+        "4ab1b6e87b9bca976ee22a682f2b83ff": {
+            "text": "Pour qu'une option soit sélectionnée par défaut (pour les nouveaux liens), faites précéder la valeur d'un signe plus « + »."
+        },
+        "6d30081bc30ae23fbca0a3266b239bc1": {
+            "text": "Pour inclure des libellés, indiquez `value=label` afin d'afficher **« value (label) »** pour chaque option sélectionnable."
+        },
+        "c1911c8116edd857ca7ade57e8e6dbb6": {
+            "text": "Ou indiquez `value=\"label\"` (libellé entre guillemets) pour afficher uniquement **« label »** (en masquant la valeur) pour chaque option sélectionnable."
+        },
+        "a09630836c5a01bfa93c8cdfbbb065d3": {
+            "text": "Attributs des liens externes"
+        },
+        "e9dddc56cb31e7187911409b28313905": {
+            "text": "Indiquez les attributs sélectionnés par défaut qui seront automatiquement renseignés lorsqu'un lien externe est détecté."
+        },
+        "7f4fd9351aed8f03ec4559872d125eb4": {
+            "text": "Si cette option est utilisée, la valeur doit faire partie de celles prédéfinies ci-dessus."
+        },
+        "eafd32d33d67b845444c70572e6c1e50": {
+            "text": "Exemple : en indiquant **nofollow**, les liens externes ne seront par défaut pas suivis par les moteurs de recherche."
+        },
+        "1da324557a591359538e1705e30b5dea": {
+            "text": "Exemple : en indiquant **_blank**, les liens externes s'ouvriront par défaut dans une nouvelle fenêtre."
+        },
+        "eb629addbfc0dd4a0353d6defff81923": {
+            "text": "Type d'URL pour les liens de pages"
+        },
+        "9d622cf09c8c619959d7e4712908b73a": {
+            "text": "Chemin complet/absolu depuis la racine (par défaut)"
+        },
+        "2c8a0fad581fd58be051633bfdaa53d0": {
+            "text": "URL relatives dans les mêmes branches uniquement"
+        },
+        "4750338c560d44be6d53bd75e386a966": {
+            "text": "Toujours des URL relatives"
+        },
+        "2453cc3c047929e3210a51607202b8bb": {
+            "text": "*Actuellement expérimental"
+        },
+        "9491696e5b7bee831c2ec3a3c7459b0b": {
+            "text": "Désactiver la modification du texte du lien ?"
+        },
+        "22b321657da8101c6637060a8dbd0e37": {
+            "text": "Désactive la fonctionnalité « Modifier le texte du lien », ce qui permet de prendre en charge des liens pouvant contenir un balisage existant."
+        }
+    }
+}

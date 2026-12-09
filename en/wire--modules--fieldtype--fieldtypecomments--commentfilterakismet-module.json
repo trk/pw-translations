@@ -1,0 +1,23 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentFilterAkismet.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentfilterakismet-module",
+    "translations": {
+        "4f56cc1383c1e4170dfe1e715a97f5d6": {
+            "text": "Comment Filter: Akismet",
+            "line": 31
+        },
+        "c6fbad5a67362793950bf96bd0e6dad5": {
+            "text": "Uses the Akismet service to identify comment spam. Module plugin for the Comments Fieldtype.",
+            "line": 33
+        },
+        "00fee5e9143358a3b00c985f3ed3c43e": {
+            "text": "Akismet Key",
+            "line": 212
+        },
+        "69dccaed52b0f6af3c11c97b72d0b963": {
+            "text": "If you want to have comments automatically identified as spam, the Comments fieldtype can utilize the Akismet service to do this. In order to use it, you must enter an Akismet API key obtained from akismet.com. Use of this service is optional but recommended.",
+            "line": 213,
+            "comment": "Akismet description"
+        }
+    }
+}

@@ -1,0 +1,135 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldTextTags/InputfieldTextTags.module",
+    "textdomain": "wire--modules--inputfield--inputfieldtexttags--inputfieldtexttags-module",
+    "translations": {
+        "350efb22a387fd0b416e2835e7ddd4e8": {
+            "text": "Étiquettes de texte"
+        },
+        "28e1cc9b637fcfb04e136e18800240ff": {
+            "text": "Permet la saisie d'étiquettes par l'utilisateur ou la sélection d'étiquettes prédéfinies."
+        },
+        "ec211f7c20af43e742bf2570c3cb84f9": {
+            "text": "Ajouter"
+        },
+        "5ada8a9286e44da2221cd82e3ec857be": {
+            "text": "Valeur d'étiquette non valide supprimée : %s"
+        },
+        "fcf2ecb6c5c5991e49690fd12f0950dd": {
+            "text": "Source des options/étiquettes sélectionnables"
+        },
+        "a1d8d28cd17bc9713cb6d9bf779b1422": {
+            "text": "Les spécifier ici"
+        },
+        "2d4026ab7ebafbc34d0c0cee4bc6a8f9": {
+            "text": "Charger depuis une URL que vous spécifiez (ajax)"
+        },
+        "6b1b91dab4876004505181d49ae7bc27": {
+            "text": "Utiliser des options/pages ajax ?"
+        },
+        "e793cb635b6f498edd8f78ecaa4f1cc3": {
+            "text": "Lorsqu'elle est activée, cette option se comporte comme une saisie semi-automatique où l'utilisateur commence à taper et interroge une URL pour trouver les pages correspondantes."
+        },
+        "26644aceea0417eed7cc9b89b5d217fe": {
+            "text": "Vous devrez également fournir une « URL Ajax » (affichée ci-dessous lorsque « Oui » est sélectionné) pour effectuer la requête. Un exemple de code fonctionnel est inclus."
+        },
+        "113e5eb7479e4757efe217b2b4df3a9c": {
+            "text": "Lorsqu'elle n'est pas activée, toutes les options sélectionnables sont renseignées lors de l'exécution."
+        },
+        "860b7a69d838e2a510f79123bb657026": {
+            "text": "L'utilisation d'options/pages ajax est utile lorsque le nombre potentiel de pages sélectionnables est élevé."
+        },
+        "9cba2db480057b2c65e239915198a3bc": {
+            "text": "Envisagez-la lorsqu'il y a plusieurs centaines ou milliers (voire plus) de pages pouvant être sélectionnées."
+        },
+        "8d303ccb1721972ffbf890a84a24c7a5": {
+            "text": "Liste des options/étiquettes prédéfinies"
+        },
+        "dcf387ef8e5f3f0bbd745b1855a2a9a5": {
+            "text": "Saisissez les étiquettes prédéfinies, 1 par ligne. Pour définir une valeur et un libellé distincts pour l'étiquette, indiquez `value=label` sur la ligne."
+        },
+        "b23854b10090d03184c424927a1c221f": {
+            "text": "Les étiquettes ne peuvent pas contenir le délimiteur sélectionné ci-dessous, mais les libellés le peuvent."
+        },
+        "3f29cea14274476fd290ab2357acf53b": {
+            "text": "Pour définir des libellés distincts par langue, saisissez à nouveau chaque étiquette `value=label` pour chaque langue, où `value` reste identique tandis que `label` diffère."
+        },
+        "863a617186799199c167888e3f858ed7": {
+            "text": "Exemple de gestionnaire d'URL dans le fichier %s pour l'URL %s"
+        },
+        "0e3fd3cf510a091336f62cffa8fed928": {
+            "text": "Copiez et collez cette URL dans le champ ci-dessus si vous souhaitez utiliser l'exemple ci-dessous."
+        },
+        "ae43497613e9bce166e79c93a3a3288f": {
+            "text": "URL Ajax"
+        },
+        "578b189f9605804a55dec2f726107836": {
+            "text": "Lorsque vous saisissez une URL, celle-ci est interrogée pour récupérer les éléments correspondant à la saisie de l'utilisateur en mode autocomplétion."
+        },
+        "3094591b42aeeae0f6f5743dd58ff360": {
+            "text": "L'URL indiquée doit contenir l'espace réservé `{q}` quelque part, qui sera remplacé par le texte saisi par l'utilisateur."
+        },
+        "6de08d5e99d2f49b707fbe84bf2babc4": {
+            "text": "Vous pouvez indiquer une URL http/https complète ou une URL relative."
+        },
+        "b9b2836d05319756a7f9b1797166d2c5": {
+            "text": "Si vous indiquez une URL relative (sans schéma ni hôte), le schéma, l'hôte et l'URL racine actuels y seront préfixés lors de l'exécution."
+        },
+        "3d68dddcd3aa8f6a61b89149dc3cd5ac": {
+            "text": "Vous devrez également définir un gestionnaire d'URL comme dans l'exemple ci-dessous."
+        },
+        "c55228ab9fb65392d44a1ad232555e5b": {
+            "text": "Le chemin d'URL `%s` n'est qu'un exemple, n'hésitez pas à le remplacer par celui de votre choix."
+        },
+        "61900119c9b2f987bb0f2784d219d460": {
+            "text": "Cet exemple récupère les titres des pages pour les utiliser comme étiquettes, mais vous pouvez utiliser la source de données de votre choix."
+        },
+        "a4ead355e5bbbd25f264cae5a69d5d72": {
+            "text": "votre sélecteur de recherche de pages ici"
+        },
+        "1505f61747adf41e94a27b064a284b40": {
+            "text": "Veuillez noter que si vous modifiez vos paramètres « Pages sélectionnables » ou « Champ de libellé », vous devrez également mettre à jour le code de votre gestionnaire d'URL."
+        },
+        "6aa01c4fdc82ff85bc6299056ef15167": {
+            "text": "L'espace réservé « {q} » est requis quelque part dans votre URL Ajax."
+        },
+        "4c38a85c32ea7ee51ac917693c988269": {
+            "text": "Autoriser l'utilisateur à saisir ses propres étiquettes ?"
+        },
+        "f03041db1e5b27242c249d020d997331": {
+            "text": "Fermer la liste déroulante après chaque sélection ?"
+        },
+        "e077077fcf3ef41f3ad162f4cc681209": {
+            "text": "(pour les étiquettes en un seul mot)"
+        },
+        "826be3095514fef3d79e6f899b887ecc": {
+            "text": "(pour les étiquettes en plusieurs mots)"
+        },
+        "dfb1a97826511d6e6732545b6e536bd5": {
+            "text": "Délimiteur d'étiquettes"
+        },
+        "d511f8439ecde36647437fbba67a4394": {
+            "text": "Espace"
+        },
+        "58be47db9455679e6a44df2eff9c9fa6": {
+            "text": "Virgule"
+        },
+        "2ab1f3f893823298751fdf60b4e0365a": {
+            "text": "Barre verticale"
+        },
+        "4192f616db902e9df5391f247482d3b8": {
+            "text": "Nombre maximal d'étiquettes/options"
+        },
+        "66553e3b94c6fdf004b777c7e8187afd": {
+            "text": "Saisissez 0 pour aucune limite ou indiquez le nombre maximal d'options/étiquettes que l'utilisateur peut sélectionner ou saisir."
+        },
+        "fd9b78d0ec0b8004cc27a0872e531698": {
+            "text": "Notez que la saisie de 1 donne au champ l'apparence d'une liste déroulante plutôt que d'un champ texte."
+        },
+        "910370309c0af1e93df0ae98ff8cfe5a": {
+            "text": "Texte indicatif"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Texte indicatif facultatif qui s'affiche dans le champ lorsqu'il est vide."
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "file": "wire/core/Fieldgroups/Fieldgroups.php",
+    "textdomain": "wire--core--fieldgroups--fieldgroups-php",
+    "translations": {
+        "abce719a5ff28157e0e92337d8dcf8bd": {
+            "text": "Unable to find field: %s",
+            "line": 550
+        },
+        "f1d3c736f589a82f1519c711fd4123c0": {
+            "text": "Unable to find field to set field context: %s",
+            "line": 601
+        },
+        "fdd1e49a5de74a22586acf7420fcbd8d": {
+            "text": "Warning, all data in these field(s) will be permanently deleted (please confirm): %s",
+            "line": 631
+        }
+    }
+}

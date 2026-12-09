@@ -1,0 +1,243 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "El campo repetible \"%s\" tiene una configuración de dependencia de «obligatorio solo si», y esto no es compatible con los campos repetibles."
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Agregue campos a este campo repetible desde la pestaña «detalles»."
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Campos del campo repetible"
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Defina los campos que utiliza este campo repetible. También puede arrastrar y soltar los campos en el orden deseado."
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Añadir campo"
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Etiquetas de los elementos del campo repetible"
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Introduzca el nombre del campo que se usará para las etiquetas del campo repetible en el editor de páginas, o déjelo en blanco para generarlas automáticamente."
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "Para usar varios campos o especificar su propia cadena de formato, encierre los nombres de campo entre {llaves}."
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "Para incluir un número de índice del campo repetible en cada etiqueta, añada \"#n\" en algún lugar de su cadena de formato."
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Ejemplo: #n: {title}"
+        },
+        "adaafad29d53a9d0cd52885adf34e542": {
+            "text": "Niveles de profundidad/sangrías del campo repetible"
+        },
+        "d0deefb333b608453cbec94b81a136de": {
+            "text": "Profundidad del elemento"
+        },
+        "e316c9556c1be5b536576ce4b27d0575": {
+            "text": "Para admitir elementos con profundidad, introduzca la profundidad máxima permitida o déjelo en blanco para desactivarlo."
+        },
+        "ea3a2c41fc47d9150f65147b030a3ad8": {
+            "text": "Al editar un campo repetible, puede cambiar la profundidad del elemento haciendo clic en las flechas de arrastre del elemento y arrastrándolo hacia la derecha o la izquierda."
+        },
+        "c8a9e54dcabe5cdebed9c5bd1fa334d4": {
+            "text": "Las profundidades comienzan en cero, lo que significa que una profundidad de 3 permite las profundidades 0, 1, 2 y 3."
+        },
+        "8b3964c39c4eb2db458965c40689f5a0": {
+            "text": "Se puede acceder a la profundidad desde un elemento de página del campo repetible mediante `$item->depth`."
+        },
+        "b88543bf2626f096ed455b862390b4e3": {
+            "text": "¿Usar profundidad de elementos con jerarquía familiar?"
+        },
+        "9b7bbf35ecde2744bc2b120d7a19e425": {
+            "text": "Esta configuración hace que el editor de páginas del panel de administración trate la profundidad del elemento como una relación superior/subordinado."
+        },
+        "fc26899013e5130bf0f035bcb6645e36": {
+            "text": "Esto significa que al mover u ordenar un elemento también se incluyen los elementos subordinados."
+        },
+        "239509c1f5621ac1d950faf5de9d9111": {
+            "text": "También evita que un elemento subordinado se arrastre a una profundidad que supere en más de 1 la de su elemento superior."
+        },
+        "0c5235bde3e119593538bdd38e7d7e9f": {
+            "text": "Se recomienda «Sí»."
+        },
+        "329e08faaa82f435d1570a807a5d07de": {
+            "text": "¿Abrir/cerrar elementos como familia?"
+        },
+        "683cefb3e294cd3ddcf26b334b6dd982": {
+            "text": "Cuando está habilitado, abrir (o cerrar) un elemento del campo repetible también abre (o cierra) los siguientes elementos que dependen visualmente de él."
+        },
+        "011b09153e93ecdf827b80eedee84b74": {
+            "text": "Se recomienda combinarlo con el modo de profundidad de elementos con jerarquía familiar."
+        },
+        "8b0903520e5aa78b9cb3e5627016d562": {
+            "text": "Tenga en cuenta que esta configuración no es compatible con el modo acordeón."
+        },
+        "1037c53410252db4ea92a9851015c46b": {
+            "text": "Configuración del editor del campo repetible"
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Etiqueta para añadir un nuevo elemento"
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "Introduzca la etiqueta que desea usar para el texto o botón «Añadir nuevo elemento», o déjelo en blanco para usar el valor predeterminado."
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Visibilidad de los elementos del campo repetible en el editor"
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Los elementos del campo repetible pueden estar abiertos o contraídos (requiriendo un clic para abrirse). El modo contraído es más práctico para ordenar y ver todos los elementos juntos."
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "Elementos nuevos abiertos, elementos existentes contraídos (recomendado en la mayoría de los casos)"
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Elementos siempre abiertos (desactiva la carga dinámica para los elementos existentes)"
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Elementos siempre contraídos"
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Carga dinámica (AJAX) del campo repetible en el editor"
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "¿Qué elementos deben cargarse dinámicamente con AJAX en el editor de páginas? Si detecta que su campo repetible utiliza un campo que no funciona con la carga dinámica, puede ser necesario desactivar esta función."
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Elementos existentes y nuevos (recomendado, especialmente para campos repetibles que puedan tener MUCHOS elementos)"
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "Solo elementos nuevos (útil para campos repetibles que tendrán solo POCOS elementos)"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Desactivado"
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "¿Recordar qué elementos del campo repetible están abiertos?"
+        },
+        "193b66f657e8f7ca202b160e8e701923": {
+            "text": "Cuando está habilitado, los elementos abiertos del campo repetible permanecen abiertos después de guardar o recargar desde el editor de páginas (a menos que el usuario los cierre)."
+        },
+        "fc47b04d62211ce6992143d1e92e2fbe": {
+            "text": "¿Usar modo acordeón?"
+        },
+        "d0244dd7d1408e009350fb0bef887af2": {
+            "text": "Cuando está habilitado, solo habrá un elemento del campo repetible abierto a la vez."
+        },
+        "aefc9b4c2d25085021b0a1df54aeff00": {
+            "text": "Cuándo mostrar los controles/acciones de los elementos del campo repetible"
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Siempre"
+        },
+        "eee0168be69b854c20621fc6f01cc3fc": {
+            "text": "Al pasar el cursor"
+        },
+        "6799fc53119a06c09eecac05d013dbf3": {
+            "text": "La opción «Al pasar el cursor» permite reducir el desorden visual de la interfaz mostrando las acciones y controles de cada elemento del campo repetible (clonar, insertar, eliminar, etc.) solo al situar el cursor sobre su encabezado."
+        },
+        "9e6025a2fc5d0a32028e42373c622d66": {
+            "text": "Tenga en cuenta que, en dispositivos táctiles, los controles se muestran siempre con independencia de este ajuste."
+        },
+        "248e638a0f93c14ffe8c5b5d623ff1fe": {
+            "text": "¿Desplazarse al nuevo elemento al añadirlo?"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Desactivado"
+        },
+        "00d23a76e43b46dae9ec7aa9dcbebb32": {
+            "text": "Activado"
+        },
+        "90ed744894b90ce9c561d6a428cad4ee": {
+            "text": "Número máximo de elementos"
+        },
+        "528f529d4617eb805a332c782f8666fe": {
+            "text": "Si necesita limitar el número de elementos permitidos, indique el límite aquí (0 = sin límite)."
+        },
+        "f504e6acf8424e003e90434b8f4ada08": {
+            "text": "Número mínimo de elementos"
+        },
+        "d167f14d9682362265c133aca323b335": {
+            "text": "Esta cantidad de elementos permanecerá siempre abierta y lista para editar (0 = sin mínimo)."
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Tipo de campo repetible"
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "Cuando está «vinculado», el campo repetible gestiona su propia plantilla y página superior sin que tenga que verlas ni ocuparse de ellas."
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "Cuando está «desvinculado», puede mover y modificar la página superior y la plantilla del campo repetible según sus necesidades."
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Tenga en cuenta que, una vez desvinculado, ProcessWire no eliminará la página superior ni la plantilla si se elimina el campo."
+        },
+        "ee6e6bb07faa02ed6526f941bc76b535": {
+            "text": "Almacenamiento del campo repetible"
+        },
+        "a9bc2694fa474ffcd7962d6f71a90f08": {
+            "text": "¿Usar menos páginas para el almacenamiento?"
+        },
+        "4f0061e295e09ef19a1f549c23b04d0c": {
+            "text": "Si se marca, las páginas superiores del campo repetible no se crearán hasta que exista al menos un elemento del campo repetible."
+        },
+        "80bb7f5b0c8adda2dbafd0c186d3d162": {
+            "text": "Además, las páginas superiores del campo repetible que no contengan elementos se eliminarán cuando corresponda."
+        },
+        "ea27ba365637d101a399ee5ee91c95b3": {
+            "text": "Actualmente es una opción experimental para pruebas (lazyParents), pero más adelante pasará a ser la predeterminada."
+        },
+        "d99d7ccd3f9f6604af4c37a3368dcac3": {
+            "text": "¿Eliminar %d páginas innecesarias?"
+        },
+        "fe38bd0bebd8cb2322a5fbced275bcc5": {
+            "text": "Se encontraron las siguientes páginas innecesarias:"
+        },
+        "847ec015263f8b4dc8f6065f6b7c3909": {
+            "text": "Se encontraron %d páginas superiores de campo repetible innecesarias que tenían 0 elementos o carecían de página propietaria."
+        },
+        "07077b028489c0f29f7433928bb27c32": {
+            "text": "Realice siempre una copia de seguridad antes de efectuar eliminaciones masivas."
+        },
+        "96508e17d64d763df5bc4f802b25e99b": {
+            "text": "Se encontraron %d páginas superiores de campo repetible innecesarias"
+        },
+        "8e281790c58e48326e41a303674aab12": {
+            "text": "No se encontraron páginas innecesarias"
+        },
+        "57939466ad1ae6358cadab32c9b04c15": {
+            "text": "Se alcanzó el máximo de %d elementos por solicitud; deberá ejecutar esto de nuevo."
+        },
+        "88574909be3f083f32ba1fa6a0e4dcf1": {
+            "text": "Se eliminaron %d páginas innecesarias"
+        },
+        "421b560a931ce0e4ec1b8018d0205b8e": {
+            "text": "¿Buscar y, opcionalmente, eliminar páginas innecesarias?"
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "¿Eliminar elementos antiguos o sin usar del campo repetible?"
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "Hay **%d** elemento(s) antiguo(s) o sin usar en el campo repetible; marque esta casilla para eliminarlos."
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "Un elemento del campo repetible se considera antiguo si tiene al menos 3 días y aún no ha sido rellenado ni publicado."
+        },
+        "c79558badd020f417f148d0a7751e6e4": {
+            "text": "Se añadió el campo \"%1$s\" a \"%2$s\""
+        },
+        "5222d983bada8088d0a86ac0ff1e5871": {
+            "text": "Se eliminó el campo \"%1$s\" de \"%2$s\""
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "Se eliminaron %d elemento(s) antiguo(s) o sin usar del campo repetible"
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "La página superior %s ahora está desvinculada y puede moverse o modificarse."
+        }
+    }
+}

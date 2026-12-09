@@ -1,0 +1,129 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageTable/InputfieldPageTable.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagetable--inputfieldpagetable-module",
+    "translations": {
+        "fd77179553ab23331a3bb360662cbf47": {
+            "text": "ProFields : Tableau de pages"
+        },
+        "0a897fae6e81285f1da55dd87457ec94": {
+            "text": "Champ de saisie accompagnant FieldtypePageTable"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[vide]"
+        },
+        "26fbcf76e1954ff7641a38a979ac4b62": {
+            "text": "ID"
+        },
+        "ab11deae48aaa0e5cadf227120ed4ade": {
+            "text": "Nom"
+        },
+        "848656e110ec0bd90b47b5bf7c961c95": {
+            "text": "Créé le"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Modifié le"
+        },
+        "f45cf450f2435b8e50cee88a4ac15112": {
+            "text": "Publié le"
+        },
+        "036eabaedf4f638437a5ecdf7582d541": {
+            "text": "Modifié par"
+        },
+        "5058207150146a31a3722ea410dac987": {
+            "text": "Créé par"
+        },
+        "6ca734172827db670a1e2ea88e6c5401": {
+            "text": "URL"
+        },
+        "fab3cb63defc8837e34f8ff45d16299f": {
+            "text": "Chemin"
+        },
+        "df286bfb6dd8fa62b0271fac208797fe": {
+            "text": "Modèle"
+        },
+        "615d41dc9054191178b392de366b7168": {
+            "text": "Page parente"
+        },
+        "1817eacf444b166d0c26160f2176ae96": {
+            "text": "Sous-pages"
+        },
+        "8e1c1f71742a04abf811af399e149b72": {
+            "text": "Statut"
+        },
+        "140092f149378fe66bcd1b7e472cde79": {
+            "text": "Veuillez configurer ce champ en sélectionnant un modèle avant de l'utiliser."
+        },
+        "541d5efe9732bde27704a4d578691629": {
+            "text": "Veuillez saisir une ou plusieurs colonnes dans les paramètres de ce champ avant de l'utiliser."
+        },
+        "17a640fc3f331b66e94bbfaee12f1f08": {
+            "text": "Les éléments ne peuvent être ajoutés ou supprimés que lors de la modification de la version en ligne."
+        },
+        "d02df721111f58d691538543749d7ce0": {
+            "text": "Ajouter"
+        },
+        "ff63ad7fe05686c64e062c5c034ad04f": {
+            "text": "Des sous-pages pouvant être ajoutées à ce tableau ont été trouvées. Cochez la case en regard de celles que vous souhaitez ajouter."
+        },
+        "4c41e0bd957698b58100a5c687d757d9": {
+            "text": "Tout sélectionner"
+        },
+        "6a73e132a6818bc067a0cdec443689a1": {
+            "text": "d/m/Y H:i"
+        },
+        "3c59f93c033e789777be18c1ad66b13b": {
+            "text": "%d page(s) existante(s) ajoutée(s) au tableau"
+        },
+        "9ea0c76f6c8f1bc93ccb7f5825d8da15": {
+            "text": "Champs du tableau à afficher dans l'administration"
+        },
+        "d074a1c108c36f5cd1ad08b7b1af956f": {
+            "text": "Saisissez les noms des champs (1 par ligne) que vous souhaitez afficher comme colonnes dans le tableau."
+        },
+        "b4defb37338400f9b9d8fea43ce91d5d": {
+            "text": "Pour définir une largeur de colonne pour le champ, indiquez « field_name=30 » où « 30 » représente la largeur (en pourcentage) de la colonne."
+        },
+        "13d4ce65721e3a572b5f089398240c50": {
+            "text": "Lorsque vous spécifiez des largeurs, veillez à ce que le total de toutes les colonnes soit égal à 100."
+        },
+        "8da668acfc6b5861c2d277e8045dabb8": {
+            "text": "Vous pouvez indiquer n'importe quel champ natif ou personnalisé."
+        },
+        "ef69a322821bbe5d9851f05bd132068d": {
+            "text": "Vous pouvez également utiliser des sous-champs (field.subfield) avec les champs contenant plusieurs propriétés, comme les références de page."
+        },
+        "c775db1b4b86e060f703a4e7cedc292f": {
+            "text": "Les champs personnalisés attribués aux modèles sélectionnés sont les suivants :"
+        },
+        "8ea5a88f78fabcfdc906c9cb8ec013f2": {
+            "text": "Pour afficher ici la liste des champs personnalisés disponibles, sélectionnez un modèle dans l'onglet Détails, enregistrez, puis revenez ici."
+        },
+        "34ff6bbc0c075f35e92dc68a218b7cc2": {
+            "text": "Format automatique du nom de page"
+        },
+        "a5049200083d5f9dc1767587f109869f": {
+            "text": "Lorsqu'il est renseigné, les pages sont créées automatiquement selon ce format de nom chaque fois qu'un utilisateur clique sur le bouton « Ajouter »."
+        },
+        "50716328038d96ec903e9aa46536fba9": {
+            "text": "S'il est laissé vide, l'utilisateur sera invité à saisir un nom pour la page avant sa création."
+        },
+        "0c0b6a3b9dd7e6b8885490d74f2306e7": {
+            "text": "Si le format de nom contient des caractères non alphanumériques, il est considéré comme un format de [date PHP](%s)."
+        },
+        "6fd483af216b700d4e5a1cbaecfc170f": {
+            "text": "S'il ne contient que des caractères alphanumériques, il sera utilisé directement, avec un numéro ajouté à la fin (si nécessaire) pour garantir son unicité."
+        },
+        "9ad1067becc6f575ac4c13c7294fdffe": {
+            "text": "Exemple : **Ymd:His** est un bon format de nom pour des noms de page basés sur la date et l'heure."
+        },
+        "1b599a361b1d70e9e618b990e78c3bac": {
+            "text": "Comportement de la fenêtre modale d'édition"
+        },
+        "ddc5451d4ec8474b52d0c29aa3a0d475": {
+            "text": "Fermer automatiquement après l'enregistrement (par défaut)"
+        },
+        "7d3bd56da0d093058cd12ccf10411b3d": {
+            "text": "Garder la fenêtre ouverte, fermer manuellement"
+        }
+    }
+}

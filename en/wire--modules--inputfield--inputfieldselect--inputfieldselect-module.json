@@ -1,0 +1,90 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelect/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect--inputfieldselect-module",
+    "translations": {
+        "7c63f89ebf4832b00f3e7365c794b642": {
+            "text": "To have pre-selected default value(s), enter the option values (one per line) below.",
+            "line": 1011
+        },
+        "032f6def0f9076885bcd8366ce324178": {
+            "text": "To have a pre-selected default value, enter the option value below.",
+            "line": 1015
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Default value",
+            "line": 1018
+        },
+        "d1fd1babab2eaee3f04bcbc5278193d2": {
+            "text": "For default page selection, the value would be the page ID number.",
+            "line": 1020
+        },
+        "5c6d4a4ac74797a290100dc74f6cd79d": {
+            "text": "IMPORTANT: The default value is not used unless the field is required (see the “required” checkbox on this screen).",
+            "line": 1021
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Options",
+            "line": 1038
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Enter the options that may be selected, one per line.",
+            "line": 1059
+        },
+        "be1ae5e510797cd29556ba58e16bb3cd": {
+            "text": "To use multi-language option labels, please see the instructions below this field.",
+            "line": 1060
+        },
+        "e1d42070d11f4e125dd41933a7931336": {
+            "text": "Instructions:",
+            "line": 1062
+        },
+        "c3a5b7cc9aad41a355971c9da775b523": {
+            "text": "Specify one option per line.",
+            "line": 1063
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "To keep a separate value and label, separate them with an equals sign. Example: value=My Option",
+            "line": 1064
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "To precede your list with a blank option, enter just a equals sign \"=\" as the first option.",
+            "line": 1065
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "To make an option selected, precede it with a plus sign. Example: +My Option",
+            "line": 1066
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "To create an optgroup (option group) indent the options in the group with 3 or more spaces.",
+            "line": 1067
+        },
+        "cc56b7dd49d4042aa921e44a93428c3f": {
+            "text": "To add a horizontal rule, specify 3 or more dashes/hyphens on one line with nothing else. Example: ---",
+            "line": 1068
+        },
+        "318d7ecad4ade4ae80008273a964b97d": {
+            "text": "Multi-language instructions:",
+            "line": 1069
+        },
+        "f189fffae88b8e320c77d585dda388d4": {
+            "text": "We recommend using `value=label`, where `value` is the same across languages and `label` is translated.",
+            "line": 1070
+        },
+        "276062e72d8dad493a3c12ee48129c09": {
+            "text": "First define your default language options, and then copy/paste into the other languages and translate labels.",
+            "line": 1071
+        },
+        "1de150b2c32ea78f720ed5680ede3e36": {
+            "text": "Selected options and optgroups are defined on the default language; the other inputs are only for label translation.",
+            "line": 1072
+        },
+        "6fad098a8ac595a164cf68a53d2669ec": {
+            "text": "Labels that are not translated inherit the default language label.",
+            "line": 1073
+        },
+        "f645f1e738bbb01f10d1fdbdc5ca2d5f": {
+            "text": "Optgroup labels may be translated in other languages as `Default label=Translated label`",
+            "line": 1074
+        }
+    }
+}

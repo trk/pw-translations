@@ -1,0 +1,46 @@
+{
+    "file": "wire/modules/Session/SessionLoginThrottle/SessionLoginThrottle.module",
+    "textdomain": "wire--modules--session--sessionloginthrottle--sessionloginthrottle-module",
+    "translations": {
+        "1e1e8e326d1d9a6a539b91fbe60a702a": {
+            "text": "Login not attempted due to overflow.",
+            "line": 241
+        },
+        "87f1eff9c1a8afd8f0ecee1583f88ab2": {
+            "text": "Please wait at least %d seconds before attempting another login.",
+            "line": 242
+        },
+        "2a5391490b60fb767804efa36b94d79c": {
+            "text": "Throttle by IP address?",
+            "line": 282
+        },
+        "8d6451e8c8b2f9d07c6a9701e270025a": {
+            "text": "By default, throttling will only be done by username. If you check this box, then throttling will also be done by IP address. We recommended enabling this option if your users are not coming from a shared IP address.",
+            "line": 283
+        },
+        "55c8511d5d205cbddcbc743e49a39100": {
+            "text": "Number of seconds to make user wait after failed login attempt",
+            "line": 289
+        },
+        "42fc6578b1d8c5ab930e827eb9f10a27": {
+            "text": "This number is multiplied by the number of failed attempts, so each failed attempt increases the wait time linearly. As a result, be careful about setting this too high.",
+            "line": 290
+        },
+        "9e72aded18bb6821af87ef367e7e002e": {
+            "text": "Maximum number of seconds a user would ever have to wait before attempting another login",
+            "line": 297
+        },
+        "6a2cd9d9b7507e5d972cca6591440828": {
+            "text": "Because the wait time is increased linearly on each attempt, this places a maximum (cap) on the wait time. You should leave this set to a fairly high number.",
+            "line": 298
+        },
+        "ed6ad8c8924b2e836590cad9cc6c9328": {
+            "text": "60=1 minute, 300=5 minutes, 600=10 minutes, 3600=1 hour, 86400=1 day",
+            "line": 299
+        },
+        "8d20dfe684273bce0c81cab1de853cc9": {
+            "text": "Save to log file when name/IP is blocked?",
+            "line": 305
+        }
+    }
+}

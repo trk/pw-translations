@@ -1,0 +1,153 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeTextarea/FieldtypeTextareaHelper.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypetextarea--fieldtypetextareahelper-php",
+    "translations": {
+        "ffb81312066680e472a3392467b06d40": {
+            "text": "Bu alan İşaretleme/HTML kullanımına izin verdiğinden lütfen “Metin biçimlendiriciler” alanından “HTML Entity Encoder” seçeneğini kaldırın."
+        },
+        "00f6c76a7a83b1d7aab61a93e513e9d5": {
+            "text": "Girdi Alanı Türü"
+        },
+        "127852afa67b41673ab8ea17b383847c": {
+            "text": "Girdi toplamak için kullanılacak alan türü (varsayılan Textarea). Bunu değiştirip gönderdiğinizde \"Girdi\" sekmesi bölümündeki kullanılabilir yapılandırma seçeneklerinin değişebileceğini unutmayın."
+        },
+        "e9d6c26a86350de8002c93886f74249f": {
+            "text": "Yeni zengin metin alanları oluştururken CKEditor yerine TinyMCE kullanmanızı öneririz."
+        },
+        "5bed2fb5d791f65cae338238f04c0ac4": {
+            "text": "TinyMCE modülünü kurmak için buraya tıklayın"
+        },
+        "5d85f44b69f9d7e86c7f3f473f97f771": {
+            "text": "İşaretleme/HTML"
+        },
+        "2effa58f13159d138a634233e246713d": {
+            "text": "İçerik Türü"
+        },
+        "a9b2702617bab3152e6c7018a2285a92": {
+            "text": "Bilinmeyen/Metin"
+        },
+        "d337592463bb66726521716a080b78da": {
+            "text": "Zengin metin düzenleyicileri (CKEditor gibi) kullanan ve HTML içeren alanlar için [u]İşaretleme/HTML[/u] seçeneği önerilir. Bu seçenek, kalite güvencesi amacıyla çalışma zamanında ek denetim ve filtreleme sağlar."
+        },
+        "0601bf716a208a7476c5f97c040fc44c": {
+            "text": "[u]Bilinmeyen/Metin[/u] seçeneğini belirlerseniz [güvenlik için] yukarıdaki [u]Metin biçimlendiriciler[/u] alanında \"HTML Entity Encoder\" seçeneğini de belirlemeniz önemle önerilir."
+        },
+        "f49044eb0f5ff823c157a2feedf2b9f8": {
+            "text": "Yukarıdaki seçenekler hakkında daha fazla bilgi için [içerik türü seçeneklerinin açıklamasına](%s) bakın."
+        },
+        "2addde1795e171e77196f84ba88dbcbf": {
+            "text": "HTML Seçenekleri"
+        },
+        "22f8b4c1c9e9fb845bebab08141575db": {
+            "text": "Aşağıdaki seçenekler çalışma zamanında HTML için ek kalite güvencesi sağlar."
+        },
+        "6691dadd4bc16c7d23fee64a309e2eaa": {
+            "text": "**Not:** Bu seçenekler şu anda deneyseldir. Lütfen olası sorunlara dikkat edin ve karşılaştığınız hataları bildirin."
+        },
+        "8985f62bfdbc5d278d07342bc4a7f5c2": {
+            "text": "Yukarıdaki seçenekler hataları Kurulum > Günlükler > markup-qa-errors altına kaydeder."
+        },
+        "4518ac1588b93d4b89d45741c610a3f5": {
+            "text": "Bağlantı soyutlama:"
+        },
+        "9bf757dce49f1b058b55e0234e5b422a": {
+            "text": "İç bağlantılar değiştiğinde href niteliklerini otomatik olarak güncelle"
+        },
+        "1721f5bf2ec99fbb54f5ff6cea84968c": {
+            "text": "Görsel alt niteliklerini güncelle:"
+        },
+        "e18d0ae0d4d738e2afb687643527b107": {
+            "text": "Boş alt niteliklerini görsel açıklamasıyla değiştir"
+        },
+        "87b47dca906c93d9e1a035e8d14e6e95": {
+            "text": "Bozuk görselleri onar:"
+        },
+        "1d88fc19dbd058dc84585c30ab49b306": {
+            "text": "404 hatasıyla sonuçlanacak img etiketlerini kaldır veya mümkün olduğunda görselleri yeniden oluştur"
+        },
+        "3b51a8c40e3436386b687d45ddb5f836": {
+            "text": "Görsel erişim denetimi:"
+        },
+        "4d1e0f588db26c2678b311717d9d5c65": {
+            "text": "Kullanıcının görüntüleme erişimi olmayan görselleri işaretlemeden kaldır"
+        },
+        "4ea852d9d5dbc8faddfdfe9117bd5c03": {
+            "text": "Görsel geç yükleme:"
+        },
+        "bf5bfe62d66b9634f77dcafa1c3661f0": {
+            "text": "Sayfa çıktı biçimlendirmesi açıkken çalışma zamanında img etiketlerine loading=\"lazy\" niteliğini ekle"
+        },
+        "8ab4f511bd5b2971beecbe09b1462818": {
+            "text": "HTML Seçeneklerini Şimdi Uygula"
+        },
+        "5fe0528e0c4b792b394749289ad392f1": {
+            "text": "Yukarıdaki seçenekleri mevcut tüm sayfalara hemen şimdi uygulamak için bu kutuyu işaretleyin. Bu işlem ağırlıklı olarak bağlantı soyutlama seçeneğine odaklanır."
+        },
+        "7b4f1bb8cb43086b5d5f3b850d06a6c3": {
+            "text": "Uyarı: Bu işlem potansiyel olarak yüzlerce sayfada (her çalıştırmada en fazla 300) güncelleme yapar ve sayfa değiştirilme zamanlarını günceller. Sitenizde çok sayıda sayfa varsa bunu birden fazla kez çalıştırmanız gerekebilir."
+        },
+        "d9acd327c0ee998a16c85324936d214d": {
+            "text": "**Ek bir önlem olarak bunu çalıştırmadan önce veritabanınızı yedeklemeniz önerilir.**"
+        },
+        "0f754c670b9d8c02b22eaeebd630181e": {
+            "text": "İşlem tamamlandı! HTML seçenekleri artık tümüyle uygulandı."
+        },
+        "2029a900eb62eecaaf188a654c2c084d": {
+            "text": "Gelecekteki güncellemeler her sayfa kaydedildiğinde otomatik olarak uygulanacaktır."
+        },
+        "4b9ad9f31022ef1c2c6d202da55a0365": {
+            "text": "Uygulanacak daha fazla sayfa var. Kalan sayfalara uygulamak için kutuyu tekrar işaretleyin."
+        },
+        "2c1df5375d9f20282b3df677f8a4bc0c": {
+            "text": "Tek seferde daha fazla sayfaya uygulamanız mı gerekiyor? /site/config.php dosyanıza %s ayarını ekleyebilirsiniz."
+        },
+        "d4705c271d7e1e75a05e9b6236ad836c": {
+            "text": "(%s günlüğüne bakın)"
+        },
+        "9b039b000924bae6bb0977867cc455a0": {
+            "text": "%d harici a[href] etiketi"
+        },
+        "211db397a32350b16b977f65a9acada6": {
+            "text": "%d yerel a[href] etiketi"
+        },
+        "bb83c854fd76ba88b57f700280e65291": {
+            "text": "%d dahili/soyut sayfa bağlantısı"
+        },
+        "52b8044e625821dcc4f2002c70f05881": {
+            "text": "%d dosya/varlık referansı"
+        },
+        "b49218c47bb7e184c12776471a865612": {
+            "text": "%d göreli a[href] etiketi güncellendi"
+        },
+        "84a543e559f6e8ae86ba9ca203f6c57f": {
+            "text": "%d yerel sayfa dışı/tanınmayan a[href] etiketi"
+        },
+        "2fb3cb1dbd223aca0a255df639afabb1": {
+            "text": "%d mailto, tel vb. http dışı a[href] bağlantısı"
+        },
+        "a0b71249600398fd6f497273a8fbd0c6": {
+            "text": "%d çözümlenemeyen a[href] etiketi"
+        },
+        "9a2c2c21237a6938a98824b3993a9623": {
+            "text": "%d yerel img[src] etiketi"
+        },
+        "1207ad89efff06ef7ff663d9b3a61af4": {
+            "text": "%d çözümlenemeyen img[src] etiketi"
+        },
+        "29cf35e7a0357a5a759b715afbcfa857": {
+            "text": "%d çözümlenemeyen ve onarılan img[src] etiketi"
+        },
+        "bf488dca57621015b17e715b49053f72": {
+            "text": "%d çalışma zamanında doldurulacak boş img[alt] etiketi"
+        },
+        "d53200ec5949152baffbeed6c4d58966": {
+            "text": "HTML seçenekleri için %2$d sayfadan %1$d tanesi güncellendi."
+        },
+        "8a64cae4f29b541d3e532599d513e04e": {
+            "text": "İşaretleme/HTML kalite güvencesi özeti:"
+        },
+        "7b538279515341a88a5fcfb4197111f6": {
+            "text": "Diğer HTML seçenekleri çalışma zamanında uygulanır."
+        }
+    }
+}

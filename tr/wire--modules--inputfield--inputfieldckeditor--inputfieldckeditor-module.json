@@ -1,0 +1,276 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCKEditor/InputfieldCKEditor.module",
+    "textdomain": "wire--modules--inputfield--inputfieldckeditor--inputfieldckeditor-module",
+    "translations": {
+        "b6c2682ed322b5c3625338a5849b9794": {
+            "text": "CKEditor metin alanı zengin metin düzenleyicisi."
+        },
+        "ddb1f53de8a1598fb3d52552d6246b85": {
+            "text": "tr"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        },
+        "68835c69c5818fea532f3ad00a91be00": {
+            "text": "tr"
+        },
+        "259738ca35a086ce9d269623e5ab5d37": {
+            "text": "Bağlantı Ekle"
+        },
+        "ff15d4e97d08c2ab0351169af757b0f2": {
+            "text": "Bağlantıyı Düzenle"
+        },
+        "446a6000511ab6fb0711400379a62a04": {
+            "text": "Görsel Seç"
+        },
+        "03274f27f51f0c39e06e0e6cd07e01a9": {
+            "text": "Görseli Düzenle"
+        },
+        "c97c12dea7825a2fa7f2b23032c6aeb4": {
+            "text": "Alt yazı metninizi buraya yazın"
+        },
+        "586dfebdb944d7af7c4720be84d7fa50": {
+            "text": "Görsel Kaydediliyor"
+        },
+        "7038eac66e387c3b3a0834d786a88757": {
+            "text": "Görsel Ekle"
+        },
+        "0d1fae9f57cbc9a014f1c96baeef3911": {
+            "text": "Başka Seç"
+        },
+        "a2a62a977b1825230f76d3ba2a6bf3df": {
+            "text": "CKEditor satır içi modu MarkupHTMLPurifier modülünü gerektirir. Bunun yerine normal mod kullanılıyor."
+        },
+        "c0f3672718e5216548a369b4fa6d8baf": {
+            "text": "Ayarlar \"%s\" alanından içe aktarıldı."
+        },
+        "dd3cb0e0ae693323923326112f52c5c0": {
+            "text": "“Girdi” sekmesindeki “CKEditor Ayarları” alan kümesinde yer alan ayarları gözden geçirin ve ardından kalıcı hale getirmek için Kaydet butonuna tıklayın."
+        },
+        "562a0d4331a8219587e48d0dca0efba5": {
+            "text": "BU AYARLARI KALICI HALE GETİRMEK İÇİN TEKRAR KAYDETMELİSİNİZ."
+        },
+        "34cebadb188dcc37e52cd4c7468f94a0": {
+            "text": "Değişiklikler: %s"
+        },
+        "55194ee969e62a0c12386b05cc68c8a8": {
+            "text": "Ayarların içe aktarılmasında herhangi bir değişiklik algılanmadı."
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Evet"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Hayır"
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Örnek:"
+        },
+        "2ae61d29b7247ef3679ced4aa729fb27": {
+            "text": "CKEditor Ayarları"
+        },
+        "8ab1ca6059220b941a20c75c28c3ac55": {
+            "text": "Ayarları başka bir CKE alanından devral"
+        },
+        "5d35e5c18c01ae09021c67387e6d525e": {
+            "text": "Bir alan seçildiğinde, CKEditor ayarları burada yapılandırılanlar yerine seçilen alandan devralınır."
+        },
+        "8a797b000e826cb39b4f8fc54ce59934": {
+            "text": "Seçim yapıp bu alanı kaydettikten sonra aşağıdaki ayarların hiçbiri artık görünmeyecektir."
+        },
+        "4d354f5b452ecc54b1e8fa44b7d40b14": {
+            "text": "Ayarları başka bir CKE alanından içe aktar"
+        },
+        "45e9c209c6f0967b6a41db728068f04a": {
+            "text": "Kaydettiğinizde ayarlar seçilen alandan içe aktarılacak ve aşağıdaki mevcut CKEditor ayarlarının yerini alacaktır."
+        },
+        "29c6f6d4517d673b2003e604b4efb687": {
+            "text": "CKEditor Araç Çubuğu"
+        },
+        "9022c2878a60d1f4ebc0f9f83a09975f": {
+            "text": "Her araç çubuğu öğesini virgülle ayırın. Öğeleri aynı satıra yerleştirerek gruplandırın ve grup içinde ayırıcı görünmesini istediğiniz yerlerde kısa çizgi \"-\" kullanın. Birden fazla araç çubuğu satırı istiyorsanız her satırı boş bir satırla ayırın."
+        },
+        "e8ddfb44ace2866e54880497acd251e3": {
+            "text": "Yok sayılmasını istediğiniz satırın başına diyez \"#\" işareti koyun."
+        },
+        "f05a8abeb447b6720621d879a9197d00": {
+            "text": "Kullanılabilir çekirdek araç çubuğu öğeleri:"
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Satır içi düzenleyici"
+        },
+        "cece69f97e96edb257b883fcf95e4230": {
+            "text": "Normal düzenleyici"
+        },
+        "dfabf65177db13369e6f60e33d626a25": {
+            "text": "Düzenleyici Modu"
+        },
+        "5876f9779e64d0cac98b54f9885e4f84": {
+            "text": "(esnek yükseklik, kullanıcı tarafından ayarlanabilir)"
+        },
+        "ea87bd3358b07649df3149bfffc791c8": {
+            "text": "(değişken yükseklik, içeriğe uyum sağlar)"
+        },
+        "47d8cf2fe51854ad3028ba151ef9f3a1": {
+            "text": "(sabit yükseklik, satır sayısı ayarını kullanır)"
+        },
+        "f4bbbce516de30f80d2025ca9cc9a595": {
+            "text": "Satır içi mod etkinleştirildiğinde, metnin içine tıklayana kadar düzenleyici yüklenmez. Sayfada çok sayıda CKEditor alanı bulunduğunda bu yöntem daha hızlı ve verimlidir. Ancak normal mod kadar çok özelliği veya düzenleyici özelleştirmesini desteklemeyebilir."
+        },
+        "1c4caab2cc11e882c71d23c8365e23f5": {
+            "text": "*Satır içi mod, HTML Purifier modülünün (MarkupHTMLPurifier) kurulu olmasını gerektirir."
+        },
+        "5131613c3ef9d562a3e0e095e0f1fba8": {
+            "text": "*Gerekli HTML Purifier modülü kuruludur."
+        },
+        "86c0b99d54c2b5c2bbcdc74844dbb5cf": {
+            "text": "UYARI: Modül şu anda kurulu değil. Satır içi modu etkinleştirmeden önce bu modülü kurmalısınız."
+        },
+        "fb946d5480a9eb75edd868079b14cfac": {
+            "text": "Sayaç, normal CKEditor alanlarında desteklenir ancak satır içi CKEditor alanlarında desteklenmez."
+        },
+        "b71ae00b212e1c450146b7263bb791bb": {
+            "text": "ACF Kullanılsın mı?"
+        },
+        "60f803fa7569e56d3f76d2f622e4130b": {
+            "text": "Evet seçildiğinde, CKEditor Gelişmiş İçerik Filtresi (ACF) etkin olur. Bu filtre, tanınmayan işaretlemeleri veya nitelikleri HTML kodunuzdan otomatik olarak temizler. Önerilir."
+        },
+        "086f4ea637a29573ed5e10e106040ab5": {
+            "text": "HTML Purifier Kullanılsın mı?"
+        },
+        "cab4c54f1577378e89ca8dc055075ae4": {
+            "text": "Evet seçildiğinde, gönderilen içerik temizlenmek üzere [HTML Purifier](http://htmlpurifier.org/) süzgecinden geçirilir. CKEditor satır içi modda veya güvenilmeyen kullanıcılar için kullanıldığında bu ayar zorunludur. Her durumda önerilir."
+        },
+        "2eba31ae40d6ac1bd4d48c72f1977364": {
+            "text": "Sürüklenip bırakılan veya yapıştırılan görseller için kullanılabilecek görsel alanları"
+        },
+        "556255b8390dd04b90c0dca2b07da0aa": {
+            "text": "Hiçbir alan seçilmezse çalışma zamanında uygun bir görsel alanı otomatik olarak seçilir. “Hiçbiri” etiketli seçenek seçilirse bu özellik devre dışı bırakılır."
+        },
+        "ba5c4d2fefb66dfdc969030e8d4726a6": {
+            "text": "Hiçbiri (sürükle/yapıştır görsel yüklemelerini devre dışı bırak)"
+        },
+        "27580e5542fe0d14d78016023f38829f": {
+            "text": "Görsel/dosya depolaması için kullanılacak sayfa"
+        },
+        "d17026399e4b0283ab382defdc5ac109": {
+            "text": "Varsayılan olarak yüklenen görseller düzenlenen sayfayla birlikte depolanır. Bunun yerine bu dosyalar için ortak bir sayfa kullanmak istiyorsanız buradan seçin."
+        },
+        "4a4b882ebec0013773373d7983935b1c": {
+            "text": "İşaretleme Temizleme Seçenekleri"
+        },
+        "dbb9e7f934e4def553f1d3065635377e": {
+            "text": "div etiketlerini paragraf (p) etiketlerine dönüştür"
+        },
+        "ed97424627acfa23d899d27908115be3": {
+            "text": "Boş paragraf etiketlerini kaldır"
+        },
+        "ed654cac16ad0b016c80b1e0e04a86fa": {
+            "text": "Bölünemez boşlukları (nbsp) kaldır"
+        },
+        "e3e03267810478ccd824a13309388549": {
+            "text": "Bunlar, birçok durumda yararlı bulduğumuz (ACF ve HTML Purifier ötesindeki) ek temizleme seçenekleridir. Sayfa kaydedildiğinde uygulanırlar. İşaretlemede bunlardan herhangi birine özellikle izin vermeniz gerekmiyorsa tümünü işaretlemeniz önerilir."
+        },
+        "187cc7fdfc18d7eee937fb34cd6641dc": {
+            "text": "Biçim Etiketleri"
+        },
+        "eb58d10bb9587ab21ba79859997ea7f9": {
+            "text": "\"format\" (biçim) açılır menüsünde gösterilecek seçilebilir etiketlerin noktalı virgülle ayrılmış listesi."
+        },
+        "73dd33fa6157ee6008e269d67a2843e3": {
+            "text": "Varsayılan biçim etiketleri:"
+        },
+        "c6fd363ed202c7dd44b9a3d1b6065adc": {
+            "text": "Ek İzin Verilen İçerik"
+        },
+        "988677b6c211741551df50fd57a5d3f4": {
+            "text": "CKEditor [extraAllowedContent](http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent) seçeneğine göre izin verilen içerik kuralları. Yalnızca yukarıdaki \"ACF Kullanılsın mı?\" seçeneği etkinse geçerlidir."
+        },
+        "69262424661d8b544ebcba617e5772c6": {
+            "text": "Her kuralı ayrı bir satıra yazarak birden fazla kural girebilirsiniz."
+        },
+        "378f7539f13b958d62e92c063772ee37": {
+            "text": "Yukarıdaki örnek, img etiketleri için alt, src, width ve height niteliklerine izin verir ve src niteliğini her zaman zorunlu tutar."
+        },
+        "86981868980ec998b671432713a7b65b": {
+            "text": "CKEditor belgelerindeki [ayrıntılara](http://docs.ckeditor.com/#!/guide/dev_allowed_content_rules-section-2) bakın."
+        },
+        "60eaab37de096deaa26bb3ff7b706095": {
+            "text": "Dosya yolları ProcessWire kurulum kök dizinine göreli olmalıdır (örneğin site bir alt dizinde çalışıyorsa o kısmı hariç tutun)."
+        },
+        "b67b49a021c8f28a0be44e276cdcb145": {
+            "text": "Bu seçenek, metinlerin ve diğer öğelerin düzenleyicinizde görünme biçimini değiştirmenizi sağlar. Yalnızca yönetim panelindeki görünümlerini kapsar; sitenizin ön yüzüyle hiçbir ilgisi yoktur."
+        },
+        "7a20fe498ae5ceab6766124b9cb7b2a9": {
+            "text": "Bunun nasıl kullanılacağına ilişkin [yönergelerimize](%s) bakın."
+        },
+        "c329380c093af757e030c47c58fc31ae": {
+            "text": "Özel Düzenleyici CSS Dosyası (normal mod)"
+        },
+        "1f2a49f98f9868b764037314b9a0a2a0": {
+            "text": "Özel Düzenleyici CSS Dosyası (satır içi mod)"
+        },
+        "1100db92626b135374ca3ad30025a3d5": {
+            "text": "Özel Düzenleyici JS Stil Kümesi"
+        },
+        "749b7a2316f526ff2ec75692749211ad": {
+            "text": "Bu seçenek, düzenleyicinizde seçilebilecek özel stiller tanımlamanızı sağlar. Yukarıdaki araç çubuğu ayarlarınızda \"Styles\" öğesinin bulunmasını gerektirir."
+        },
+        "2c3077a1dd5833c9dc6f49fe48e3ab71": {
+            "text": "Kullanılacaksa her satıra bir **property: value** (özellik: değer) girin veya bir JSON dizgesi kullanın."
+        },
+        "0d26e4905e21b238948dc724daade146": {
+            "text": "Özel Yapılandırma Seçenekleri"
+        },
+        "0361833f130e526c7475f0bbcda324f3": {
+            "text": "Bu ekranda sunulanların ötesinde CKEditor yapılandırma ayarları belirtmek istediğinizde bu alanı kullanın."
+        },
+        "8b6ac858b8ce3c2724d267695c732325": {
+            "text": "Özel Yapılandırma Seçenekleri JSON doğrulamasından geçemedi."
+        },
+        "d662e23e83bdb75f4e25b3bb7afa2324": {
+            "text": "Tercih edilirse bu ayarlar aşağıdaki dosyalardan birinde de tanımlanabilir:"
+        },
+        "4cf63a5e6c4eff831c232b0eb238b4ae": {
+            "text": "tüm CKEditor alanları için"
+        },
+        "bb87b90b3b4cf5290402d36011056951": {
+            "text": "yalnızca bu CKEditor alanı için"
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Eklentiler"
+        },
+        "7a6472fdd6090236270ada56951bb4ad": {
+            "text": "Ek Eklentiler"
+        },
+        "8cd140c060d298234e0079cb77ee8190": {
+            "text": "Aşağıdaki eklentiler bulundu. Yüklemek istediğiniz her eklentinin yanındaki kutuyu işaretleyin."
+        },
+        "08b808bc7661d755f526f70fbcc07e44": {
+            "text": "En az bir eklenti işaretlenmelidir."
+        },
+        "9252446fff7e6ba650e51955cb0dc1ad": {
+            "text": "Daha fazla eklenti eklemek için **[name]** yerine eklentinin adını yazarak bunları **/site/modules/InputfieldCKEditor/plugins/[name]/** dizinine yerleştirin."
+        },
+        "0aef2da721f0ab14676f8d6ffb9e7e8c": {
+            "text": "önerilen"
+        },
+        "7ae98f3a4b96e522d75992c305a4ec2b": {
+            "text": "%s ayarları"
+        },
+        "ced89926ebd1c95b56710b6a873b1e93": {
+            "text": "\"%s\" eklenti ayarları JSON doğrulamasından geçemedi."
+        },
+        "9048e64caaebf67509d533265f44414b": {
+            "text": "CKEditor tarafından yüklenecek ek eklentilerin virgülle ayrılmış listesi."
+        },
+        "7540434dd897a8f6f8118c31f2a931ab": {
+            "text": "Örnek: pwlink,pwimage,myplugin,anotherplugin"
+        },
+        "973ed59e27ee4824370eaf8150cbeec9": {
+            "text": "Kaldırılacak Eklentiler"
+        },
+        "3b9d2511fcd0e4afc3cc8c6c61b42d23": {
+            "text": "CKEditor tarafından yüklenmemesi gereken eklentilerin virgülle ayrılmış listesi."
+        }
+    }
+}

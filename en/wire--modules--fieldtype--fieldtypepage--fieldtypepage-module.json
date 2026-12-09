@@ -1,0 +1,100 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePage/FieldtypePage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepage--fieldtypepage-module",
+    "translations": {
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Count",
+            "line": 1696,
+            "comment": "Label for 'count' property of a PageArray"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Template",
+            "line": 1702,
+            "comment": "Label for 'template' property of a Page"
+        },
+        "7b438db8547ac1c9ab6c7ba6cb1532db": {
+            "text": "Multiple pages (PageArray)",
+            "line": 1726
+        },
+        "a24fcc695edbc57c60c768a732d2f30d": {
+            "text": "Single page (Page) or boolean false when none selected",
+            "line": 1727
+        },
+        "94a53712b9a34f922a776fc5aa68d31f": {
+            "text": "Single page (Page) or empty page (NullPage) when none selected",
+            "line": 1728
+        },
+        "b163d440906ff7e0a02262fb1406e123": {
+            "text": "Page field value type",
+            "line": 1748
+        },
+        "e28f86b62065207ceeb0b5057eb98537": {
+            "text": "If your field will contain multiple pages, then you should select the first option (PageArray). If your field only needs to contain a single page, then select one of the single Page options (if you are not sure which, select the last option).",
+            "line": 1749,
+            "comment": "Long description for: dereference in API"
+        },
+        "be288f506d4d5100260d915b396a83be": {
+            "text": "API usage examples",
+            "line": 1760
+        },
+        "c563103ae743ad1643e5f3e49a2c89d5": {
+            "text": "Same as above with alternate syntax",
+            "line": 1778
+        },
+        "0a7cd2620545065d49a8ca58f5fc0b28": {
+            "text": "More about the %s method.",
+            "line": 1790
+        },
+        "7d5f7f76b51ac880e91da28dbc52df35": {
+            "text": "Allow unpublished pages?",
+            "line": 1853
+        },
+        "147ca86a29ed518210e0864f1e0d49ad": {
+            "text": "When checked, unpublished pages will be selectable for input and allowed in the *unformatted* field value. They will still be excluded from the *formatted* field value either way.",
+            "line": 1854,
+            "comment": "Description for allowUnpub option"
+        },
+        "f27e587cf6b142a23b8250e3c9875595": {
+            "text": "References to pages in the trash",
+            "line": 1864
+        },
+        "4891c03248527fcc79540b24cae31be3": {
+            "text": "Choose whether references remain stored while their referenced page is in the trash. Removed references are restored if the page is restored.",
+            "line": 1865
+        },
+        "15bf991e18ec67bca81eb2db098aed15": {
+            "text": "Keep references (default)",
+            "line": 1866
+        },
+        "fb38bbbb4dede584639f5f1bad207b55": {
+            "text": "Remove references while referenced page is in the trash",
+            "line": 1867
+        },
+        "393e717c8215abdbe581b21180abfa2b": {
+            "text": "Unable to find page",
+            "line": 1943
+        },
+        "34a56e6d474c258bb9f4553aae0c7b81": {
+            "text": "Unable to find template",
+            "line": 1960
+        },
+        "2d6565614947b2a6daba1a06515124da": {
+            "text": "Find and clean orphaned page references",
+            "line": 2193
+        },
+        "f7e35a334f1501cc0365458563f90cf5": {
+            "text": "This cleans up for an issue in older versions of ProcessWire that could leave orphaned page references for deleted pages. If you are getting inaccurate results from page finding operations (especially with selectors using pageref.count), then you may want to run this.",
+            "line": 2194,
+            "comment": "Find and clean description"
+        },
+        "35a326c72a6584f3c7d70109b5cd45f1": {
+            "text": "Warning: To be safe you should back-up your database before running this.",
+            "line": 2197,
+            "comment": "Find and clean notes"
+        },
+        "081c14de091c8761b82f930fd59c8f16": {
+            "text": "Finding and cleaning...",
+            "line": 2201
+        }
+    }
+}

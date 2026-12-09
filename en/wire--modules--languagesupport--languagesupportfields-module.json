@@ -1,0 +1,26 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportFields.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportfields-module",
+    "translations": {
+        "16d43921f6466356a5420de1d357ffb6": {
+            "text": "Language Support / Blank Behavior",
+            "line": 467
+        },
+        "d5984c66ace0dae1773e991655e79484": {
+            "text": "What should happen when this field's value is blank?",
+            "line": 468
+        },
+        "2890518e61caa93e64ca13dbc48fd26a": {
+            "text": "Applies only to non-default language values on the front-end of your site.",
+            "line": 469
+        },
+        "b22ada5d7a2fc27462f6c477fc5c4dbd": {
+            "text": "Inherit value from default language",
+            "line": 470
+        },
+        "58d2e94541b468a4154422bbbc8a6ba5": {
+            "text": "Remain blank",
+            "line": 471
+        }
+    }
+}

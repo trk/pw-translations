@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Process/ProcessPageSort.module",
+    "textdomain": "wire--modules--process--processpagesort-module",
+    "translations": {
+        "4ffa47ba7e31d108826e5575f3a2e113": {
+            "text": "Ordenar y mover páginas"
+        },
+        "584e7df02885888b1b91adca6fa16c20": {
+            "text": "Gestiona la ordenación y el traslado de páginas para PageList"
+        },
+        "e2111cfa400d8efca8fff0bbc1a8f15b": {
+            "text": "Su cambio no se guardó porque este sitio está en modo de demostración"
+        },
+        "0db87eb504b99fcf932f155d5da63a4c": {
+            "text": "Este Proceso solo es accesible mediante POST"
+        },
+        "96f477ed9c2b2d81e6fc9c3cd2193529": {
+            "text": "No tiene permiso para mover páginas usando esta página superior"
+        },
+        "1c43008d48eb0ff1df5fc9087a7ccb8c": {
+            "text": "No tiene permiso para ordenar páginas usando esta página superior"
+        },
+        "ddc332a75220e5e221857ffb04e8db6e": {
+            "text": "Su ordenación no se guardó porque estas páginas se ordenan automáticamente por %s."
+        }
+    }
+}

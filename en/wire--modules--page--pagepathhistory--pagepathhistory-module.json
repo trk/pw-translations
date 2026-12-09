@@ -1,0 +1,38 @@
+{
+    "file": "wire/modules/Page/PagePathHistory/PagePathHistory.module",
+    "textdomain": "wire--modules--page--pagepathhistory--pagepathhistory-module",
+    "translations": {
+        "112a51baa056cba6320b36b7a71bcb1c": {
+            "text": "Minimum age (seconds)",
+            "line": 1219
+        },
+        "6f6974b30b7af85a0b0b8e3382fc9345": {
+            "text": "Start recording history for a page this many seconds after it has been created. At least 2 or more seconds recommended.",
+            "line": 1220
+        },
+        "b26126a5fdfea23d379aa813c392d533": {
+            "text": "Default: %s",
+            "line": 1221
+        },
+        "2bcf586c695b0ada1781efb8ac78d294": {
+            "text": "Deleted %d historical page paths",
+            "line": 1236
+        },
+        "c6d134febe49205b49a3d50c095359e1": {
+            "text": "Delete all page path history?",
+            "line": 1244
+        },
+        "49ec38867ac66d1ebc5e03d7d27b5939": {
+            "text": "There are currently %d historical page paths in the database.",
+            "line": 1245
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "Are you sure?",
+            "line": 1253
+        },
+        "7d77cfb1efb2f2ae3b3870708b58d7ee": {
+            "text": "This information is used for automatic redirects and more. It cannot be recovered once deleted. Check the box to confirm you really want to do this.",
+            "line": 1254
+        }
+    }
+}

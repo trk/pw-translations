@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelect/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect--inputfieldselect-module",
+    "translations": {
+        "7c63f89ebf4832b00f3e7365c794b642": {
+            "text": "Um vorausgewählte Standardwerte festzulegen, geben Sie unten die Optionswerte (einen pro Zeile) ein."
+        },
+        "032f6def0f9076885bcd8366ce324178": {
+            "text": "Um einen vorausgewählten Standardwert festzulegen, geben Sie unten den Optionswert ein."
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Standardwert"
+        },
+        "d1fd1babab2eaee3f04bcbc5278193d2": {
+            "text": "Für die standardmäßige Seitenauswahl entspricht der Wert der Seiten-ID-Nummer."
+        },
+        "5c6d4a4ac74797a290100dc74f6cd79d": {
+            "text": "WICHTIG: Der Standardwert wird nur verwendet, wenn das Feld erforderlich ist (siehe das Kontrollkästchen „Erforderlich“ in dieser Ansicht)."
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Optionen"
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Geben Sie die auswählbaren Optionen ein, eine pro Zeile."
+        },
+        "be1ae5e510797cd29556ba58e16bb3cd": {
+            "text": "Informationen zur Verwendung mehrsprachiger Optionsbeschriftungen finden Sie in den Anweisungen unterhalb dieses Feldes."
+        },
+        "e1d42070d11f4e125dd41933a7931336": {
+            "text": "Anweisungen:"
+        },
+        "c3a5b7cc9aad41a355971c9da775b523": {
+            "text": "Geben Sie eine Option pro Zeile an."
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "Um Wert und Beschriftung getrennt anzugeben, trennen Sie beide durch ein Gleichheitszeichen. Beispiel: value=Meine Option"
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "Um Ihrer Liste eine leere Option voranzustellen, geben Sie als erste Option einfach nur ein Gleichheitszeichen \"=\" ein."
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "Um eine Option vorauszuwählen, stellen Sie ihr ein Pluszeichen voran. Beispiel: +Meine Option"
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "Um eine Optgroup (Optionsgruppe) zu erstellen, rücken Sie die Optionen in der Gruppe mit 3 oder mehr Leerzeichen ein."
+        },
+        "cc56b7dd49d4042aa921e44a93428c3f": {
+            "text": "Um eine horizontale Trennlinie hinzuzufügen, geben Sie mindestens 3 Bindestriche in einer ansonsten leeren Zeile an. Beispiel: ---"
+        },
+        "318d7ecad4ade4ae80008273a964b97d": {
+            "text": "Anweisungen zur Mehrsprachigkeit:"
+        },
+        "f189fffae88b8e320c77d585dda388d4": {
+            "text": "Wir empfehlen die Verwendung von `value=label`, wobei `value` in allen Sprachen gleich bleibt und `label` übersetzt wird."
+        },
+        "276062e72d8dad493a3c12ee48129c09": {
+            "text": "Definieren Sie zunächst Ihre Optionen in der Standardsprache, kopieren Sie diese anschließend in die anderen Sprachen und übersetzen Sie die Beschriftungen."
+        },
+        "1de150b2c32ea78f720ed5680ede3e36": {
+            "text": "Ausgewählte Optionen und Optionsgruppen werden in der Standardsprache definiert; die anderen Eingabefelder dienen nur der Übersetzung der Beschriftungen."
+        },
+        "6fad098a8ac595a164cf68a53d2669ec": {
+            "text": "Nicht übersetzte Beschriftungen übernehmen die Beschriftung der Standardsprache."
+        },
+        "f645f1e738bbb01f10d1fdbdc5ca2d5f": {
+            "text": "Optionsgruppen-Beschriftungen können in anderen Sprachen als `Standardbeschriftung=Übersetzte Beschriftung` übersetzt werden"
+        }
+    }
+}

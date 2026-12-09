@@ -1,0 +1,129 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageTable/InputfieldPageTable.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagetable--inputfieldpagetable-module",
+    "translations": {
+        "fd77179553ab23331a3bb360662cbf47": {
+            "text": "ProFields: Tabla de páginas"
+        },
+        "0a897fae6e81285f1da55dd87457ec94": {
+            "text": "Campo de entrada para acompañar a FieldtypePageTable"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[en blanco]"
+        },
+        "26fbcf76e1954ff7641a38a979ac4b62": {
+            "text": "ID"
+        },
+        "ab11deae48aaa0e5cadf227120ed4ade": {
+            "text": "Nombre"
+        },
+        "848656e110ec0bd90b47b5bf7c961c95": {
+            "text": "Creado"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Modificado"
+        },
+        "f45cf450f2435b8e50cee88a4ac15112": {
+            "text": "Publicado"
+        },
+        "036eabaedf4f638437a5ecdf7582d541": {
+            "text": "Modificado por"
+        },
+        "5058207150146a31a3722ea410dac987": {
+            "text": "Creado por"
+        },
+        "6ca734172827db670a1e2ea88e6c5401": {
+            "text": "URL"
+        },
+        "fab3cb63defc8837e34f8ff45d16299f": {
+            "text": "Ruta"
+        },
+        "df286bfb6dd8fa62b0271fac208797fe": {
+            "text": "Plantilla"
+        },
+        "615d41dc9054191178b392de366b7168": {
+            "text": "Página superior"
+        },
+        "1817eacf444b166d0c26160f2176ae96": {
+            "text": "Subpáginas"
+        },
+        "8e1c1f71742a04abf811af399e149b72": {
+            "text": "Estado"
+        },
+        "140092f149378fe66bcd1b7e472cde79": {
+            "text": "Configure este campo con una selección de plantilla antes de usarlo."
+        },
+        "541d5efe9732bde27704a4d578691629": {
+            "text": "Introduzca una o más columnas en la configuración del campo antes de usarlo."
+        },
+        "17a640fc3f331b66e94bbfaee12f1f08": {
+            "text": "Los elementos solo se pueden añadir o eliminar al editar la versión en vivo."
+        },
+        "d02df721111f58d691538543749d7ce0": {
+            "text": "Añadir nuevo"
+        },
+        "ff63ad7fe05686c64e062c5c034ad04f": {
+            "text": "Se encontraron subpáginas que pueden añadirse a esta tabla. Marque la casilla junto a las que desee añadir."
+        },
+        "4c41e0bd957698b58100a5c687d757d9": {
+            "text": "Seleccionar todo"
+        },
+        "6a73e132a6818bc067a0cdec443689a1": {
+            "text": "d/m/Y H:i"
+        },
+        "3c59f93c033e789777be18c1ad66b13b": {
+            "text": "Se añadieron %d página(s) existente(s) a la tabla"
+        },
+        "9ea0c76f6c8f1bc93ccb7f5825d8da15": {
+            "text": "Campos de tabla a mostrar en la administración"
+        },
+        "d074a1c108c36f5cd1ad08b7b1af956f": {
+            "text": "Introduzca los nombres de los campos (1 por línea) que desea mostrar como columnas en la tabla."
+        },
+        "b4defb37338400f9b9d8fea43ce91d5d": {
+            "text": "Para especificar el ancho de columna de un campo, indique \"field_name=30\", donde \"30\" es el ancho (en porcentaje) de la columna."
+        },
+        "13d4ce65721e3a572b5f089398240c50": {
+            "text": "Al especificar los anchos, asegúrese de que la suma de todas las columnas sea 100."
+        },
+        "8da668acfc6b5861c2d277e8045dabb8": {
+            "text": "Puede especificar cualquier campo nativo o personalizado."
+        },
+        "ef69a322821bbe5d9851f05bd132068d": {
+            "text": "También puede utilizar subcampos (field.subfield) con campos que contengan múltiples propiedades, como las referencias a páginas."
+        },
+        "c775db1b4b86e060f703a4e7cedc292f": {
+            "text": "Los campos personalizados asignados a sus plantillas seleccionadas incluyen los siguientes:"
+        },
+        "8ea5a88f78fabcfdc906c9cb8ec013f2": {
+            "text": "Para ver aquí una lista de posibles campos personalizados, seleccione una plantilla en la pestaña Detalles, guarde y vuelva a esta sección."
+        },
+        "34ff6bbc0c075f35e92dc68a218b7cc2": {
+            "text": "Formato automático de nombre de página"
+        },
+        "a5049200083d5f9dc1767587f109869f": {
+            "text": "Cuando se rellena, las páginas se crearán automáticamente usando este formato de nombre cada vez que un usuario haga clic en el botón \"Añadir nuevo\"."
+        },
+        "50716328038d96ec903e9aa46536fba9": {
+            "text": "Si se deja en blanco, se pedirá al usuario que introduzca un nombre para la página antes de crearla."
+        },
+        "0c0b6a3b9dd7e6b8885490d74f2306e7": {
+            "text": "Si el formato de nombre contiene caracteres no alfanuméricos, se considera un formato de [fecha de PHP](%s)."
+        },
+        "6fd483af216b700d4e5a1cbaecfc170f": {
+            "text": "Si contiene únicamente caracteres alfanuméricos, se utilizará directamente, añadiendo un número al final (cuando sea necesario) para garantizar la unicidad."
+        },
+        "9ad1067becc6f575ac4c13c7294fdffe": {
+            "text": "Ejemplo: **Ymd:His** es un buen formato de nombre para nombres de página basados en fecha y hora."
+        },
+        "1b599a361b1d70e9e618b990e78c3bac": {
+            "text": "Comportamiento de la ventana modal de edición"
+        },
+        "ddc5451d4ec8474b52d0c29aa3a0d475": {
+            "text": "Cerrar automáticamente al guardar (predeterminado)"
+        },
+        "7d3bd56da0d093058cd12ccf10411b3d": {
+            "text": "Mantener la ventana abierta, cerrar manualmente"
+        }
+    }
+}

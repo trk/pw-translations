@@ -1,0 +1,225 @@
+{
+    "file": "wire/modules/Process/ProcessPageEditImageSelect/ProcessPageEditImageSelect.module",
+    "textdomain": "wire--modules--process--processpageeditimageselect--processpageeditimageselect-module",
+    "translations": {
+        "48ccf48dcf2218a413ce473262f21a0c": {
+            "text": "Genişlik:"
+        },
+        "e933dc24fb245d863a43b4fefe9b45f5": {
+            "text": "Yükseklik:"
+        },
+        "e254a34f3a1001f00adc55aba5552783": {
+            "text": "Üst:"
+        },
+        "52c9a1be3c0e025b4aa30857a474fea5": {
+            "text": "Sol:"
+        },
+        "f586a5b42bcd327bea09641d0ac4a06a": {
+            "text": "HiDPI/Retina"
+        },
+        "a547432ab25b830c51cb8a560e4e4f62": {
+            "text": "Görsel açıklaması (alt özniteliği)"
+        },
+        "f8927cab12c03e7537c735cd3117fba2": {
+            "text": "Daha büyük/özgün sürüme bağlantı ver"
+        },
+        "9d723d04c40bfd81835c0766a698cf63": {
+            "text": "Yeniden Boyutlandır"
+        },
+        "77fb47f76c22aae57cce393488dfee23": {
+            "text": "Bu boyutta kaydedilsin mi?"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Kırp"
+        },
+        "9639e32cab248434a17ab32237cb3b71": {
+            "text": "Uygula"
+        },
+        "2c968d3065f948e7d3e6086c46fdcb68": {
+            "text": "Tam boyut/tam genişlik"
+        },
+        "2d43ecd8d6e1e6e4bd564dd3b15515bc": {
+            "text": "Küçült/ekrana sığdır"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        },
+        "811398cb1e49b4f45851cc25fcc6501f": {
+            "text": "Sola Hizala"
+        },
+        "ad68675da1db2fb44a8d1cabcbbbb65e": {
+            "text": "Sağa Hizala"
+        },
+        "e36098607b9dd3b6d7107a449b6a25bd": {
+            "text": "Ortala"
+        },
+        "3f67a6c93bc61e24e9ba2a9b47712010": {
+            "text": "Kaydet ve Değiştir"
+        },
+        "c87935037e12cf6f0302989fd23bcf37": {
+            "text": "Kopya Olarak Kaydet"
+        },
+        "575f5f86d2c7ea113c6710c1037c4465": {
+            "text": "Kaydediliyor..."
+        },
+        "a7d784a6301793f61c070496d6988d36": {
+            "text": "Güncelleniyor..."
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Evet"
+        },
+        "b1a0a023c5df1b1928e1176fca487837": {
+            "text": "Hayır, %s boyutunu kullan"
+        },
+        "a7ef116917746995c6efb74b77261e93": {
+            "text": "Altyazı?"
+        },
+        "82e8dd04a8fd3563e8e703b0ab6620d4": {
+            "text": "Altyazı metni, görseli ekledikten sonra düzenleyicide girilir."
+        },
+        "b9869a2e0129f044fca87d4b4f7664f0": {
+            "text": "Altyazı metni buraya"
+        },
+        "5e470c96fb73af827111043d60af3dbe": {
+            "text": "Sağa döndür"
+        },
+        "f3d4b8039718518b45713ae64c12de37": {
+            "text": "Sola döndür"
+        },
+        "2f96dd2b9788ed9ecbc6f41c312bf455": {
+            "text": "Yatay çevir"
+        },
+        "8373d2f18e29920f78459f34d71040ad": {
+            "text": "Dikey çevir"
+        },
+        "575acda05a24ee8b606cee4f25024afe": {
+            "text": "Bu sayfadaki görselleri düzenleme erişiminiz yok."
+        },
+        "5d13ae1a65403891ac0fe044f3acc865": {
+            "text": "Bu sayfada görsel alanı bulunmuyor. Görsel seçmek için başka bir sayfa belirleyin."
+        },
+        "d695a4d4ae7091badbe5c20c5b064bac": {
+            "text": "Bu sayfada görsel bulunmuyor. Bir görsel yükleyin veya başka bir sayfadan görsel seçin."
+        },
+        "83ea3ed3245ed2ce30aabecdc6b4d354": {
+            "text": "Sayfadaki Görseller:"
+        },
+        "48448404ecc9e95975b334dbe421c0bd": {
+            "text": "Başka bir sayfadan görsel seçmek isterseniz aşağıdan ilgili sayfayı seçin."
+        },
+        "1f98842c354dc496970446bce14f4c50": {
+            "text": "Görsel Yükle"
+        },
+        "e853a6aca1b442d161c2642e88346bf9": {
+            "text": "Hizalama Yok"
+        },
+        "8524de963f07201e5c086830d370797f": {
+            "text": "Yükleniyor..."
+        },
+        "fef2a86d13179e1022a0f692ad9f521b": {
+            "text": "Görsel varyasyonlarında değişiklik yapılması gerekmiyor."
+        },
+        "46ce1195125fefcac9df32093fb8f238": {
+            "text": "Değişiklik yapılmadı"
+        },
+        "22d91b3ee72df9b221703cad281c2b5d": {
+            "text": "Tarayıcı düzenleyici betiğinin eski bir kopyasını kullandığı için görsel eklenemedi. Lütfen sayfayı yenileyin (gerekirse tarayıcı önbelleğini temizleyin) ve tekrar deneyin."
+        },
+        "0a52da7a03a6de3beefe54f8c03ad80d": {
+            "text": "Özgün"
+        },
+        "4ea9ef823adbf374c74a5ef6316a18e2": {
+            "text": "Yukarıdakinin %s sürümü"
+        },
+        "a39537e1c6a1b744127450b81c4f8173": {
+            "text": "Görsel varyasyonu silindi"
+        },
+        "966c5c54ae383420f05957c520436202": {
+            "text": "Görsel varyasyonu silinirken hata oluştu"
+        },
+        "0220ca2a43c59a70842cafc215b6430e": {
+            "text": "Metin alanına yerleştirilmek üzere oluşturuldu"
+        },
+        "4e5c9b873df1e8716656250c63342361": {
+            "text": "HiDPI/Retina"
+        },
+        "8cc1cfd47373070e2d8f4fc7d367abf3": {
+            "text": "Otomatik oluşturulan yönetim paneli küçük görseli"
+        },
+        "671bf4e51334fa684ae31fdaa130b6db": {
+            "text": "API tarafından oluşturulan varyasyon"
+        },
+        "1c8ce444e68e56abf58edd178ed3bf54": {
+            "text": "Kırpılmış sürüm"
+        },
+        "a3921791372620c674562de0f5b0f9ed": {
+            "text": "Eklendiği sayfa:"
+        },
+        "792530c475571d1e0faf0c94f333e6f2": {
+            "text": "Görsel"
+        },
+        "41aecd06bffa8d91e4b860af01295890": {
+            "text": "Dosya"
+        },
+        "57728bfeef48fd1206314f0cd1c2576a": {
+            "text": "Boyut"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Değiştirilme"
+        },
+        "4f42496817221234f2297f3605183f29": {
+            "text": "Notlar"
+        },
+        "8df4dcb71975633a0a9e60b4d05c37d8": {
+            "text": "%2$s görseli için %1$d varyasyon"
+        },
+        "02b1a8c5ed34fba75d6ce56f68435743": {
+            "text": "%2$s görseli için %1$d varyasyon"
+        },
+        "a2c7bdf75d9141ef485ca345d5a3b50c": {
+            "text": "İşaretlileri Sil"
+        },
+        "d3d2e617335f08df83599665eef8a418": {
+            "text": "Kapat"
+        },
+        "68155ca6e2858626c370f0fb3ea9bfc5": {
+            "text": "HiDPI/Retina onay kutusu varsayılan olarak işaretli olsun mu?"
+        },
+        "3608b24ec08977c76c40c8514f3bcbd5": {
+            "text": "Yeni eklenen görsellerde HiDPI/Retina onay kutusunun varsayılan olarak işaretli gelmesi için bu kutuyu işaretleyin."
+        },
+        "6cefecef91de145c3ca72fb3d5e59702": {
+            "text": "Küçük görseller oluşturma"
+        },
+        "a60c49010df18fff7f99db0d0d5a1522": {
+            "text": "İşaretlendiğinde, görsel seçiminde küçük görseller yerine tam boyutlu görseller kullanılır."
+        },
+        "36171be725b020fde0f22b3ceb047280": {
+            "text": "Seçimde atlanacak alan adları"
+        },
+        "fd8d17a2ebc3643f78fc97b8e5c3a7f3": {
+            "text": "Bu modülle seçilmesine izin vermek istemediğiniz görsel alanlarının adlarını (boşlukla ayırarak) girin."
+        },
+        "0bedb7a49466cc5abddacd2003be55b3": {
+            "text": "Görsel etiketlerinde genişlik öznitelikleri atlansın mı?"
+        },
+        "522779383d7b7d46168fcc8ae1c5d4a5": {
+            "text": "Varsayılan olarak bu modül img etiketine genişlik özniteliklerini dahil eder. Duyarlı görseller kullanıyorsanız bu davranışı devre dışı bırakmak isteyebilirsiniz. Genişlik ve yükseklik özniteliklerini devre dışı bırakmak için kutuyu işaretleyin."
+        },
+        "66e1d61daf21cfd5a9a0c3c172d7215d": {
+            "text": "Bazı özelliklerin (HiDPI/Retina görsel kullanımı gibi) çalışmasını engelleyeceğinden bu kutunun işaretlenmesini önermiyoruz."
+        },
+        "7fde437e01b597d729484cfc830eb4c5": {
+            "text": "Önerilen değer:"
+        },
+        "9909fb0aacb4a219f4b3cb8f57f63a87": {
+            "text": "Görseli Sola Hizalama Sınıfı"
+        },
+        "9d2836f3ff372cd7964b90d118710202": {
+            "text": "Görseli Ortalama Sınıfı"
+        },
+        "5e37ad68682589a77a924cdffb018f23": {
+            "text": "Görseli Sağa Hizalama Sınıfı"
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeDecimal/FieldtypeDecimal.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypedecimal--fieldtypedecimal-module",
+    "translations": {
+        "937504f318f04eaf0f1d701df4c4d7f3": {
+            "text": "Número decimal"
+        },
+        "c9abe09f2a14ec066fadf2954ea16aa6": {
+            "text": "Campo que almacena un número decimal"
+        },
+        "0f26309b1be1b637d35f604c298b57df": {
+            "text": "Esquema del campo «%1$s» actualizado: %2$s => %3$s"
+        },
+        "506c2c0c7f5b70af3df68c45c46f45a7": {
+            "text": "Por ejemplo:"
+        },
+        "a495e52f576ff7677bb1ebe793e5cc9e": {
+            "text": "Número total de dígitos admitidos"
+        },
+        "6bc3814dd7bc238bb8c0f906e323d4d7": {
+            "text": "Incluye los dígitos antes y después del separador decimal."
+        },
+        "7a12767f99c7a4fcac27286992c2030f": {
+            "text": "999.99 tiene 5 dígitos en total, por lo que requeriría un valor de 5 o superior."
+        },
+        "7d06ba10369f702102235f72dc0f34c8": {
+            "text": "Número de dígitos presentes después del separador decimal"
+        },
+        "0e2cec5723266f020033868d628d6061": {
+            "text": "Este valor será menor (o en algunos casos igual) que el número total de dígitos."
+        },
+        "6acc82c74212c97024e366c4c20d7e3c": {
+            "text": "999.99 y 100.00 tienen 2 dígitos después del separador decimal"
+        }
+    }
+}

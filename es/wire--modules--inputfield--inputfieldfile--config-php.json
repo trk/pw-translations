@@ -1,0 +1,54 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldFile/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldfile--config-php",
+    "translations": {
+        "7ed67c541834e8611ff12de806594362": {
+            "text": "Extensiones de archivo permitidas para subir"
+        },
+        "f95a2203d4668a44286d8955c270b809": {
+            "text": "Una o más extensiones de archivo separadas por un espacio."
+        },
+        "6231c154d164f467041abbb0151816dc": {
+            "text": "Número máximo de archivos permitidos"
+        },
+        "2383ea51d67a0b84eda10737be272a9e": {
+            "text": "0=Sin límite"
+        },
+        "831c1d34e1624ee969c96e66273a5b8a": {
+            "text": "Subida de archivos"
+        },
+        "bed8a5795ff53ecfd7b9dab0face84b6": {
+            "text": "¿Descomprimir archivos ZIP?"
+        },
+        "fab7f7d0de48baa58342b39e975c9aab": {
+            "text": "Si está marcado, los archivos ZIP se descomprimirán y todos los archivos válidos se añadirán como archivos subidos (si el entorno de alojamiento lo admite). El número máximo de archivos debe estar configurado en 0 (sin máximo) para que la subida de archivos ZIP funcione."
+        },
+        "4839f7d2588943e6763c3c91cbd8d7f2": {
+            "text": "¿Sobrescribir archivos existentes?"
+        },
+        "35a96944722fb825db8bf04ab791c209": {
+            "text": "Si está marcado, un archivo subido con el mismo nombre que un archivo existente lo reemplazará (la descripción y las etiquetas se conservarán). Si no está marcado, los nombres de los archivos subidos se renombrarán para que sean únicos."
+        },
+        "2713d4f20fb5e7947fb2bb844d57322d": {
+            "text": "Tenga en cuenta que, cuando esta opción está activada, los archivos subidos mediante AJAX se guardan con la página inmediatamente al subirlos, en lugar de hacerlo al hacer clic en \"guardar\". Por ello, es recomendable dejar esta opción desmarcada a menos que tenga una necesidad específica."
+        },
+        "43628388b79e6369717cab54df99fc62": {
+            "text": "Descripciones de archivo"
+        },
+        "91015caeadb6afed86544257b5d796f5": {
+            "text": "¿Número de filas para el campo de descripción?"
+        },
+        "27eebd9281cfaa6f4173d02986c9ad71": {
+            "text": "Introduzca el número de filas disponibles para el campo de descripción del archivo, o introduzca 0 para no incluir un campo de descripción."
+        },
+        "1aac69c83eb57d215a710401956430f1": {
+            "text": "¿Desactivar descripciones multiidioma?"
+        },
+        "d2bb3cb572d2e8478e3f5eed6cd914aa": {
+            "text": "De forma predeterminada, las descripciones son multiidioma cuando tiene instalado el soporte de idiomas."
+        },
+        "e1b05eaa8a39a1ff5b825c94b80e77db": {
+            "text": "Si no necesita descripciones multiidioma para los archivos, puede desactivarlas aquí."
+        }
+    }
+}

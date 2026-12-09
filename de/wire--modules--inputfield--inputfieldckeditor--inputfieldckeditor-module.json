@@ -1,0 +1,276 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCKEditor/InputfieldCKEditor.module",
+    "textdomain": "wire--modules--inputfield--inputfieldckeditor--inputfieldckeditor-module",
+    "translations": {
+        "b6c2682ed322b5c3625338a5849b9794": {
+            "text": "CKEditor-Rich-Text-Editor für mehrzeilige Textfelder."
+        },
+        "ddb1f53de8a1598fb3d52552d6246b85": {
+            "text": "de"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Abbrechen"
+        },
+        "68835c69c5818fea532f3ad00a91be00": {
+            "text": "de"
+        },
+        "259738ca35a086ce9d269623e5ab5d37": {
+            "text": "Link einfügen"
+        },
+        "ff15d4e97d08c2ab0351169af757b0f2": {
+            "text": "Link bearbeiten"
+        },
+        "446a6000511ab6fb0711400379a62a04": {
+            "text": "Bild auswählen"
+        },
+        "03274f27f51f0c39e06e0e6cd07e01a9": {
+            "text": "Bild bearbeiten"
+        },
+        "c97c12dea7825a2fa7f2b23032c6aeb4": {
+            "text": "Ihre Bildunterschrift hier"
+        },
+        "586dfebdb944d7af7c4720be84d7fa50": {
+            "text": "Bild wird gespeichert"
+        },
+        "7038eac66e387c3b3a0834d786a88757": {
+            "text": "Bild einfügen"
+        },
+        "0d1fae9f57cbc9a014f1c96baeef3911": {
+            "text": "Anderes auswählen"
+        },
+        "a2a62a977b1825230f76d3ba2a6bf3df": {
+            "text": "Der Inline-Modus von CKEditor erfordert das Modul MarkupHTMLPurifier. Stattdessen wird der normale Modus verwendet."
+        },
+        "c0f3672718e5216548a369b4fa6d8baf": {
+            "text": "Die Einstellungen wurden aus dem Feld „%s“ importiert."
+        },
+        "dd3cb0e0ae693323923326112f52c5c0": {
+            "text": "Prüfen Sie die Einstellungen im Tab „Eingabe“ im Feldbereich „CKEditor-Einstellungen“ und speichern Sie anschließend, um sie zu übernehmen."
+        },
+        "562a0d4331a8219587e48d0dca0efba5": {
+            "text": "SIE MÜSSEN ERNEUT SPEICHERN, UM DIESE EINSTELLUNGEN ZU ÜBERNEHMEN."
+        },
+        "34cebadb188dcc37e52cd4c7468f94a0": {
+            "text": "Änderungen: %s"
+        },
+        "55194ee969e62a0c12386b05cc68c8a8": {
+            "text": "Beim Import der Einstellungen wurden keine Änderungen erkannt."
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Ja"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Nein"
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Beispiel:"
+        },
+        "2ae61d29b7247ef3679ced4aa729fb27": {
+            "text": "CKEditor-Einstellungen"
+        },
+        "8ab1ca6059220b941a20c75c28c3ac55": {
+            "text": "Einstellungen von einem anderen CKE-Feld erben"
+        },
+        "5d35e5c18c01ae09021c67387e6d525e": {
+            "text": "Wenn ein Feld ausgewählt ist, werden die CKEditor-Einstellungen von diesem Feld geerbt statt der hier konfigurierten."
+        },
+        "8a797b000e826cb39b4f8fc54ce59934": {
+            "text": "Nach der Auswahl und dem Speichern dieses Feldes werden alle nachfolgenden Einstellungen nicht mehr angezeigt."
+        },
+        "4d354f5b452ecc54b1e8fa44b7d40b14": {
+            "text": "Einstellungen aus einem anderen CKE-Feld importieren"
+        },
+        "45e9c209c6f0967b6a41db728068f04a": {
+            "text": "Die Einstellungen werden beim Speichern aus dem ausgewählten Feld importiert und ersetzen die aktuellen CKEditor-Einstellungen unten."
+        },
+        "29c6f6d4517d673b2003e604b4efb687": {
+            "text": "CKEditor-Werkzeugleiste"
+        },
+        "9022c2878a60d1f4ebc0f9f83a09975f": {
+            "text": "Trennen Sie jedes Element der Werkzeugleiste durch ein Komma. Gruppieren Sie Elemente, indem Sie sie in dieselbe Zeile setzen, und verwenden Sie einen Bindestrich „-“ an Stellen, an denen innerhalb einer Gruppe ein Trennzeichen erscheinen soll. Wenn Sie mehrere Zeilen für die Werkzeugleiste wünschen, trennen Sie jede Zeile durch eine Leerzeile."
+        },
+        "e8ddfb44ace2866e54880497acd251e3": {
+            "text": "Setzen Sie ein Rautezeichen „#“ an den Anfang einer Zeile, wenn diese ignoriert werden soll."
+        },
+        "f05a8abeb447b6720621d879a9197d00": {
+            "text": "Verfügbare Kern-Elemente der Werkzeugleiste:"
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Inline-Editor"
+        },
+        "cece69f97e96edb257b883fcf95e4230": {
+            "text": "Regulärer Editor"
+        },
+        "dfabf65177db13369e6f60e33d626a25": {
+            "text": "Editor-Modus"
+        },
+        "5876f9779e64d0cac98b54f9885e4f84": {
+            "text": "(flexible Höhe, durch Benutzer anpassbar)"
+        },
+        "ea87bd3358b07649df3149bfffc791c8": {
+            "text": "(variable Höhe, passt sich dem Inhalt an)"
+        },
+        "47d8cf2fe51854ad3028ba151ef9f3a1": {
+            "text": "(feste Höhe, verwendet die Zeileneinstellung)"
+        },
+        "f4bbbce516de30f80d2025ca9cc9a595": {
+            "text": "Wenn der Inline-Modus aktiviert ist, wird der Editor erst geladen, wenn Sie in den Text klicken. Dies ist schneller und effizienter, wenn sich zahlreiche CKEditor-Felder auf der Seite befinden. Allerdings werden möglicherweise nicht so viele Funktionen oder Editor-Anpassungen unterstützt wie im regulären Modus."
+        },
+        "1c4caab2cc11e882c71d23c8365e23f5": {
+            "text": "*Der Inline-Modus erfordert, dass das Modul HTML Purifier installiert ist (MarkupHTMLPurifier)."
+        },
+        "5131613c3ef9d562a3e0e095e0f1fba8": {
+            "text": "*Das erforderliche Modul HTML Purifier ist installiert."
+        },
+        "86c0b99d54c2b5c2bbcdc74844dbb5cf": {
+            "text": "WARNUNG: Es ist derzeit nicht installiert. Sie sollten es installieren, bevor Sie den Inline-Modus aktivieren."
+        },
+        "fb946d5480a9eb75edd868079b14cfac": {
+            "text": "Ein Zähler wird für reguläre CKEditor-Felder unterstützt, jedoch nicht für Inline-CKEditor-Felder."
+        },
+        "b71ae00b212e1c450146b7263bb791bb": {
+            "text": "ACF verwenden?"
+        },
+        "60f803fa7569e56d3f76d2f622e4130b": {
+            "text": "Bei „Ja“ ist der CKEditor Advanced Content Filter (ACF) aktiv. Dieser Filter entfernt automatisch jede nicht erkannte Auszeichnung oder unbekannte Attribute aus Ihrem HTML. Empfohlen."
+        },
+        "086f4ea637a29573ed5e10e106040ab5": {
+            "text": "HTML Purifier verwenden?"
+        },
+        "cab4c54f1577378e89ca8dc055075ae4": {
+            "text": "Bei „Ja“ wird übermittelter Inhalt zur Bereinigung durch [HTML Purifier](http://htmlpurifier.org/) geleitet. Dies ist unverzichtbar, wenn Sie CKEditor im Inline-Modus oder für nicht vertrauenswürdige Benutzer verwenden. In jedem Fall empfohlen."
+        },
+        "2eba31ae40d6ac1bd4d48c72f1977364": {
+            "text": "Bilderfelder, die für per Ziehen oder Einfügen hinzugefügte Bilder verwendet werden dürfen"
+        },
+        "556255b8390dd04b90c0dca2b07da0aa": {
+            "text": "Wenn keine Felder ausgewählt sind, wird zur Laufzeit automatisch ein verfügbares Bilderfeld gewählt. Wenn die Option „Keine“ ausgewählt ist, wird diese Funktion deaktiviert."
+        },
+        "ba5c4d2fefb66dfdc969030e8d4726a6": {
+            "text": "Keine (Bilduploads per Ziehen/Einfügen deaktivieren)"
+        },
+        "27580e5542fe0d14d78016023f38829f": {
+            "text": "Seite für die Speicherung von Bildern/Assets"
+        },
+        "d17026399e4b0283ab382defdc5ac109": {
+            "text": "Standardmäßig werden hochgeladene Bilder bei der aktuell bearbeiteten Seite gespeichert. Wenn Sie stattdessen eine gemeinsame Seite für diese Assets verwenden möchten, wählen Sie sie hier aus."
+        },
+        "4a4b882ebec0013773373d7983935b1c": {
+            "text": "Umschalter zur Auszeichnungsoptimierung"
+        },
+        "dbb9e7f934e4def553f1d3065635377e": {
+            "text": "div-Tags in Absatz-Tags umwandeln"
+        },
+        "ed97424627acfa23d899d27908115be3": {
+            "text": "Leere Absatz-Tags entfernen"
+        },
+        "ed654cac16ad0b016c80b1e0e04a86fa": {
+            "text": "Geschützte Leerzeichen (nbsp) entfernen"
+        },
+        "e3e03267810478ccd824a13309388549": {
+            "text": "Dies sind zusätzliche Bereinigungsoptionen (über ACF und HTML Purifier hinaus), die sich in vielen Situationen als hilfreich erwiesen haben. Sie werden beim Speichern der Seite angewendet. Es wird empfohlen, alle Optionen zu aktivieren, sofern Sie nicht bestimmte Elemente davon in der Auszeichnung zulassen müssen."
+        },
+        "187cc7fdfc18d7eee937fb34cd6641dc": {
+            "text": "Format-Tags"
+        },
+        "eb58d10bb9587ab21ba79859997ea7f9": {
+            "text": "Durch Semikolons getrennte Liste auswählbarer Tags, die im Auswahlmenü „Format“ angezeigt werden."
+        },
+        "73dd33fa6157ee6008e269d67a2843e3": {
+            "text": "Standardmäßige Format-Tags sind:"
+        },
+        "c6fd363ed202c7dd44b9a3d1b6065adc": {
+            "text": "Zusätzlich erlaubte Inhalte"
+        },
+        "988677b6c211741551df50fd57a5d3f4": {
+            "text": "Regeln für erlaubte Inhalte gemäß der CKEditor-Option [extraAllowedContent](http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent). Gilt nur, wenn das Kontrollkästchen „ACF verwenden“ oben aktiviert ist."
+        },
+        "69262424661d8b544ebcba617e5772c6": {
+            "text": "Sie können mehrere Regeln eingeben, indem Sie jede in eine eigene Zeile schreiben."
+        },
+        "378f7539f13b958d62e92c063772ee37": {
+            "text": "Das obige Beispiel würde die Attribute alt, src, width und height für img-Tags erlauben, wobei das Attribut src immer erforderlich ist."
+        },
+        "86981868980ec998b671432713a7b65b": {
+            "text": "Siehe [Details](http://docs.ckeditor.com/#!/guide/dev_allowed_content_rules-section-2) in der CKEditor-Dokumentation."
+        },
+        "60eaab37de096deaa26bb3ff7b706095": {
+            "text": "Pfade müssen relativ zum Stammverzeichnis Ihrer ProcessWire-Installation angegeben werden (d. h., wenn die Website in einem Unterverzeichnis läuft, lassen Sie diesen Teil weg)."
+        },
+        "b67b49a021c8f28a0be44e276cdcb145": {
+            "text": "Mit dieser Option können Sie anpassen, wie Text und andere Elemente in Ihrem Editor dargestellt werden. Dies betrifft ausschließlich das Erscheinungsbild im Administrationsbereich und hat keinen Einfluss auf das Frontend Ihrer Website."
+        },
+        "7a20fe498ae5ceab6766124b9cb7b2a9": {
+            "text": "Bitte beachten Sie unsere [Anleitung](%s) zur Verwendung dieser Funktion."
+        },
+        "c329380c093af757e030c47c58fc31ae": {
+            "text": "Benutzerdefinierte Editor-CSS-Datei (regulärer Modus)"
+        },
+        "1f2a49f98f9868b764037314b9a0a2a0": {
+            "text": "Benutzerdefinierte Editor-CSS-Datei (Inline-Modus)"
+        },
+        "1100db92626b135374ca3ad30025a3d5": {
+            "text": "Benutzerdefinierter Editor-JS-Stilsatz"
+        },
+        "749b7a2316f526ff2ec75692749211ad": {
+            "text": "Mit dieser Option können Sie benutzerdefinierte Stile zur Auswahl in Ihrem Editor festlegen. Dies erfordert, dass in den obigen Werkzeugleisteneinstellungen ein Eintrag „Stile“ vorhanden ist."
+        },
+        "2c3077a1dd5833c9dc6f49fe48e3ab71": {
+            "text": "Bei Verwendung geben Sie pro Zeile einen Eintrag im Format **Eigenschaft: Wert** ein oder verwenden Sie eine JSON-Zeichenkette."
+        },
+        "0d26e4905e21b238948dc724daade146": {
+            "text": "Benutzerdefinierte Konfigurationsoptionen"
+        },
+        "0361833f130e526c7475f0bbcda324f3": {
+            "text": "Verwenden Sie dies, wenn Sie CKEditor-Konfigurationseinstellungen festlegen möchten, die über die auf diesem Bildschirm verfügbaren hinausgehen."
+        },
+        "8b6ac858b8ce3c2724d267695c732325": {
+            "text": "Die JSON-Validierung für benutzerdefinierte Konfigurationsoptionen ist fehlgeschlagen."
+        },
+        "d662e23e83bdb75f4e25b3bb7afa2324": {
+            "text": "Falls bevorzugt, können diese Einstellungen auch in einer der folgenden Dateien festgelegt werden:"
+        },
+        "4cf63a5e6c4eff831c232b0eb238b4ae": {
+            "text": "für alle CKEditor-Felder"
+        },
+        "bb87b90b3b4cf5290402d36011056951": {
+            "text": "nur für dieses CKEditor-Feld"
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Plugins"
+        },
+        "7a6472fdd6090236270ada56951bb4ad": {
+            "text": "Zusätzliche Plugins"
+        },
+        "8cd140c060d298234e0079cb77ee8190": {
+            "text": "Die folgenden Plugins wurden gefunden. Aktivieren Sie das Kontrollkästchen neben jedem Plugin, das Sie laden möchten."
+        },
+        "08b808bc7661d755f526f70fbcc07e44": {
+            "text": "Mindestens ein Plugin muss ausgewählt sein."
+        },
+        "9252446fff7e6ba650e51955cb0dc1ad": {
+            "text": "Um weitere Plugins hinzuzufügen, legen Sie diese unter **/site/modules/InputfieldCKEditor/plugins/[name]/** ab und ersetzen Sie **[name]** durch den Namen des Plugins."
+        },
+        "0aef2da721f0ab14676f8d6ffb9e7e8c": {
+            "text": "empfohlen"
+        },
+        "7ae98f3a4b96e522d75992c305a4ec2b": {
+            "text": "%s-Einstellungen"
+        },
+        "ced89926ebd1c95b56710b6a873b1e93": {
+            "text": "Die JSON-Validierung für die Plugin-Einstellungen von „%s“ ist fehlgeschlagen."
+        },
+        "9048e64caaebf67509d533265f44414b": {
+            "text": "Durch Kommas getrennte Liste zusätzlicher Plugins, die CKEditor laden soll."
+        },
+        "7540434dd897a8f6f8118c31f2a931ab": {
+            "text": "Beispiel: pwlink,pwimage,myplugin,anotherplugin"
+        },
+        "973ed59e27ee4824370eaf8150cbeec9": {
+            "text": "Plugins entfernen"
+        },
+        "3b9d2511fcd0e4afc3cc8c6c61b42d23": {
+            "text": "Durch Kommas getrennte Liste entfernter Plugins, die CKEditor nicht laden soll."
+        }
+    }
+}

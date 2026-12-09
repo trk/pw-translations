@@ -1,0 +1,29 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetime.module",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetime-module",
+    "translations": {
+        "a1af5f0718bfae275ce162362d0e43c5": {
+            "text": "Datetime",
+            "line": 87,
+            "comment": "Module Title"
+        },
+        "d27357121209bd712604d8af46cd2460": {
+            "text": "Inputfield that accepts date and optionally time",
+            "line": 88,
+            "comment": "Module Summary"
+        },
+        "a749642e2afeea63aac9d550e51abf64": {
+            "text": "Input Type",
+            "line": 419
+        },
+        "13f25c1325ea96579dff3ca9b5c408de": {
+            "text": "Default to today’s date?",
+            "line": 447
+        },
+        "1feebee2f4ca4af215e8b47f37695f99": {
+            "text": "If checked, this field will hold the current date when no value is entered.",
+            "line": 448,
+            "comment": "Default today description"
+        }
+    }
+}

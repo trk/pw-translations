@@ -1,0 +1,90 @@
+{
+    "file": "wire/modules/Process/ProcessPageClone.module",
+    "textdomain": "wire--modules--process--processpageclone-module",
+    "translations": {
+        "366637b8eb1e99b85f6d6535e326a491": {
+            "text": "Clonage de page"
+        },
+        "fae7550bf964aa09e51752b154a6cb23": {
+            "text": "Permet de cloner, copier ou dupliquer des pages dans l'administration. Ajoute une option « copier » à toutes les pages concernées dans la Liste des pages."
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Copier"
+        },
+        "779e23d04b68b9515ffc345454994895": {
+            "text": "Copier la page"
+        },
+        "0ac579c02e8d96b65a4bff917771b245": {
+            "text": "Impossible de charger la page"
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(copie)"
+        },
+        "884ba0e5457b084e152567fd52b66f6c": {
+            "text": "(copie %d)"
+        },
+        "3311bb66a5349309e01c99050e744f0b": {
+            "text": "Ceci va créer une copie de %s"
+        },
+        "59eeb47edc78526e0e13dc0dfa8f6b07": {
+            "text": "Titre de la nouvelle page"
+        },
+        "415d40999f28fef452f65616dabfc7a0": {
+            "text": "Rendre la nouvelle page non publiée ?"
+        },
+        "2627956e008c08b8affd8608d7980ff4": {
+            "text": "Si cette case est cochée, la page clonée recevra le statut non publié afin qu'elle ne soit pas encore visible sur la partie publique de votre site."
+        },
+        "5061c76f17ce15eb2a6092a51cb22aa3": {
+            "text": "Copier également les sous-pages ?"
+        },
+        "54d8e0533da1fd4efb5e7628bf83de10": {
+            "text": "(~%d page)"
+        },
+        "e80b151cbd7d1db53031e9e6a8214014": {
+            "text": "(~%d pages)"
+        },
+        "a6c4c88eb6c7d256bf2e4aa56df4430f": {
+            "text": "Si cette case est cochée, toutes les sous-pages, sous-pages descendantes, etc., seront également clonées avec cette page."
+        },
+        "06170efdb0d3840cd32dea984d32067a": {
+            "text": "Avertissement : si une structure de pages très volumineuse se trouve en dessous, l'opération peut prendre beaucoup de temps ou être impossible à terminer."
+        },
+        "3d8becb7117d425cdbffe4e19bf68048": {
+            "text": "Rendre les sous-pages clonées non publiées ?"
+        },
+        "5cdef78260394826a1705b7de6dbb26b": {
+            "text": "Si cette case est cochée, toutes les sous-pages clonées, sous-pages descendantes, etc., seront également non publiées."
+        },
+        "a5583243979cb2245c72a9a66b462ad3": {
+            "text": "%s + Liste"
+        },
+        "f9772f7f5e3cf401925824dfa930143d": {
+            "text": "%s + Modifier"
+        },
+        "eaf8f5e4c75f5051854bfc111d0d00d3": {
+            "text": "Vous n'avez pas l'autorisation de copier cette page et ses sous-pages."
+        },
+        "6a26ee7a6d1234006bf3806ee697f7d0": {
+            "text": "Impossible de cloner la page %s"
+        },
+        "7e263f9f6a65e1126c6a599ea015a27c": {
+            "text": "Page « %1$s » clonée vers « %2$s »"
+        },
+        "04ded6e943c2cb8fab9a9b7075462f7c": {
+            "text": "Clonée vers : %s"
+        },
+        "d52cff2047c2d3bd15b08ec62c34eb7d": {
+            "text": "Impossible de cloner la page"
+        },
+        "ddc8d9e3b58dae52fa498a8923ce2542": {
+            "text": "Toujours utiliser le formulaire de clonage complet ?"
+        },
+        "9660d6d75da8a44f742c813ff0050c48": {
+            "text": "Lorsqu'une page n'a aucune sous-page, ce module utilise un raccourci rapide pour cloner la page sans quitter l'arborescence des pages."
+        },
+        "ce989da485d32ec720265e04064b3a0d": {
+            "text": "Si vous souhaitez toujours utiliser le formulaire complet des options de clonage (afin de pouvoir saisir le nom, le titre, etc. avant le clonage), cochez cette case."
+        }
+    }
+}

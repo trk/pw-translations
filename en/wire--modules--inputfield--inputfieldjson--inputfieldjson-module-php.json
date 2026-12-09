@@ -1,0 +1,50 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldJson/InputfieldJson.module.php",
+    "textdomain": "wire--modules--inputfield--inputfieldjson--inputfieldjson-module-php",
+    "translations": {
+        "d6a6d393040fe53b20243c9abeee036b": {
+            "text": "Missing required value",
+            "line": 198
+        },
+        "c983ac6772ab19208fb309df5bb0ab32": {
+            "text": "Invalid JSON (expected string)",
+            "line": 202
+        },
+        "567833aa67f3f1df6ceede02373fa319": {
+            "text": "previous value restored",
+            "line": 210
+        },
+        "be04bd879a4fff70dacb75686ac54163": {
+            "text": "Tree | edit and add tree",
+            "line": 273
+        },
+        "bfa885022ac7903172c8d3661b0139ad": {
+            "text": "Form | edit tree",
+            "line": 274
+        },
+        "8c3a27cf6996b3fd88fc514f3bf9efc8": {
+            "text": "Text | edit raw",
+            "line": 275
+        },
+        "190578412d141f6979e0920bad88f377": {
+            "text": "Code | edit raw w/code helpers",
+            "line": 276
+        },
+        "48653706eae30179138eb6720a5875bf": {
+            "text": "View | read-only tree",
+            "line": 277
+        },
+        "650be61892bf690026089544abbd9d26": {
+            "text": "Mode",
+            "line": 282
+        },
+        "f34b752002ca2eb303ed095cb858f1d2": {
+            "text": "Enable menu bar?",
+            "line": 291
+        },
+        "3809253f74733f3c968db15677752928": {
+            "text": "Enable navigation bar?",
+            "line": 298
+        }
+    }
+}

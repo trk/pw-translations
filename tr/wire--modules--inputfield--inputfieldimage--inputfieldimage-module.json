@@ -1,0 +1,144 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/InputfieldImage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--inputfieldimage-module",
+    "translations": {
+        "fff0d600f8a0b5e19e88bfb821dd1157": {
+            "text": "Görseller"
+        },
+        "8a29508fcba587b8af0cfb36c544ee0d": {
+            "text": "Bir veya daha fazla görsel yükleme alanı (sıralanabilir)"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Kırp"
+        },
+        "e24ee2487879116dcab772c0ac4fe341": {
+            "text": "Odak Noktası"
+        },
+        "a4374740662193b987e63eb5b727c994": {
+            "text": "Varyasyonlar"
+        },
+        "f4843c1c797abf1a256c8802b6cd9f51": {
+            "text": "Boyutlar"
+        },
+        "b18c29b8470190a02813415a04a2191f": {
+            "text": "Dosya Boyutu"
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Düzenle"
+        },
+        "f6462f94fa453f425245109b06f64d22": {
+            "text": "yeni görselleri yukarıya sürükleyip bırakın"
+        },
+        "382b0f5185773fa0f67a8ed8056c7759": {
+            "text": "Yok"
+        },
+        "f4795ac01103c68bc75e637665b7bd12": {
+            "text": "Bu görsel alanında, bu işlemden sonra kaybolabilecek kaydedilmemiş değişiklikler olabilir. Lütfen kırpmadan önce kaydedin veya yine de devam etmek için düğmeye çift tıklayın."
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Görünürlük"
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Gizli"
+        },
+        "d6a369d29506d3151a76c33791fc80b6": {
+            "text": "değiştirmek için yeni görsel dosyasını buraya bırakın"
+        },
+        "819258e827e9ef9ba926940f30b2697e": {
+            "text": "daireyi odak merkezine sürükleyin"
+        },
+        "f0b3dbf5ce5950ff0ecc7dbea5f8a874": {
+            "text": "Yukarıda eski veya düşük kaliteli küçük önizleme görselleri var – yeniden oluşturmak için bu kutuyu işaretleyin."
+        },
+        "126b21ce46c39d12c24058791a236777": {
+            "text": "Geçersiz görsel"
+        },
+        "41cfe40655c4b51507eff9d22bd777f2": {
+            "text": "%s boyutlarındaki görsel en düşük boyut gereksinimlerini karşılamıyor"
+        },
+        "5e244fccb2d4cda18bebf756dacce94c": {
+            "text": "%s boyutlarındaki görsel izin verilen en yüksek boyutu aşıyor"
+        },
+        "7e4cc6c00140cefcecd178df1836fbba": {
+            "text": "Görsel izin verilen en yüksek boyutlara sığacak şekilde yeniden boyutlandırıldı"
+        },
+        "180481333cbd9cb56beaae68deab6541": {
+            "text": "Yeniden adlandırmak için tıklayın"
+        },
+        "3311dff3fd166c37c1bf2e9014cdee71": {
+            "text": "Özgün adı:"
+        },
+        "96733a97d96b04ddd6e06cdf3147df1e": {
+            "text": "Düzenlenemez."
+        },
+        "06df33001c1d7187fdd81ea1f5b277aa": {
+            "text": "İşlemler"
+        },
+        "9356bea0f207cd50faacd40798850038": {
+            "text": "İşlem kaydedildiğinde uygulanır."
+        },
+        "9ffbd422925a6839ee820ddbc59278c5": {
+            "text": "Çevir:"
+        },
+        "8d2de5368588552fbae54044ac5c7b3d": {
+            "text": "Döndür:"
+        },
+        "ed75712b0eb1913c28a3872731ffd48d": {
+            "text": "Çoğalt"
+        },
+        "9d639c16d0e22f1f4f9b79593e260ce6": {
+            "text": "Varyasyonları kaldır"
+        },
+        "baca1adb243ae63002bbb02b3ce5c28d": {
+            "text": "Varyasyonları yeniden oluştur"
+        },
+        "40c760714d188227815e2e1ed3369c29": {
+            "text": "Odak noktasını kaldır"
+        },
+        "c9b416167392c2b301810695b92efa12": {
+            "text": "dikey"
+        },
+        "2ef2dfb893d25c30e3e2bda1a10c8952": {
+            "text": "yatay"
+        },
+        "f6cb3e816496528d4187db53bc66567f": {
+            "text": "her iki yön"
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Kopyala"
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Yapıştır"
+        },
+        "e4ddc7e3d69547eea44ee08c02eb350d": {
+            "text": "%50 küçült"
+        },
+        "60e7841801c8734e320b527cbfa8d022": {
+            "text": "Siyah-Beyaz"
+        },
+        "b84a9a38377dc1ab6c6d5005cb461f0d": {
+            "text": "Sepya"
+        },
+        "62a5e490880a92eef74f167d9dc6dca0": {
+            "text": "Gizle"
+        },
+        "c41263e9868393a11717a8fd89de95f8": {
+            "text": "Görünür Yap"
+        },
+        "36400352f439e8894099e79dc33fada1": {
+            "text": "Tüm eski küçük görseller yeniden oluşturuldu"
+        },
+        "0cb9400e4e73f627d6587cf549c60907": {
+            "text": "Dosya çoğaltıldı: %1$s => %2$s"
+        },
+        "80a599081d30053c4cf6bc91230a9e6c": {
+            "text": "%2$s dosyasında “%1$s” işlemi uygulandı"
+        },
+        "a45c16f718396868c97a72efcc571842": {
+            "text": "%2$s dosyasında “%1$s” işlemi başarısız oldu"
+        },
+        "ac8883f9998c8b328a96855575eebcc5": {
+            "text": "%2$s dosyasındaki “%1$s” işlemi için işleyici bulunamadı"
+        }
+    }
+}

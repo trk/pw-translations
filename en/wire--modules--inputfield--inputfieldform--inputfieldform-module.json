@@ -1,0 +1,20 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldForm/InputfieldForm.module",
+    "textdomain": "wire--modules--inputfield--inputfieldform--inputfieldform-module",
+    "translations": {
+        "d359c6df99b25183d81f7d728b71de0e": {
+            "text": "Form",
+            "line": 91,
+            "comment": "Module Title"
+        },
+        "d1e114b786b9fa971fbba24b8e584a43": {
+            "text": "Contains one or more fields in a form",
+            "line": 92,
+            "comment": "Module Summary"
+        },
+        "98c9c3ab74a1b32e2278dd17586938f2": {
+            "text": "There are unsaved changes:",
+            "line": 125
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "file": "wire/core/Admin/AdminTheme.php",
+    "textdomain": "wire--core--admin--admintheme-php",
+    "translations": {
+        "657f8b8da628ef83cf69101b6817150a": {
+            "text": "help",
+            "line": 291,
+            "comment": "Localized term to type for search-engine help (3+ chars)"
+        },
+        "1f7b42ad432b913e6e78c7b9db29f6ae": {
+            "text": "Try “help”",
+            "line": 292,
+            "comment": "// Search tip (indicating your translated “help” term)"
+        },
+        "244cf4a0f690a8c69a4dacf0a0c78a2e": {
+            "text": "Advanced Mode",
+            "line": 293,
+            "lines": [
+                293,
+                347
+            ]
+        },
+        "a603905470e2a5b8c13e96b579ef0dba": {
+            "text": "Debug",
+            "line": 294
+        },
+        "1e7f9a369b1d2688c0a9de0ba9adeb43": {
+            "text": "To use this theme, select it from your user profile.",
+            "line": 476
+        },
+        "e3d8856720f3539d3fd3e02238f095ef": {
+            "text": "Installed field \"admin_theme\" and added to user profile settings.",
+            "line": 505
+        },
+        "40c0ca08425d862d797f41d0fe0ff368": {
+            "text": "Removed field \"admin_theme\" from system.",
+            "line": 557
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportFields.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportfields-module",
+    "translations": {
+        "16d43921f6466356a5420de1d357ffb6": {
+            "text": "Dil Desteği / Boş Değer Davranışı"
+        },
+        "d5984c66ace0dae1773e991655e79484": {
+            "text": "Bu alanın değeri boş olduğunda ne yapılmalı?"
+        },
+        "2890518e61caa93e64ca13dbc48fd26a": {
+            "text": "Yalnızca sitenizin ön yüzündeki varsayılan olmayan dil değerleri için geçerlidir."
+        },
+        "b22ada5d7a2fc27462f6c477fc5c4dbd": {
+            "text": "Varsayılan dilden değeri devral"
+        },
+        "58d2e94541b468a4154422bbbc8a6ba5": {
+            "text": "Boş bırak"
+        }
+    }
+}

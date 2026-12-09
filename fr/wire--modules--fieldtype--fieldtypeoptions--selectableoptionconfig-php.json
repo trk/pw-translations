@@ -1,0 +1,60 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/SelectableOptionConfig.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--selectableoptionconfig-php",
+    "translations": {
+        "d5d394071928f1f25b0e3c0f0a336d13": {
+            "text": "Veuillez confirmer que vous souhaitez supprimer les options"
+        },
+        "c3524d56fb147114b84d6e9dd56110a9": {
+            "text": "Supprimer cette option"
+        },
+        "c766e5be484b0e0a2104bc2fe925000c": {
+            "text": "Supprimer ces options"
+        },
+        "69e27cd6eff790dbbd4b6f65275ebaf7": {
+            "text": "SUPPRIMER :"
+        },
+        "1465fa2b1c38fd4e8579e84e2b31a6d6": {
+            "text": "Quel type de saisie utiliser ?"
+        },
+        "a088b8e4d1d572f82e2661ab0862f00b": {
+            "text": "Selon le type de saisie choisi, l’utilisateur pourra sélectionner une seule option ou plusieurs options. Certains types de saisie (comme AsmSelect) permettent également de trier les sélections. Certains types de saisie proposent aussi des réglages supplémentaires dans l’onglet *Saisie* (visible après l’enregistrement)."
+        },
+        "2b19b4791a203f60ffe7369493dd7b5f": {
+            "text": "Quelles sont les options sélectionnables ?"
+        },
+        "7ca00a9ac9a521d8e1d62919da2e66c6": {
+            "text": "Saisissez une option sélectionnable par ligne. Après l’enregistrement, un numéro d’identifiant sera attribué à chacune de vos options, que vous verrez par exemple sous la forme `123=title`. Veuillez consulter nos [instructions d’utilisation de ce champ](%s)."
+        },
+        "ebe68b1a7edd199230885058ca3f3351": {
+            "text": "Remarque multilingue : définissez les options dans la langue par défaut et enregistrez avant de les traduire dans d’autres langues."
+        },
+        "0581f7830fb426e1d56efadbc1a09edb": {
+            "text": "Quelles options souhaitez-vous présélectionner ? (le cas échéant)"
+        },
+        "ad560982b535502d63dbf2f46ea8b3a6": {
+            "text": "Ce champ sert également d’aperçu pour le type de saisie (%s) et les options sélectionnés."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "69a114a946943d26c4ea03ba031b4124": {
+            "text": "Remarque : votre présélection n’est pas active, car ce champ n’est pas un champ obligatoire. Activez l’option « obligatoire » dans l’onglet Saisie du champ."
+        },
+        "67f541f6547ed8217b9d81909acc241f": {
+            "text": "La présélection est active car ce champ est un champ obligatoire."
+        },
+        "7a55572484844c1b337505ee266d3007": {
+            "text": "Exemple d’utilisation de l’API"
+        },
+        "9786dd72ff72c22b5cde66e2ef3a6c6a": {
+            "text": "Afficher une sélection unique :"
+        },
+        "c575fc08137bccf13da4fff3117ff3e2": {
+            "text": "Afficher une sélection multiple :"
+        },
+        "d51f7ee41ebdd5252b9a4410e297b306": {
+            "text": "Si vous souhaitez afficher les valeurs plutôt que les titres, remplacez « title » par « value » dans les exemples ci-dessus."
+        }
+    }
+}

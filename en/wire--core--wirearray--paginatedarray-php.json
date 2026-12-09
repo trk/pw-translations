@@ -1,0 +1,16 @@
+{
+    "file": "wire/core/WireArray/PaginatedArray.php",
+    "textdomain": "wire--core--wirearray--paginatedarray-php",
+    "translations": {
+        "9ba73921e3eb58143371ff868562b59f": {
+            "text": "%1$s %2$d of %3$d",
+            "line": 294,
+            "comment": "Page quantity, i.e. Page 1 of 3"
+        },
+        "106e55fc426540f24a21c0890ae046a7": {
+            "text": "%1$s %2$d to %3$d of %4$d",
+            "line": 303,
+            "comment": "Pagination item quantity, i.e. Items 1 to 10 of 50"
+        }
+    }
+}

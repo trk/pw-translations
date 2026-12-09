@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/PageRender.module",
+    "textdomain": "wire--modules--pagerender-module",
+    "translations": {
+        "3a160df105e3d9d54575466354bdd312": {
+            "text": "Seitenrendering"
+        },
+        "d2c5ea4202c4c692852b7e10fbceabd3": {
+            "text": "Fügt Seiten eine Render-Methode hinzu und speichert die Seitenausgabe im Zwischenspeicher."
+        },
+        "22a38306ce7556a0a5eeebca65cd9b58": {
+            "text": "Seitenzwischenspeicher für die gesamte Website abgelaufen"
+        },
+        "af4137a5254dfe8654d87ff05286b80e": {
+            "text": "Zwischenspeicher-Datei geleert:"
+        },
+        "f3fbe32b9b2f8a4b6b3eecc5084e999c": {
+            "text": "Zwischenspeicher-Datei für %d Seite(n) geleert"
+        },
+        "403c89515b16b3417cd2e426612b4a53": {
+            "text": "%d Zwischenspeicher-Dateien für %d Seiten geleert"
+        },
+        "0c22fad509c478c3442a310a7a2b2c52": {
+            "text": "Festplatten-Zwischenspeicher für das Seitenrendering leeren?"
+        },
+        "b4999a543edcfefc8c56ed6eafdcb98f": {
+            "text": "Derzeit sind %d Seiten in %s zwischengespeichert"
+        }
+    }
+}

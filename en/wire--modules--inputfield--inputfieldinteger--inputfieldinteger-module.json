@@ -1,0 +1,77 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldInteger/InputfieldInteger.module",
+    "textdomain": "wire--modules--inputfield--inputfieldinteger--inputfieldinteger-module",
+    "translations": {
+        "a0faef0851b4294c06f2b94bb1cb2044": {
+            "text": "Integer",
+            "line": 24,
+            "comment": "Module Title"
+        },
+        "15b920388c8c88882ae50ac7e68a52ad": {
+            "text": "Integer (positive or negative)",
+            "line": 25,
+            "comment": "Module Summary"
+        },
+        "100b8cad7cf2a56f6df78f171f97a1ec": {
+            "text": "any",
+            "line": 190,
+            "comment": "referring to “any” minimum or maximum number"
+        },
+        "004d36e4fa95eec8357b066aa20e9d8d": {
+            "text": "Specified value %3$s removed because it is out of bounds (min=%1$s, max=%2$s)",
+            "line": 193
+        },
+        "ddf1608e4f7def4fd584f806267255d4": {
+            "text": "Numeric Input Type",
+            "line": 231
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text",
+            "line": 232
+        },
+        "edb082a8145b0705db7f2b843ed57471": {
+            "text": "Number (HTML5)",
+            "line": 233
+        },
+        "339f8a8a3ec4255e3982690df6c764fc": {
+            "text": "Choosing the \"Number\" type enables some additional client-side validation in browsers that support it.",
+            "line": 235
+        },
+        "bf23ca4feca536a9667209e45869c2f1": {
+            "text": "Input Size",
+            "line": 242
+        },
+        "320e94493eb997536f4ec1eb75a61c38": {
+            "text": "Specify the size attribute for the input, or specify 0 for full width.",
+            "line": 243
+        },
+        "08adfc4e3f75347c88b665609425d43a": {
+            "text": "The default value is %d.",
+            "line": 244
+        },
+        "702a538a7348a9e52b08913558867f70": {
+            "text": "Minimum Value",
+            "line": 255
+        },
+        "e9aac774de6f4b2d481938ff2403e5a8": {
+            "text": "The minimum allowed value for this field. Leave blank to ignore.",
+            "line": 256
+        },
+        "48b0ece3cdd23c3605c8d7ee617c43ca": {
+            "text": "Maximum Value",
+            "line": 264
+        },
+        "41f052267baa5d7342df9bad1b957733": {
+            "text": "The maximum allowed value for this field. Leave blank to ignore.",
+            "line": 265
+        },
+        "3a5dcb943d6bc607c6b2658350526bc5": {
+            "text": "Initial value",
+            "line": 274
+        },
+        "6b2dbf9c383cf3fcf4cc27147020c3b5": {
+            "text": "Initial assigned value.",
+            "line": 275
+        }
+    }
+}

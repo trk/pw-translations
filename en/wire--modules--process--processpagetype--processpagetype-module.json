@@ -1,0 +1,41 @@
+{
+    "file": "wire/modules/Process/ProcessPageType/ProcessPageType.module",
+    "textdomain": "wire--modules--process--processpagetype--processpagetype-module",
+    "translations": {
+        "6a5b847af3d97df722040debdbccfbed": {
+            "text": "Page Type",
+            "line": 26,
+            "comment": "getModuleInfo title"
+        },
+        "3d10fda1b8b9895bade8da5233636cbf": {
+            "text": "List, Edit and Add pages of a specific type",
+            "line": 28,
+            "comment": "getModuleInfo summary"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 79
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 581,
+            "comment": "Label for 'name' field"
+        },
+        "9f8f70e6d54311627f02da284603db7a": {
+            "text": "No items to display yet.",
+            "line": 639
+        },
+        "89872ab3eb9af52f34b4dd82077758fc": {
+            "text": "Filter by Template",
+            "line": 704
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Show All",
+            "line": 705
+        },
+        "bce455aa81509f2a4dbb9acb3581a0be": {
+            "text": "What fields should be displayed in the page listing?",
+            "line": 747
+        }
+    }
+}

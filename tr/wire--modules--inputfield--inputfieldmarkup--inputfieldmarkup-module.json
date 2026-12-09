@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldMarkup/InputfieldMarkup.module",
+    "textdomain": "wire--modules--inputfield--inputfieldmarkup--inputfieldmarkup-module",
+    "translations": {
+        "e51e08a727173e8719e480316459991e": {
+            "text": "İşaretleme (HTML Çıktısı)"
+        },
+        "29513c0a079504b7b1ba10953d7270ac": {
+            "text": "Herhangi bir HTML işaretlemesini ve isteğe bağlı alt girdi alanlarını barındırır"
+        },
+        "2ea61fab9633ba2efc3af0e85f8859f9": {
+            "text": "İşaretleme Metni (HTML)"
+        },
+        "82829c5912f395b029a87c565359835c": {
+            "text": "Metin Biçimlendiriciler"
+        },
+        "7b332ecb7817aa0e0d772e9220b5eae9": {
+            "text": "İşaretleme metninizin biçimini veya uygulanmasını istediğiniz biçimlendiricileri, uygulanacakları sırayla seçin."
+        },
+        "0a803ca330899c7b7eb07d290ebbb5e8": {
+            "text": "İşaretleme metniniz düz HTML ise herhangi bir Metin Biçimlendirici seçmek istemeyebilirsiniz."
+        }
+    }
+}

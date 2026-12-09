@@ -1,0 +1,84 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePageTable/FieldtypePageTable.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module",
+    "translations": {
+        "56d29e2358c489ca2ba085412d22b543": {
+            "text": "Eine oder mehrere Vorlagen für Elemente auswählen"
+        },
+        "23eb7651d596fbeec11e64a6c67925d9": {
+            "text": "Dies sind die Vorlagen, die von den über dieses Feld verwalteten Seiten verwendet werden. Gegebenenfalls empfiehlt es sich, eine eigene Vorlage speziell für die Anforderungen dieses Feldes zu erstellen."
+        },
+        "cc338cc1f9035c657183288e8a8679c4": {
+            "text": "Bitte klicken Sie nach der Auswahl einer Vorlage auf „Speichern“, damit die übrigen Einstellungen auf dem Tab „Eingabe“ passenden Kontext anzeigen."
+        },
+        "280bdbf9e514764e2b558c5a45b03ba3": {
+            "text": "Übergeordnete Seite für Elemente auswählen"
+        },
+        "0aa782b2995bb478abdc16ebbb4a3e12": {
+            "text": "Alle über dieses Feld erstellten und verwalteten Elemente befinden sich unterhalb der hier ausgewählten übergeordneten Seite."
+        },
+        "5243227b5f4a58e7cc1be6b30f4bbce8": {
+            "text": "Wenn keine übergeordnete Seite ausgewählt ist, werden die Elemente als Unterseiten der aktuell bearbeiteten Seite angelegt."
+        },
+        "7a25f2fb1df8b415ae376a1bc744ddc1": {
+            "text": "Seitenverhalten"
+        },
+        "f80a4ad87fee7c9fdc19b7769495fdb5": {
+            "text": "Nichts"
+        },
+        "4cfd1fcdeecdd1e6acb46393d787316c": {
+            "text": "In den Papierkorb verschieben"
+        },
+        "6ac9a034dc3a8b4cf5a3902d2b7755d4": {
+            "text": "Löschen"
+        },
+        "eb2f5e1930872f2aed78a2ffca4af260": {
+            "text": "Veröffentlichung aufheben"
+        },
+        "8840e48a3c2b71738f5a52d5ae1e084f": {
+            "text": "Verstecken"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Löschen"
+        },
+        "88ab1471027561ff02fc8cfbd073ebc2": {
+            "text": "Was soll mit den Elementen von „%s“ geschehen, wenn die Seite, die sie enthält, endgültig gelöscht wird?"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "In den Papierkorb"
+        },
+        "bdea0eb389c61e57930d661c74b21423": {
+            "text": "Was soll mit den Elementen von „%s“ geschehen, wenn die Seite, die sie enthält, in den Papierkorb verschoben wird?"
+        },
+        "181e9a13059454fb2212f1bf10f394ac": {
+            "text": "Veröffentlichung aufheben"
+        },
+        "22b094a7d09fdb1839dbfe384a0f4fac": {
+            "text": "Was soll mit den Elementen von „%s“ geschehen, wenn die Veröffentlichung der Seite, die sie enthält, aufgehoben wird?"
+        },
+        "113931420c7a2560f63fcd9af198df3f": {
+            "text": "Sortierfelder"
+        },
+        "b72b1e7470d1bbec8cb9ae2eb8843131": {
+            "text": "Geben Sie den Feldnamen an, nach dem Ihre Tabelle sortiert werden soll. Für eine absteigende Sortierung stellen Sie dem Feldnamen ein Minuszeichen voran, z. B. „-date“ statt „date“."
+        },
+        "bad3d943c1f7443d2205de6edd995d6e": {
+            "text": "Sie können mehrere Sortierfelder angeben, indem Sie diese jeweils durch ein Komma trennen, z. B. „last_name, first_name, -birthday“."
+        },
+        "8198f788c0d53d819605c0dcdfdfe413": {
+            "text": "Lassen Sie dieses Feld leer für manuelle Sortierung per Drag-and-Drop (Standard)."
+        },
+        "45d73190974ac3630e646d1171fc39ed": {
+            "text": "Mitgeladene Felder"
+        },
+        "add6aa65011565f0ae1ae3cc01b4841c": {
+            "text": "Geben Sie die Namen der Felder an, die zusammen mit den Elementen geladen werden sollen, getrennt durch Kommas, z. B. „summary, date“."
+        },
+        "1cf699ef3a54f8f4c12842d712379426": {
+            "text": "Dadurch wird beim Durchlaufen und Auslesen der Elemente eine zusätzliche Datenbankabfrage pro Element für jedes dieser Felder vermieden."
+        },
+        "610d5ab39c987ccd3390df5a61a41912": {
+            "text": "Sortierfelder werden immer zusammen mit den Elementen geladen, ebenso Felder mit aktivierter Option „Automatisch laden“."
+        }
+    }
+}

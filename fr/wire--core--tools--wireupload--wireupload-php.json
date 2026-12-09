@@ -1,0 +1,45 @@
+{
+    "file": "wire/core/Tools/WireUpload/WireUpload.php",
+    "textdomain": "wire--core--tools--wireupload--wireupload-php",
+    "translations": {
+        "c4d20a850d6031b61534f75058ae320d": {
+            "text": "Téléversement réussi"
+        },
+        "827ac42f1bc60fab16ae517ddb410e31": {
+            "text": "Le fichier téléversé dépasse la directive upload_max_filesize dans php.ini."
+        },
+        "8d9086cb60c50b568ba57e0951dc4025": {
+            "text": "Le fichier téléversé dépasse la directive MAX_FILE_SIZE spécifiée dans le formulaire HTML."
+        },
+        "4f12b222c9659d62afa795987259933f": {
+            "text": "Le fichier n'a été que partiellement téléversé."
+        },
+        "8c9067e52e4440d8a20e74fdc745b0c6": {
+            "text": "Aucun fichier n'a été téléversé."
+        },
+        "7623dae1dc1a0906e7062e209e36cbdb": {
+            "text": "Dossier temporaire manquant."
+        },
+        "93252348cf3a42ca5e38b70d5f866d33": {
+            "text": "Échec de l'écriture du fichier sur le disque."
+        },
+        "361e040fc0355a657b76e6727118e6e9": {
+            "text": "Téléversement du fichier arrêté par une extension."
+        },
+        "b896cdc3267a288d8a0082126a91cb06": {
+            "text": "Limite maximale de téléversement de fichiers atteinte"
+        },
+        "3317b878f497a7508ea5c2a02cdf8000": {
+            "text": "Extension de fichier non valide, veuillez utiliser l'une des suivantes :"
+        },
+        "1cd97c3760708f05e24ee5eb7e6034ce": {
+            "text": "Dépasse la taille maximale de fichier autorisée"
+        },
+        "eed87c4e1eba86a6cf5b5024572c3dd5": {
+            "text": "Le contenu du fichier ne correspond pas à son extension"
+        },
+        "acb6c0f25cc888a8d4e3cdc1dc2c247b": {
+            "text": "Aucun fichier trouvé dans l'archive ZIP"
+        }
+    }
+}

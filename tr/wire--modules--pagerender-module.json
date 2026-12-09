@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/PageRender.module",
+    "textdomain": "wire--modules--pagerender-module",
+    "translations": {
+        "3a160df105e3d9d54575466354bdd312": {
+            "text": "Sayfa Oluşturma"
+        },
+        "d2c5ea4202c4c692852b7e10fbceabd3": {
+            "text": "Page sınıfına bir render metodu ekler ve sayfa çıktısını önbelleğe alır."
+        },
+        "22a38306ce7556a0a5eeebca65cd9b58": {
+            "text": "Tüm site için sayfa önbelleğinin süresi doldu"
+        },
+        "af4137a5254dfe8654d87ff05286b80e": {
+            "text": "Önbellek dosyası temizlendi:"
+        },
+        "f3fbe32b9b2f8a4b6b3eecc5084e999c": {
+            "text": "%d sayfa için önbellek dosyası temizlendi"
+        },
+        "403c89515b16b3417cd2e426612b4a53": {
+            "text": "%2$d sayfa için %1$d önbellek dosyası temizlendi"
+        },
+        "0c22fad509c478c3442a310a7a2b2c52": {
+            "text": "Sayfa Oluşturma Disk Önbelleği temizlensin mi?"
+        },
+        "b4999a543edcfefc8c56ed6eafdcb98f": {
+            "text": "Şu anda %2$s konumunda önbelleğe alınmış %1$d sayfa bulunuyor"
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/PageRender.module",
+    "textdomain": "wire--modules--pagerender-module",
+    "translations": {
+        "3a160df105e3d9d54575466354bdd312": {
+            "text": "Renderizado de página"
+        },
+        "d2c5ea4202c4c692852b7e10fbceabd3": {
+            "text": "Añade un método de renderizado a Página y almacena en caché la salida de la página."
+        },
+        "22a38306ce7556a0a5eeebca65cd9b58": {
+            "text": "Caché de páginas expirada para todo el sitio"
+        },
+        "af4137a5254dfe8654d87ff05286b80e": {
+            "text": "Archivo de caché eliminado:"
+        },
+        "f3fbe32b9b2f8a4b6b3eecc5084e999c": {
+            "text": "Archivo de caché eliminado para %d página(s)"
+        },
+        "403c89515b16b3417cd2e426612b4a53": {
+            "text": "Se eliminaron %d archivos de caché para %d páginas"
+        },
+        "0c22fad509c478c3442a310a7a2b2c52": {
+            "text": "¿Vaciar la caché en disco de Renderizado de página?"
+        },
+        "b4999a543edcfefc8c56ed6eafdcb98f": {
+            "text": "Actualmente hay %d páginas en caché en %s"
+        }
+    }
+}

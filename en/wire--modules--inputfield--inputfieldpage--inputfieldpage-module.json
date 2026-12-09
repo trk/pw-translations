@@ -1,0 +1,305 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPage/InputfieldPage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpage--inputfieldpage-module",
+    "translations": {
+        "4349c31cba02549f2043d69b9eb0d66e": {
+            "text": "(unpublished)",
+            "line": 660
+        },
+        "db62b7d9ccb858fb53481683f5d1d813": {
+            "text": "This field needs to be configured before it can be used.",
+            "line": 846
+        },
+        "6dc3e540b29f68e1eaf558b6a2edd476": {
+            "text": "Enter the titles of the items you want to add, one per line. They will be created and added to your selection when you save the page.",
+            "line": 947
+        },
+        "b82b34c94588fc88ca4a6b18f5e18aef": {
+            "text": "Enter the title of the item you want to add. It will become selected when you save the page.",
+            "line": 951
+        },
+        "e3cada644043c81e6ff21250f2e53f3a": {
+            "text": "New pages will be added to %s",
+            "line": 955
+        },
+        "49e5878c7a1901b0a9baae9e0c774150": {
+            "text": "Create New",
+            "line": 956
+        },
+        "5e1daea70649e788db6ead8cd50f791d": {
+            "text": "Unpublished page %1$s is not allowed in field \"%2$s\"",
+            "line": 1077
+        },
+        "1f6147d9cbae7fa8c3e213824bce6405": {
+            "text": "To allow unpublished pages, edit the “%s” field and see the setting on the “Details” tab.",
+            "line": 1079
+        },
+        "f0670991d41b78617ca7810b7ce334b9": {
+            "text": "Added page %s",
+            "line": 1200
+        },
+        "29b43e0c70cb336d03f04f3f06a8789d": {
+            "text": "Error adding page \"%s\"",
+            "line": 1208
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Example:",
+            "line": 1256
+        },
+        "6f8d1b93e4aad53511c85e29ed36b3d0": {
+            "text": "(default)",
+            "line": 1257
+        },
+        "309980b76124ca15c19a948edcd2b820": {
+            "text": "Selectable pages",
+            "line": 1264
+        },
+        "e50655dbc7c36d40e2cf238aae3bf9c8": {
+            "text": "Use at least one of the options below to determine which pages will be selectable with this field.",
+            "line": 1266
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Parent",
+            "line": 1273
+        },
+        "5b0591013bf2cac5ee96f90e31a5b2e9": {
+            "text": "Select the parent of the pages that are selectable.",
+            "line": 1275
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Template",
+            "line": 1284
+        },
+        "e633bd1a014a2d5f6beee84c20440cb4": {
+            "text": "Select the template of the pages that are selectable. May be used instead of, or in addition to, the parent above.",
+            "line": 1285,
+            "comment": "Description for Template of selectable pages"
+        },
+        "38c3a6e66709a7bfc48e7450e726a9b5": {
+            "text": "Additional templates",
+            "line": 1302
+        },
+        "24ae2cf02f858ca0ae6dd168fe28add8": {
+            "text": "If you need additional templates for selectable pages, select them here.",
+            "line": 1303
+        },
+        "1bffba8c823b325ac5713f424da43182": {
+            "text": "This may not be supported by all input types.",
+            "line": 1304
+        },
+        "cdce55320d6f3ed4e6ac6f952d43903d": {
+            "text": "While this overrides parent and template selections above, those selections (if present) are still used for validation.",
+            "line": 1317,
+            "comment": "Additional notes"
+        },
+        "83309c97a345b4921da94ff53e86da68": {
+            "text": "Add one or more fields below to create a query that finds the pages you want to make selectable.",
+            "line": 1321
+        },
+        "46ccc95f9f53fc892accee255689f495": {
+            "text": "This creates a selector that finds pages at runtime. If you prefer to enter this manually, use the “Selector string” option below instead.",
+            "line": 1322
+        },
+        "533e8044020cfac547586cacca582fca": {
+            "text": "Custom find",
+            "line": 1325
+        },
+        "709109a0ca7566a6bfae0f6145c8c613": {
+            "text": "Add field to query",
+            "line": 1329
+        },
+        "5742607846ab8e8f502a078e624a2f24": {
+            "text": "Selector string",
+            "line": 1340
+        },
+        "14d274b0d81592a035d1fb04ee031fb6": {
+            "text": "If you want to find selectable pages using a ProcessWire selector, enter the selector string to find the selectable pages. This selector will be passed to a `$pages->find(\"your selector\");` call.",
+            "line": 1342,
+            "comment": "Description for Custom selector to find selectable pages"
+        },
+        "1920ec4f46fd3f4962d351c84f69cf7e": {
+            "text": "parent=/products/, template=product, sort=name",
+            "line": 1344,
+            "comment": "Example of Custom selector to find selectable pages"
+        },
+        "d0188d35124b9f7887cc0d158da64328": {
+            "text": "If you want to find selectable pages using a PHP code snippet rather than selecting a parent page or template (above) then enter the code to find the selectable pages. This statement has access to the $page and $pages API variables, where $page refers to the page being edited.",
+            "line": 1356,
+            "comment": "Description for Custom PHP to find selectable pages 1"
+        },
+        "e8764466585c7e1a106fd67e89ce91c6": {
+            "text": "The snippet should return either a PageArray, Page or NULL. If it returns a Page, children of that Page are used as selectable pages. Using this is optional, and if used, it overrides the parent/template/selector fields above.",
+            "line": 1357,
+            "comment": "Description for Custom PHP to find selectable pages 2"
+        },
+        "a9e792488572b1b5316720df20682ad3": {
+            "text": "NOTE: Not compatible with PageListSelect or Autocomplete input field types.",
+            "line": 1359,
+            "comment": "Description for Custom PHP to find selectable pages 3"
+        },
+        "b329c0bc717cd35d04a9362fc0d778c2": {
+            "text": "return $page->parent->parent->children(\"name=locations\")->first()->children();",
+            "line": 1360,
+            "comment": "Example of Custom PHP code to find selectable pages"
+        },
+        "c53eb6ef357cebe320e9c359e7adfaeb": {
+            "text": "Add the following hook to a %s file and modify per your needs. The hook should find and return selectable pages in a PageArray.",
+            "line": 1370
+        },
+        "06d1dad5791272bfde6c76b87289a62b": {
+            "text": "If you need to know the page being edited, it is accessible from: %s",
+            "line": 1379
+        },
+        "89ba456c93408d4bc5888a8e960dbb79": {
+            "text": "Custom PHP code",
+            "line": 1383
+        },
+        "d8f9928df4675d892629c754932fad80": {
+            "text": "Label field",
+            "line": 1393
+        },
+        "e5c1791ec6a73eed5d8a7002e2799470": {
+            "text": "Select the page field that you want to be used in generating the labels for each selectable page.",
+            "line": 1396,
+            "comment": "Description for Label Field"
+        },
+        "a0cb77306b6f4e96a00cdc5a0c128166": {
+            "text": "Select \"Custom format\" if you want to specify multiple fields, or other fields you do not see above.",
+            "line": 1397
+        },
+        "282acaaa24f42bb779ccb235bfc37491": {
+            "text": "Custom format (multiple fields)' . ' ...",
+            "line": 1398
+        },
+        "ccfbd07eab619923148d98d09c91e15e": {
+            "text": "Custom page label format",
+            "line": 1433
+        },
+        "ebebc537c9c3117a5e2304be412d83f3": {
+            "text": "Specify one or more field names surrounded by curly {brackets} along with any additional characters, spacing or punctuation.",
+            "line": 1434,
+            "comment": "Description for custom page label format"
+        },
+        "190dcbcb68a0545eb0e38c4eca2961e0": {
+            "text": "Example: {parent.title} - {title}, {date}",
+            "line": 1435
+        },
+        "881b1a7b97bc4d70099cc59a53e8a8e5": {
+            "text": "Input field type",
+            "line": 1448
+        },
+        "9eeb68b4b7e0c3608f3014ad177b15fb": {
+            "text": "The type of input field (Inputfield module) that will be used to select page(s) for this field.",
+            "line": 1449
+        },
+        "215c501706b9ef0657264f0cb931dbd3": {
+            "text": "Select one that is consistent with your “Value type” selection on the “Details” tab for single or multiple-page selection.",
+            "line": 1451
+        },
+        "081b70a0b1eb9e48918ebc5d3c8afc6b": {
+            "text": "After selecting an input field type and saving changes, please note that additional configuration options specific to your selection may appear directly below this.",
+            "line": 1453
+        },
+        "1df666749c8b91ac260ac68b3a1dfeb3": {
+            "text": "Multiple page selection",
+            "line": 1461
+        },
+        "c051cff56b1d25c941ba4268f2c9c8b1": {
+            "text": "Single page selection",
+            "line": 1462
+        },
+        "23aec26e2b521c0e5f1061b3d04983a5": {
+            "text": "sortable",
+            "line": 1464
+        },
+        "4475920d50a2c224b86ebf6e79d38dc7": {
+            "text": "Value type",
+            "line": 1472
+        },
+        "2486017626b5debfccb828303675e52c": {
+            "text": "PageArray",
+            "line": 1474
+        },
+        "0b139983f1e4b0d9c4674e0aa1f965a1": {
+            "text": "(works for all cases but required for multiple selection)",
+            "line": 1475
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Page",
+            "line": 1478
+        },
+        "88bf31e0ab1be50432ec67a96ce41787": {
+            "text": "(optional for single page selection)",
+            "line": 1479
+        },
+        "8f23ded99b5882bf55f3aa4154cf10df": {
+            "text": "Regarding “Page List” input types",
+            "line": 1489
+        },
+        "bbc8c6c107d8cf7e49310723820e8052": {
+            "text": "You have selected an input type that has specific requirements.",
+            "line": 1493
+        },
+        "d45d37464c307f05fe480979c03fd99b": {
+            "text": "Specify only the “Parent” option below when configuring “Selectable pages”.",
+            "line": 1494
+        },
+        "a8e65bab8badd05312e21a13bc8aacf1": {
+            "text": "Note that the parent you specify implies the root of the tree of selectable pages.",
+            "line": 1495
+        },
+        "d89af7d091962a34d3d666a54148e1f9": {
+            "text": "If you want to make everything selectable, then specify nothing.",
+            "line": 1496
+        },
+        "8332fcbd80839cdcc617bee49529ad1e": {
+            "text": "Allow new pages to be created from field?",
+            "line": 1505
+        },
+        "20463a1675fc256b438538124524746a": {
+            "text": "If checked, an option to add new page(s) will also be present if the indicated requirements are met.",
+            "line": 1506
+        },
+        "6bd4cf6cf4401b1a39b1fcdd57bd4c68": {
+            "text": "1. Both a parent and template must be specified in the “Selectable pages” section above.",
+            "line": 1508
+        },
+        "65a208c6491dac4a6fb17f7a62f76658": {
+            "text": "2. The editing user must have access to create/publish these pages.",
+            "line": 1509
+        },
+        "8379c940f14c74babf288df5cec8a408": {
+            "text": "3. The “label field” must be set to “title (default)”.",
+            "line": 1510
+        },
+        "89f32c3a56b097c4da3f220687f2cad5": {
+            "text": "Settings specific to “%s”",
+            "line": 1546
+        },
+        "7fb6e70727f6b07ea424669253e74232": {
+            "text": "(single)",
+            "line": 1600
+        },
+        "1651eb20984eda71f6911614e46ffe1e": {
+            "text": "Single page:",
+            "line": 1622
+        },
+        "c15f44ca7101ca011408b0f9075c7be3": {
+            "text": "Multiple pages:",
+            "line": 1623
+        },
+        "d07c3ac5745e32c1ea6d73b65518d52b": {
+            "text": "Multiple sortable pages:",
+            "line": 1624
+        },
+        "d9a5927aa49f1a766a15e692b69c1c91": {
+            "text": "Inputfield modules available for page selection",
+            "line": 1670
+        },
+        "d5a1e1e864827e2bbb99d144e30359de": {
+            "text": "Select the Inputfield modules that may be used for page selection. These should generally be Inputfields that allow you to select one or more options.",
+            "line": 1671,
+            "comment": "Description"
+        }
+    }
+}

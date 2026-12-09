@@ -1,0 +1,99 @@
+{
+    "file": "wire/modules/Process/ProcessRole/ProcessRole.module",
+    "textdomain": "wire--modules--process--processrole--processrole-module",
+    "translations": {
+        "a5cd3ed116608dac017f14c046ea56bf": {
+            "text": "Roller"
+        },
+        "e5e77ccf470959bc6be60127730908b5": {
+            "text": "Kullanıcı rollerini ve hangi izinlerin bağlı olduğunu yönetin"
+        },
+        "73a0430d4108945b73c1d27c8d048339": {
+            "text": "Bu rol hangi tür sayfaları görüntüleyebilir?"
+        },
+        "1c572404150327a35e463b4638740073": {
+            "text": "Bu rol hangi tür sayfaları düzenleyebilir?"
+        },
+        "b2295468aae810dba114aeafc6affecc": {
+            "text": "Bu rol hangi tür sayfalara alt sayfa ekleyebilir?"
+        },
+        "a94285c99473e5cb477bfebd41f5b479": {
+            "text": "Bu rol hangi tür sayfaları oluşturabilir?"
+        },
+        "2121718f2638e1afe762097a7981ea3c": {
+            "text": "{permission} iznini yalnızca belirli şablonlara eklemek istiyorsanız eklemek istediğiniz şablonlar için aşağıdaki kutuları işaretleyin ve {permission} iznini işaretsiz bırakın."
+        },
+        "308b65bff5801587885912db1a2aacdf": {
+            "text": "{permission} izni işaretli olduğundan bu rolün düzenleyebildiği tüm şablonlar için geçerlidir. {permission} iznini belirli şablonlardan geri almak için aşağıdaki kutuları işaretleyin. Bu izni yalnızca belirli şablonlara eklemek için önce {permission} izninin işaretini kaldırın."
+        },
+        "0cb74f3f98993beb92d1fa5e9dbdeb64": {
+            "text": "Yukarıda işaretlenen her şablon için rolün ayrıca page-edit iznine sahip olması gerektiğini unutmayın."
+        },
+        "46e843d341c23fcc923e4057f2011f5e": {
+            "text": "Şablona göre atanabilen izinlerin çoğu, kullanıcının ilgili şablon için page-edit iznine de sahip olmasını gerektirir. İhtiyaç duyduğunuz bir şablon listede yoksa önce o şablon için erişim denetimini etkinleştirmelisiniz (bir şablonu düzenlerken “Erişim” sekmesine bakın)."
+        },
+        "bd6e3218368542ea8b8ec79e212960c3": {
+            "text": "Diğer izinlerin çoğunun aksine, bir şablonda page-edit iznine sahip olmak bu izin için ön koşul değildir."
+        },
+        "2c32a8fe6caf47e8f89b0929211639df": {
+            "text": "Yıldız işareti (*) bulunan şablonlar, farklı bir erişim denetimli şablon kullanan bir sayfa tarafından geçersiz kılınmadığı sürece, düzenlemeyle ilgili izinlerin alt sayfalara ve sayfa ağacı boyunca miras alınacağı şekilde yapılandırılmıştır."
+        },
+        "1900cd4f8e202940060d2129a70df995": {
+            "text": "Bu izin ayrıca, farklı bir erişim denetimli şablon kullanan bir sayfa tarafından geçersiz kılınmadığı sürece alt sayfalara ve sayfa ağacı boyunca miras alınır."
+        },
+        "10928cc0ee4f4ca5cd54b8f7d90fe439": {
+            "text": "Not: Süper kullanıcı rolü her zaman tüm izinlere sahip olduğundan izinler alanı gösterilmez."
+        },
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "İzinler"
+        },
+        "e0c8b59640bc35bac606431203d2d9b0": {
+            "text": "Bu izinlerin ayrıntılı açıklamaları için lütfen [izinler başvuru kılavuzuna](%s) bakın."
+        },
+        "e92cdb67062c4b4fa95179b9130677a9": {
+            "text": "Ad|Açıklama| "
+        },
+        "dc3abfaff3190368a09f01d6589eeeea": {
+            "text": "Şablonu kullanan sayfalara alt sayfa ekle"
+        },
+        "9c281188158fc34cf5afc9d2820a761c": {
+            "text": "Şablonu kullanarak sayfa oluştur"
+        },
+        "bdeb3e0cbe3d8f44757a86e8da219abc": {
+            "text": "Bu izin yalnızca şablona göre atanabilir."
+        },
+        "9bfb6e6af6e6793bfa9387e728187c87": {
+            "text": "(zorunlu)"
+        },
+        "3cac60e98937c01a72ef6e6cfe66f90f": {
+            "text": "Bu izin tüm roller için zorunludur."
+        },
+        "1def073965e264ae40ae1d9877290fd3": {
+            "text": "düzenlenebilir tüm şablonlar için geçerlidir"
+        },
+        "26c77f67debae46ee5b0a12626817076": {
+            "text": "%1$s izni %2$s şablonu tarafından eklendi, düzenlemek için tıklayın"
+        },
+        "37ef521112472af77d381e834922a7af": {
+            "text": "%1$s izni %2$s şablonu tarafından geri alındı, düzenlemek için tıklayın"
+        },
+        "1754bfdd544e98486c2ed46753ca8edd": {
+            "text": "Bu kutuyu işaretlemek izni düzenlenebilir tüm şablonlar için ekler; ancak bu izin halihazırda bir veya daha fazla şablon tarafından ayrı olarak uygulanmaktadır. Düzeni korumak adına tümü için etkinleştirmeden önce izni ilgili şablonlardan kaldırmanızı öneririz. Şimdi etkinleştirmek istediğinizden emin misiniz?"
+        },
+        "596d1c90537af3c3c588dceedde6bf03": {
+            "text": "(ziyaretçi rolünden miras alındığı için zorunlu)"
+        },
+        "76ea2cfb7138b9f6db1ca5385ffd6bec": {
+            "text": "Ekle: %s"
+        },
+        "484a603504d7ed70ae95310674989236": {
+            "text": "Geri al: %s"
+        },
+        "862ca20a14a289ffa53aa7b458c0f288": {
+            "text": "Şablona göre izin ayarlarını açmak/kapatmak için tıklayın"
+        },
+        "4106d43df925487225450293085f8bad": {
+            "text": "“%2$s” şablonu için “%1$s” iznine izin verilmiyor (“%3$s” izni gereklidir)"
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Session/SessionLoginThrottle/SessionLoginThrottle.module",
+    "textdomain": "wire--modules--session--sessionloginthrottle--sessionloginthrottle-module",
+    "translations": {
+        "1e1e8e326d1d9a6a539b91fbe60a702a": {
+            "text": "No se intentó el inicio de sesión debido a un desbordamiento."
+        },
+        "87f1eff9c1a8afd8f0ecee1583f88ab2": {
+            "text": "Espere al menos %d segundos antes de intentar otro inicio de sesión."
+        },
+        "2a5391490b60fb767804efa36b94d79c": {
+            "text": "¿Limitar por dirección IP?"
+        },
+        "8d6451e8c8b2f9d07c6a9701e270025a": {
+            "text": "De forma predeterminada, la limitación solo se aplicará por nombre de usuario. Si marca esta casilla, también se aplicará por dirección IP. Se recomienda activar esta opción si sus usuarios no acceden desde una dirección IP compartida."
+        },
+        "55c8511d5d205cbddcbc743e49a39100": {
+            "text": "Número de segundos que el usuario debe esperar tras un intento de inicio de sesión fallido"
+        },
+        "42fc6578b1d8c5ab930e827eb9f10a27": {
+            "text": "Este número se multiplica por la cantidad de intentos fallidos, por lo que cada intento fallido aumenta el tiempo de espera de forma lineal. Por lo tanto, tenga cuidado de no establecer un valor demasiado alto."
+        },
+        "9e72aded18bb6821af87ef367e7e002e": {
+            "text": "Número máximo de segundos que un usuario tendrá que esperar antes de intentar otro inicio de sesión"
+        },
+        "6a2cd9d9b7507e5d972cca6591440828": {
+            "text": "Dado que el tiempo de espera aumenta linealmente en cada intento, esto establece un límite máximo para dicho tiempo. Debe dejar este valor en un número bastante alto."
+        },
+        "ed6ad8c8924b2e836590cad9cc6c9328": {
+            "text": "60=1 minuto, 300=5 minutos, 600=10 minutos, 3600=1 hora, 86400=1 día"
+        },
+        "8d20dfe684273bce0c81cab1de853cc9": {
+            "text": "¿Guardar en el archivo de registro cuando se bloquee un nombre o una IP?"
+        }
+    }
+}

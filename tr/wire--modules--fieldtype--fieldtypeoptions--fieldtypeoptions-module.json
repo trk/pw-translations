@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/FieldtypeOptions.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--fieldtypeoptions-module",
+    "translations": {
+        "33568d5ff03072672cce95681df20964": {
+            "text": "Seçim Seçenekleri"
+        },
+        "440494bea619acd17c0a19326d9030fd": {
+            "text": "Tekli ve çoklu seçim seçeneklerini saklayan alan."
+        },
+        "69b3176dd209b9a908446d55ceb0cfd2": {
+            "text": "Değer her zaman zorunlu olmadığından yapılandırılmış ön seçim doldurulmadı. Lütfen bu alan yapılandırmasını düzeltin."
+        },
+        "b78a3223503896721cca1303f776159b": {
+            "text": "Başlık"
+        },
+        "d88cb87988c18a5b8e9652d49d857d4c": {
+            "text": "Değer metni"
+        },
+        "aee44a384657fe502a5b91c94fbc7713": {
+            "text": "Seçeneklerin içe aktarılması henüz uygulanmamıştır. Bununla birlikte, doğrudan alan düzenleme ekranından kopyala/yapıştır yöntemiyle bir siteden diğerine kolayca aktarılabilir."
+        },
+        "aa4c3e66841030399406dbc07e179a86": {
+            "text": "Tek seçenek:"
+        },
+        "490c0cb936421cca0433ef4af53158c1": {
+            "text": "Çoklu seçenek:"
+        },
+        "446be6c9a3b09c4af5a9f6a8d70fb186": {
+            "text": "Sıralanabilir çoklu seçenek:"
+        }
+    }
+}

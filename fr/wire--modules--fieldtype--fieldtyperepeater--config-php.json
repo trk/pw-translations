@@ -1,0 +1,243 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "Le champ répétable « %s » possède un paramètre de dépendance « requis uniquement si », ce qui n'est pas pris en charge dans les champs répétables."
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Veuillez ajouter des champs à ce champ répétable depuis l'onglet « Détails »."
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Champs du champ répétable"
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Définissez les champs utilisés par ce champ répétable. Vous pouvez également réorganiser les champs par glisser-déposer."
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Ajouter un champ"
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Libellés des éléments du champ répétable"
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Saisissez le nom du champ à utiliser pour les libellés des éléments dans l'éditeur de page, ou laissez vide pour une génération automatique."
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "Pour utiliser plusieurs champs ou définir votre propre chaîne de formatage, placez les noms de champs entre {accolades}."
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "Pour inclure un numéro d'index dans chaque libellé, ajoutez « #n » dans votre chaîne de formatage."
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Exemple : #n : {title}"
+        },
+        "adaafad29d53a9d0cd52885adf34e542": {
+            "text": "Niveaux de profondeur / retraits du champ répétable"
+        },
+        "d0deefb333b608453cbec94b81a136de": {
+            "text": "Profondeur des éléments"
+        },
+        "e316c9556c1be5b536576ce4b27d0575": {
+            "text": "Pour gérer les éléments hiérarchisés par profondeur, saisissez la profondeur maximale autorisée ou laissez vide pour désactiver."
+        },
+        "ea3a2c41fc47d9150f65147b030a3ad8": {
+            "text": "Lors de la modification d'un champ répétable, vous pouvez modifier la profondeur d'un élément en cliquant sur ses flèches de déplacement et en le faisant glisser vers la droite ou la gauche."
+        },
+        "c8a9e54dcabe5cdebed9c5bd1fa334d4": {
+            "text": "La numérotation des profondeurs commence à zéro : une profondeur de 3 autorise les niveaux 0, 1, 2 et 3."
+        },
+        "8b3964c39c4eb2db458965c40689f5a0": {
+            "text": "La profondeur d'un élément de champ répétable est accessible via `$item->depth`."
+        },
+        "b88543bf2626f096ed455b862390b4e3": {
+            "text": "Activer la gestion hiérarchique de la profondeur des éléments ?"
+        },
+        "9b7bbf35ecde2744bc2b120d7a19e425": {
+            "text": "Ce paramètre permet à l'éditeur de page d'administration de traiter la profondeur des éléments comme une relation parent / sous-élément."
+        },
+        "fc26899013e5130bf0f035bcb6645e36": {
+            "text": "Ainsi, le déplacement ou le tri d'un élément inclut également ses sous-éléments."
+        },
+        "239509c1f5621ac1d950faf5de9d9111": {
+            "text": "Cela empêche également de faire glisser un sous-élément à une profondeur supérieure de plus de 1 à celle de son élément parent."
+        },
+        "0c5235bde3e119593538bdd38e7d7e9f": {
+            "text": "« Oui » recommandé."
+        },
+        "329e08faaa82f435d1570a807a5d07de": {
+            "text": "Ouvrir/fermer les éléments par groupe hiérarchique ?"
+        },
+        "683cefb3e294cd3ddcf26b334b6dd982": {
+            "text": "Lorsque cette option est activée, l'ouverture (ou la fermeture) d'un élément du champ répétable ouvre (ou ferme) également les éléments suivants qui en sont visuellement les sous-éléments."
+        },
+        "011b09153e93ecdf827b80eedee84b74": {
+            "text": "Il est préférable de combiner cette option avec le mode de profondeur hiérarchique des éléments."
+        },
+        "8b0903520e5aa78b9cb3e5627016d562": {
+            "text": "Notez que ce paramètre n'est pas compatible avec le mode accordéon."
+        },
+        "1037c53410252db4ea92a9851015c46b": {
+            "text": "Paramètres d'édition du champ répétable"
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Libellé pour l'ajout d'un nouvel élément"
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "Saisissez le libellé à afficher pour le texte ou le bouton « Ajouter un nouvel élément », ou laissez vide pour utiliser la valeur par défaut."
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Visibilité des éléments du champ répétable dans l'éditeur"
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Les éléments du champ répétable peuvent être ouverts ou repliés (nécessitant un clic pour les ouvrir). Le mode replié est plus pratique pour trier et visualiser l'ensemble de vos éléments."
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "Nouveaux éléments ouverts, éléments existants repliés (recommandé dans la plupart des cas)"
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Éléments toujours ouverts (désactive le chargement dynamique pour les éléments existants)"
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Éléments toujours repliés"
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Chargement dynamique (AJAX) du champ répétable dans l'éditeur"
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "Quels éléments doivent être chargés dynamiquement via AJAX dans l'éditeur de page ? Si votre champ répétable utilise un champ incompatible avec le chargement dynamique, il peut être nécessaire de désactiver cette fonctionnalité."
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Éléments existants et nouveaux (recommandé, en particulier pour les champs répétables susceptibles de contenir BEAUCOUP d'éléments)"
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "Nouveaux éléments uniquement (adapté aux champs répétables ne contenant que PEU d'éléments)"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Désactivé"
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "Mémoriser les éléments du champ répétable ouverts ?"
+        },
+        "193b66f657e8f7ca202b160e8e701923": {
+            "text": "Lorsque cette option est activée, les éléments ouverts le restent après l'enregistrement ou le rechargement de l'éditeur de page (sauf si l'utilisateur les ferme)."
+        },
+        "fc47b04d62211ce6992143d1e92e2fbe": {
+            "text": "Utiliser le mode accordéon ?"
+        },
+        "d0244dd7d1408e009350fb0bef887af2": {
+            "text": "Lorsque cette option est activée, un seul élément du champ répétable peut être ouvert à la fois."
+        },
+        "aefc9b4c2d25085021b0a1df54aeff00": {
+            "text": "Quand afficher les contrôles/actions des éléments du champ répétable"
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Toujours"
+        },
+        "eee0168be69b854c20621fc6f01cc3fc": {
+            "text": "Au survol"
+        },
+        "6799fc53119a06c09eecac05d013dbf3": {
+            "text": "L'option au survol permet de réduire l'encombrement de l'interface en n'affichant les actions et contrôles des éléments du champ répétable (cloner, insérer, supprimer, etc.) que lors du survol de l'en-tête de l'élément."
+        },
+        "9e6025a2fc5d0a32028e42373c622d66": {
+            "text": "Notez que les contrôles sont toujours affichés sur les appareils tactiles, quel que soit ce paramètre."
+        },
+        "248e638a0f93c14ffe8c5b5d623ff1fe": {
+            "text": "Faire défiler jusqu'au nouvel élément lors de l'ajout ?"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Désactivé"
+        },
+        "00d23a76e43b46dae9ec7aa9dcbebb32": {
+            "text": "Activé"
+        },
+        "90ed744894b90ce9c561d6a428cad4ee": {
+            "text": "Nombre maximal d'éléments"
+        },
+        "528f529d4617eb805a332c782f8666fe": {
+            "text": "Si vous devez limiter le nombre d'éléments autorisés, saisissez la limite ici (0=aucune limite)."
+        },
+        "f504e6acf8424e003e90434b8f4ada08": {
+            "text": "Nombre minimal d'éléments"
+        },
+        "d167f14d9682362265c133aca323b335": {
+            "text": "Ce nombre d'éléments sera toujours ouvert et prêt à être modifié (0=aucun minimum)."
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Type de champ répétable"
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "Lorsqu'il est « attaché », le champ répétable gère son propre modèle et sa page parente automatiquement, sans que vous ayez à vous en occuper."
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "Lorsqu'il est « détaché », vous pouvez déplacer et modifier la page parente et le modèle du champ répétable comme bon vous semble."
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Notez qu'une fois détaché, ProcessWire ne supprimera ni la page parente ni le modèle si le champ est supprimé."
+        },
+        "ee6e6bb07faa02ed6526f941bc76b535": {
+            "text": "Stockage du champ répétable"
+        },
+        "a9bc2694fa474ffcd7962d6f71a90f08": {
+            "text": "Utiliser moins de pages pour le stockage ?"
+        },
+        "4f0061e295e09ef19a1f549c23b04d0c": {
+            "text": "Lorsque cette option est cochée, les pages parentes du champ répétable ne sont créées que lorsqu'au moins un sous-élément répétable existe."
+        },
+        "80bb7f5b0c8adda2dbafd0c186d3d162": {
+            "text": "De plus, les pages parentes du champ répétable sans aucun élément répétable seront supprimées le cas échéant."
+        },
+        "ea27ba365637d101a399ee5ee91c95b3": {
+            "text": "Option actuellement expérimentale pour les tests (lazyParents), qui deviendra l'option par défaut ultérieurement."
+        },
+        "d99d7ccd3f9f6604af4c37a3368dcac3": {
+            "text": "Supprimer %d pages inutiles ?"
+        },
+        "fe38bd0bebd8cb2322a5fbced275bcc5": {
+            "text": "Les pages inutiles suivantes ont été trouvées :"
+        },
+        "847ec015263f8b4dc8f6065f6b7c3909": {
+            "text": "%d pages parentes de champ répétable inutiles ont été trouvées (contenant 0 élément répétable ou sans page propriétaire)."
+        },
+        "07077b028489c0f29f7433928bb27c32": {
+            "text": "Effectuez toujours une sauvegarde avant toute suppression en masse."
+        },
+        "96508e17d64d763df5bc4f802b25e99b": {
+            "text": "%d pages parentes de champ répétable inutiles trouvées"
+        },
+        "8e281790c58e48326e41a303674aab12": {
+            "text": "Aucune page inutile trouvée"
+        },
+        "57939466ad1ae6358cadab32c9b04c15": {
+            "text": "Le maximum de %d éléments par requête a été atteint ; vous devrez relancer cette opération."
+        },
+        "88574909be3f083f32ba1fa6a0e4dcf1": {
+            "text": "%d pages inutiles supprimées"
+        },
+        "421b560a931ce0e4ec1b8018d0205b8e": {
+            "text": "Rechercher et éventuellement supprimer les pages inutiles ?"
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "Supprimer les éléments de champ répétable anciens ou inutilisés ?"
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "Il y a **%d** élément(s) de champ répétable ancien(s) ou inutilisé(s) ; cochez cette case pour les supprimer."
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "Un élément de champ répétable est considéré comme ancien s'il date d'au moins 3 jours et n'a pas encore été rempli ni publié."
+        },
+        "c79558badd020f417f148d0a7751e6e4": {
+            "text": "Champ « %1$s » ajouté à « %2$s »"
+        },
+        "5222d983bada8088d0a86ac0ff1e5871": {
+            "text": "Champ « %1$s » retiré de « %2$s »"
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "%d élément(s) de champ répétable ancien(s) ou inutilisé(s) supprimé(s)"
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "La page parente %s est désormais détachée et peut être déplacée ou modifiée."
+        }
+    }
+}

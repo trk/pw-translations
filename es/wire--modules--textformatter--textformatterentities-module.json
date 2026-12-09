@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterEntities.module",
+    "textdomain": "wire--modules--textformatter--textformatterentities-module",
+    "translations": {
+        "895d280780a54e8c5561dea1f6a4b34d": {
+            "text": "Codificador de entidades HTML (htmlspecialchars)"
+        },
+        "9bb1720cc990c910fd69b4b3690cfbce": {
+            "text": "Codifica como entidades los símbolos &, las comillas (simples y dobles) y los signos mayor que / menor que mediante htmlspecialchars(str, ENT_QUOTES). Se recomienda usar este formateador en todos los campos de texto o área de texto, excepto en aquellos que utilicen un editor de texto enriquecido o un lenguaje de marcado como Markdown."
+        }
+    }
+}

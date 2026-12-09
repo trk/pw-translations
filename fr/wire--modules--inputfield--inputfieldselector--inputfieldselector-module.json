@@ -1,0 +1,213 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelector/InputfieldSelector.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselector--inputfieldselector-module",
+    "translations": {
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Ajouter un champ"
+        },
+        "7acce3193127d4b71a6c2b140c22dc95": {
+            "text": "(1)"
+        },
+        "d81f0f02cd6a877358cde8fbdbad89a5": {
+            "text": "Y-m-d"
+        },
+        "dab4b1ae6ff4f4a6b0ae4a2ce2601794": {
+            "text": "aaaa-mm-jj"
+        },
+        "1388e1432a93282ab487548dce4847d4": {
+            "text": "H:i"
+        },
+        "a5dc4a847828895f72a94ab5debe5c00": {
+            "text": "hh:mm"
+        },
+        "f89b7999f24e670f71368f38ac517530": {
+            "text": "Non : %s"
+        },
+        "1bb628612045d3d012de22cb249f83fc": {
+            "text": "Croissant par"
+        },
+        "8ff3555e6aae7a100304c7b522bc350a": {
+            "text": "Décroissant par"
+        },
+        "9f9913233699a4b67524eaac55a5f973": {
+            "text": "Possède"
+        },
+        "aaa93244710b294d585b015dbb9b0317": {
+            "text": "Ne possède pas"
+        },
+        "78c143802119a85c9774c0459240085d": {
+            "text": "Est vide"
+        },
+        "cbe0970a192d6df9999f4469f0854984": {
+            "text": "N'est pas vide"
+        },
+        "a61bbf7ad0ed153cb6c84fe3c8a9f2bb": {
+            "text": "Correspond à"
+        },
+        "9c52ccb297567646df342a0413de3b02": {
+            "text": "Ne correspond pas à"
+        },
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Nombre"
+        },
+        "b3b60b7a5e7f9977461d42a94bf2c761": {
+            "text": "Date de création"
+        },
+        "69d1da1f16cb2c86467b8ac7495acb25": {
+            "text": "Créé par l'utilisateur"
+        },
+        "d7ba791417071ac5ec60f1cea2672faf": {
+            "text": "Personnalisé (champ=valeur)"
+        },
+        "c0272cbdf2353b9f2810944ae048b4a1": {
+            "text": "champ=valeur"
+        },
+        "4b9c456267783c4e40e7da4a4a61e887": {
+            "text": "A pour page parente / ancêtre"
+        },
+        "b718adec73e04ce3ec720dd11a06a308": {
+            "text": "ID"
+        },
+        "a4b7f1864cfdb47cd05b54eb10337506": {
+            "text": "Date de modification"
+        },
+        "f5248dcc5755bb5124281da75c73b828": {
+            "text": "Modifié par l'utilisateur"
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Nom"
+        },
+        "631e36e8090edcdfea8b0b6dfa4f75cc": {
+            "text": "Nombre de sous-pages"
+        },
+        "88464d864093c9ba9f6b6a4830398b7e": {
+            "text": "Sous-pages"
+        },
+        "d1a7ff19fe990b9467a4a64f01a09f4e": {
+            "text": "Page parente"
+        },
+        "8449d3ddcf7322067ea68d60a3098945": {
+            "text": "Page parente"
+        },
+        "72280ef3b155dee3c1a134b8184c08a5": {
+            "text": "Chemin/URL"
+        },
+        "4303f3a12b6405bb83d68a5438f1b6b8": {
+            "text": "Date de publication"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Statut"
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Masqué"
+        },
+        "0774e163cd7df482edd2abd498189f8b": {
+            "text": "Non publié"
+        },
+        "d0f2e5376298c880665077b565ffd7dd": {
+            "text": "Verrouillé"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Corbeille"
+        },
+        "9a438bd942f1f19e6a641028bcfb43ff": {
+            "text": "Temporaire"
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Modèle"
+        },
+        "d0e45878043844ffc41aac437e86b602": {
+            "text": "page parente"
+        },
+        "f4d72a64acd8929c0cc9ed96a7a336cc": {
+            "text": "Inclure"
+        },
+        "765c9ab816a31bfd73ee87ce63960319": {
+            "text": "Masqué + Non publié"
+        },
+        "b0db92ad2bbe61a11556a881e26ee82c": {
+            "text": "Masqué + Non publié + Corbeille"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Tout"
+        },
+        "80d2677cf518f4d04320042f4ea6c146": {
+            "text": "Limite"
+        },
+        "6b46ae48421828d9973deec5fa9aa0c3": {
+            "text": "Tri"
+        },
+        "eff8a81807d9603beef4cfbf1943cf37": {
+            "text": "Le comptage des sélecteurs est réservé aux super-administrateurs."
+        },
+        "1a110fbdc786fe3100367f14c911a2da": {
+            "text": "(%d sans limite)"
+        },
+        "b077806311238aeddd99b979570eb107": {
+            "text": "correspond à %d page"
+        },
+        "ea4311c5f366d55a9a6e38450d3bad9f": {
+            "text": "correspond à %d pages"
+        },
+        "1a2ecbf77cfe45069451c9954f74ea36": {
+            "text": "Pages correspondant à votre sélecteur"
+        },
+        "a7dd12b1dab17d25467b0b0a4c8d4a92": {
+            "text": "afficher"
+        },
+        "ea66a0a3f3311a155d84ef03a56850ca": {
+            "text": "Champs système"
+        },
+        "b12aae296eaa3d0cb3191edcf8764117": {
+            "text": "Champs"
+        },
+        "8a605787234086b5d0155715095a1c2a": {
+            "text": "Sous-champs"
+        },
+        "997bf93bdd0a990a751b4b33749fb171": {
+            "text": "Champs correspondant au même élément (1)"
+        },
+        "c3bd2ae49552f0fe2dd5927024fea5db": {
+            "text": "Modificateurs"
+        },
+        "700e1502327c4e2d38cef2f7c15b2f17": {
+            "text": "Ajustements"
+        },
+        "befb04e123caaa28446ca8080a5fd836": {
+            "text": "Passer aux libellés des champs"
+        },
+        "e3e67251cebf159d3549a0a91729605d": {
+            "text": "Passer aux noms des champs"
+        },
+        "f0c49f49661670cb88d2fd060c4d6a68": {
+            "text": "Non coché"
+        },
+        "2627637e263ef687fa978b576580b8b1": {
+            "text": "Coché"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "ad666d19888133a3cebc428f7535f2af": {
+            "text": "Commencez à saisir..."
+        },
+        "719cb425116d7d1c8b0c62c7064aaf9b": {
+            "text": "Cochez cette case pour que cette ligne soit une condition OU plutôt que ET"
+        },
+        "689202409e48743b914713f96d93947c": {
+            "text": "Valeur"
+        },
+        "c7c76bcc877e95946d0158c1a0dd63a2": {
+            "text": "Correspondance par ID (sous-sélecteur)"
+        },
+        "1d79542121869a6161bed167902ddc79": {
+            "text": "Chaque ligne de sélecteur ci-dessus signifie : le champ doit correspondre à la valeur. Il s'agit de conditions ET. Lorsque le même champ ou la même valeur apparaît sur plusieurs lignes, une condition OU est possible, ce qui est indiqué par la présence d'une case à cocher en fin de ligne. Cochez cette case pour faire de la ligne une condition OU plutôt qu'une condition ET."
+        },
+        "63bfec5d508757f781c6e3aa5ca214b6": {
+            "text": "Bac à sable du sélecteur"
+        },
+        "eae4975b49e9af4e0b024b1c44c7fe4f": {
+            "text": "Cet outil est disponible si vous souhaitez tester les fonctionnalités de ce champ de saisie."
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Process/ProcessPageSort.module",
+    "textdomain": "wire--modules--process--processpagesort-module",
+    "translations": {
+        "4ffa47ba7e31d108826e5575f3a2e113": {
+            "text": "Sayfa Sıralama ve Taşıma"
+        },
+        "584e7df02885888b1b91adca6fa16c20": {
+            "text": "Sayfa Listesi için sayfa sıralama ve taşıma işlemlerini yönetir"
+        },
+        "e2111cfa400d8efca8fff0bbc1a8f15b": {
+            "text": "Bu site demo modunda olduğu için değişikliğiniz kaydedilmedi"
+        },
+        "0db87eb504b99fcf932f155d5da63a4c": {
+            "text": "Bu işleme yalnızca POST yöntemiyle erişilebilir"
+        },
+        "96f477ed9c2b2d81e6fc9c3cd2193529": {
+            "text": "Bu üst sayfayı kullanarak sayfa taşıma izniniz yok"
+        },
+        "1c43008d48eb0ff1df5fc9087a7ccb8c": {
+            "text": "Bu üst sayfayı kullanarak sayfa sıralama izniniz yok"
+        },
+        "ddc332a75220e5e221857ffb04e8db6e": {
+            "text": "Bu sayfalar otomatik olarak %s ölçütüne göre sıralandığı için sıralamanız kaydedilmedi."
+        }
+    }
+}

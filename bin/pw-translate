@@ -1,0 +1,882 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+namespace Totoglu\ProcessWireTranslations;
+
+use JsonException;
+use RuntimeException;
+use Throwable;
+
+// Lightweight PSR-4 autoloader for src/ (zero external dependencies).
+spl_autoload_register(static function (string $class): void {
+	$prefix = 'Totoglu\\ProcessWireTranslations\\';
+	if (!str_starts_with($class, $prefix)) {
+		return;
+	}
+	$relative = substr($class, strlen($prefix));
+	$file = __DIR__ . '/../src/' . str_replace('\\', '/', $relative) . '.php';
+	if (is_file($file)) {
+		require_once $file;
+	}
+});
+
+$rootDir = dirname(__DIR__);
+$repo = new PackRepository($rootDir);
+$extractor = new WireExtractor();
+$analyzer = new PackAnalyzer();
+$validator = new PackValidator($analyzer);
+$builder = new PackBuilder($repo);
+
+/**
+ * Parse CLI arguments into positional args and --option[=value] flags.
+ *
+ * @param list<string> $argv
+ * @return array{command: string, args: list<string>, options: array<string, string|bool>}
+ */
+$parseCli = static function (array $argv): array {
+	$command = $argv[1] ?? 'help';
+	$args = [];
+	$options = [];
+
+	for ($i = 2, $len = count($argv); $i < $len; $i++) {
+		$token = $argv[$i];
+		if (str_starts_with($token, '--')) {
+			$eqPos = strpos($token, '=');
+			if ($eqPos !== false) {
+				$key = substr($token, 2, $eqPos - 2);
+				$val = substr($token, $eqPos + 1);
+				$options[$key] = $val;
+			} else {
+				$key = substr($token, 2);
+				$options[$key] = true;
+			}
+		} else {
+			$args[] = $token;
+		}
+	}
+
+	return [
+		'command' => $command,
+		'args' => $args,
+		'options' => $options,
+	];
+};
+
+/**
+ * Refresh manifest language stats from disk without modifying language version fields.
+ *
+ * @param array<string, mixed> $manifest
+ * @param array<string, array{file: string, textdomain: string, translations: array<string, array<string, mixed>>}> $basePack
+ * @return array<string, mixed>
+ */
+$refreshManifestStats = static function (array $manifest, array $basePack) use ($repo, $analyzer): array {
+	$languages = $manifest['languages'] ?? [];
+	if (!is_array($languages)) {
+		return $manifest;
+	}
+
+	foreach ($languages as $code => $meta) {
+		if (!is_array($meta)) {
+			continue;
+		}
+		$langPack = $repo->readPack((string) $code);
+		$analysis = $analyzer->analyzeLanguage($basePack, $langPack);
+		$manifest['languages'][$code]['files'] = count($langPack);
+		$manifest['languages'][$code]['translated'] = $analysis['translated_phrases'];
+		$manifest['languages'][$code]['total'] = $analysis['total_phrases'];
+		$manifest['languages'][$code]['missing'] = $analysis['missing_phrases'];
+		$manifest['languages'][$code]['obsolete'] = $analysis['obsolete_phrases'];
+		$manifest['languages'][$code]['coverage'] = $analysis['coverage'];
+	}
+
+	return $manifest;
+};
+
+try {
+	$parsed = $parseCli($argv);
+	$command = $parsed['command'];
+	$args = $parsed['args'];
+	$options = $parsed['options'];
+
+	switch ($command) {
+		case 'help':
+		case '--help':
+		case '-h':
+			echo <<<'TXT'
+ProcessWire Core Translations CLI (pw-translate)
+
+Usage:
+  php bin/pw-translate <command> [arguments] [options]
+
+Commands:
+  extract [--wire=../wire]
+      Extract base en/ catalog (hashes, line numbers, context, comments) from ProcessWire wire/
+      and refresh translations.json.
+
+  status [--json]
+      Display release version, base ProcessWire version, and per-language coverage & version table.
+
+  diff <lang> [--file=<textdomain>] [--json]
+      Compare base en/ against <lang>/ (missing files/phrases, obsolete entries, placeholder mismatches).
+
+  missing <lang> [--file=<textdomain>] [--limit=N] [--offset=N] [--format=table|json|ndjson]
+      Export exact untranslated phrase worklist for term-by-term translation.
+
+  sync <lang> [--carry-over] [--prune] [--mark-version[=X.Y.Z]] [--dry-run]
+      Normalize key order to en/, optionally apply unanimous exact carryovers, prune obsolete keys,
+      and refresh translations.json stats.
+
+  apply <lang> <batch.json> | --stdin [--allow-parenthetical] [--mark-version] [--dry-run]
+      Validate and atomically apply term-by-term translations into <lang>/wire--*.json.
+
+  init <lang> --name="..." --native="..." --locale="..." [--direction=ltr|rtl]
+      Scaffold a new target language directory and register it in translations.json.
+
+  validate [<lang>] [--strict] [--sync-check] [--json]
+      Validate manifest, glossary, base catalog, and target packs (JSON, schema, placeholders, HTML, rules).
+
+  glossary [<lang>] [--json]
+      Display canonical ProcessWire terminology and do-not-translate identifiers from glossary.json.
+
+  build [<lang>] [--out=dist] [--with-base]
+      Build flat ProcessWire-ready <lang>.zip archives and checksums.sha256.
+
+  release-notes
+      Output Markdown release notes with a language coverage & download table.
+
+TXT;
+			exit(0);
+
+		case 'extract':
+			$wireArg = isset($options['wire']) && is_string($options['wire']) ? $options['wire'] : '../wire';
+			$wireDir = str_starts_with($wireArg, '/') ? $wireArg : $rootDir . '/' . $wireArg;
+			if (!is_dir($wireDir) && is_dir($wireArg)) {
+				$wireDir = $wireArg;
+			}
+
+			$result = $extractor->extractAll($wireDir);
+			$extractedFiles = $result['files'];
+			$pwVersion = $result['version'];
+
+			$repo->writeBasePack($extractedFiles);
+
+			$totalPhrases = 0;
+			foreach ($extractedFiles as $f) {
+				$totalPhrases += count($f['translations']);
+			}
+
+			$manifest = is_file($repo->getManifestPath())
+				? $repo->readManifest()
+				: ['release' => $pwVersion, 'base' => [], 'languages' => []];
+
+			$manifest['base'] = [
+				'language' => 'en',
+				'processwire_version' => $pwVersion,
+				'files' => count($extractedFiles),
+				'phrases' => $totalPhrases,
+				'extracted_at' => gmdate('Y-m-d'),
+			];
+
+			$manifest = $refreshManifestStats($manifest, $extractedFiles);
+			$repo->writeManifest($manifest);
+
+			echo sprintf(
+				"Extracted ProcessWire %s base catalog (en/): %d files, %d phrases.\n",
+				$pwVersion,
+				count($extractedFiles),
+				$totalPhrases
+			);
+			exit(0);
+
+		case 'status':
+			$manifest = $repo->readManifest();
+			$basePack = $repo->readPack('en');
+			$baseVersion = (string) ($manifest['base']['processwire_version'] ?? 'unknown');
+			$baseFiles = count($basePack);
+			$basePhrases = 0;
+			foreach ($basePack as $f) {
+				$basePhrases += count($f['translations']);
+			}
+
+			$rows = [];
+			foreach ($repo->listConfiguredLanguages() as $code) {
+				$meta = $manifest['languages'][$code];
+				$langPack = $repo->readPack($code);
+				$analysis = $analyzer->analyzeLanguage($basePack, $langPack);
+				$langPwVer = (string) ($meta['processwire_version'] ?? '0.0.0');
+
+				if ($analysis['missing_phrases'] === 0 && $analysis['obsolete_phrases'] === 0 && $langPwVer === $baseVersion) {
+					$state = 'up-to-date';
+				} elseif ($analysis['missing_phrases'] === 0) {
+					$state = 'needs-version-mark';
+				} elseif ($langPwVer !== $baseVersion) {
+					$state = 'behind';
+				} else {
+					$state = 'incomplete';
+				}
+
+				$rows[$code] = [
+					'code' => $code,
+					'name' => (string) ($meta['name'] ?? ''),
+					'native_name' => (string) ($meta['native_name'] ?? ''),
+					'processwire_version' => $langPwVer,
+					'pack_version' => (string) ($meta['pack_version'] ?? $langPwVer),
+					'files' => count($langPack),
+					'translated' => $analysis['translated_phrases'],
+					'total' => $analysis['total_phrases'],
+					'missing' => $analysis['missing_phrases'],
+					'obsolete' => $analysis['obsolete_phrases'],
+					'coverage' => $analysis['coverage'],
+					'status' => $state,
+				];
+			}
+
+			if (isset($options['json'])) {
+				echo json_encode([
+					'release' => (string) ($manifest['release'] ?? ''),
+					'base' => [
+						'language' => 'en',
+						'processwire_version' => $baseVersion,
+						'files' => $baseFiles,
+						'phrases' => $basePhrases,
+					],
+					'languages' => $rows,
+				], PackRepository::JSON_FLAGS) . "\n";
+				exit(0);
+			}
+
+			echo sprintf("Release: %s | Base (en): ProcessWire %s (%d files, %d phrases)\n\n", (string) ($manifest['release'] ?? ''), $baseVersion, $baseFiles, $basePhrases);
+			echo sprintf("%-6s %-16s %-10s %-10s %-14s %-8s %-9s %-8s %s\n", 'Code', 'Language', 'PW Ver', 'Pack Ver', 'Translated', 'Missing', 'Obsolete', 'Cover.', 'Status');
+			echo str_repeat('-', 96) . "\n";
+			foreach ($rows as $row) {
+				echo sprintf(
+					"%-6s %-16s %-10s %-10s %-14s %-8d %-9d %6.2f%%  %s\n",
+					$row['code'],
+					$row['name'],
+					$row['processwire_version'],
+					$row['pack_version'],
+					$row['translated'] . '/' . $row['total'],
+					$row['missing'],
+					$row['obsolete'],
+					$row['coverage'],
+					$row['status']
+				);
+			}
+			exit(0);
+
+		case 'diff':
+			$lang = $args[0] ?? '';
+			if ($lang === '') {
+				throw new RuntimeException('Usage: php bin/pw-translate diff <lang> [--file=<textdomain>] [--json]');
+			}
+			$onlyFile = isset($options['file']) && is_string($options['file']) ? $options['file'] : null;
+			$basePack = $repo->readPack('en');
+			$langPack = $repo->readPack($lang);
+			$glossary = $repo->readGlossary();
+			$analysis = $analyzer->analyzeLanguage($basePack, $langPack, $onlyFile, $glossary, $lang);
+
+			if (isset($options['json'])) {
+				echo json_encode($analysis, PackRepository::JSON_FLAGS) . "\n";
+				exit(0);
+			}
+
+			echo sprintf(
+				"Diff en -> %s: %d/%d translated (%.2f%%), %d missing, %d obsolete, %d placeholder mismatch(es)\n",
+				$lang,
+				$analysis['translated_phrases'],
+				$analysis['total_phrases'],
+				$analysis['coverage'],
+				$analysis['missing_phrases'],
+				$analysis['obsolete_phrases'],
+				count($analysis['placeholder_mismatches'])
+			);
+
+			if ($analysis['missing_files'] !== []) {
+				echo "\nMissing files (" . count($analysis['missing_files']) . "):\n";
+				foreach ($analysis['missing_files'] as $td) {
+					echo "  - {$td}\n";
+				}
+			}
+
+			if ($analysis['missing_items'] !== []) {
+				echo "\nMissing phrases (" . count($analysis['missing_items']) . "):\n";
+				foreach ($analysis['missing_items'] as $item) {
+					$ctx = $item['context'] !== '' ? " [context: {$item['context']}]" : '';
+					$pl = $item['plural'] !== '' ? " [{$item['plural']}]" : '';
+					echo sprintf(
+						"  - %s:%d [%s]%s%s\n    %s\n",
+						$item['file'],
+						$item['line'],
+						$item['hash'],
+						$ctx,
+						$pl,
+						str_replace("\n", '\\n', $item['source'])
+					);
+				}
+			}
+
+			if ($analysis['obsolete_items'] !== []) {
+				echo "\nObsolete phrases (" . count($analysis['obsolete_items']) . "):\n";
+				foreach ($analysis['obsolete_items'] as $item) {
+					echo sprintf("  - %s [%s]: %s\n", $item['textdomain'], $item['hash'], str_replace("\n", '\\n', $item['text']));
+				}
+			}
+
+			if ($analysis['placeholder_mismatches'] !== []) {
+				echo "\nPlaceholder mismatches (" . count($analysis['placeholder_mismatches']) . "):\n";
+				foreach ($analysis['placeholder_mismatches'] as $m) {
+					echo sprintf("  - %s [%s]\n    EN: %s\n    %s: %s\n", $m['textdomain'], $m['hash'], $m['source'], strtoupper($lang), $m['translation']);
+				}
+			}
+			exit(0);
+
+		case 'missing':
+			$lang = $args[0] ?? '';
+			if ($lang === '') {
+				throw new RuntimeException('Usage: php bin/pw-translate missing <lang> [--file=<textdomain>] [--limit=N] [--offset=N] [--format=table|json|ndjson]');
+			}
+			$onlyFile = isset($options['file']) && is_string($options['file']) ? $options['file'] : null;
+			$limit = isset($options['limit']) && is_string($options['limit']) ? max(0, (int) $options['limit']) : 0;
+			$offset = isset($options['offset']) && is_string($options['offset']) ? max(0, (int) $options['offset']) : 0;
+			$format = isset($options['format']) && is_string($options['format']) ? $options['format'] : 'table';
+
+			$basePack = $repo->readPack('en');
+			$langPack = $repo->readPack($lang);
+			$glossary = $repo->readGlossary();
+			$analysis = $analyzer->analyzeLanguage($basePack, $langPack, $onlyFile, $glossary, $lang);
+			$items = $analysis['missing_items'];
+
+			if ($offset > 0) {
+				$items = array_slice($items, $offset);
+			}
+			if ($limit > 0) {
+				$items = array_slice($items, 0, $limit);
+			}
+
+			if ($format === 'json') {
+				echo json_encode(array_values($items), PackRepository::JSON_FLAGS) . "\n";
+				exit(0);
+			}
+
+			if ($format === 'ndjson') {
+				foreach ($items as $item) {
+					echo json_encode($item, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
+				}
+				exit(0);
+			}
+
+			echo sprintf("Missing phrases for %s: showing %d of %d total missing\n\n", $lang, count($items), $analysis['missing_phrases']);
+			foreach ($items as $i => $item) {
+				echo sprintf(
+					"[%d] %s:%d (%s) [%s]\n    EN: %s\n",
+					$offset + $i + 1,
+					$item['file'],
+					$item['line'],
+					$item['textdomain'],
+					$item['hash'],
+					str_replace("\n", '\\n', $item['source'])
+				);
+				if ($item['context'] !== '') {
+					echo "    Context: {$item['context']}\n";
+				}
+				if ($item['plural'] !== '') {
+					echo "    Plural: {$item['plural']}\n";
+				}
+				if ($item['comment'] !== '') {
+					echo "    Note: {$item['comment']}\n";
+				}
+				if ($item['glossary_hints'] !== []) {
+					echo '    Existing hints: ' . implode(' | ', $item['glossary_hints']) . "\n";
+				}
+			}
+			exit(0);
+
+		case 'sync':
+			$lang = $args[0] ?? '';
+			if ($lang === '') {
+				throw new RuntimeException('Usage: php bin/pw-translate sync <lang> [--carry-over] [--prune] [--mark-version[=X.Y.Z]] [--dry-run]');
+			}
+			$carryOver = isset($options['carry-over']);
+			$prune = isset($options['prune']);
+			$dryRun = isset($options['dry-run']);
+			$markVersionOpt = $options['mark-version'] ?? null;
+
+			$manifest = $repo->readManifest();
+			if (!isset($manifest['languages'][$lang]) || !is_array($manifest['languages'][$lang])) {
+				throw new RuntimeException("Language \"{$lang}\" is not registered in translations.json. Run `php bin/pw-translate init {$lang} ...` first.");
+			}
+
+			$basePack = $repo->readPack('en');
+			$langPack = $repo->readPack($lang);
+
+			$carried = $carryOver ? $analyzer->computeSafeCarryOver($basePack, $langPack) : [];
+			$carriedByTd = [];
+			foreach ($carried as $c) {
+				$carriedByTd[$c['textdomain']][$c['hash']] = $c['text'];
+			}
+
+			$prunedCount = 0;
+			$prunedFiles = 0;
+
+			foreach ($basePack as $textdomain => $baseFile) {
+				$existing = $langPack[$textdomain]['translations'] ?? [];
+				$ordered = [];
+
+				foreach ($baseFile['translations'] as $hash => $_entry) {
+					$hashStr = (string) $hash;
+					if (isset($existing[$hashStr]['text']) && is_string($existing[$hashStr]['text']) && $existing[$hashStr]['text'] !== '') {
+						$ordered[$hashStr] = ['text' => $existing[$hashStr]['text']];
+					} elseif (isset($carriedByTd[$textdomain][$hashStr])) {
+						$ordered[$hashStr] = ['text' => $carriedByTd[$textdomain][$hashStr]];
+					}
+				}
+
+				foreach ($existing as $hash => $entry) {
+					$hashStr = (string) $hash;
+					if (!isset($baseFile['translations'][$hashStr])) {
+						if ($prune) {
+							$prunedCount++;
+						} else {
+							$text = isset($entry['text']) && is_string($entry['text']) ? $entry['text'] : '';
+							if ($text !== '') {
+								$ordered[$hashStr] = ['text' => $text];
+							}
+						}
+					}
+				}
+
+				if (!$dryRun && $ordered !== []) {
+					$repo->writeLanguageFile($lang, $baseFile['file'], $textdomain, $ordered);
+				}
+			}
+
+			if ($prune) {
+				foreach ($langPack as $textdomain => $langFile) {
+					if (!isset($basePack[$textdomain])) {
+						$prunedFiles++;
+						$prunedCount += count($langFile['translations']);
+						if (!$dryRun) {
+							$repo->deleteLanguageFile($lang, $textdomain);
+						}
+					}
+				}
+			}
+
+			$updatedLangPack = $dryRun ? $langPack : $repo->readPack($lang);
+			$analysis = $analyzer->analyzeLanguage($basePack, $updatedLangPack);
+
+			if (!$dryRun) {
+				$manifest = $refreshManifestStats($manifest, $basePack);
+				if ($carried !== [] || $prunedCount > 0) {
+					$manifest['languages'][$lang]['updated_at'] = gmdate('Y-m-d');
+				}
+				if ($markVersionOpt !== null) {
+					if ($analysis['missing_phrases'] > 0) {
+						throw new RuntimeException("Cannot mark version for {$lang}: {$analysis['missing_phrases']} phrase(s) are still missing.");
+					}
+					$targetVer = is_string($markVersionOpt) ? $markVersionOpt : (string) ($manifest['base']['processwire_version'] ?? '');
+					$manifest['languages'][$lang]['processwire_version'] = (string) ($manifest['base']['processwire_version'] ?? $targetVer);
+					$manifest['languages'][$lang]['pack_version'] = $targetVer;
+					$manifest['languages'][$lang]['updated_at'] = gmdate('Y-m-d');
+				}
+				$repo->writeManifest($manifest);
+			}
+
+			echo sprintf(
+				"%sSync %s: carried over %d phrase(s), pruned %d phrase(s) across %d obsolete file(s). Remaining missing: %d (%.2f%% coverage).\n",
+				$dryRun ? '[DRY-RUN] ' : '',
+				$lang,
+				count($carried),
+				$prunedCount,
+				$prunedFiles,
+				$analysis['missing_phrases'],
+				$analysis['coverage']
+			);
+			exit(0);
+
+		case 'apply':
+			$lang = $args[0] ?? '';
+			if ($lang === '') {
+				throw new RuntimeException('Usage: php bin/pw-translate apply <lang> <batch.json> | --stdin [--allow-parenthetical] [--mark-version] [--dry-run]');
+			}
+
+			$manifest = $repo->readManifest();
+			if (!isset($manifest['languages'][$lang]) || !is_array($manifest['languages'][$lang])) {
+				throw new RuntimeException("Language \"{$lang}\" is not registered in translations.json.");
+			}
+
+			$useStdin = isset($options['stdin']);
+			$allowParenthetical = isset($options['allow-parenthetical']);
+			$dryRun = isset($options['dry-run']);
+			$markVersion = isset($options['mark-version']);
+
+			if ($useStdin) {
+				$raw = stream_get_contents(STDIN);
+				if ($raw === false || trim($raw) === '') {
+					throw new RuntimeException('No JSON input received on STDIN.');
+				}
+			} else {
+				$batchFile = $args[1] ?? '';
+				if ($batchFile === '' || !is_file($batchFile)) {
+					throw new RuntimeException("Batch JSON file not found: {$batchFile}");
+				}
+				$raw = file_get_contents($batchFile);
+				if ($raw === false) {
+					throw new RuntimeException("Unable to read batch file: {$batchFile}");
+				}
+			}
+
+			try {
+				$decoded = json_decode($raw, true, 64, JSON_THROW_ON_ERROR);
+			} catch (JsonException $e) {
+				throw new RuntimeException("Invalid batch JSON: {$e->getMessage()}", 0, $e);
+			}
+
+			if (!is_array($decoded)) {
+				throw new RuntimeException('Batch JSON must be an array of items or an object keyed by textdomain.');
+			}
+
+			// Normalize both supported input shapes into list<array{textdomain: string, hash: string, text: string}>.
+			$items = [];
+			if (array_is_list($decoded)) {
+				foreach ($decoded as $idx => $row) {
+					if (!is_array($row) || !isset($row['textdomain'], $row['hash'], $row['text'])) {
+						throw new RuntimeException("Invalid batch item at index {$idx}: expected textdomain, hash, and text.");
+					}
+					$items[] = [
+						'textdomain' => (string) $row['textdomain'],
+						'hash' => (string) $row['hash'],
+						'text' => (string) $row['text'],
+					];
+				}
+			} else {
+				foreach ($decoded as $td => $hashMap) {
+					if (!is_array($hashMap)) {
+						throw new RuntimeException("Invalid textdomain map for \"{$td}\".");
+					}
+					foreach ($hashMap as $hash => $val) {
+						$text = is_array($val) ? (string) ($val['text'] ?? '') : (string) $val;
+						$items[] = [
+							'textdomain' => (string) $td,
+							'hash' => (string) $hash,
+							'text' => $text,
+						];
+					}
+				}
+			}
+
+			$basePack = $repo->readPack('en');
+			$glossary = $repo->readGlossary();
+			$allErrors = [];
+			foreach ($items as $item) {
+				$itemErrors = $validator->validateBatchItem(
+					$item['textdomain'],
+					$item['hash'],
+					$item['text'],
+					$basePack,
+					$allowParenthetical,
+					$glossary,
+					$lang
+				);
+				foreach ($itemErrors as $err) {
+					$allErrors[] = $err;
+				}
+			}
+
+			if ($allErrors !== []) {
+				fwrite(STDERR, "Batch validation failed (" . count($allErrors) . " error(s)). No files were modified:\n");
+				foreach ($allErrors as $err) {
+					fwrite(STDERR, "  - {$err}\n");
+				}
+				exit(1);
+			}
+
+			$langPack = $repo->readPack($lang);
+			$byTextdomain = [];
+			foreach ($items as $item) {
+				$byTextdomain[$item['textdomain']][$item['hash']] = $item['text'];
+			}
+
+			$appliedCount = 0;
+			$touchedFiles = 0;
+
+			foreach ($byTextdomain as $textdomain => $updates) {
+				$baseFile = $basePack[$textdomain];
+				$existing = $langPack[$textdomain]['translations'] ?? [];
+				$merged = [];
+
+				foreach ($baseFile['translations'] as $hash => $_entry) {
+					$hashStr = (string) $hash;
+					if (isset($updates[$hashStr])) {
+						$merged[$hashStr] = ['text' => $updates[$hashStr]];
+						$appliedCount++;
+					} elseif (isset($existing[$hashStr]['text']) && is_string($existing[$hashStr]['text']) && $existing[$hashStr]['text'] !== '') {
+						$merged[$hashStr] = ['text' => $existing[$hashStr]['text']];
+					}
+				}
+
+				foreach ($existing as $hash => $entry) {
+					$hashStr = (string) $hash;
+					if (!isset($baseFile['translations'][$hashStr]) && isset($entry['text']) && is_string($entry['text']) && $entry['text'] !== '') {
+						$merged[$hashStr] = ['text' => $entry['text']];
+					}
+				}
+
+				if (!$dryRun) {
+					$repo->writeLanguageFile($lang, $baseFile['file'], $textdomain, $merged);
+				}
+				$touchedFiles++;
+			}
+
+			if (!$dryRun) {
+				$manifest = $refreshManifestStats($manifest, $basePack);
+				$manifest['languages'][$lang]['updated_at'] = gmdate('Y-m-d');
+				if ($markVersion && (int) ($manifest['languages'][$lang]['missing'] ?? 1) === 0) {
+					$baseVer = (string) ($manifest['base']['processwire_version'] ?? '');
+					$manifest['languages'][$lang]['processwire_version'] = $baseVer;
+					$manifest['languages'][$lang]['pack_version'] = $baseVer;
+				}
+				$repo->writeManifest($manifest);
+			}
+
+			echo sprintf(
+				"%sApplied %d translation(s) across %d file(s) for %s.\n",
+				$dryRun ? '[DRY-RUN] ' : '',
+				$lang === '' ? 0 : $appliedCount,
+				$touchedFiles,
+				$lang
+			);
+			exit(0);
+
+		case 'init':
+			$lang = $args[0] ?? '';
+			$name = isset($options['name']) && is_string($options['name']) ? trim($options['name']) : '';
+			$native = isset($options['native']) && is_string($options['native']) ? trim($options['native']) : '';
+			$locale = isset($options['locale']) && is_string($options['locale']) ? trim($options['locale']) : '';
+			$direction = isset($options['direction']) && is_string($options['direction']) ? trim($options['direction']) : 'ltr';
+
+			if ($lang === '' || $name === '' || $native === '' || $locale === '') {
+				throw new RuntimeException('Usage: php bin/pw-translate init <lang> --name="German" --native="Deutsch" --locale="de_DE.UTF-8, de_DE.utf8, de_DE, de-DE" [--direction=ltr|rtl]');
+			}
+			if ($lang === 'en' || preg_match('/^[a-z]{2,3}(?:-[A-Za-z0-9]+)?$/', $lang) !== 1) {
+				throw new RuntimeException("Invalid target language code: \"{$lang}\"");
+			}
+			if ($direction !== 'ltr' && $direction !== 'rtl') {
+				throw new RuntimeException('Direction must be "ltr" or "rtl".');
+			}
+
+			$manifest = $repo->readManifest();
+			if (isset($manifest['languages'][$lang])) {
+				throw new RuntimeException("Language \"{$lang}\" already exists in translations.json.");
+			}
+
+			$langDir = $repo->getLanguageDir($lang);
+			if (!is_dir($langDir) && !mkdir($langDir, 0775, true) && !is_dir($langDir)) {
+				throw new RuntimeException("Unable to create directory: {$langDir}");
+			}
+
+			$basePack = $repo->readPack('en');
+			$baseVersion = (string) ($manifest['base']['processwire_version'] ?? '0.0.0');
+
+			$manifest['languages'][$lang] = [
+				'name' => $name,
+				'native_name' => $native,
+				'locale' => $locale,
+				'direction' => $direction,
+				'processwire_version' => $baseVersion,
+				'pack_version' => $baseVersion,
+				'files' => 0,
+				'translated' => 0,
+				'total' => 0,
+				'missing' => 0,
+				'obsolete' => 0,
+				'coverage' => 0.0,
+				'updated_at' => gmdate('Y-m-d'),
+			];
+			ksort($manifest['languages']);
+			$manifest = $refreshManifestStats($manifest, $basePack);
+			$repo->writeManifest($manifest);
+
+			echo sprintf(
+				"Initialized language \"%s\" (%s / %s). %d phrases ready to translate.\n",
+				$lang,
+				$name,
+				$native,
+				(int) $manifest['languages'][$lang]['missing']
+			);
+			exit(0);
+
+		case 'validate':
+			$targetLang = $args[0] ?? null;
+			$strict = isset($options['strict']);
+			$syncCheck = isset($options['sync-check']);
+			$asJson = isset($options['json']);
+
+			$manifest = $repo->readManifest();
+			$basePack = $repo->readPack('en');
+			$glossary = $repo->readGlossary();
+
+			$langsToCheck = $targetLang !== null && $targetLang !== ''
+				? [$targetLang]
+				: $repo->listConfiguredLanguages();
+
+			$langPacks = [];
+			foreach ($repo->listConfiguredLanguages() as $code) {
+				$langPacks[$code] = $repo->readPack($code);
+			}
+
+			$errors = [];
+			$warnings = [];
+
+			$manifestRes = $validator->validateManifest($manifest, $basePack, $langPacks, $syncCheck);
+			$errors = array_merge($errors, $manifestRes['errors']);
+			$warnings = array_merge($warnings, $manifestRes['warnings']);
+
+			$glossaryRes = $validator->validateGlossary($glossary);
+			$errors = array_merge($errors, $glossaryRes['errors']);
+			$warnings = array_merge($warnings, $glossaryRes['warnings']);
+
+			$baseRes = $validator->validateBasePack($basePack);
+			$errors = array_merge($errors, $baseRes['errors']);
+			$warnings = array_merge($warnings, $baseRes['warnings']);
+
+			foreach ($langsToCheck as $code) {
+				$pack = $langPacks[$code] ?? $repo->readPack($code);
+				$res = $validator->validateLanguagePack($code, $basePack, $pack, $strict, $glossary);
+				$errors = array_merge($errors, $res['errors']);
+				$warnings = array_merge($warnings, $res['warnings']);
+			}
+
+			if ($asJson) {
+				echo json_encode([
+					'ok' => $errors === [],
+					'error_count' => count($errors),
+					'warning_count' => count($warnings),
+					'errors' => $errors,
+					'warnings' => $warnings,
+				], PackRepository::JSON_FLAGS) . "\n";
+				exit($errors === [] ? 0 : 1);
+			}
+
+			if ($errors === []) {
+				echo sprintf("Validation passed: 0 errors, %d warning(s).\n", count($warnings));
+			} else {
+				fwrite(STDERR, sprintf("Validation failed: %d error(s), %d warning(s).\n", count($errors), count($warnings)));
+				foreach ($errors as $err) {
+					fwrite(STDERR, "  [ERROR] {$err}\n");
+				}
+			}
+
+			if ($warnings !== []) {
+				$displayWarnings = array_slice($warnings, 0, 25);
+				foreach ($displayWarnings as $warn) {
+					echo "  [WARN] {$warn}\n";
+				}
+				if (count($warnings) > count($displayWarnings)) {
+					echo sprintf("  ... and %d more warning(s) (use --json to inspect all).\n", count($warnings) - count($displayWarnings));
+				}
+			}
+
+			exit($errors === [] ? 0 : 1);
+
+		case 'glossary':
+			$lang = $args[0] ?? 'tr';
+			$glossary = $repo->readGlossary();
+
+			if (isset($options['json'])) {
+				echo json_encode($glossary, PackRepository::JSON_FLAGS) . "\n";
+				exit(0);
+			}
+
+			echo "ProcessWire Canonical Glossary (target: {$lang})\n";
+			echo "Do Not Translate (" . count($glossary['do_not_translate']) . "):\n";
+			echo '  ' . implode(', ', $glossary['do_not_translate']) . "\n\n";
+
+			echo sprintf("%-24s %-28s %s\n", 'English Term', strtoupper($lang) . ' Canonical', 'ProcessWire Meaning');
+			echo str_repeat('-', 104) . "\n";
+			foreach ($glossary['terms'] as $term) {
+				if (!is_array($term)) {
+					continue;
+				}
+				$enLabel = (string) ($term['en'] ?? '');
+				$targetMeta = $term['translations'][$lang] ?? null;
+				if (is_array($targetMeta)) {
+					$singular = (string) ($targetMeta['singular'] ?? '');
+					$plural = (string) ($targetMeta['plural'] ?? '');
+					$targetStr = $plural !== '' ? "{$singular} / {$plural}" : $singular;
+				} else {
+					$targetStr = '(not defined)';
+				}
+				echo sprintf("%-24s %-28s %s\n", $enLabel, $targetStr, (string) ($term['meaning'] ?? ''));
+			}
+			exit(0);
+
+		case 'build':
+			$targetLang = $args[0] ?? null;
+			$outOpt = isset($options['out']) && is_string($options['out']) ? $options['out'] : 'dist';
+			$outDir = str_starts_with($outOpt, '/') ? $outOpt : $rootDir . '/' . $outOpt;
+			$withBase = isset($options['with-base']);
+
+			$languages = $targetLang !== null && $targetLang !== ''
+				? [$targetLang]
+				: $repo->listConfiguredLanguages();
+
+			if ($languages === []) {
+				throw new RuntimeException('No configured languages found in translations.json.');
+			}
+
+			$artifacts = $builder->build($languages, $outDir, $withBase);
+			foreach ($artifacts as $art) {
+				echo sprintf(
+					"Built %s (%d files, %s KB, sha256:%s)\n",
+					$art['filename'],
+					$art['files'],
+					number_format($art['bytes'] / 1024, 1),
+					substr($art['sha256'], 0, 12)
+				);
+			}
+			echo "Wrote checksums.sha256 in {$outDir}\n";
+			exit(0);
+
+		case 'release-notes':
+			$manifest = $repo->readManifest();
+			$release = (string) ($manifest['release'] ?? '');
+			$baseVer = (string) ($manifest['base']['processwire_version'] ?? '');
+			$basePhrases = (int) ($manifest['base']['phrases'] ?? 0);
+			$baseFiles = (int) ($manifest['base']['files'] ?? 0);
+
+			echo "## ProcessWire Core Translations v{$release}\n\n";
+			echo "- **Base ProcessWire Core:** `{$baseVer}` (`{$baseFiles}` textdomains, `{$basePhrases}` phrases)\n\n";
+			echo "### Language Packs\n\n";
+			echo "| Code | Language | ProcessWire Version | Pack Version | Coverage | Phrases | Download |\n";
+			echo "| :--- | :--- | :--- | :--- | ---: | ---: | :--- |\n";
+			foreach ($repo->listConfiguredLanguages() as $code) {
+				$meta = $manifest['languages'][$code];
+				echo sprintf(
+					"| `%s` | %s (%s) | `%s` | `%s` | %.2f%% | %d / %d | `%s.zip` |\n",
+					$code,
+					(string) $meta['name'],
+					(string) $meta['native_name'],
+					(string) $meta['processwire_version'],
+					(string) $meta['pack_version'],
+					(float) $meta['coverage'],
+					(int) $meta['translated'],
+					(int) $meta['total'],
+					$code
+				);
+			}
+			echo "\n### Installation\n\n";
+			echo "1. Download `<lang>.zip` from the release assets below.\n";
+			echo "2. In ProcessWire Admin, go to **Setup > Languages** and open your target language.\n";
+			echo "3. Upload `<lang>.zip` into **Core Translation Files** (`language_files`) and click **Save**.\n";
+			exit(0);
+
+		default:
+			throw new RuntimeException("Unknown command: {$command}. Run `php bin/pw-translate help` for usage.");
+	}
+} catch (Throwable $e) {
+	fwrite(STDERR, 'Error: ' . $e->getMessage() . "\n");
+	exit(1);
+}

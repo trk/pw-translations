@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/System/SystemUpdater/SystemUpdater.module",
+    "textdomain": "wire--modules--system--systemupdater--systemupdater-module",
+    "translations": {
+        "131f946cc232ed294bb1051fdb295d02": {
+            "text": "Actualizador del sistema"
+        },
+        "68b7f791d338e65dd897b4316c51a568": {
+            "text": "Administra las versiones y actualizaciones del sistema."
+        },
+        "d7e351389cfa8187fc844808c5d524e7": {
+            "text": "Se detectó un cambio de versión del núcleo %1$s => %2$s"
+        },
+        "75a1550235c0efb5d9dedd5f02f1fe86": {
+            "text": "Se limpió la caché del compilador de archivos"
+        },
+        "2bb01c9e5f493e464bae4f127ac24891": {
+            "text": "Registro de actualizaciones del sistema"
+        },
+        "83d345108e3c4ebe46ec3d2de0b7e463": {
+            "text": "Versión del sistema"
+        },
+        "e3087085dad248ad622f15449dc45832": {
+            "text": "Esto le permite volver a aplicar una actualización de versión del sistema reduciendo el número de versión."
+        }
+    }
+}

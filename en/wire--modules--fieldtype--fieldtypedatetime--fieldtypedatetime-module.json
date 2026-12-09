@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeDatetime/FieldtypeDatetime.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypedatetime--fieldtypedatetime-module",
+    "translations": {
+        "22a396f3a84b3aff1960dbed98c1fb31": {
+            "text": "Date and Time",
+            "line": 149,
+            "context": "datetime-setup",
+            "comment": "label for datetime field setup"
+        },
+        "996afaf46e72e3de0d83772e6d54084f": {
+            "text": "j F Y g:i a",
+            "line": 150,
+            "context": "datetime-setup",
+            "comment": "default date/time output format for datetime (PHP dateformat)"
+        },
+        "5016138c85a562108655c5e404dee4eb": {
+            "text": "Y-m-d",
+            "line": 151,
+            "context": "datetime-setup",
+            "comment": "default date input format for datetime (PHP dateformat)"
+        },
+        "c320173a826e45ddf8441fb15cef2e27": {
+            "text": "g:i a",
+            "line": 152,
+            "context": "datetime-setup",
+            "comment": "default time input format for datetime (PHP dateformat)"
+        },
+        "8dad1a7f7165bc81f4c1f3310bb74b85": {
+            "text": "html",
+            "line": 153,
+            "context": "datetime-setup",
+            "comment": "default input type to use for datetime - one of: html, text, select"
+        },
+        "a6e25708f325c204e3e7e9dfebd1eea7": {
+            "text": "Date",
+            "line": 157,
+            "context": "date-setup",
+            "comment": "label for date-only fields setup"
+        },
+        "7a8a5dde66084f603f1f42c925ecd0b1": {
+            "text": "j F Y",
+            "line": 158,
+            "context": "date-setup",
+            "comment": "default output format for date (PHP dateformat)"
+        },
+        "8e880eba57880269daae24f267c9a97f": {
+            "text": "Y-m-d",
+            "line": 159,
+            "context": "date-setup",
+            "comment": "default input format for date (PHP dateformat)"
+        },
+        "82abd94b86d047adbaf31374e95f5b43": {
+            "text": "html",
+            "line": 161,
+            "context": "date-setup",
+            "comment": "default input type to use for date - one of: html, text, select"
+        },
+        "428e3341e08cd52abb9578cca03936c1": {
+            "text": "Time",
+            "line": 165,
+            "context": "time-setup",
+            "comment": "label for time-only field setup"
+        },
+        "f3235d2266c6746633a2aa592a5aeb27": {
+            "text": "g:i a",
+            "line": 166,
+            "context": "time-setup",
+            "comment": "default output format for time (PHP dateformat)",
+            "lines": [
+                166,
+                168
+            ]
+        },
+        "9ba45c7d168b58883ab8bf14cd240de8": {
+            "text": "html",
+            "line": 169,
+            "context": "time-setup",
+            "comment": "default input type to use for time - one of: html, text, select"
+        },
+        "eb44c7b0eebc98a8441abb862a254b3d": {
+            "text": "Date Output Format",
+            "line": 443
+        },
+        "e7033eefffec056f8898dab5295ef2f6": {
+            "text": "Select the format to be used when outputting dates with this field.",
+            "line": 444
+        },
+        "5bdb46a370b6d6a509c68a76551e5e3d": {
+            "text": "For relative date/time formats, see the Time Output Format.",
+            "line": 445
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 447,
+            "lines": [
+                447,
+                469
+            ]
+        },
+        "b4857dd659bf6e86731ccda0a3b581fb": {
+            "text": "(unix timestamp)",
+            "line": 453
+        },
+        "8a4b7daad69389d978a2ea6bab5b07f8": {
+            "text": "Time Output Format",
+            "line": 466
+        },
+        "cce774e589c4c23ce9c8cc7cb958861a": {
+            "text": "If you want to output time in addition to the date, select the format to be used when outputting time with this field. This will be combined with the date format.",
+            "line": 467
+        },
+        "c1a326c2753f410fad585781390da97f": {
+            "text": "Date/Time Output Format Code",
+            "line": 489
+        },
+        "7b9ea642d1b10d7efc18d2c64a8940f8": {
+            "text": "The date/time will be output according to the format below. This is automatically built from the date/time selections above, but you may change it as needed to suit your needs.",
+            "line": 490
+        },
+        "933a4e03586f37e44d1daeff7431cf9b": {
+            "text": "See the [PHP date](https://www.php.net/manual/en/function.date.php) function reference for more information on how to customize this format. Alternatively, you may use a [PHP strftime](https://www.php.net/manual/en/function.strftime.php) format if desired for localization.",
+            "line": 491
+        }
+    }
+}

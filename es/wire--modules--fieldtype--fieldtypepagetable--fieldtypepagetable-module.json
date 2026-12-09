@@ -1,0 +1,84 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePageTable/FieldtypePageTable.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module",
+    "translations": {
+        "56d29e2358c489ca2ba085412d22b543": {
+            "text": "Seleccione una o más plantillas para los elementos"
+        },
+        "23eb7651d596fbeec11e64a6c67925d9": {
+            "text": "Estas son las plantillas que utilizarán las páginas administradas desde este campo. Es posible que desee crear una nueva plantilla específica para las necesidades de este campo."
+        },
+        "cc338cc1f9035c657183288e8a8679c4": {
+            "text": "Haga clic en Guardar después de seleccionar una plantilla y el resto de la configuración de la pestaña Entrada contendrá más contexto."
+        },
+        "280bdbf9e514764e2b558c5a45b03ba3": {
+            "text": "Seleccione una página superior para los elementos"
+        },
+        "0aa782b2995bb478abdc16ebbb4a3e12": {
+            "text": "Todos los elementos creados y administrados desde este campo estarán bajo la página superior que seleccione aquí."
+        },
+        "5243227b5f4a58e7cc1be6b30f4bbce8": {
+            "text": "Si no se selecciona ninguna página superior, los elementos se ubicarán como subpáginas de la página que se está editando."
+        },
+        "7a25f2fb1df8b415ae376a1bc744ddc1": {
+            "text": "Comportamientos de página"
+        },
+        "f80a4ad87fee7c9fdc19b7769495fdb5": {
+            "text": "Nada"
+        },
+        "4cfd1fcdeecdd1e6acb46393d787316c": {
+            "text": "Enviarlos a la papelera"
+        },
+        "6ac9a034dc3a8b4cf5a3902d2b7755d4": {
+            "text": "Eliminarlos"
+        },
+        "eb2f5e1930872f2aed78a2ffca4af260": {
+            "text": "Despublicarlos"
+        },
+        "8840e48a3c2b71738f5a52d5ae1e084f": {
+            "text": "Ocultarlos"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Eliminar"
+        },
+        "88ab1471027561ff02fc8cfbd073ebc2": {
+            "text": "¿Qué debe suceder con los elementos \"%s\" cuando la página contenedora se elimina permanentemente?"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Enviar a la papelera"
+        },
+        "bdea0eb389c61e57930d661c74b21423": {
+            "text": "¿Qué debe suceder con los elementos \"%s\" cuando la página contenedora se envía a la papelera?"
+        },
+        "181e9a13059454fb2212f1bf10f394ac": {
+            "text": "Despublicar"
+        },
+        "22b094a7d09fdb1839dbfe384a0f4fac": {
+            "text": "¿Qué debe suceder con los elementos \"%s\" cuando se anula la publicación de la página contenedora?"
+        },
+        "113931420c7a2560f63fcd9af198df3f": {
+            "text": "Campos de ordenación"
+        },
+        "b72b1e7470d1bbec8cb9ae2eb8843131": {
+            "text": "Introduzca el nombre del campo por el que desea ordenar la tabla. Para un orden descendente, preceda el nombre del campo con un guion, p. ej., \"-date\" en lugar de \"date\"."
+        },
+        "bad3d943c1f7443d2205de6edd995d6e": {
+            "text": "Puede especificar varios campos de ordenación separándolos con comas, p. ej., \"last_name, first_name, -birthday\"."
+        },
+        "8198f788c0d53d819605c0dcdfdfe413": {
+            "text": "Déjelo en blanco para usar el orden manual mediante arrastrar y soltar (predeterminado)."
+        },
+        "45d73190974ac3630e646d1171fc39ed": {
+            "text": "Campos de carga conjunta"
+        },
+        "add6aa65011565f0ae1ae3cc01b4841c": {
+            "text": "Introduzca los nombres de los campos que se cargarán junto con los elementos, separados por comas, p. ej., \"summary, date\"."
+        },
+        "1cf699ef3a54f8f4c12842d712379426": {
+            "text": "Esto evita una consulta adicional por elemento para cada uno de estos campos al iterar sobre los elementos y acceder a ellos."
+        },
+        "610d5ab39c987ccd3390df5a61a41912": {
+            "text": "Los campos de ordenación siempre se cargan con los elementos, al igual que los campos con la opción «carga automática» habilitada."
+        }
+    }
+}

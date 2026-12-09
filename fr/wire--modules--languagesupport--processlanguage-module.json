@@ -1,0 +1,63 @@
+{
+    "file": "wire/modules/LanguageSupport/ProcessLanguage.module",
+    "textdomain": "wire--modules--languagesupport--processlanguage-module",
+    "translations": {
+        "3a08e2e340ab29fd9263af48193cbf8e": {
+            "text": "Langues"
+        },
+        "8ff1c082c6dbbbb942d86d0620b18aca": {
+            "text": "Gérer les langues du système"
+        },
+        "e29dcc5c9ac228a6986599e4ec13613c": {
+            "text": "Importation CSV :"
+        },
+        "eb277f118345e1e4c0f1b81cec469ee9": {
+            "text": "Recherche en direct"
+        },
+        "585cff0204f1e344b4ea709b6e2928b4": {
+            "text": "Texte à rechercher"
+        },
+        "eb1aa189659918acda10866815cacccd": {
+            "text": "Actualiser l'index des phrases de recherche"
+        },
+        "59b2ae438ca9f446f5cd4d79d3395446": {
+            "text": "Cliquez ici pour générer l'index de recherche des phrases"
+        },
+        "038126bcfc832f08d96c331d0316f5da": {
+            "text": "Rechercher un texte ou une phrase spécifique dans tous les fichiers traduisibles."
+        },
+        "3e6c8fe6aa8a8d75014ff9ed52aa30be": {
+            "text": "Cliquez sur les correspondances trouvées pour modifier la traduction ou ajouter le fichier (s'il n'est pas déjà présent)."
+        },
+        "3f045b24a15220ad5572f3ad51dd80e0": {
+            "text": "Fichier de traduction CSV à importer après l'enregistrement"
+        },
+        "897d3357128f316af8d6a605c545a702": {
+            "text": "%d phrase"
+        },
+        "f38977b9226f40d3b86bae7d9611a880": {
+            "text": "%d phrases"
+        },
+        "8327b21ed9628232c90353c7c08ad16f": {
+            "text": "%d abandonnée(s)"
+        },
+        "c4337ed7fd3fa9186398110fdd126ba0": {
+            "text": "%d vide(s)"
+        },
+        "ed2a971bca5defe00f300999d777b058": {
+            "text": "%d de repli"
+        },
+        "1514a1c310fe6db41aeda8f1b1006713": {
+            "text": "Modifier"
+        },
+        "7ccfd146fb192231dafacaa68c6fad13": {
+            "text": "Rechercher les fichiers à traduire"
+        },
+        "9b73fd4d710e72a212bfc7dbe5692405": {
+            "text": "Télécharger le ZIP"
+        },
+        "54df9536f2bc89e18bec27b0d34ab42e": {
+            "text": "Télécharger le CSV"
+        }
+    }
+}

@@ -1,0 +1,45 @@
+name: 🌐 Translation Issue
+description: Report an incorrect, unnatural, or missing ProcessWire core translation
+labels: ["translation"]
+
+body:
+  - type: input
+    id: language-code
+    attributes:
+      label: Language code
+      placeholder: e.g. tr, de, fr, es
+    validations:
+      required: true
+  - type: input
+    id: processwire-version
+    attributes:
+      label: ProcessWire version
+      placeholder: 3.0.278
+    validations:
+      required: true
+  - type: input
+    id: textdomain-file
+    attributes:
+      label: Textdomain or source file
+      placeholder: e.g. wire/core/admin.php or wire--core--admin-php
+    validations:
+      required: false
+  - type: textarea
+    id: current-translation
+    attributes:
+      label: Current translation (and English source)
+      description: Include the original English phrase and the current translated phrase.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-translation
+    attributes:
+      label: Suggested translation
+      description: Provide a natural, human-first admin UI phrasing without parenthetical English echoes.
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Optional notes, screenshots, or where the phrase appears in the ProcessWire admin panel.

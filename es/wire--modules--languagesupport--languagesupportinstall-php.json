@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportInstall.php",
+    "textdomain": "wire--modules--languagesupport--languagesupportinstall-php",
+    "translations": {
+        "3ae44849cea119dd44333ce66ad5b388": {
+            "text": "Haga clic para instalar:"
+        },
+        "f62784baf73b04e9986e5e2e5141c1ac": {
+            "text": "Añadir y configurar nuevos idiomas"
+        },
+        "b326de895188c390f00d3e3165a4e183": {
+            "text": "Cambiar el tipo de su campo \"title\" de \"Título de página\" a \"Título de página (Multilingüe)\""
+        },
+        "38655673ed547e757e9275d9132e8002": {
+            "text": "Cambiar el tipo de cualquier otro campo de \"Texto\" deseado a \"Texto (Multilingüe)\""
+        },
+        "e28586cd56c48fc4522b6f5838c69781": {
+            "text": "Cambiar el tipo de cualquier otro campo de \"Área de texto\" deseado a \"Área de texto (Multilingüe)\""
+        },
+        "cce78dc6ebbec7385a01f2146d6d01c8": {
+            "text": "Siguientes pasos"
+        },
+        "11073190b7d624dffd2b0ed1d24e99be": {
+            "text": "Para continuar configurando el soporte multilingüe, le recomendamos los siguientes pasos."
+        },
+        "03936c46ccc75e527d1c061c9307cb2b": {
+            "text": "Los enlaces siguientes se abrirán en una nueva ventana o pestaña. Cierre cada una al finalizar para volver aquí."
+        },
+        "02860eb2acccc8d47fc0503ceae2b550": {
+            "text": "Instale el módulo LanguageSupportFields antes de intentar cambiar los tipos de campos de texto."
+        }
+    }
+}

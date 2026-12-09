@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCheckboxes/InputfieldCheckboxes.module",
+    "textdomain": "wire--modules--inputfield--inputfieldcheckboxes--inputfieldcheckboxes-module",
+    "translations": {
+        "7bcfe5241d76d75be6c2edd188a3c8d4": {
+            "text": "Largeur de colonne des options"
+        },
+        "7eb9cb961fc6bd6179e41f543c3d7551": {
+            "text": "Utilisez ce paramètre pour afficher les options dans des colonnes de largeur fixe qui s'alignent ou se replient selon la largeur de la fenêtre d'affichage."
+        },
+        "f1a23bf1974a4b1cbbeaddc284117fd9": {
+            "text": "Saisissez une valeur de largeur CSS et son unité, par exemple `100px` ou `10em`. Si aucune unité n'est précisée, `px` (pixels) est utilisé par défaut."
+        },
+        "434bbaa0ab37f1ebd26e7509715e1aa3": {
+            "text": "Saisissez le chiffre `1` pour calculer automatiquement une largeur appropriée lors de l'exécution."
+        },
+        "e2698e70a4505aa9809823dda815aaa0": {
+            "text": "Pour un meilleur rendu, saisissez une largeur pouvant contenir l'option la plus longue sans retour à la ligne, ou saisissez `1` pour une largeur automatique."
+        },
+        "730f32bc95f78291755d63422278eea6": {
+            "text": "Nombre de colonnes d'options"
+        },
+        "4628aba09e517657ce64b1604e3156c5": {
+            "text": "Si vous souhaitez afficher les options en colonnes, saisissez le nombre de colonnes à utiliser (jusqu'à 10)."
+        },
+        "197eb3e7501c01299bce92e0abaace6c": {
+            "text": "Pour afficher les options côte à côte sur une même ligne, saisissez le chiffre `1`."
+        },
+        "9593e6f3bc34b5f5866e4f69f54ac96f": {
+            "text": "Notez que le paramètre « largeur de colonne des options » est préférable pour un comportement adaptatif."
+        }
+    }
+}

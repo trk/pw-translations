@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageName/InputfieldPageName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagename--inputfieldpagename-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name"
+        },
+        "152cfcb2150e04c8533d86e9d7642b11": {
+            "text": "Beliebige Kombination aus Buchstaben (a-z), Ziffern (0-9), Bindestrichen oder Unterstrichen (keine Leerzeichen)."
+        },
+        "5e6587062568e96fc604e79a948a7460": {
+            "text": "Die Konfiguration der Zeichenersetzungen ist deaktiviert, da $config->pageNameCharset auf UTF8 gesetzt ist."
+        },
+        "f48a4577939e2ab65867848e6b439a81": {
+            "text": "Zeichenersetzungen"
+        },
+        "9d250aded0473671ec3f113407f9809c": {
+            "text": "Geben Sie die Ersetzungen ein, die beim Eingeben von Zeichen in ein Feld für Seitennamen vorgenommen werden. Geben Sie pro Zeile eine Ersetzung im Format Schlüssel=Wert ein. Das bedeutet: Geben Sie in jeder neuen Zeile das oder die zu ersetzenden Zeichen ein, gefolgt von einem Gleichheitszeichen \"=\" und dem oder den ASCII-Zeichen, durch die ersetzt werden soll."
+        },
+        "9bc6bf958fcb86296c17a2b2db2a00a6": {
+            "text": "Der Ersatzwert muss jeweils aus einem oder mehreren der folgenden Zeichen bestehen: a-z, 0-9, Bindestrich, Unterstrich oder Punkt."
+        }
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentList.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentlist-php",
+    "translations": {
+        "6f207f8b5dfe1eebac63467930df5189": {
+            "text": "h3",
+            "line": 121,
+            "comment": "Headline tag"
+        },
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Comments",
+            "line": 122,
+            "comment": "Header text"
+        },
+        "25d8df6e580905091a0d5ef5b9e05bf0": {
+            "text": "Reply",
+            "line": 123
+        },
+        "d9287e1f759c64de0904790f2a6e0e44": {
+            "text": "1 Reply",
+            "line": 124
+        },
+        "e7176629340ee4244be7962d5ed68616": {
+            "text": "%d Replies",
+            "line": 125
+        },
+        "4f7ba099c8cd7a8301cf1a8e81cb5e3c": {
+            "text": "%b %e, %Y %l:%M %p",
+            "line": 134,
+            "comment": "Date format in either PHP strftime() or PHP date() format // Example 1 (strftime): %b %e, %Y %l:%M %p = Feb 27, 2012 1:21 PM. Example 2 (date): m/d/y g:ia = 02/27/12 1:21pm."
+        },
+        "8725214cdd9f9af24e914b5da135793d": {
+            "text": "Permalink",
+            "line": 452
+        },
+        "6194a6554ccb6086b8809d2b3a5dddaf": {
+            "text": "Like this comment",
+            "line": 492
+        },
+        "c7e01d04a86dacfbef51bb8cd79ae5eb": {
+            "text": "Dislike this comment",
+            "line": 496
+        }
+    }
+}

@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+bin/pw-translate text eol=lf
+*.json text eol=lf
+*.php text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+*.zip binary
+
+/.github export-ignore
+/bin export-ignore
+/src export-ignore
+/dist export-ignore
+/release_notes.md export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+.DS_Store export-ignore

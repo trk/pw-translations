@@ -1,0 +1,38 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldAsmSelect/InputfieldAsmSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldasmselect--inputfieldasmselect-module",
+    "translations": {
+        "81d47864028ab1d7917192d7c72a3bd4": {
+            "text": "How to handle deleted items",
+            "line": 267
+        },
+        "4a81ddae4d13f3c7c6e47f9b2f6a5e23": {
+            "text": "Mark item for deletion (with option to undelete)",
+            "line": 268
+        },
+        "08da7e4a00dc5f70c2845c6162f5e477": {
+            "text": "Remove item immediately",
+            "line": 269
+        },
+        "74e906bc8df82271d879cf0df37fc13c": {
+            "text": "Link selected pages to page editor?",
+            "line": 276
+        },
+        "341aefc07b2236054d74eb4c5b312c8a": {
+            "text": "When enabled, the selected label(s) will link to edit the selected page.",
+            "line": 277
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 278
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 280
+        },
+        "1cd298de417a75485be2184aab1f77b2": {
+            "text": "(in modal window)",
+            "line": 281
+        }
+    }
+}

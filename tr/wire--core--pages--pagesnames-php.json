@@ -1,0 +1,18 @@
+{
+    "file": "wire/core/Pages/PagesNames.php",
+    "textdomain": "wire--core--pages--pagesnames-php",
+    "translations": {
+        "b0c7034324356a3debb02f65432da4cb": {
+            "text": "Başka bir sayfa “%s” adını kullanıyor ve bu adın genel olarak benzersiz olmasını gerektiriyor"
+        },
+        "0bfad70a433eea8a1d6211bc771098b5": {
+            "text": "Başka bir kullanıcı zaten “%s” adını kullanıyor"
+        },
+        "dc4285f03b7d0a9a40a437530f567e94": {
+            "text": "Aynı üst sayfaya sahip başka bir sayfa zaten “%s” adını kullanıyor"
+        },
+        "fca123eb0b6f4465da6e62e5b07927e9": {
+            "text": "Diğer sayfalar tarafından halihazırda kullanıldığı için “%s” adı genel olarak benzersiz şekilde kullanılamıyor"
+        }
+    }
+}

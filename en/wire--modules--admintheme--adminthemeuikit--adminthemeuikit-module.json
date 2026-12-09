@@ -1,0 +1,20 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeUikit/AdminThemeUikit.module",
+    "textdomain": "wire--modules--admintheme--adminthemeuikit--adminthemeuikit-module",
+    "translations": {
+        "3b0c14770e6bd663518496da60f524da": {
+            "text": "Tree",
+            "line": 1153
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "Ok",
+            "line": 1333,
+            "comment": "Dialog box text for \"Ok\" // If not translated it will pull from common translations"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 1334,
+            "comment": "Dialog box text for \"Cancel\" // If not translated it will pull from common translations"
+        }
+    }
+}

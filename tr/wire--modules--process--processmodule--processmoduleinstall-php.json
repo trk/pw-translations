@@ -1,0 +1,87 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModuleInstall.php",
+    "textdomain": "wire--modules--process--processmodule--processmoduleinstall-php",
+    "translations": {
+        "38933d5ecc7b9e5ac7859a9b6a1de7eb": {
+            "text": "Modül kurulum seçeneği “%s”"
+        },
+        "ccb108ad977122d69f8bbc7758997ff2": {
+            "text": "/site/assets/cache/ dizininin PHP tarafından yazılabilir olduğundan emin olun."
+        },
+        "cfe1ee62b0efc597562d0b78c5196d47": {
+            "text": "Site modülleri dizininizin (/site/modules/) PHP tarafından yazılabilir olduğundan emin olun."
+        },
+        "34484ec9b680d2670f6c0d0a6ea5cb5a": {
+            "text": "ZipArchive sınıfı gereklidir ancak PHP kurulumunuzda mevcut görünmüyor."
+        },
+        "d83612969f53282acff312397c6d8fa8": {
+            "text": "Çıkartıldı: %s"
+        },
+        "43b2e82a51daa1adee20374e35b3caa9": {
+            "text": "%d dosya çıkartıldı"
+        },
+        "aeb9dc1c219e430958416b2390306776": {
+            "text": "%d dosya çıkartıldı"
+        },
+        "af32834e6517e929e3993eb018b46ac0": {
+            "text": "Herhangi bir modül dosyası bulunamadı"
+        },
+        "2a3cd9a18eaf3b274b4fa40068fff003": {
+            "text": "Dosyalar yeni dizine başarıyla kopyalandı:"
+        },
+        "5bb84f541cde4c248e5f6f58ae92c49e": {
+            "text": "Dosyalar yeni dizine kopyalanamadı:"
+        },
+        "5a3527463defe3c1e1ab721c4942f331": {
+            "text": "Dizin oluşturulamadı:"
+        },
+        "a7e401f040fc37065b5d7a8b01e5a592": {
+            "text": "Modül dosyaları kopyalanamadı:"
+        },
+        "82d70ccfc2a2e0bb66507a3f90c4690e": {
+            "text": "Başarısız olan modül dizini silinemedi:"
+        },
+        "04abd66e622f247f079329fcbc51b97c": {
+            "text": "%s yolunun bir sembolik bağlantı (symlink) olduğunu ve standart bir dizine dönüştürüldüğünü lütfen unutmayın"
+        },
+        "0e30f791217cbeee87323db58731e58f": {
+            "text": "Mevcut %s dizini yedeklendi"
+        },
+        "34e8dc0a73d373618c591be38800cd3c": {
+            "text": "%s yedeği geri yüklendi"
+        },
+        "21b1483780050057a84adbf35ec57c05": {
+            "text": "Dosya yükleme işlemi tamamlanamadı"
+        },
+        "e7df9a3e1460bdfcaabe5b2e451a6594": {
+            "text": "Yüklenen dosya bulunamadı"
+        },
+        "a4e29333ef852fef776eecdb5b3ac6a1": {
+            "text": "Geçersiz indirme URL adresi belirtildi"
+        },
+        "c8d7cc9fd8f6298a8ee52a937c29c97d": {
+            "text": "%s dizin yolunuz şu anda yazılabilir değil."
+        },
+        "58c9ef751665d75133cd9f06c2e99f71": {
+            "text": "Bu modül kurulum seçeneğini etkinleştirebilmeniz için ilgili dizin ProcessWire tarafından yazılabilir hale getirilmelidir."
+        },
+        "5fcb2e65954f268db4a5e500f8187817": {
+            "text": "(her zaman etkinleştirmek için)"
+        },
+        "5e13c331fbe3baf04626f93b56d7fb30": {
+            "text": "(geçici olarak)"
+        },
+        "a1af683d99a3a6a621a2c27ec9e468fb": {
+            "text": "(yalnızca hata ayıklama modunda etkinleştirmek için)"
+        },
+        "060aa54c407428fd1b33c89d00abb0db": {
+            "text": "Etkinleştirmek için %1$s dosyasını düzenleyin ve şunu belirtin: %2$s …veya… %3$s"
+        },
+        "7c67236ffb79ce4bb59a4ec3b5a3de0e": {
+            "text": "Bu kurulum seçeneği yalnızca hata ayıklama modunda kullanılabilecek şekilde yapılandırılmış."
+        },
+        "3d32978a99cfd1c17aa9effcace86b1c": {
+            "text": "Bu kurulum seçeneği şu anda devre dışı."
+        }
+    }
+}

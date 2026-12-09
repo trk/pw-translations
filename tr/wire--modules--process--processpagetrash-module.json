@@ -1,0 +1,57 @@
+{
+    "file": "wire/modules/Process/ProcessPageTrash.module",
+    "textdomain": "wire--modules--process--processpagetrash-module",
+    "translations": {
+        "76c155bf8de0fe17853a8d8c231f72b0": {
+            "text": "Sayfa Çöp Kutusu"
+        },
+        "920202a83e840023ebf5ac6e31ccfbf3": {
+            "text": "Sayfa çöp kutusunun boşaltılmasını yönetir"
+        },
+        "d97ed15efb05fad91c607749ebcab79e": {
+            "text": "Onaylamak için kutuyu işaretlemelisiniz"
+        },
+        "b246b52c4b32fcf1d8ef0c6144f3fb53": {
+            "text": "%d sayfa silindi"
+        },
+        "adc38f6c0e8a0f6296294e08a2ca3c64": {
+            "text": "%d sayfa silindi"
+        },
+        "dc097f8cfcf3251cf70e684e28515eb5": {
+            "text": "(saniyede %d sayfa)"
+        },
+        "7f3d24328c95805774f2fd34fc2a79e2": {
+            "text": "Tüm sayfalar silinemedi (%d sayfa kaldı)"
+        },
+        "d7dd8da0daa978390eb2d2d08495b0f8": {
+            "text": "Süre sınırına ulaşıldı (%d saniye)"
+        },
+        "2f8f6dfb12d1ccfb64a4bc419130dd5a": {
+            "text": "Çöp kutusu boş"
+        },
+        "a7ba99f8126601330132e87659987ca3": {
+            "text": "Çöp kutusunu boşalt (onayla)"
+        },
+        "5f489bcc97cbc73f35cbd127c5c0053a": {
+            "text": "Çöp kutusundaki %d sayfa kalıcı olarak silinsin mi?"
+        },
+        "7d45095d03e58ce1a62afd6e0d149bf0": {
+            "text": "Çöp kutusundaki %d sayfa kalıcı olarak silinsin mi?"
+        },
+        "4cb363dfd90b57ce6c1b9099ec61d95e": {
+            "text": "Çöp kutusundan boşaltılan sayfalar veritabanından ve dosya sisteminden silinir ve bir daha geri yüklenemez."
+        },
+        "1012544490a2eae7e9782116062941b6": {
+            "text": "Çöp kutusunda çok fazla öğe varsa işlemi birden çok kez tekrarlamanız gerekebilir."
+        },
+        "449d5f439f475ea845545769d93ec42f": {
+            "text": "Çöp kutusundaki sayfalar"
+        },
+        "b7750c7b7ef35775735ea2133810d06b": {
+            "text": "Süre sınırı (saniye cinsinden)"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "İptal"
+        }
+    }
+}

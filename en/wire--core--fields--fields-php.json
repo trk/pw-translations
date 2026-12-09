@@ -1,0 +1,22 @@
+{
+    "file": "wire/core/Fields/Fields.php",
+    "textdomain": "wire--core--fields--fields-php",
+    "translations": {
+        "e1658097cf747de4696d2515e2e8b9a0": {
+            "text": "page-by-page",
+            "line": 942
+        },
+        "68d1cb3da7a618bf1997d9d5149ae24a": {
+            "text": "single-query",
+            "line": 962
+        },
+        "95174709ea432bbeb2a0ec8d9862b8a5": {
+            "text": "Deleted field \"%1$s\" data in %2$d row(s) from %3$d page(s) using template \"%4$s\".",
+            "line": 984
+        },
+        "f9de29a177673a5d7f9bfe31fb3d94f3": {
+            "text": "Error deleting field \"%1$s\" data, %2$d row(s), %3$d page(s) using template \"%4$s\".",
+            "line": 990
+        }
+    }
+}

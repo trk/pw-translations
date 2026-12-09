@@ -1,0 +1,15 @@
+{
+    "file": "wire/core/Tools/WireHttp/WireHttp.php",
+    "textdomain": "wire--core--tools--wirehttp--wirehttp-php",
+    "translations": {
+        "77c7f3f51ebd4fa702990b4e33b1b168": {
+            "text": "Les URL de téléchargement doivent commencer par http:// ou https://"
+        },
+        "0209b06558d47ad36cee247c670ff405": {
+            "text": "Le fichier n'a pas pu être téléchargé"
+        },
+        "467af8bc03dee4f2214f406ef27a2cd2": {
+            "text": "Erreur fopen pour le nom de fichier :"
+        }
+    }
+}

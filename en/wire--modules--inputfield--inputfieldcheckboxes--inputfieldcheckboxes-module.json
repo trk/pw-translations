@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCheckboxes/InputfieldCheckboxes.module",
+    "textdomain": "wire--modules--inputfield--inputfieldcheckboxes--inputfieldcheckboxes-module",
+    "translations": {
+        "7bcfe5241d76d75be6c2edd188a3c8d4": {
+            "text": "Option column width",
+            "line": 172
+        },
+        "7eb9cb961fc6bd6179e41f543c3d7551": {
+            "text": "Use this setting to have options display in fixed width columns that float or collapse according to viewport width.",
+            "line": 174
+        },
+        "f1a23bf1974a4b1cbbeaddc284117fd9": {
+            "text": "Enter a CSS width number and unit such as `100px` or `10em`, for example. If no unit is specified, `px` (pixels) is assumed.",
+            "line": 175
+        },
+        "434bbaa0ab37f1ebd26e7509715e1aa3": {
+            "text": "Enter the number `1` to automatically calculate an appropriate width at runtime.",
+            "line": 176
+        },
+        "e2698e70a4505aa9809823dda815aaa0": {
+            "text": "For best appearance, enter a width that can fit the longest option without word wrapping, or enter `1` to for auto width.",
+            "line": 177
+        },
+        "730f32bc95f78291755d63422278eea6": {
+            "text": "Option column quantity",
+            "line": 185
+        },
+        "4628aba09e517657ce64b1604e3156c5": {
+            "text": "If you want the options to display in columns, enter the number of columns you want to use (up to 10).",
+            "line": 187
+        },
+        "197eb3e7501c01299bce92e0abaace6c": {
+            "text": "To display options inline side-by-side enter the number `1`.",
+            "line": 188
+        },
+        "9593e6f3bc34b5f5866e4f69f54ac96f": {
+            "text": "Note that the “option column width” setting is preferable for responsive behavior.",
+            "line": 189
+        }
+    }
+}

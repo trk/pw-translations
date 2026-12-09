@@ -1,0 +1,16 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/FieldtypeRepeater.module",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--fieldtyperepeater-module",
+    "translations": {
+        "d3b3350cb648f345b0a21a048df0cf45": {
+            "text": "Repeater",
+            "line": 39,
+            "comment": "Module Title"
+        },
+        "64137776d10ddf89ff3087915287b872": {
+            "text": "Maintains a collection of fields that are repeated for any number of times.",
+            "line": 40,
+            "comment": "Module Summary"
+        }
+    }
+}

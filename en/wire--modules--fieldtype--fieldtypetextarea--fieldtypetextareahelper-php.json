@@ -1,0 +1,216 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeTextarea/FieldtypeTextareaHelper.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypetextarea--fieldtypetextareahelper-php",
+    "translations": {
+        "ffb81312066680e472a3392467b06d40": {
+            "text": "Please remove “HTML Entity Encoder” from “Text formatters” since this field allows Markup/HTML.",
+            "line": 41
+        },
+        "00f6c76a7a83b1d7aab61a93e513e9d5": {
+            "text": "Inputfield Type",
+            "line": 51
+        },
+        "127852afa67b41673ab8ea17b383847c": {
+            "text": "The type of field that will be used to collect input (Textarea is the default). Note that if you change this and submit, the available configuration options in the \"input\" tab section may change.",
+            "line": 52,
+            "comment": "Inputfield type description"
+        },
+        "e9d6c26a86350de8002c93886f74249f": {
+            "text": "We recommend using TinyMCE over CKEditor when creating new rich text fields.",
+            "line": 54
+        },
+        "5bed2fb5d791f65cae338238f04c0ac4": {
+            "text": "Click here to install TinyMCE",
+            "line": 57
+        },
+        "5d85f44b69f9d7e86c7f3f473f97f771": {
+            "text": "Markup/HTML",
+            "line": 69
+        },
+        "2effa58f13159d138a634233e246713d": {
+            "text": "Content Type",
+            "line": 70
+        },
+        "a9b2702617bab3152e6c7018a2285a92": {
+            "text": "Unknown/Text",
+            "line": 76
+        },
+        "d337592463bb66726521716a080b78da": {
+            "text": "The [u]Markup/HTML[/u] option is recommended for fields using rich text editors (like CKEditor) and those containing HTML. It provides additional runtime checks filtering for quality assurance.",
+            "line": 82,
+            "comment": "Content type description"
+        },
+        "0601bf716a208a7476c5f97c040fc44c": {
+            "text": "If you select the [u]Unknown/Text[/u] option, it is strongly recommended [for security] that you also select the \"HTML Entity Encoder\" in the [u]Text Formatters[/u] field above.",
+            "line": 83
+        },
+        "f49044eb0f5ff823c157a2feedf2b9f8": {
+            "text": "For more information about the options above see [description of content type options](%s).",
+            "line": 84
+        },
+        "2addde1795e171e77196f84ba88dbcbf": {
+            "text": "HTML Options",
+            "line": 97
+        },
+        "22f8b4c1c9e9fb845bebab08141575db": {
+            "text": "The following options provide additional quality assurance for HTML at runtime.",
+            "line": 98
+        },
+        "6691dadd4bc16c7d23fee64a309e2eaa": {
+            "text": "**Note:** These options are currently experimental. Please watch for issues and report any errors.",
+            "line": 100
+        },
+        "8985f62bfdbc5d278d07342bc4a7f5c2": {
+            "text": "The options above log errors to Setup > Logs > markup-qa-errors.",
+            "line": 101
+        },
+        "4518ac1588b93d4b89d45741c610a3f5": {
+            "text": "Link abstraction:",
+            "line": 103
+        },
+        "9bf757dce49f1b058b55e0234e5b422a": {
+            "text": "Update href attributes automatically when internal links change",
+            "line": 105
+        },
+        "1721f5bf2ec99fbb54f5ff6cea84968c": {
+            "text": "Update image alt attributes:",
+            "line": 109
+        },
+        "e18d0ae0d4d738e2afb687643527b107": {
+            "text": "Replace blank alt attributes with image description",
+            "line": 111
+        },
+        "87b47dca906c93d9e1a035e8d14e6e95": {
+            "text": "Fix broken images:",
+            "line": 115
+        },
+        "1d88fc19dbd058dc84585c30ab49b306": {
+            "text": "Remove img tags that would result in a 404, or re-create images when possible",
+            "line": 117
+        },
+        "3b51a8c40e3436386b687d45ddb5f836": {
+            "text": "Image access control:",
+            "line": 121
+        },
+        "4d1e0f588db26c2678b311717d9d5c65": {
+            "text": "Remove images from markup that user does not have view access to",
+            "line": 123
+        },
+        "4ea852d9d5dbc8faddfdfe9117bd5c03": {
+            "text": "Image lazy loading:",
+            "line": 127
+        },
+        "bf5bfe62d66b9634f77dcafa1c3661f0": {
+            "text": "Populate loading=\"lazy\" attribute to img tags at runtime, when page output formatting on",
+            "line": 129
+        },
+        "8ab4f511bd5b2971beecbe09b1462818": {
+            "text": "Apply HTML Options Now",
+            "line": 147
+        },
+        "5fe0528e0c4b792b394749289ad392f1": {
+            "text": "To apply the above options to all existing pages right now, check this box. This primarily focuses on the link abstraction option.",
+            "line": 148
+        },
+        "7b4f1bb8cb43086b5d5f3b850d06a6c3": {
+            "text": "Warning, this performs an update across potentially hundreds of pages (max 300 per run) and updates page modification times. If your site has a lot of pages, you may have to run this multiple times.",
+            "line": 149
+        },
+        "d9acd327c0ee998a16c85324936d214d": {
+            "text": "**As an extra precaution it is recommended that you backup your database before running this.**",
+            "line": 150
+        },
+        "0f754c670b9d8c02b22eaeebd630181e": {
+            "text": "Looks like we are done! HTML options are now fully applied.",
+            "line": 214
+        },
+        "2029a900eb62eecaaf188a654c2c084d": {
+            "text": "Future updates will be applied automatically when each page is saved.",
+            "line": 215
+        },
+        "4b9ad9f31022ef1c2c6d202da55a0365": {
+            "text": "There are still more pages to apply. Check the box again to apply remaining pages.",
+            "line": 218
+        },
+        "2c1df5375d9f20282b3df677f8a4bc0c": {
+            "text": "Need to apply more pages at a time? You can add a %s setting to your /site/config.php file.",
+            "line": 219
+        },
+        "d4705c271d7e1e75a05e9b6236ad836c": {
+            "text": "(see %s log)",
+            "line": 227
+        },
+        "9b039b000924bae6bb0977867cc455a0": {
+            "text": "%d external a[href] tags",
+            "line": 237,
+            "context": "link-type"
+        },
+        "211db397a32350b16b977f65a9acada6": {
+            "text": "%d local a[href] tags",
+            "line": 238,
+            "context": "link-type"
+        },
+        "bb83c854fd76ba88b57f700280e65291": {
+            "text": "%d internal/abstract page links",
+            "line": 239,
+            "context": "link-type"
+        },
+        "52b8044e625821dcc4f2002c70f05881": {
+            "text": "%d file/asset references",
+            "line": 240,
+            "context": "link-type"
+        },
+        "b49218c47bb7e184c12776471a865612": {
+            "text": "%d relative a[href] tags updated",
+            "line": 241,
+            "context": "link-type"
+        },
+        "84a543e559f6e8ae86ba9ca203f6c57f": {
+            "text": "%d local a[href] non-page/unrecognized tags",
+            "line": 242,
+            "context": "link-type"
+        },
+        "2fb3cb1dbd223aca0a255df639afabb1": {
+            "text": "%d non-http a[href] links like mailto, tel, etc.",
+            "line": 243,
+            "context": "link-type"
+        },
+        "a0b71249600398fd6f497273a8fbd0c6": {
+            "text": "%d unresolved a[href] tags",
+            "line": 244,
+            "context": "link-type"
+        },
+        "9a2c2c21237a6938a98824b3993a9623": {
+            "text": "%d local img[src] tags",
+            "line": 245,
+            "context": "link-type"
+        },
+        "1207ad89efff06ef7ff663d9b3a61af4": {
+            "text": "%d unresolved img[src] tags",
+            "line": 246,
+            "context": "link-type"
+        },
+        "29cf35e7a0357a5a759b715afbcfa857": {
+            "text": "%d unresolved and fixed img[src] tags",
+            "line": 247,
+            "context": "link-type"
+        },
+        "bf488dca57621015b17e715b49053f72": {
+            "text": "%d blank img[alt] tags to be populated at runtime",
+            "line": 248,
+            "context": "link-type"
+        },
+        "d53200ec5949152baffbeed6c4d58966": {
+            "text": "Updated %1$d out of %2$d pages for HTML options.",
+            "line": 266
+        },
+        "8a64cae4f29b541d3e532599d513e04e": {
+            "text": "Markup/HTML quality assurance summary:",
+            "line": 268
+        },
+        "7b538279515341a88a5fcfb4197111f6": {
+            "text": "Other HTML options are applied at runtime.",
+            "line": 269
+        }
+    }
+}

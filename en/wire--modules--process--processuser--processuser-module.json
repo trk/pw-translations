@@ -1,0 +1,59 @@
+{
+    "file": "wire/modules/Process/ProcessUser/ProcessUser.module",
+    "textdomain": "wire--modules--process--processuser--processuser-module",
+    "translations": {
+        "f9aae5fda8d810a29f12d1e61b4ab25f": {
+            "text": "Users",
+            "line": 20,
+            "comment": "getModuleInfo title"
+        },
+        "242e1deb2d082e524a63f255f9f08c11": {
+            "text": "Manage system users",
+            "line": 22,
+            "comment": "getModuleInfo summary"
+        },
+        "a5cd3ed116608dac017f14c046ea56bf": {
+            "text": "Roles",
+            "line": 57
+        },
+        "5dee1c6493112af5676354d6c4243fbe": {
+            "text": "User will inherit the permissions assigned to each role. You may assign multiple roles to a user. When accessing a page, the user will only inherit permissions from the roles that are also assigned to the page's template.",
+            "line": 58,
+            "comment": "Roles description"
+        },
+        "4b99fa96a7caeeafc646d0f0a059ea4d": {
+            "text": "%d user",
+            "line": 94,
+            "plural": "singular"
+        },
+        "8103e74ea76ab74a0eabfc5d09e6588a": {
+            "text": "%d users",
+            "line": 94,
+            "plural": "plural"
+        },
+        "4d4587e01b893874091ed2bcb940c2a8": {
+            "text": "You may not change this role",
+            "line": 412
+        },
+        "1dae534355f564549697cc7da0eee7e7": {
+            "text": "You may not remove the superuser role from yourself",
+            "line": 495
+        },
+        "a756ba771ff16a33ad921b8f017a7161": {
+            "text": "You may not assign the superuser role",
+            "line": 501
+        },
+        "903c654a1a01b07cf8dd1567b1b99b3a": {
+            "text": "You are not allowed to remove role: %s",
+            "line": 585
+        },
+        "5374d65ce11cc92d3c142cc0249fde0a": {
+            "text": "You are not allowed to add role: %s",
+            "line": 597
+        },
+        "ba0bf134511b54d35d023da28eb75e39": {
+            "text": "You removed role(s) that that will prevent your edit access to this user. Roles have been restored.",
+            "line": 603
+        }
+    }
+}

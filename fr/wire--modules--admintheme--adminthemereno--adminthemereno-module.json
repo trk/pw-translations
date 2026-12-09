@@ -1,0 +1,63 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeReno/AdminThemeReno.module",
+    "textdomain": "wire--modules--admintheme--adminthemereno--adminthemereno-module",
+    "translations": {
+        "787989d17c5a57298dd6959fcc70ba1a": {
+            "text": "Thème d'administration pour ProcessWire 2.5+ par Tom Reno (Renobird)"
+        },
+        "f0a5fc96d36fdda66a2a10b79be6d7fb": {
+            "text": "Palette de couleurs"
+        },
+        "77b6e24f5b78b6eb0697aa8994ce15e9": {
+            "text": "Reno"
+        },
+        "d35b51b639528d580362ca7042de6a0e": {
+            "text": "Classique"
+        },
+        "9594eec95be70e7b1710f730fdda33d9": {
+            "text": "Bleu"
+        },
+        "3e3780bdd59279494ba0eeed55f551d9": {
+            "text": "Images des utilisateurs"
+        },
+        "bbe7b2d443c26552faeb0e0c7d4541fe": {
+            "text": "Pour utiliser cette fonctionnalité, votre ou vos modèles d'utilisateur doivent comporter un champ image. Si votre ou vos modèles d'utilisateur ne disposent pas d'un champ image, l'avatar utilisera une icône par défaut. Pour ajouter un champ image au modèle utilisateur par défaut, allez dans Configuration > Modèles > Filtres (Afficher les modèles système). Le modèle « user » apparaîtra alors dans la liste. Si vous avez créé un modèle d'utilisateur supplémentaire ou alternatif, vous pouvez activer cette fonctionnalité en lui ajoutant un champ image."
+        },
+        "b012c7da60d514a8d126979210fa1f8e": {
+            "text": "Champ image pour le modèle %s"
+        },
+        "20db21c89b31fa16e87dc79c98dd4afb": {
+            "text": "Aucun champ image n'est assigné à ce modèle"
+        },
+        "b30e371dcaa3d2b157ef7566aa157b8a": {
+            "text": "Le champ « %s » a été ajouté aux champs modifiables par l'utilisateur dans son profil."
+        },
+        "c89a8fcd5422ef9d592d35af51ad242d": {
+            "text": "Noms d'affichage des utilisateurs"
+        },
+        "713128d7e4e2ab180d2126b0cea259b9": {
+            "text": "Liste de champs séparés par des virgules à utiliser comme nom d'affichage dans l'administration (exemple : first_name, last_name)."
+        },
+        "ebb4a6d411a325b9c4d626f842cd6ed1": {
+            "text": "Il ne peut s'agir que de champs texte. Les autres types de champs seront ignorés."
+        },
+        "71151aa83128f4189875470f7e2a8d82": {
+            "text": "Nom d'affichage pour le modèle %s"
+        },
+        "8f67973007158337346584551b093be8": {
+            "text": "Icônes"
+        },
+        "f69110441f08575ffbedd45591ddc4e1": {
+            "text": "Indiquez les icônes pour les éléments de navigation"
+        },
+        "0fe8dceda2440ee8d71e0ed8869f075d": {
+            "text": "Navigation supérieure : Notifications"
+        },
+        "a5cf3b1e924454eb5f3b0579e2f40830": {
+            "text": "Navigation supérieure : Voir la page d'accueil"
+        },
+        "c87aacf5673fada1108c9f809d354311": {
+            "text": "Se déconnecter"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelectMultiple/InputfieldSelectMultiple.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselectmultiple--inputfieldselectmultiple-module",
+    "translations": {
+        "eefa4a712878aa9e7c3a4fdb9ab10adf": {
+            "text": "Select Multiple",
+            "line": 32,
+            "comment": "Module Title"
+        },
+        "6faad70d6719b405a08c5121e31e258b": {
+            "text": "Select multiple items from a list",
+            "line": 33,
+            "comment": "Module Summary"
+        },
+        "019fce53dcc7e7f5a3abea240de44d77": {
+            "text": "Size: number of rows visible at once in the select multiple",
+            "line": 77
+        }
+    }
+}

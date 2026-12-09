@@ -1,0 +1,82 @@
+{
+    "file": "wire/templates-admin/debug.inc",
+    "textdomain": "wire--templates-admin--debug-inc",
+    "translations": {
+        "7421d68c70dfc346497573bf4e08acc5": {
+            "text": "Debug Mode Tools",
+            "line": 21
+        },
+        "b9a880607682d7ff74c39ef4cdefca90": {
+            "text": "Pages Loaded",
+            "line": 56
+        },
+        "dc62e13d18c4cec89567255a0bbd8a67": {
+            "text": "API Variables",
+            "line": 100
+        },
+        "71c7ae294b7abd866b3fb295b3b9e4a4": {
+            "text": "Session",
+            "line": 137
+        },
+        "f929d2763e272dc4669d972bae9708e0": {
+            "text": "Modules Loaded",
+            "line": 176
+        },
+        "554c5efaf6a3411ec0c56132825ce0f1": {
+            "text": "%d modules loaded",
+            "line": 191
+        },
+        "5e9171024adf23f0e7e7f298f251a935": {
+            "text": "%d not loaded",
+            "line": 192
+        },
+        "35ad48797a780091740cbcf14ebc094d": {
+            "text": "Hooks",
+            "line": 229
+        },
+        "62483fbc1d13ed84612061e24f6e72fb": {
+            "text": "PDO Queries ($database)",
+            "line": 260
+        },
+        "92dd35cc61ffc41d02defdcef071856d": {
+            "text": "Timers",
+            "line": 283
+        },
+        "951102c6edd76f552294869d42635888": {
+            "text": "MySQLi Queries ($db) - Deprecated",
+            "line": 306
+        },
+        "8f9bfe9d1345237cb3b2b205864da075": {
+            "text": "User",
+            "line": 334
+        },
+        "5351e7d8b45acb7070fc165ce3b738c6": {
+            "text": "Current User Roles",
+            "line": 336
+        },
+        "1b272e451c327dcb796367163a2c403b": {
+            "text": "Current User Permissions",
+            "line": 340
+        },
+        "e386ede4750a227397715b73b7727273": {
+            "text": "Current User Permissions on this page",
+            "line": 344
+        },
+        "ab0cf104f39708eabd07b8cb67e149ba": {
+            "text": "Cache",
+            "line": 402
+        },
+        "3d7ce213fb1c2bec707c0fac7b1999e2": {
+            "text": "Autoload",
+            "line": 423
+        },
+        "38e5588953e5e25cfc5e821ff1128514": {
+            "text": "Lazy load",
+            "line": 459
+        },
+        "38dee61bfa5e86e18c76e272c4c830fa": {
+            "text": "Do not leave debug mode enabled in live/production environments (see $config->debug in file /site/config.php).",
+            "line": 470
+        }
+    }
+}

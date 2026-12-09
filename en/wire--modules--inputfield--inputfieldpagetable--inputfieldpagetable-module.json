@@ -1,0 +1,190 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageTable/InputfieldPageTable.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagetable--inputfieldpagetable-module",
+    "translations": {
+        "fd77179553ab23331a3bb360662cbf47": {
+            "text": "ProFields: Page Table",
+            "line": 30,
+            "comment": "Module Title"
+        },
+        "0a897fae6e81285f1da55dd87457ec94": {
+            "text": "Inputfield to accompany FieldtypePageTable",
+            "line": 31,
+            "comment": "Module Summary"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[blank]",
+            "line": 89
+        },
+        "26fbcf76e1954ff7641a38a979ac4b62": {
+            "text": "ID",
+            "line": 93,
+            "context": "th"
+        },
+        "ab11deae48aaa0e5cadf227120ed4ade": {
+            "text": "Name",
+            "line": 94,
+            "context": "th"
+        },
+        "848656e110ec0bd90b47b5bf7c961c95": {
+            "text": "Created",
+            "line": 95,
+            "context": "th"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Modified",
+            "line": 96,
+            "context": "th"
+        },
+        "f45cf450f2435b8e50cee88a4ac15112": {
+            "text": "Published",
+            "line": 97,
+            "context": "th"
+        },
+        "036eabaedf4f638437a5ecdf7582d541": {
+            "text": "Modified By",
+            "line": 98,
+            "context": "th"
+        },
+        "5058207150146a31a3722ea410dac987": {
+            "text": "Created By",
+            "line": 99,
+            "context": "th"
+        },
+        "6ca734172827db670a1e2ea88e6c5401": {
+            "text": "URL",
+            "line": 100,
+            "context": "th"
+        },
+        "fab3cb63defc8837e34f8ff45d16299f": {
+            "text": "Path",
+            "line": 101,
+            "context": "th"
+        },
+        "df286bfb6dd8fa62b0271fac208797fe": {
+            "text": "Template",
+            "line": 102,
+            "context": "th"
+        },
+        "615d41dc9054191178b392de366b7168": {
+            "text": "Parent",
+            "line": 103,
+            "context": "th"
+        },
+        "1817eacf444b166d0c26160f2176ae96": {
+            "text": "Children",
+            "line": 104,
+            "context": "th"
+        },
+        "8e1c1f71742a04abf811af399e149b72": {
+            "text": "Status",
+            "line": 105,
+            "context": "th"
+        },
+        "140092f149378fe66bcd1b7e472cde79": {
+            "text": "Please configure this field with a template selection before using it.",
+            "line": 134
+        },
+        "541d5efe9732bde27704a4d578691629": {
+            "text": "Please enter one or more columns in your field settings before using this field.",
+            "line": 135
+        },
+        "17a640fc3f331b66e94bbfaee12f1f08": {
+            "text": "Items can be added or deleted when editing the live version only.",
+            "line": 162
+        },
+        "d02df721111f58d691538543749d7ce0": {
+            "text": "Add New",
+            "line": 169,
+            "context": "button"
+        },
+        "ff63ad7fe05686c64e062c5c034ad04f": {
+            "text": "Children were found that may be added to this table. Check the box next to any you would like to add.",
+            "line": 197
+        },
+        "4c41e0bd957698b58100a5c687d757d9": {
+            "text": "Select all",
+            "line": 199
+        },
+        "6a73e132a6818bc067a0cdec443689a1": {
+            "text": "Y-m-d H:i",
+            "line": 462,
+            "comment": "Date format for created/modified/published"
+        },
+        "3c59f93c033e789777be18c1ad66b13b": {
+            "text": "Added %d existing page(s) to table",
+            "line": 584
+        },
+        "9ea0c76f6c8f1bc93ccb7f5825d8da15": {
+            "text": "Table fields to display in admin",
+            "line": 711
+        },
+        "d074a1c108c36f5cd1ad08b7b1af956f": {
+            "text": "Enter the names of the fields (1 per line) that you want to display as columns in the table.",
+            "line": 713
+        },
+        "b4defb37338400f9b9d8fea43ce91d5d": {
+            "text": "To specify a column width for the field, specify \"field_name=30\" where \"30\" is the width (in percent) of the column.",
+            "line": 714
+        },
+        "13d4ce65721e3a572b5f089398240c50": {
+            "text": "When specifying widths, make the total of all columns add up to 100.",
+            "line": 715
+        },
+        "8da668acfc6b5861c2d277e8045dabb8": {
+            "text": "You may specify any native or custom field.",
+            "line": 717
+        },
+        "ef69a322821bbe5d9851f05bd132068d": {
+            "text": "You may also use subfields (field.subfield) with fields that contain multiple properties, like page references.",
+            "line": 718
+        },
+        "c775db1b4b86e060f703a4e7cedc292f": {
+            "text": "Custom fields assigned to your selected templates include the following:",
+            "line": 727
+        },
+        "8ea5a88f78fabcfdc906c9cb8ec013f2": {
+            "text": "To see a list of possible custom fields here, select a template on the Details tab, Save, and come back here.",
+            "line": 730
+        },
+        "34ff6bbc0c075f35e92dc68a218b7cc2": {
+            "text": "Automatic Page Name Format",
+            "line": 738
+        },
+        "a5049200083d5f9dc1767587f109869f": {
+            "text": "When populated, pages will be created automatically using this name format whenever a user clicks the \"Add New\" button.",
+            "line": 740,
+            "comment": "page name format description 1"
+        },
+        "50716328038d96ec903e9aa46536fba9": {
+            "text": "If left blank, the user will be asked to enter a name for the page before it is created.",
+            "line": 741,
+            "comment": "page name format description 2"
+        },
+        "0c0b6a3b9dd7e6b8885490d74f2306e7": {
+            "text": "If the name format contains any non-alphanumeric characters, it is considered to be a [PHP date](%s) format.",
+            "line": 744
+        },
+        "6fd483af216b700d4e5a1cbaecfc170f": {
+            "text": "If it contains only alphanumeric characters then it will be used directly, with a number appended to the end (when necessary) to ensure uniqueness.",
+            "line": 747,
+            "comment": "page name format notes"
+        },
+        "9ad1067becc6f575ac4c13c7294fdffe": {
+            "text": "Example: **Ymd:His** is a good name format for date/time based page names.",
+            "line": 748
+        },
+        "1b599a361b1d70e9e618b990e78c3bac": {
+            "text": "Modal edit window behavior",
+            "line": 754
+        },
+        "ddc5451d4ec8474b52d0c29aa3a0d475": {
+            "text": "Automatically close on save (default)",
+            "line": 755
+        },
+        "7d3bd56da0d093058cd12ccf10411b3d": {
+            "text": "Keep window open, close manually",
+            "line": 756
+        }
+    }
+}

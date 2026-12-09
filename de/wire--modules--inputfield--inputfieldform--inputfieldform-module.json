@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldForm/InputfieldForm.module",
+    "textdomain": "wire--modules--inputfield--inputfieldform--inputfieldform-module",
+    "translations": {
+        "d359c6df99b25183d81f7d728b71de0e": {
+            "text": "Formular"
+        },
+        "d1e114b786b9fa971fbba24b8e584a43": {
+            "text": "Enthält ein oder mehrere Felder in einem Formular"
+        },
+        "98c9c3ab74a1b32e2278dd17586938f2": {
+            "text": "Es gibt ungespeicherte Änderungen:"
+        }
+    }
+}

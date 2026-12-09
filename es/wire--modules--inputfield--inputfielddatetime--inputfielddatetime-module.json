@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetime.module",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetime-module",
+    "translations": {
+        "a1af5f0718bfae275ce162362d0e43c5": {
+            "text": "Fecha y hora"
+        },
+        "d27357121209bd712604d8af46cd2460": {
+            "text": "Campo de entrada que acepta fecha y, opcionalmente, hora"
+        },
+        "a749642e2afeea63aac9d550e51abf64": {
+            "text": "Tipo de entrada"
+        },
+        "13f25c1325ea96579dff3ca9b5c408de": {
+            "text": "¿Usar la fecha de hoy de forma predeterminada?"
+        },
+        "1feebee2f4ca4af215e8b47f37695f99": {
+            "text": "Si está marcado, este campo contendrá la fecha actual cuando no se introduzca ningún valor."
+        }
+    }
+}

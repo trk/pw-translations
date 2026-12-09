@@ -1,0 +1,18 @@
+{
+    "file": "wire/core/Fields/Fields.php",
+    "textdomain": "wire--core--fields--fields-php",
+    "translations": {
+        "e1658097cf747de4696d2515e2e8b9a0": {
+            "text": "Seite für Seite"
+        },
+        "68d1cb3da7a618bf1997d9d5149ae24a": {
+            "text": "Einzelabfrage"
+        },
+        "95174709ea432bbeb2a0ec8d9862b8a5": {
+            "text": "Daten des Feldes \"%1$s\" in %2$d Zeile(n) auf %3$d Seite(n) mit der Vorlage \"%4$s\" gelöscht."
+        },
+        "f9de29a177673a5d7f9bfe31fb3d94f3": {
+            "text": "Fehler beim Löschen der Daten des Feldes \"%1$s\", %2$d Zeile(n), %3$d Seite(n) mit der Vorlage \"%4$s\"."
+        }
+    }
+}

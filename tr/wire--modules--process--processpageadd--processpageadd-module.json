@@ -1,0 +1,108 @@
+{
+    "file": "wire/modules/Process/ProcessPageAdd/ProcessPageAdd.module",
+    "textdomain": "wire--modules--process--processpageadd--processpageadd-module",
+    "translations": {
+        "c4f4f1adddc771c086745ca04050d415": {
+            "text": "Sayfa Ekleme"
+        },
+        "e1622ba9f41f5b695bddc69e3ceaa204": {
+            "text": "Yeni bir sayfa ekleyin"
+        },
+        "a3e80c9c5e2dfb9f58712a83e2006a5e": {
+            "text": "Yeni %s sayfasını nereye eklemek istiyorsunuz?"
+        },
+        "100e1438e523c6553ac21fd872262d56": {
+            "text": "Lütfen aşağıdan bir üst sayfa seçin%s:"
+        },
+        "2298e69a8c95260f81457d8bb74b91ba": {
+            "text": "Şu anda burada “Yeni Ekle” kısayollarını göstermek için gerekli üst/alt sayfa ilişkileri tanımlanmış bir şablon bulunmuyor."
+        },
+        "bf4ac1b27288d052237b266bafed78a5": {
+            "text": "Bunu yapılandırmak için herhangi bir şablonu düzenleyin (Kurulum > Şablonlar) ve “Aile” sekmesine tıklayın."
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "Tamam"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Yeni Ekle"
+        },
+        "46b60bab6d1b7ba1219e3e973f798bb8": {
+            "text": "Üst sayfa şablonu buraya alt sayfa eklenemeyeceğini belirtiyor"
+        },
+        "4adda0ba499618f088c016218590568a": {
+            "text": "\"%1$s\" şablonu, \"%2$s\" türündeki üst sayfalara izin vermiyor"
+        },
+        "8ac79db907beb1536bae6c8bebcd2d8f": {
+            "text": "\"%1$s\" türündeki üst sayfa, \"%2$s\" türündeki alt sayfalara izin vermiyor"
+        },
+        "66734a327a9407446a6c13da6d7e88ad": {
+            "text": "%s üst sayfasına sayfa ekleme yetkiniz yok"
+        },
+        "950464785f49f016bb3488b4bead5c7e": {
+            "text": "Belirtilen üst sayfaya izin verilmiyor (%s)"
+        },
+        "5ffb937a7aaced6b2c652cd8b8650135": {
+            "text": "Girilen ad zaten kullanımda. Değiştirmezseniz kaydettikten sonra otomatik olarak benzersiz hale getirilecektir."
+        },
+        "d337f7f6b3b52602b84f206e80fc6a85": {
+            "text": "Buraya yeni sayfa eklemek için izin verilen şablon yok."
+        },
+        "76effbf5625101a8e29d5720e986ee6a": {
+            "text": "\"%s\" şablonuna burada izin verilmiyor."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Şablon"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Üst Sayfa"
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Kaydet"
+        },
+        "7d4be9f67818bd22d064880270a3e4af": {
+            "text": "Kaydet + Yayınla"
+        },
+        "591d3e7786bdfa26890da22a5565f1f5": {
+            "text": "Kaydet + Yayınla + Başka Ekle"
+        },
+        "41553b358b6daba19bf079d5ad3eefb1": {
+            "text": "Kullanılmayan geçici sayfa"
+        },
+        "9c99ecab6aa8967c077e01a0b3f51668": {
+            "text": "%2$s şablonu kullanılarak %1$s sayfası oluşturuldu"
+        },
+        "bd71df4fde063d60b0fe33d87f52f7ff": {
+            "text": "Uyarı: Seçtiğiniz \"%1$s\" adı zaten kullanımda olduğu için \"%2$s\" olarak değiştirildi."
+        },
+        "abc32b2bc5cd1b61b5d3738f09405c0d": {
+            "text": "Zorunlu alan eksik: ad"
+        },
+        "9d9c4e8d05601024166b9a3b0cb46ad6": {
+            "text": "Şablon seçimi zorunludur"
+        },
+        "a713b3cf3828f00d541e6ae14b294a8f": {
+            "text": "Yukarıda seçtiğiniz sayfalar, alt sayfa eklenmesini istediğiniz üst sayfalara yönelik yer imlerini temsil eder. Bir kullanıcının belirli bir üst sayfaya sayfa ekleme izni yoksa (erişim denetimi veya şablon aile ayarları nedeniyle), ilgili yer iminin görünmeyeceğini unutmayın."
+        },
+        "e0f8c45404ac3252900cc035530cd905": {
+            "text": "Şablon kısayolu sıralama düzeni"
+        },
+        "94eef4670f102676a952d0989f852649": {
+            "text": "\"Yeni Ekle\" sayfa-şablon kısayollarının sırasını değiştirmek için seçenekleri istediğiniz sıraya sürükleyip bırakın."
+        },
+        "557335482992652fdefe6cc17332688f": {
+            "text": "Bu kısayollara şablon eklemek veya kaldırmak için Şablon düzenleyicisindeki Aile sekmesine bakın."
+        },
+        "bb8bbda58833ce19eef6193e1918e8cf": {
+            "text": "Otomatik yayınlamayı devre dışı bırak"
+        },
+        "b2a25c3747d55c5c17c8fdd9df6b4fb5": {
+            "text": "Varsayılan olarak, yalnızca genel alanlara (çoğunlukla “title”) sahip sayfalar eklendiğinde otomatik olarak yayınlanır."
+        },
+        "586ac396098f671914f6d39ca427dfe8": {
+            "text": "Bu işlem yayında değil durumunu atlar ve bazı durumlarda zaman kazandırabilir."
+        },
+        "fdea6cb8047656097fa26264565210a0": {
+            "text": "İsteğe bağlı olarak aşağıdaki kutuyu işaretleyerek bu davranışı iptal edebilirsiniz."
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/FieldtypeFieldsetPage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--fieldtypefieldsetpage-module",
+    "translations": {
+        "001059727a69c3158a6716b9430d5d1f": {
+            "text": "Conjunto de campos (Página)"
+        },
+        "c1aa12461889e9773f2c053ae68fb817": {
+            "text": "Conjunto de campos aislados en un espacio de nombres independiente (página), lo que permite reutilizar campos."
+        },
+        "ad59ad3d4d7edf6963e2547a6436effd": {
+            "text": "Campos en el conjunto de campos"
+        },
+        "cc50c812a69f0bae59a44a023c8c58b2": {
+            "text": "Defina los campos que utiliza este conjunto de campos. También puede arrastrar y soltar los campos en el orden deseado."
+        }
+    }
+}

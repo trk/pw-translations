@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Markup/MarkupPagerNav/MarkupPagerNav.module",
+    "textdomain": "wire--modules--markup--markuppagernav--markuppagernav-module",
+    "translations": {
+        "10ac3d04253ef7e1ddc73e6091c0cd55": {
+            "text": "Next",
+            "line": 237
+        },
+        "14230d11143a03f4330c6433d5032a9d": {
+            "text": "Prev",
+            "line": 238
+        },
+        "5c1d7f6d68bcbbf58273c6bd4685f31e": {
+            "text": "Pagination links",
+            "line": 239
+        },
+        "ac05c22d44b97ccc6b944f5607204892": {
+            "text": "Page {n}",
+            "line": 240,
+            "comment": "Page number label // Note that {n} is replaced with pagination number"
+        },
+        "a6a79c8cb4b01a0f36837edd624423ff": {
+            "text": "Page {n}, current page",
+            "line": 241
+        },
+        "374bea6cf8bd1e8fd64570b629cc6562": {
+            "text": "Next page",
+            "line": 242
+        },
+        "16ded2dc32322d80ce2362a47f4d7ef4": {
+            "text": "Previous page",
+            "line": 243
+        },
+        "91a57398737d46b75f1238775121271d": {
+            "text": "Page {n}, last page",
+            "line": 244
+        }
+    }
+}

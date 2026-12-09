@@ -1,0 +1,98 @@
+{
+    "file": "wire/core/Functions/LanguageFunctions.php",
+    "textdomain": "wire--core--functions--languagefunctions-php",
+    "translations": {
+        "1cb251ec0d568de6a929b520c4aed8d1": {
+            "text": "text",
+            "line": 36
+        },
+        "fb5bc6b1ef6713a60dc29d381c94f0c0": {
+            "text": "This is translatable text",
+            "line": 60,
+            "lines": [
+                60,
+                63,
+                66
+            ]
+        },
+        "83378236d008605772b0b7ad762cfad4": {
+            "text": "You are reading the %s page",
+            "line": 69
+        },
+        "f49588184356b1846ce48469ae3843ac": {
+            "text": "%d is the current page ID",
+            "line": 70
+        },
+        "e1fe2670bb21367812b567146e61221d": {
+            "text": "Today is %1$s and the time is %2$s",
+            "line": 71
+        },
+        "355e4477dc80f629e33f018fac3d9836": {
+            "text": "Welcome friend!",
+            "line": 74,
+            "comment": "Friendly message for new users",
+            "lines": [
+                74,
+                77
+            ]
+        },
+        "e0e5bd63c9d415c7fb84eecaa74c78fc": {
+            "text": "New text",
+            "line": 84,
+            "alternates": {
+                "8e710522a620cdaee60d0d5b8e9bc130": "Old text"
+            }
+        },
+        "777005300b355c69534803c6407f99e7": {
+            "text": "Canada Goose",
+            "line": 87,
+            "context": "bird",
+            "alternates": {
+                "7ccfb33cd5725072abe3582dc46da5cb": "Canadian Goose"
+            }
+        },
+        "d1346524ac7f6fe232016c077a9fc6ec": {
+            "text": "Click for more",
+            "line": 245,
+            "context": "button"
+        },
+        "59e4da1ec2723e6d05ec5feeaf7f7924": {
+            "text": "Click for more",
+            "line": 246,
+            "context": "text-link"
+        },
+        "5fc84d0317482d09f3ddd893414e51dd": {
+            "text": "Found one item",
+            "line": 270,
+            "plural": "singular",
+            "lines": [
+                270,
+                271
+            ]
+        },
+        "b676034ffa6131761ecc1b8e151c44ef": {
+            "text": "Found multiple items",
+            "line": 270,
+            "plural": "plural"
+        },
+        "a91d611a962e2baf78e47b720f43bfdd": {
+            "text": "Found %d items",
+            "line": 271,
+            "plural": "plural"
+        },
+        "42171826dd780f6993bee2dd2171d932": {
+            "text": "0-plural",
+            "line": 289
+        },
+        "eadea3a747e3696d7959fb28d1d18230": {
+            "text": "Search",
+            "line": 348,
+            "context": "nav"
+        },
+        "fbe3c412d3a00ee92f603be1b42465d5": {
+            "text": "URL",
+            "line": 416,
+            "context": "relative-url"
+        }
+    }
+}

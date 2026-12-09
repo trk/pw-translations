@@ -1,0 +1,467 @@
+{
+    "file": "wire/modules/Process/ProcessCommentsManager/ProcessCommentsManager.module",
+    "textdomain": "wire--modules--process--processcommentsmanager--processcommentsmanager-module",
+    "translations": {
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Comments",
+            "line": 26
+        },
+        "37128d5a4c6200152c60cd46c829d635": {
+            "text": "Manage comments in your site outside of the page editor.",
+            "line": 27
+        },
+        "6f8063417ab31f38d864c28302f3de2f": {
+            "text": "Approved",
+            "line": 45,
+            "lines": [
+                45,
+                120
+            ]
+        },
+        "2d13df6f8b5e4c5af9f87e0dc39df69d": {
+            "text": "Pending",
+            "line": 49,
+            "lines": [
+                49,
+                121
+            ]
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam",
+            "line": 53,
+            "lines": [
+                53,
+                122
+            ]
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "All",
+            "line": 57,
+            "lines": [
+                57,
+                125
+            ]
+        },
+        "15422d54ec0d47000dc86a9820a5237e": {
+            "text": "Featured",
+            "line": 119
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Delete",
+            "line": 123
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 127
+        },
+        "8cc46df5ae23686a6fbb8e132f4aaf26": {
+            "text": "Replies",
+            "line": 129
+        },
+        "98a0736c51255f757cf109bccfa1d7e2": {
+            "text": "There are no comments fields installed",
+            "line": 161
+        },
+        "adf240c38c161d42244e9eb21f515ba2": {
+            "text": "Please select a comments field",
+            "line": 176
+        },
+        "9f97f1e4ae9c77faa2f4d30bb84dd69b": {
+            "text": "No comments field specified in URL",
+            "line": 200
+        },
+        "4f85d037300d5f7efcf7fdc3f973db7f": {
+            "text": "Unrecognized field",
+            "line": 202
+        },
+        "b718adec73e04ce3ec720dd11a06a308": {
+            "text": "ID",
+            "line": 239
+        },
+        "6a65e2235642194467bf83001d23639d": {
+            "text": "Replies to",
+            "line": 240
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Page",
+            "line": 241,
+            "lines": [
+                241,
+                735,
+                1019
+            ]
+        },
+        "d63635a63603e4ef806df97294a902ed": {
+            "text": "Meta data for comment #%d",
+            "line": 346
+        },
+        "ca962ca6f37c2772794953e327cd7cb2": {
+            "text": "Comment currently has no meta data",
+            "line": 347
+        },
+        "78159fc614d1e3df7d39aa351f0578e2": {
+            "text": "Meta JSON editor",
+            "line": 361
+        },
+        "daa6b483e9f6ca081ec7e0b4a352f9e9": {
+            "text": "Save changes",
+            "line": 368
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 375
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "No changes detected",
+            "line": 384
+        },
+        "646282aa96109d00b491937c02c1753a": {
+            "text": "Updated meta for comment #%d",
+            "line": 392
+        },
+        "7126c205afb1135079ad7a47630a2cba": {
+            "text": "Error updating meta for comment #%d",
+            "line": 395
+        },
+        "663cac8a406b356e671fb273a143ab84": {
+            "text": "Cannot save because invalid JSON",
+            "line": 398
+        },
+        "5d25563c1a89451d742876569bc17e1c": {
+            "text": "Edit comment #%d",
+            "line": 450
+        },
+        "a8232bdb3f7f5bd453b463e79fbf9864": {
+            "text": "Comment #%d by %s",
+            "line": 467
+        },
+        "d754a9e8cb640da12849a040f3ca8176": {
+            "text": "Your reply",
+            "line": 473
+        },
+        "90f2f5cb0d375a1b5d2ef2888c551e1e": {
+            "text": "Selected page is not editable",
+            "line": 553
+        },
+        "62f6fe8b39b423d3d3c6056557b86f78": {
+            "text": "Selected page does not have field: %s",
+            "line": 557
+        },
+        "301fdff99e595b9e55d94b9b51b24277": {
+            "text": "Deleted comment #%d",
+            "line": 569,
+            "lines": [
+                569,
+                837
+            ]
+        },
+        "9ee770091bc28969ca49eb8b60826002": {
+            "text": "Updated comment #%d",
+            "line": 574,
+            "lines": [
+                574,
+                921
+            ]
+        },
+        "42c2e3ae4b782ca91970d7420496f69f": {
+            "text": "Added comment #%d",
+            "line": 583
+        },
+        "30d34af303a36cdbee9d37d27980cdfe": {
+            "text": "Error saving comment",
+            "line": 589
+        },
+        "b692fa2b57872b7a287d9acb6c616828": {
+            "text": "Cite / author",
+            "line": 614
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "Email",
+            "line": 623
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Status",
+            "line": 632,
+            "lines": [
+                632,
+                1021
+            ]
+        },
+        "0eceeb45861f9585dd7a97a3e36f85c6": {
+            "text": "Created",
+            "line": 644
+        },
+        "4c9d8240b71a9037b069004ccaa62aad": {
+            "text": "Website/URL",
+            "line": 656
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text",
+            "line": 664
+        },
+        "63e90287fd383e2e42e4778c0e9d7a71": {
+            "text": "Upvotes",
+            "line": 674,
+            "lines": [
+                674,
+                1384
+            ]
+        },
+        "b45352aeca3646b5fb15baa385d44224": {
+            "text": "Downvotes",
+            "line": 683,
+            "lines": [
+                683,
+                1385
+            ]
+        },
+        "d37c550d781bfb93b0088a2470598bcf": {
+            "text": "Stars",
+            "line": 694,
+            "lines": [
+                694,
+                1031
+            ]
+        },
+        "5d97927a6eed8f7f5a628428615d1174": {
+            "text": "Notify the email listed above when",
+            "line": 706
+        },
+        "6e7b34fa59e1bd229b207892956dc41c": {
+            "text": "Never",
+            "line": 707
+        },
+        "988c8ef2841b65928303615052466c17": {
+            "text": "There is a reply to this comment",
+            "line": 708
+        },
+        "67ac3c361b7fe0ebf62c067bf3e31500": {
+            "text": "Anytime a new comment is posted on this page",
+            "line": 709
+        },
+        "7cc293f9e7daf09af51e3e04210059af": {
+            "text": "Allow notifications to others?",
+            "line": 724
+        },
+        "1a595440a8aebad5a30f09f2fd73cf66": {
+            "text": "When “Yes”, emails about this new comment will be sent to users that have opted in to receive notifications.",
+            "line": 725
+        },
+        "54370b79c5171298a76fecdc5bb56e8e": {
+            "text": "Unable to find page: %d",
+            "line": 867
+        },
+        "13cda2cfc29efb3f6a7b8b9f7c24acd9": {
+            "text": "Page %d does not have field: %s",
+            "line": 871
+        },
+        "36099fd1f86153fbe98d6d09ad5c64fd": {
+            "text": "Moved comment #%1$d from page %2$d to page %3$d",
+            "line": 877
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "edit",
+            "line": 1016
+        },
+        "1bda80f2be4d3658e0baa43fbe7ae8c1": {
+            "text": "view",
+            "line": 1017
+        },
+        "e9a23cbc455158951716b440c3d165e0": {
+            "text": "meta",
+            "line": 1018
+        },
+        "4e97aeeaa8b15ca1180fcd1f3ac478d1": {
+            "text": "When",
+            "line": 1020
+        },
+        "004bf6c9a40003140292e97330236c53": {
+            "text": "Action",
+            "line": 1022
+        },
+        "6f9e04c43332fd4945f2c933c8eea611": {
+            "text": "Cite",
+            "line": 1023
+        },
+        "c6e190b284633c48e39e55049da3cce8": {
+            "text": "Web",
+            "line": 1024
+        },
+        "4dfbb099eafd3c82e033bf92946d3ce6": {
+            "text": "Mail",
+            "line": 1025
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 1026
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Parent",
+            "line": 1027
+        },
+        "b3c5b21d2cb47cc950fd4667edaf404c": {
+            "text": "Where",
+            "line": 1028
+        },
+        "e84afaab83ecb301b3d97ce4174d2773": {
+            "text": "reply",
+            "line": 1029
+        },
+        "06d9d9227a6c26ee0148439a24dd351f": {
+            "text": "Reply to %s",
+            "line": 1030
+        },
+        "8c3560971347019d5f97199e943831f0": {
+            "text": "Votes",
+            "line": 1032
+        },
+        "aaf9ed605d0193362321ba0def15c9b7": {
+            "text": "Notify",
+            "line": 1033
+        },
+        "9b4a46700a216e7f86402b5a11722f5f": {
+            "text": "Comment ID",
+            "line": 1034
+        },
+        "5aee9dbd2a188839105073571bee1b1f": {
+            "text": "editor",
+            "line": 1035
+        },
+        "2eaf1946befd8d1cec85046ac88324e3": {
+            "text": "Y/m/d g:i a",
+            "line": 1043
+        },
+        "0b5be322b470d22de5cd2ecdf9e9361f": {
+            "text": "ID of the Comment that this one is replying to.",
+            "line": 1069
+        },
+        "e8108834c7ffb39092e8284f6ebeae5d": {
+            "text": "ID of the Page that this comment lives on.",
+            "line": 1070
+        },
+        "824d3f8e2abf1d4d5501516dafa0797c": {
+            "text": "View all having value",
+            "line": 1071
+        },
+        "f64f516a321829f21a8686d7411c184e": {
+            "text": "View page",
+            "line": 1072,
+            "lines": [
+                1072,
+                1077
+            ]
+        },
+        "5bcd278346ef0ee9a549bd38478ed1e6": {
+            "text": "Edit value",
+            "line": 1073
+        },
+        "3fa4031425bbfdb55a03849422d8d9dc": {
+            "text": "Edit page",
+            "line": 1074,
+            "lines": [
+                1074,
+                1076
+            ]
+        },
+        "436ab3711aae372f3890d1885f4d4d2a": {
+            "text": "Show only comments from page",
+            "line": 1075
+        },
+        "cd8c15f27abadeefe68a23b7333543aa": {
+            "text": "Comment editor",
+            "line": 1078
+        },
+        "bc9e60a9d89ccff64f5282425aa1374e": {
+            "text": "Reply to this comment",
+            "line": 1079
+        },
+        "02334c757771bda658242d624c167dc7": {
+            "text": "View/edit metadata",
+            "line": 1080
+        },
+        "a690f09cec7c496921a55201d25b9a09": {
+            "text": "Reply to #",
+            "line": 1136
+        },
+        "43ffce869929998c02ec3de3dd218d03": {
+            "text": "%d reply",
+            "line": 1206,
+            "plural": "singular"
+        },
+        "af617b357692e5cded9ff1dd859080b3": {
+            "text": "%d replies",
+            "line": 1206,
+            "plural": "plural"
+        },
+        "a35fa72f9544ae5e79a5ec2fab77a292": {
+            "text": "%d value",
+            "line": 1221,
+            "plural": "singular"
+        },
+        "98c29131727c2ed01bf8da85368e996b": {
+            "text": "%d values",
+            "line": 1221,
+            "plural": "plural"
+        },
+        "d442d63d91aee0c27fffe480c591f6d8": {
+            "text": "Set status:",
+            "line": 1339
+        },
+        "4f5d5f295ddc8fd8673e74dd5fbe114a": {
+            "text": "per page",
+            "line": 1340
+        },
+        "1ef29a5a234edee09d7e54a321740181": {
+            "text": "Check/uncheck all",
+            "line": 1355
+        },
+        "67148361142da466e462aed78d201888": {
+            "text": "There are no checked items",
+            "line": 1360
+        },
+        "a46e2270222c49988714ec7916109fc4": {
+            "text": "Actions (checked items)",
+            "line": 1363
+        },
+        "e8eaf777c8e1f5b4e219d2e79cfd755f": {
+            "text": "Reset: Upvotes",
+            "line": 1370
+        },
+        "cf2dd3571dc6f61216f9f14785d7e227": {
+            "text": "Reset: Downvotes",
+            "line": 1371
+        },
+        "dec8ba3ab6e0a24199eb5b6c43a9c846": {
+            "text": "Date (new–old)",
+            "line": 1376
+        },
+        "33abd1fd65941eb346da43ae77afbbb0": {
+            "text": "Date (old–new)",
+            "line": 1377
+        },
+        "ff138d55cfc1cb9ad05eff795e830b6c": {
+            "text": "Stars (high–low)",
+            "line": 1380
+        },
+        "5a4745441b4ca1eaecd9d27664d7a667": {
+            "text": "Stars (low–high)",
+            "line": 1381
+        },
+        "a4c295f303bd3ad4c69344a18dc68420": {
+            "text": "Sort:",
+            "line": 1389
+        },
+        "eee1a3d85e91b9944c98c7558f706b27": {
+            "text": "You have unsaved changes!",
+            "line": 1425
+        },
+        "aa55eeb3bfe951eb9d56e8a919d80781": {
+            "text": "of %d",
+            "line": 1461
+        },
+        "30f29dc6505d24512de6f3189a5bda62": {
+            "text": "None to display",
+            "line": 1483
+        }
+    }
+}

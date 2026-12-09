@@ -1,0 +1,144 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldText/InputfieldText.module",
+    "textdomain": "wire--modules--inputfield--inputfieldtext--inputfieldtext-module",
+    "translations": {
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texte"
+        },
+        "03272093fac940815539048b032444ea": {
+            "text": "Une seule ligne de texte"
+        },
+        "3c046b3ba4bce0e808ae74b1f17d4cdc": {
+            "text": "1 mot"
+        },
+        "4694403722611f0dab5b4020626b289b": {
+            "text": "%d mots"
+        },
+        "266be751f6043dd6f14366d90c02e395": {
+            "text": "1 caractère"
+        },
+        "1799f67dd85c2b51921d814c95bc30dc": {
+            "text": "%d caractères"
+        },
+        "42eab4ec87a7e8c172ab10a645ab9301": {
+            "text": "(au moins %d requis)"
+        },
+        "cd4377f9e686f1024a3d4358bf96235e": {
+            "text": "(%d max)"
+        },
+        "3c5d93eab9cf5f9c46905bcf44e863af": {
+            "text": "Ne correspond pas au motif requis"
+        },
+        "587a544effd13d88cb89456df1222d73": {
+            "text": "Un minimum de %1$d caractères est requis (actuellement %2$d caractères)."
+        },
+        "773726357c07d9847f900eef6ed9b6af": {
+            "text": "La valeur a dépassé la longueur maximale autorisée de %d caractères et a été tronquée."
+        },
+        "65be4bb9e294bfb3e8b7c09ca0017ef4": {
+            "text": "Longueur minimale"
+        },
+        "9df187935ceb54067692c568b45e042b": {
+            "text": "Longueur minimale (en caractères) requise pour ce champ."
+        },
+        "8eaf7dcee17c55fd550a28c803b47718": {
+            "text": "Si le champ n'est pas « obligatoire », la longueur minimale n'est appliquée que lorsqu'une valeur est présente."
+        },
+        "94f0e608658539187d65dddeea593677": {
+            "text": "Longueur maximale"
+        },
+        "a4965347ff8523a66897b92fec81e04e": {
+            "text": "Longueur maximale (en caractères) autorisée pour ce champ."
+        },
+        "62b926a914028b7677a7c1e33ae9306e": {
+            "text": "Une valeur de « 0 » indique aucune limite."
+        },
+        "64d129224a5377b63e9727479ec987d9": {
+            "text": "Compteur"
+        },
+        "e98d599c27d0cc5eac6f2306b4c5891a": {
+            "text": "Aucun compteur"
+        },
+        "00914008e58920e2994f712269d2e306": {
+            "text": "Compteur de caractères"
+        },
+        "e5be16f125cae69d8a9185392d6b3393": {
+            "text": "Compteur de mots"
+        },
+        "8f72b73949c8127fb6e116573cbb970c": {
+            "text": "Il est recommandé d'afficher un compteur de caractères lorsque vous utilisez les réglages de longueur minimale/maximale ci-dessus."
+        },
+        "6f6cb72d544962fa333e2e34ce64f719": {
+            "text": "Taille"
+        },
+        "7fcc26bcb0e9d85b555592f97cde9539": {
+            "text": "Largeur d'affichage de ce champ (en caractères). Définissez sur 0 pour la pleine largeur."
+        },
+        "0c576bc57cb2f57f4a2632d59599c26e": {
+            "text": "Supprimer les balises"
+        },
+        "e79dbc99408f4949cb46ad5b73c7408a": {
+            "text": "Lorsque cette option est cochée, toutes les balises HTML sont supprimées de la saisie lors du traitement du formulaire."
+        },
+        "e69230ccdb60475aa38ea2c4cdc72ea0": {
+            "text": "Cela est recommandé si le champ n'a pas besoin de prendre en charge le HTML."
+        },
+        "6485c7641245873388f0170f472183c6": {
+            "text": "Texte indicatif"
+        },
+        "dc08a8f73b667ceb56b5a22449e41d3e": {
+            "text": "Texte indicatif facultatif qui apparaît dans le champ lorsqu'il est vide."
+        },
+        "57391192dfa1f247ad015a0fe2eca48e": {
+            "text": "Motif"
+        },
+        "6a5e3a3d3be1a3d27b96e1e378c31ad9": {
+            "text": "Expression régulière facultative à exiger dans la saisie. Elle est utilisée à la fois côté client (attribut HTML5 pattern) et côté serveur pour la validation. Veillez à fournir un exemple du motif requis dans la description de votre champ."
+        },
+        "5f66b8b9ead3dda0aa3b7289d83c0020": {
+            "text": "Consultez [cette page](%s) pour plus d'informations sur l'attribut pattern."
+        },
+        "84f83bc640fb8de5e4c4551106b65f22": {
+            "text": "Autocomplétion"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "521c36a31c2762741cf0f8890cbe05e3": {
+            "text": "Activé"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Désactivé"
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "E-mail"
+        },
+        "5a7dc2ed3675b47601bc398b41e36186": {
+            "text": "Téléphone (numéro de téléphone)"
+        },
+        "07c77c24d238914a77a8daec46154bc4": {
+            "text": "Prénom (nom donné)"
+        },
+        "4f6df2fcb02d815e654ca396cd35ffe7": {
+            "text": "Nom de famille (nom)"
+        },
+        "511202d0399dbf8cdcd0a651a3b8aa65": {
+            "text": "Nom (nom complet)"
+        },
+        "e3535bcdb8dfb7613cb70b37600f69f2": {
+            "text": "Adresse postale"
+        },
+        "f6039d44b29456b20f8f373155ae4973": {
+            "text": "Nom d'utilisateur"
+        },
+        "75e37fedd7b102fd56d5aff696b57094": {
+            "text": "Code à usage unique (code de vérification)"
+        },
+        "68adfe27201a615848e5da595ae9f690": {
+            "text": "Valeur initiale"
+        },
+        "c3924ea34ee91e9de3ff80493fce8527": {
+            "text": "Valeur initiale ou par défaut facultative préremplie pour l'utilisateur."
+        }
+    }
+}

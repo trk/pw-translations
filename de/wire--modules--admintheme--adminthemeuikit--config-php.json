@@ -1,0 +1,351 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeUikit/config.php",
+    "textdomain": "wire--modules--admintheme--adminthemeuikit--config-php",
+    "translations": {
+        "ed9bcb3b4e6221f67a2543f66109248a": {
+            "text": "Wenn leer, wird die Standarddatei verwendet."
+        },
+        "a825c84dec047bf77ef218348c6496ed": {
+            "text": "Geben Sie den Pfad relativ zur Startseiten-URL ein."
+        },
+        "de71102a6c8bba23cf43b10e6dc86adc": {
+            "text": "(EMPFOHLEN)"
+        },
+        "ff498dcc16878847ee1d01c38a0138f3": {
+            "text": "(EXPERIMENTELL)"
+        },
+        "1a79a4d60de6718e8e5b326e338ae533": {
+            "text": "Beispiel"
+        },
+        "1bf14ffef5c2b1b59cec6ba434d3323a": {
+            "text": "Uikit-Stiltheme"
+        },
+        "fd9ab98c0a6dec118185eab364051d2d": {
+            "text": "Nach dem Ändern des Stilthemes bitte absenden/speichern, bevor Sie es konfigurieren."
+        },
+        "7fbd655eaeab56b4624d4aa614d72e86": {
+            "text": "Bei Verwendung einer `admin.less`-Anpassung ist der Stil „Core-Original“ erforderlich."
+        },
+        "571368a2e36e9ad6662d00d70c5b0ef7": {
+            "text": "Core-Original"
+        },
+        "40ebabf1893d4844f8e9432b97336551": {
+            "text": "Theme-Einstellungen"
+        },
+        "38cb04b53f3f1cf755ff1bbd9cc88cd1": {
+            "text": "Kopfbereich + Navigation"
+        },
+        "5580ceafc3f05d1b31e318f00e2d187c": {
+            "text": "Benutzeravatar"
+        },
+        "f9a6b1bbc44e674712c33ec4363ca698": {
+            "text": "Gravatar (externer Dienst, der den Avatar anhand der E-Mail-Adresse ermittelt)"
+        },
+        "33821a7c07464e5442de3b0aa1836854": {
+            "text": "Wählen Sie ein Bildfeld, Gravatar oder ein Symbol aus, das als Benutzeravatar im Kopfbereich angezeigt werden soll."
+        },
+        "52d59ff487072b976a4e83f890f18c4e": {
+            "text": "Bildfeld: %s"
+        },
+        "8b5c3dc5e49d1be8ee1648a5bc454559": {
+            "text": "In der „user“-Vorlage sind derzeit keine Bildfelder vorhanden, daher werden nur Symbole und Gravatar angezeigt."
+        },
+        "08c95f3605e4e76b340174ba21b8462d": {
+            "text": "Sie können Ihrer Benutzer-Vorlage [hier](%s) Bildfelder hinzufügen."
+        },
+        "2ff62c17135d9704b59a98881cffa793": {
+            "text": "Symbol: %s"
+        },
+        "bb96132ad3ed6087cc9a11da0539a499": {
+            "text": "Format der Benutzernavigations-Beschriftung"
+        },
+        "ef36780437bb9746cb9e4a684be3d0ae": {
+            "text": "Diese Beschriftung erscheint neben dem Bild/Symbol des Benutzeravatars."
+        },
+        "33f5c52210024a7906c33c262435d813": {
+            "text": "Geben Sie das bzw. die Felder und das Format für die Benutzerbeschriftung an, oder lassen Sie das Feld leer, um keine Beschriftung anzuzeigen."
+        },
+        "9ac50f55fe0eb306162cdde72aee40db": {
+            "text": "Verwenden Sie beliebige Felder/Eigenschaften Ihrer [Benutzer](%s)-Vorlage in {geschweiften Klammern}."
+        },
+        "e4e4bda20c3f3d73a0ab8a162324a5ef": {
+            "text": "Verwenden Sie {Name} für den großgeschriebenen Namen (Standardeinstellung) oder {name} für den kleingeschriebenen Namen."
+        },
+        "94badcf29c95c51eb93549c399c1c91d": {
+            "text": "Beispiele: „{name}“, „{Name}“, „{title}“, „{first_name} {last_name}“, „{company.title}“ usw."
+        },
+        "990a068cf660ce4eaf87777c43d07057": {
+            "text": "Logo-Bilddatei"
+        },
+        "35c45261e46b5a1400aef3ecbf237879": {
+            "text": "Die Datei sollte im Format PNG, GIF, JPG oder SVG mit transparentem Hintergrund vorliegen und mindestens 100px in beiden Dimensionen groß sein."
+        },
+        "03bc7984b022876df391184e362104c2": {
+            "text": "Bei Verwendung von SVG können Sie optional „?uk-svg“ an die URL anhängen, damit das Attribut [uk-svg](%s) hinzugefügt wird."
+        },
+        "9bc773c48947ebcedc8c2e0a4cfe8f8f": {
+            "text": "Aktion bei Klick auf das Logo"
+        },
+        "96f31592de4b37ce5ff61db935fbfa81": {
+            "text": "Admin-Stammseitenliste"
+        },
+        "2fcf0b21fb2e5b0c2ed8774ca91bd3a0": {
+            "text": "Seitenleisten-Navigation öffnen"
+        },
+        "fd248b03e2d006b305f4a7896defe9cc": {
+            "text": "Layout + Benutzeroberfläche"
+        },
+        "d4d0ee9985bf14169e809b164524b0b0": {
+            "text": "Layout-Typ"
+        },
+        "21924d98c4f369c97991af1760e5fc64": {
+            "text": "Klassisch mit Navigation im Kopfbereich"
+        },
+        "77c0933cca4f9492cb03f4a2d091901e": {
+            "text": "Seitenbaum-Navigation in der Seitenleiste"
+        },
+        "3c8286b98b6dfd2248df2a3d70cb8fc4": {
+            "text": "(links)"
+        },
+        "45c75f330de92569cb24cebab40a20fc": {
+            "text": "(rechts)"
+        },
+        "cdf0447c0bfca1430af1916d3695665e": {
+            "text": "Seitenleisten-Navigation (links) + Seitenbaum-Navigation (rechts)"
+        },
+        "cd49cb29b2424eb2cfa6526153e12f3f": {
+            "text": "*Seitenleisten-Layouts sind nicht mit dem Modul „SystemNotifications“ kompatibel und können bei anderen Modulen zu Problemen führen."
+        },
+        "ed81bfff2c494916fd8a4f7f0526e14c": {
+            "text": "Spaltenbreiten der Eingabefelder"
+        },
+        "5d6497b7aaafbba82795cd9626c2f508": {
+            "text": "Wählen Sie Option B, wenn Sie Probleme beim Erzielen der gewünschten Eingabefeld-Spaltenbreiten haben."
+        },
+        "775d588dfe892290c0bfa5e56590577f": {
+            "text": "Uikit-Klassen „uk-width“ (bis zu 6 Spalten)"
+        },
+        "3ae2bf644696505c219965a72b7cbb70": {
+            "text": "Prozentbasierte Breiten (zusätzliche Flexibilität)"
+        },
+        "029ec5ac76207f4e7627a0e3ffbdb15b": {
+            "text": "Maximale Layoutbreite"
+        },
+        "c0a71759159badff6c9c45f730402dd6": {
+            "text": "Geben Sie die maximale Breite des Layouts (in Pixeln) oder 0 für keine Begrenzung an."
+        },
+        "d4b002181224e7985e75a3913eb4ac2d": {
+            "text": "Gilt nur für das klassische Layout."
+        },
+        "37243206806c555c2dbce190b1f49f37": {
+            "text": "Darstellungsstil der Benachrichtigungen"
+        },
+        "dff1a43f94a6ab1d04bef81420510e6c": {
+            "text": "Trifft nicht zu, wenn das Modul „SystemNotifications“ installiert ist."
+        },
+        "afae44a9309db56726837157afdd1a2a": {
+            "text": "Nach Typ gruppieren mit Steuerung zum Auf-/Zuklappen"
+        },
+        "9d2e228039bb6eef2e6cbaff5c904b56": {
+            "text": "Immer alle anzeigen"
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Erweitert"
+        },
+        "28fb66ed224d7a166862203d74cacb8b": {
+            "text": "Die meisten erweiterten Einstellungen stehen über das Einstellungsarray `$config->AdminThemeUikit` zur Verfügung."
+        },
+        "c03e0af8dbd18d53753b92b02753e865": {
+            "text": "Sie finden es in /wire/config.php. Kopieren Sie es zum Bearbeiten in Ihre Datei /site/config.php."
+        },
+        "6059a6e9b311f4cb4afd60c154f0bef5": {
+            "text": "Primäre CSS-Datei"
+        },
+        "fd57cabd74aeddd5a95d662e680dd5ef": {
+            "text": "Wir empfehlen, diese Einstellung nicht zu ändern, sofern Sie kein Entwickler von Admin-Themes sind."
+        },
+        "59a3041f943c85af8edcf623308809e0": {
+            "text": "Warnung: Dadurch werden benutzerdefinierte Einstellungen in `$config->AdminThemeUikit`, der Basisstil und benutzerdefinierte Stile überschrieben."
+        },
+        "683b41edb2bd91ba816cdbe8b67abed4": {
+            "text": "Formulare + Eingabe"
+        },
+        "21909eb7e7cbb04d9c804458848a7af3": {
+            "text": "Diese Einstellungen wirken sich auf alle Formularfelder im Adminbereich aus."
+        },
+        "f695996235a3c704a6780cf5515b6fdb": {
+            "text": "Jede dieser Einstellungen (und weitere) kann auch individuell für ein bestimmtes Feld festgelegt werden."
+        },
+        "0b28aca953c7100643fcacab33dbf502": {
+            "text": "Wenn Sie hier eine Einstellung festlegen, überschreibt sie die individuellen Feldeinstellungen."
+        },
+        "15367a85a0239326ebf3b0294edd61ce": {
+            "text": "Siehe: Einrichtung > Felder > [beliebiges Feld] > Eingabe (Tab) > Admin-Theme-Einstellungen."
+        },
+        "16b7c3d9f12cdd91bac81d618a62f357": {
+            "text": "Beispiele für Eingabegrößen"
+        },
+        "8863450d1e8ee628cf02531395c1fb14": {
+            "text": "Beispiele für Auswahlgrößen"
+        },
+        "cb4144ba5a55530ecbf14a45c4d0349d": {
+            "text": "Standard-Eingabegröße"
+        },
+        "190d86032ba8b2f2522f36d983700c72": {
+            "text": "Dies beeinflusst das Erscheinungsbild vieler Text-, Textbereichs- und Auswahlfelder."
+        },
+        "3be905d0e0e23fa3e645f3d70e7d28d3": {
+            "text": "Nicht alle Eingabefelder unterstützen die Optionen „Klein“ oder „Groß“."
+        },
+        "2660064e68655415da2628c2ae2f7592": {
+            "text": "Klein"
+        },
+        "831dfeb03973957261415d12c1509f11": {
+            "text": "Mittel (Standard/Empfohlen)"
+        },
+        "3a69b34ce86dacb205936a8094f6c743": {
+            "text": "Groß"
+        },
+        "6dcf297b0d223e7a27081a7c4bd6497f": {
+            "text": "Eingabetypen, die keinen Rahmen haben sollen"
+        },
+        "141c494a39b11098554fc3d327578895": {
+            "text": "Diese Einstellung gilt für alle ausgewählten Typen bei Verwendung mit 100% Breite."
+        },
+        "dcf96c65e2763ec9e77c895af9d25cbe": {
+            "text": "Eingabetypen, die mit zusätzlichem oberen und unteren Abstand abgesetzt werden sollen."
+        },
+        "0d638e3ac46bc8f0cf58d60281ff4ebc": {
+            "text": "Als Beispiel verwenden die Felder in diesem Feldbereich diese Option."
+        },
+        "d63e134e027a638f911ac2e099758c3e": {
+            "text": "Umschaltverhalten der Eingabefeld-Beschriftungen"
+        },
+        "be91d7f8b5e6fd1f0c5cdca8d18a04b5": {
+            "text": "Eingabefeld-Elemente in ProcessWire können einen geöffneten oder geschlossenen Zustand haben."
+        },
+        "0dcb71ef852b35149ab9c3445b480953": {
+            "text": "Diese Einstellung legt fest, was passiert, wenn ein Benutzer auf die Beschriftung eines Eingabefelds klickt, die als Kopfzeile über der Eingabe erscheint."
+        },
+        "7675e95bb6ab79a2b07bc1d32530e20d": {
+            "text": "Bei der Option „Standard“ fokussiert ein Klick auf die Beschriftung eines geöffneten Eingabefelds das Eingabeelement, was dem Standardverhalten von HTML-Formularen entspricht."
+        },
+        "08f2a1074dae6032681157b928a93dac": {
+            "text": "Ein Klick auf die Beschriftung eines geschlossenen Eingabefelds öffnet hingegen das Eingabefeld und fokussiert es anschließend (und schließt es bei erneutem Klicken)."
+        },
+        "b18ca92e72ab16203ccf67e4cfffb1c0": {
+            "text": "Bei der Option „Konsistent“ verhält sich die Beschriftung des Eingabefelds unabhängig vom aktuellen Zustand des Eingabefelds immer einheitlich als Umschalter zum Öffnen und Schließen."
+        },
+        "c5fb3c81ba85771e0f107fc5a57efc62": {
+            "text": "Unabhängig von der gewählten Einstellung schaltet das Umschaltsymbol oben rechts in jedem Eingabefeld immer zwischen dem geöffneten und geschlossenen Zustand um."
+        },
+        "eb6d8ae6f20283755b339c0dc273988b": {
+            "text": "Standard"
+        },
+        "30a61870b0726430151d669fd3459ac1": {
+            "text": "Konsistent"
+        },
+        "627a242af272f5913c8af08cff4cadf9": {
+            "text": "ALLE Eingabetypen vertikal absetzen?"
+        },
+        "0222ce0d1bbe27a8e1cd12c3c7f4814c": {
+            "text": "Wenn aktiviert, wird jedem Feld ein vertikaler Außenabstand hinzugefügt."
+        },
+        "1939d9deea3a9b379eca5948b1b3cfc6": {
+            "text": "Dies kann in manchen Fällen für zusätzliche Übersichtlichkeit sorgen, benötigt jedoch mehr vertikalen Platz."
+        },
+        "99be59c66e12e86aefeced8b65c1effc": {
+            "text": "Eingabetypen, die den „Karten“-Stil verwenden sollen"
+        },
+        "949bcbdc5822582126d426c6f82f4fa4": {
+            "text": "Dieses Feld ist ein Beispiel für den Karten-Stil."
+        },
+        "cf83a7d29c286d14e29a97334e9279a5": {
+            "text": "Gilt nicht für Typen, für die kein Rahmen ausgewählt wurde."
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Automatisch"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Keine"
+        },
+        "b2dd4aca1dc11bb2c4efcbd9ab347789": {
+            "text": "Admin-Theme-Einstellungen"
+        },
+        "838ee308c6474d98feac3ebbff4c08a8": {
+            "text": "Diese Einstellungen beeinflussen, wie dieses Feld bei Verwendung des Uikit-Admin-Themes dargestellt wird."
+        },
+        "2a94ec4e40704b025161d175bc18fe53": {
+            "text": "Bei Auswahl der Option „Automatisch“ werden die Einstellungen zur Laufzeit ermittelt."
+        },
+        "54e4e4fb8f8494b61dc7407161cff620": {
+            "text": "Die Einstellung „Außenabstand“ gilt nur für Felder mit 100% Breite."
+        },
+        "741b3715dff40fc66d023ffe7d2ec932": {
+            "text": "Die Option „Automatisch“ ist die empfohlene Standardeinstellung für alle Optionen."
+        },
+        "4c7c5ab57475a86d54c99e99e8cbb5e7": {
+            "text": "Sehr klein"
+        },
+        "87f8a6ab85c9ced3702b4ea641ad4bb5": {
+            "text": "Mittel"
+        },
+        "5b176800a4fa5f818733bbc47bf50c58": {
+            "text": "Eingabegröße"
+        },
+        "81508f718ba3c39f2614a6384da3d565": {
+            "text": "Eingabebreite"
+        },
+        "db3e3f51c9107e26c9bccf9a188ce2ed": {
+            "text": "Ausfüllen"
+        },
+        "98369609669478919c74c916440e9978": {
+            "text": "Außenabstand"
+        },
+        "070554647306343cbea29ebfdd278ba8": {
+            "text": "Rahmen"
+        },
+        "7ce481195c78d64795db8cf62a6df04d": {
+            "text": "Kontur"
+        },
+        "0afa7ae71fac97af574e05f44f2296c5": {
+            "text": "Karte"
+        },
+        "8101df5a8d382ef957a02876d08a6f0f": {
+            "text": "Transparent"
+        },
+        "cb5feb1b7314637725a2e73bdc9f7295": {
+            "text": "Farbe"
+        },
+        "eed661e12b91dcdc202ea5682df87a83": {
+            "text": "Primär"
+        },
+        "702f41f09f0670ea93e1bb7121a835eb": {
+            "text": "Sekundär"
+        },
+        "d819318a32ee146ed8fec4feb03aab02": {
+            "text": "Hervorhebung"
+        },
+        "42d6b04b169e71af86e5bff6ca177f11": {
+            "text": "Warnung"
+        },
+        "5a9e33ceafdb38535a8dcee28ff0cd68": {
+            "text": "Gefahr"
+        },
+        "2bd5addcf7653a473e310fc64bcbac60": {
+            "text": "Darstellung der Formularsteuerelemente minimieren"
+        },
+        "0a52730597fb4ffa01fc117d9e71e3a9": {
+            "text": "Beispiel"
+        },
+        "c0bfe90a485c1e5db5e8fd63193fe65f": {
+            "text": "Dieses Feld veranschaulicht lediglich die oben ausgewählten Einstellungen."
+        },
+        "127278ab533d9fcec53fa6c0947df913": {
+            "text": "Ein weiteres Feld"
+        },
+        "661262f88b0f998e147baacf8778d340": {
+            "text": "Öffnen Sie das obige Feld „%s“, um ein Live-Beispiel der Spaltenbreite zu sehen."
+        }
+    }
+}

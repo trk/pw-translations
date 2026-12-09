@@ -1,0 +1,34 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterSmartypants/TextformatterSmartypants.module",
+    "textdomain": "wire--modules--textformatter--textformattersmartypants--textformattersmartypants-module",
+    "translations": {
+        "25311c7902557e01bc00f49ff049bcd5": {
+            "text": "Use UTF-8 characters for replacements rather than HTML entities?",
+            "line": 104
+        },
+        "0c5d2b49bcf5a803467880b04e70010d": {
+            "text": "The default behavior for SmartyPants is to add/update characters using HTML entities.",
+            "line": 105
+        },
+        "1db1fb23d15114bebcd0b4c9451753ff": {
+            "text": "If you observe double-encoding issues, you may want to have it use UTF-8 replacements instead.",
+            "line": 106
+        },
+        "34ba6fe92bd3442e28614da7804133f7": {
+            "text": "No (default)",
+            "line": 107
+        },
+        "438be7072bafe2bb92897edc240e45ae": {
+            "text": "Yes (some)",
+            "line": 108
+        },
+        "8265970592705983b3983796fe0bb408": {
+            "text": "Yes (all)",
+            "line": 109
+        },
+        "3dbbad2a19b63578a38458d5c9b08980": {
+            "text": "Note that the “all” option will cause decode the following characters (when entity encoded) even if they were not inserted by SmartyPants:",
+            "line": 111
+        }
+    }
+}

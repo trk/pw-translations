@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Process/ProcessPageView.module",
+    "textdomain": "wire--modules--process--processpageview-module",
+    "translations": {
+        "ba53c4481b0a7190fdf6407fd2e636d7": {
+            "text": "Sayfa Görüntüleme"
+        },
+        "a479e6c423ecad082c067f87a37c152a": {
+            "text": "Tüm sayfa görüntülemeleri bu işlem modülü üzerinden yönlendirilir"
+        }
+    }
+}

@@ -1,0 +1,187 @@
+{
+    "file": "wire/modules/Process/ProcessPageEditLink/ProcessPageEditLink.module",
+    "textdomain": "wire--modules--process--processpageeditlink--processpageeditlink-module",
+    "translations": {
+        "0f1d07df1a82d22e187c72bacabc1117": {
+            "text": "Choose page",
+            "line": 122
+        },
+        "97e7c9a7d06eac006a28bf05467fcc8b": {
+            "text": "Link",
+            "line": 236
+        },
+        "63a11faa3a692d4e00fa8e03bbe8a0d6": {
+            "text": "Link text",
+            "line": 245
+        },
+        "f6f7f0f8aa1ef94fdf01a81f1cb24e7a": {
+            "text": "Link to URL",
+            "line": 254
+        },
+        "c1ea9d15a4b45722e553d5227d2a68ec": {
+            "text": "Enter a URL, email address, anchor, or enter word(s) to find a page.",
+            "line": 257
+        },
+        "16fc67b7eaa1e52e2ad1ecd9d42917bc": {
+            "text": "Select Anchor",
+            "line": 282
+        },
+        "b7a5bb32ec6b8bdd7933e1aed1226051": {
+            "text": "Anchors found in the text you are editing.",
+            "line": 283
+        },
+        "99e7707748ae048e17c5810fad119e0b": {
+            "text": "Select Page",
+            "line": 296
+        },
+        "d98192e3cb911892e861fde0f812f062": {
+            "text": "Select Child Page",
+            "line": 306
+        },
+        "034cc05920524f811060e035664d50a6": {
+            "text": "This is the same as \"Select Page\" above, but may quicker to use if linking to children of the current page.",
+            "line": 307
+        },
+        "287234a1ff35a314b5b6bc4e5828e745": {
+            "text": "Attributes",
+            "line": 318
+        },
+        "b78a3223503896721cca1303f776159b": {
+            "text": "Title",
+            "line": 326
+        },
+        "26175e18932f5310229ab78e3acdee97": {
+            "text": "Additional text to describe link.",
+            "line": 327
+        },
+        "c41a31890959544c6523af684561abe5": {
+            "text": "Target",
+            "line": 337
+        },
+        "918dfcbd7b97a5aa266ceb37a76c3dee": {
+            "text": "Where this link will open.",
+            "line": 338
+        },
+        "eba991d56b1be0b940d722211bab87bc": {
+            "text": "Rel",
+            "line": 352
+        },
+        "d9167711e3727337c3e12dbaaac4511f": {
+            "text": "Relationship of link to document.",
+            "line": 353
+        },
+        "9bd81329febf6efe22788e03ddeaf0af": {
+            "text": "Class",
+            "line": 368
+        },
+        "dcbd7beee5b5739c187b51f6305c7639": {
+            "text": "Additional classes that can affect the look or behavior of the link.",
+            "line": 369
+        },
+        "22d6eb83c9e9109699daa15ef964e88f": {
+            "text": "You may customize available attributes shown above in the %s module settings.",
+            "line": 381
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 486
+        },
+        "d7e5b64c4aa7c174c3b8e7c013f57891": {
+            "text": "open in new window",
+            "line": 501
+        },
+        "14ca6a0caadcbfe73ca835d810b6efe5": {
+            "text": "tell search engines not to follow",
+            "line": 502
+        },
+        "1aa14e9f377b528b5537d70fbd35c6a2": {
+            "text": "Select File",
+            "line": 607
+        },
+        "518c59a47fc797ac7a43040c96b8e2e2": {
+            "text": "Showing files on page:",
+            "line": 613
+        },
+        "c5f771f4ab4f2373fd1466d0713df329": {
+            "text": "Choose the file from this page that you want to link to.",
+            "line": 615
+        },
+        "0fc76f2ae9061248b25a11b099e80fd6": {
+            "text": "To select a file from another page, click 'Select Page' above and choose the page you want to select a file from.",
+            "line": 616,
+            "comment": "Instruction on how to select a file from another page"
+        },
+        "6c7999851a00aff2df139ead430fac5c": {
+            "text": "Attribute options",
+            "line": 634
+        },
+        "61cafe4d184180188afc6ae4ec17f4a3": {
+            "text": "Enter one of attribute `value`, `value=label`, or `value=\"label\"` per line (see notes for details).",
+            "line": 636
+        },
+        "5bc6b41974c85a4c0c1294baa5c1df6b": {
+            "text": "The user will be able to select these as options when adding links.",
+            "line": 637
+        },
+        "4ab1b6e87b9bca976ee22a682f2b83ff": {
+            "text": "To make an option selected by default (for new links), precede the value with a plus “+”.",
+            "line": 638
+        },
+        "6d30081bc30ae23fbca0a3266b239bc1": {
+            "text": "To include labels, specify `value=label` to show **“value (label)”** for each selectable option.",
+            "line": 640
+        },
+        "c1911c8116edd857ca7ade57e8e6dbb6": {
+            "text": "Or specify `value=\"label\"` (label in quotes) to show just **“label”** (hiding the value) for each selectable option.",
+            "line": 641
+        },
+        "a09630836c5a01bfa93c8cdfbbb065d3": {
+            "text": "External link attributes",
+            "line": 671
+        },
+        "e9dddc56cb31e7187911409b28313905": {
+            "text": "Specify the default selected attributes that will be automatically populated when an external link is detected.",
+            "line": 672
+        },
+        "7f4fd9351aed8f03ec4559872d125eb4": {
+            "text": "If used, the value must be one you have predefined above.",
+            "line": 673
+        },
+        "eafd32d33d67b845444c70572e6c1e50": {
+            "text": "Example: Specifying **nofollow** would make external links default to be not followed by search engines.",
+            "line": 689
+        },
+        "1da324557a591359538e1705e30b5dea": {
+            "text": "Example: Specifying **_blank** would make external links default to open in a new window.",
+            "line": 700
+        },
+        "eb629addbfc0dd4a0353d6defff81923": {
+            "text": "URL type for page links",
+            "line": 710
+        },
+        "9d622cf09c8c619959d7e4712908b73a": {
+            "text": "Full/absolute path from root (default)",
+            "line": 711
+        },
+        "2c8a0fad581fd58be051633bfdaa53d0": {
+            "text": "Relative URLs in the same branches only",
+            "line": 712
+        },
+        "4750338c560d44be6d53bd75e386a966": {
+            "text": "Relative URLs always",
+            "line": 713
+        },
+        "2453cc3c047929e3210a51607202b8bb": {
+            "text": "*Currently experimental",
+            "line": 715
+        },
+        "9491696e5b7bee831c2ec3a3c7459b0b": {
+            "text": "Disable link text edit feature?",
+            "line": 722
+        },
+        "22b321657da8101c6637060a8dbd0e37": {
+            "text": "Disables the “Edit Link Text” feature, enabling you to support links that can contain existing markup.",
+            "line": 723
+        }
+    }
+}

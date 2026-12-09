@@ -1,0 +1,68 @@
+{
+    "file": "wire/modules/Session/SessionHandlerDB/ProcessSessionDB.module",
+    "textdomain": "wire--modules--session--sessionhandlerdb--processsessiondb-module",
+    "translations": {
+        "a9c4b6c9fbd990849d1f128dfc4ed3e7": {
+            "text": "Sessions",
+            "line": 17,
+            "comment": "getModuleInfo title"
+        },
+        "7d48386aa0c37cae93a89ad878847b0a": {
+            "text": "Enables you to browse active database sessions.",
+            "line": 18,
+            "comment": "getModuleInfo summary"
+        },
+        "e37d52373bb6cfceb4f1985b2fd76db6": {
+            "text": "Sessions active in last minute",
+            "line": 70,
+            "plural": "singular"
+        },
+        "4ba03014e35e3b0b49352b059fb7309e": {
+            "text": "Sessions active in last %d minutes",
+            "line": 70,
+            "plural": "plural"
+        },
+        "cd86d5313ca52208459b6bc0cfbe9fbb": {
+            "text": "Number of minutes",
+            "line": 71
+        },
+        "a76d4ef5f3f6a672bbfab2865563e530": {
+            "text": "Time",
+            "line": 101
+        },
+        "8f9bfe9d1345237cb3b2b205864da075": {
+            "text": "User",
+            "line": 102
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Page",
+            "line": 103
+        },
+        "32dc37d4cb3662c77f3415b48673af02": {
+            "text": "IP Addr",
+            "line": 105
+        },
+        "dfb790522fdea3859af206d32916fe77": {
+            "text": "User Agent",
+            "line": 106
+        },
+        "96e3fa0d1eb9be568924ee1c73b5594d": {
+            "text": "No active sessions",
+            "line": 144
+        },
+        "14db3637a09c9b2ca9c1338171285965": {
+            "text": "%d active session",
+            "line": 152,
+            "plural": "singular"
+        },
+        "a29ecfb237834699193ba759c9af8efe": {
+            "text": "%d active sessions",
+            "line": 152,
+            "plural": "plural"
+        },
+        "63a6a88c066880c5ac42394a22803ca6": {
+            "text": "Refresh",
+            "line": 165
+        }
+    }
+}

@@ -1,0 +1,67 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/CommentForm.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--commentform-php",
+    "translations": {
+        "55db28530640e9fb41ebf71ea8afce72": {
+            "text": "Post Comment",
+            "line": 233
+        },
+        "614cffa523202658a898e34a5d94d05e": {
+            "text": "Your Name",
+            "line": 234
+        },
+        "cd5b60538fc5fdd7a7280d67e4a12089": {
+            "text": "Your E-Mail",
+            "line": 235
+        },
+        "f359c2373cfa104cd9be66f79047deb5": {
+            "text": "Your Website URL",
+            "line": 236
+        },
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Comments",
+            "line": 237
+        },
+        "a4d3b161ce1309df1c4e25df28694b7b": {
+            "text": "Submit",
+            "line": 238
+        },
+        "8dd3177b8d343a6b39f8e817f528f3db": {
+            "text": "Please choose a star rating",
+            "line": 240
+        },
+        "a3676fa92ee7acc9486a220da4580c7e": {
+            "text": "Thank you, your submission has been saved.",
+            "line": 241
+        },
+        "5443970b690d94d32a481cac5cf31cb6": {
+            "text": "Your comment has been submitted and will appear once approved by the moderator.",
+            "line": 242
+        },
+        "af54d31f765138998bf8d2903d4095ce": {
+            "text": "Your submission was not saved due to one or more errors. Please check that you have completed all fields before submitting again.",
+            "line": 243
+        },
+        "5256dc211b8fc0ac5ea5e2418e18bf98": {
+            "text": "E-Mail Notifications:",
+            "line": 244
+        },
+        "8cc46df5ae23686a6fbb8e132f4aaf26": {
+            "text": "Replies",
+            "line": 245
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "All",
+            "line": 246
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Off",
+            "line": 247
+        },
+        "6f207f8b5dfe1eebac63467930df5189": {
+            "text": "h3",
+            "line": 276,
+            "comment": "Default headline tag"
+        }
+    }
+}

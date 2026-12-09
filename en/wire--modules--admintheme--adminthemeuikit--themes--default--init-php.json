@@ -1,0 +1,38 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeUikit/themes/default/init.php",
+    "textdomain": "wire--modules--admintheme--adminthemeuikit--themes--default--init-php",
+    "translations": {
+        "6c3e844b0ee2993a4802fa3870103d2b": {
+            "text": "Light mode",
+            "line": 100
+        },
+        "3924c958175e666737225e86a68ac4b4": {
+            "text": "Dark mode",
+            "line": 101
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Auto",
+            "line": 102
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 103
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "Ok",
+            "line": 104
+        },
+        "f82616b3299cd1da0e38bbeedbb57bcb": {
+            "text": "Light/dark mode",
+            "line": 105
+        },
+        "98e76f2c4ba5107090e507124dc914ab": {
+            "text": "Light/dark",
+            "line": 114
+        },
+        "c682bc2be801dcbd40c22b207bc886e4": {
+            "text": "PLEASE NOTE: this setting is currently overridden by AdminThemeUikit “default” theme.",
+            "line": 170
+        }
+    }
+}

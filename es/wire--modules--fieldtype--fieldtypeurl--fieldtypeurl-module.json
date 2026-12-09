@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeURL/FieldtypeURL.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeurl--fieldtypeurl-module",
+    "translations": {
+        "e6b391a8d2c4d45902a23a8b6585703d": {
+            "text": "URL"
+        },
+        "0ac82d10c1ddd050079962481c40f54f": {
+            "text": "Campo que almacena una URL"
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Sí"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No"
+        },
+        "b38bb5008cd8427aae4e9a8612183a6f": {
+            "text": "Se recomienda el formateador de texto «HTML Entity Encoder» para los campos URL."
+        },
+        "7a51839f06248c613d3b07007f4fc05d": {
+            "text": "Si esta URL se va a utilizar en cualquier salida, se recomienda encarecidamente seleccionar «HTML Entity Encoder» en «Formateadores de texto» en la pestaña Detalles."
+        },
+        "ab86e8efb5aa46bdab329fa44f7125fc": {
+            "text": "¿Permitir URLs relativas/locales sin «http://» al principio?"
+        },
+        "d1280d091f34a15c77f4145110d7f94d": {
+            "text": "Las URLs locales/relativas son aquellas que no tienen esquema ni dominio."
+        },
+        "00b2e08d975238a3563e783aa19811fd": {
+            "text": "¿Permitir nombres de dominio internacionalizados (IDN)?"
+        },
+        "05e7ec04e65f559e191ad8a7c4a02b03": {
+            "text": "Cuando está habilitado, se permiten nombres de dominio no ASCII."
+        },
+        "e8e4b5ed6eb1c0a268c7587be6ca66e7": {
+            "text": "¿Permitir caracteres de comillas simples o dobles en las URLs?"
+        },
+        "1b6f57a9eab52d70bc2fff5321da54fb": {
+            "text": "Cuando está habilitado, debe asegurarse por completo de que dichas URLs estén codificadas con entidades al usarse en el marcado."
+        },
+        "c4c54678f0d612f89caacaab99768f81": {
+            "text": "¿Anteponer la ruta raíz del sitio a las URLs locales/relativas?"
+        },
+        "9d6ce819c098e5c4a7b3464cadbd028a": {
+            "text": "Esta opción antepondrá automáticamente la ruta raíz del sitio a cualquier URL que comience con una barra, como /alguna/ruta/. Esto es útil si su sitio se ejecuta desde un subdirectorio, ya que no tendrá que incluir ese subdirectorio en las URLs que introduzca en este campo. Si más adelante traslada su sitio a la raíz de un dominio (o a otro subdirectorio), no tendrá que preocuparse por enlaces rotos. Con esta opción habilitada, introduzca siempre las URLs como si el sitio se ejecutara desde la raíz de un dominio, independientemente de si se ejecuta desde un subdirectorio o no. Naturalmente, esto solo se aplica si seleccionó «Sí» para permitir URLs locales/relativas en el campo anterior. Los desarrolladores también deben tener en cuenta que esta opción solo se aplica cuando outputFormatting de la página está activado."
+        },
+        "ae91f58b191e424e0eaf9022fd5407e9": {
+            "text": "Garantiza que las URLs no se rompan al mover un sitio de un subdirectorio a la raíz (el ejemplo más común)."
+        }
+    }
+}

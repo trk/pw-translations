@@ -1,0 +1,120 @@
+{
+    "file": "wire/modules/Page/PageFrontEdit/PageFrontEditConfig.php",
+    "textdomain": "wire--modules--page--pagefrontedit--pagefronteditconfig-php",
+    "translations": {
+        "2e3924cdf708580effa1682a30cc024c": {
+            "text": "Bevor Sie die Frontend-Bearbeitung verwenden, lesen Sie bitte die [Hilfe zur Frontend-Bearbeitung](%s)."
+        },
+        "728f08c6a5722017ce7fb9747da7bac3": {
+            "text": "Einstellungen des Inline-Editors"
+        },
+        "180efa8a9b1cfee25988715f7d673dbc": {
+            "text": "Option A: Im Frontend bearbeitbare Felder"
+        },
+        "6e8a63eb8616bdb680f111e0b1a5bea3": {
+            "text": "Diese textbasierten Felder werden direkt auf der Seite im Frontend bearbeitbar, indem Sie einfach die folgenden Kontrollkästchen aktivieren."
+        },
+        "d0526ac74110f73ee2926fd2d650c4a9": {
+            "text": "**Vorsicht bei dieser Option:** Wenn Sie den Wert eines Feldes an mehr als einer Stelle auf einer Seite ausgeben, sollten Sie stattdessen [Option B, C oder D](https://processwire.com/api/modules/front-end-editing/) verwenden."
+        },
+        "78badcbc932189f3c876e9f2f55350cd": {
+            "text": "(nicht empfohlen)"
+        },
+        "f16845125537677cf6b52cc53b2e1ee7": {
+            "text": "Option A: Geltungsbereich des Editors"
+        },
+        "5fd733ebd21770ef2dff6a0382db2117": {
+            "text": "Wo sollen die oben ausgewählten Felder bei der Ausgabe bearbeitbar sein?"
+        },
+        "2fac3d64842df30df607c68da216acd7": {
+            "text": "Felder sind nur bearbeitbar, wenn sie zur aktuell gerenderten Seite gehören (empfohlen)"
+        },
+        "aa27ca4492b42802705a21889bb9a27e": {
+            "text": "Felder unabhängig von der Seite bearbeitbar"
+        },
+        "8b0326c326b1dddbdc4bf7b3519c02f6": {
+            "text": "Schaltflächen Speichern/Abbrechen"
+        },
+        "046d8235ad520c64afae23d7aaa4ffcc": {
+            "text": "Position der Schaltflächen"
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Automatisch"
+        },
+        "a4d0d101d6a34bf80ffeee601c3ff84a": {
+            "text": "Oben links"
+        },
+        "d3708546a929dfcf66eaeaba794486eb": {
+            "text": "Oben rechts"
+        },
+        "b67554192c50f4f6a4c1bd4797f6c3f8": {
+            "text": "Unten links"
+        },
+        "5968e3c37145f57587afcba727d2b120": {
+            "text": "Unten rechts"
+        },
+        "61a4338583e41efc9ecde01cc622f21c": {
+            "text": "Darstellung der Schaltflächen"
+        },
+        "de39b6da18c671eec0524a2bfc0da0c2": {
+            "text": "Automatisch (Symbole und Text für Desktop, Symbole für Touch-Geräte)"
+        },
+        "fb8bc05d9bb7a27307aff0d799f995fd": {
+            "text": "Symbole und Text"
+        },
+        "e01d2e7e85c1522149ddd1abead1167f": {
+            "text": "Nur Text"
+        },
+        "bf1079a9cc453b4caaa03e1b4d3c41d7": {
+            "text": "Nur Symbole"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Mehr"
+        },
+        "fdf8ef9fa133d1852bef33c7c85144cb": {
+            "text": "Es gibt mehrere Möglichkeiten, die Frontend-Bearbeitung für dieses Feld zu aktivieren. Unabhängig von der gewählten Option wird die Frontend-Bearbeitung nur angezeigt, wenn der Benutzer über die entsprechenden Berechtigungen für die Seite und das Feld verfügt."
+        },
+        "4cb305eca1333573edc880819fc7c977": {
+            "text": "Erforderliche Berechtigungen sind [page-edit](%s) und [page-edit-front](%s)."
+        },
+        "5e7f95d663a3711b9965a6fa8707ef6f": {
+            "text": "Wenn ein Feld bearbeitbar ist, wird beim Überfahren mit der Maus ein Kontext-Mauszeiger anstelle des normalen Zeigers angezeigt. Um das Feld im Frontend zu bearbeiten, müssen Sie darauf **doppelklicken**."
+        },
+        "17dc7a031f9540dbeb3cf9e10a7a1ebf": {
+            "text": "Diese Option wird für dieses Feld nicht unterstützt."
+        },
+        "5f858c76077c44036b1442243b30ac34": {
+            "text": "Option A: Automatische Bearbeitung"
+        },
+        "88dad1b60aca7105bd5e7e185fa221ec": {
+            "text": "Wenn der formatierte Wert des Feldes von einer $page abgerufen wird, ist er bearbeitbar, ohne dass Sie Auszeichnung oder Code dafür schreiben müssen. Voraussetzung ist, dass der Benutzer die Berechtigung zur Bearbeitung hat."
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Konfigurieren"
+        },
+        "c214147662040e46e52c3cd0006a1122": {
+            "text": "Diese Option ist derzeit für dieses Feld AKTIVIERT."
+        },
+        "c4755719068ffa0049bab373cee32aef": {
+            "text": "Option B: Aufruf einer API-Methode"
+        },
+        "b4da834069eb28c98cdf74c0dd7179d3": {
+            "text": "Verwenden Sie $page->edit(\"%s\"); anstelle von $page->%s;, wenn Sie den Wert ausgeben möchten."
+        },
+        "a88ea479a9d66a019262dbfd5b4879b7": {
+            "text": "Jede der folgenden Syntaxoptionen wird unterstützt (wählen Sie eine aus). Die \"1001\" kann eine beliebige Seiten-ID oder ein Seitenpfad sein, und \"...\" steht für beliebige Auszeichnung oder Code, typischerweise dort, wo Sie Ihren Feldwert ausgeben."
+        },
+        "48f403566075715027bd7fc9e1902cbc": {
+            "text": "Option C: HTML-Bearbeitungs-Tags hinzufügen, um einen bearbeitbaren Bereich zu erstellen"
+        },
+        "ee885b8843c6c111129d0eaca536bbbe": {
+            "text": "Option D: HTML-Bearbeitungsattribute zu einem vorhandenen Auszeichnungs-Tag hinzufügen, um einen bearbeitbaren Bereich zu erstellen"
+        },
+        "0e060a7eca98daf0e3c2e5280319e907": {
+            "text": "Das unten gezeigte div-Tag kann jedes beliebige vorhandene HTML-Tag sein, das Ihren bearbeitbaren Bereich umschließt."
+        },
+        "5c23fae6f3e37e699b6663a4fa6dbf08": {
+            "text": "Beachten Sie, dass bei Verwendung von Bearbeitungsattributen immer der Editor im Modalfenster verwendet wird. Alle anderen Optionen nutzen, sofern unterstützt, den Inline-Editor."
+        }
+    }
+}

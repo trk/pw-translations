@@ -1,0 +1,146 @@
+{
+    "file": "wire/modules/Process/ProcessPageAdd/ProcessPageAdd.module",
+    "textdomain": "wire--modules--process--processpageadd--processpageadd-module",
+    "translations": {
+        "c4f4f1adddc771c086745ca04050d415": {
+            "text": "Page Add",
+            "line": 107
+        },
+        "e1622ba9f41f5b695bddc69e3ceaa204": {
+            "text": "Add a new page",
+            "line": 108
+        },
+        "a3e80c9c5e2dfb9f58712a83e2006a5e": {
+            "text": "Where do you want to add the new %s?",
+            "line": 355
+        },
+        "100e1438e523c6553ac21fd872262d56": {
+            "text": "Please select a parent %s page below:",
+            "line": 356,
+            "comment": "Select parent label // you can omit the '%s' (no longer used)"
+        },
+        "2298e69a8c95260f81457d8bb74b91ba": {
+            "text": "There are currently no templates with defined parent/child relationships needed to show “Add New” shortcuts here.",
+            "line": 450
+        },
+        "bf4ac1b27288d052237b266bafed78a5": {
+            "text": "To configure this, edit any template (Setup > Templates) and click on the “Family” tab.",
+            "line": 451
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "Ok",
+            "line": 500
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 519,
+            "comment": "Headline"
+        },
+        "46b60bab6d1b7ba1219e3e973f798bb8": {
+            "text": "The parent template has specified that no children may be added here",
+            "line": 787
+        },
+        "4adda0ba499618f088c016218590568a": {
+            "text": "The template \"%1$s\" does not allow parents of type \"%2$s\"",
+            "line": 796
+        },
+        "8ac79db907beb1536bae6c8bebcd2d8f": {
+            "text": "The parent of type \"%1$s\" does not allow children of type \"%2$s\"",
+            "line": 809
+        },
+        "66734a327a9407446a6c13da6d7e88ad": {
+            "text": "You don’t have access to add pages to parent %s",
+            "line": 821
+        },
+        "950464785f49f016bb3488b4bead5c7e": {
+            "text": "Specified parent is not allowed (%s)",
+            "line": 838
+        },
+        "5ffb937a7aaced6b2c652cd8b8650135": {
+            "text": "The name entered is already in use. If you do not modify it, the name will be made unique automatically after you save.",
+            "line": 914
+        },
+        "d337f7f6b3b52602b84f206e80fc6a85": {
+            "text": "No templates allowed for adding new pages here.",
+            "line": 984
+        },
+        "76effbf5625101a8e29d5720e986ee6a": {
+            "text": "Template \"%s\" is not allowed here.",
+            "line": 985
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Template",
+            "line": 1040,
+            "comment": "Template field label"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Parent",
+            "line": 1050
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Save",
+            "line": 1073
+        },
+        "7d4be9f67818bd22d064880270a3e4af": {
+            "text": "Save + Publish",
+            "line": 1087
+        },
+        "591d3e7786bdfa26890da22a5565f1f5": {
+            "text": "Save + Publish + Add Another",
+            "line": 1095
+        },
+        "41553b358b6daba19bf079d5ad3eefb1": {
+            "text": "Unused temp page",
+            "line": 1148
+        },
+        "9c99ecab6aa8967c077e01a0b3f51668": {
+            "text": "Created page %1$s using template: %2$s",
+            "line": 1241
+        },
+        "bd71df4fde063d60b0fe33d87f52f7ff": {
+            "text": "Warning, the name you selected \"%1$s\" was already in use and has been changed to \"%2$s\".",
+            "line": 1257
+        },
+        "abc32b2bc5cd1b61b5d3738f09405c0d": {
+            "text": "Missing required field: name",
+            "line": 1284
+        },
+        "9d9c4e8d05601024166b9a3b0cb46ad6": {
+            "text": "Template selection is required",
+            "line": 1294
+        },
+        "a713b3cf3828f00d541e6ae14b294a8f": {
+            "text": "The pages you select above represent bookmarks to the parent pages where you want children added. Note that if a user does not have permission to add a page to a given parent page (whether due to access control or template family settings), the bookmark will not appear.",
+            "line": 1482,
+            "comment": "Notes for bookmarks"
+        },
+        "e0f8c45404ac3252900cc035530cd905": {
+            "text": "Template shortcut sort order",
+            "line": 1505
+        },
+        "94eef4670f102676a952d0989f852649": {
+            "text": "To change the order of the \"Add New\" page-template shortcuts, drag and drop the options to the order you want them in.",
+            "line": 1506
+        },
+        "557335482992652fdefe6cc17332688f": {
+            "text": "To add or remove templates from these shortcuts, see the Template editor Family tab.",
+            "line": 1507
+        },
+        "bb8bbda58833ce19eef6193e1918e8cf": {
+            "text": "Disable automatic publishing",
+            "line": 1550
+        },
+        "b2a25c3747d55c5c17c8fdd9df6b4fb5": {
+            "text": "By default, pages with nothing but global fields (most commonly “title”) will be published automatically when added.",
+            "line": 1552
+        },
+        "586ac396098f671914f6d39ca427dfe8": {
+            "text": "This bypasses the unpublished state, which can be a desirable time saver in some instances.",
+            "line": 1553
+        },
+        "fdea6cb8047656097fa26264565210a0": {
+            "text": "You may optionally cancel this behavior by checking the box below.",
+            "line": 1554
+        }
+    }
+}

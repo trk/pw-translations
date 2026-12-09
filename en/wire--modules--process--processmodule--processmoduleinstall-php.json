@@ -1,0 +1,116 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModuleInstall.php",
+    "textdomain": "wire--modules--process--processmodule--processmoduleinstall-php",
+    "translations": {
+        "38933d5ecc7b9e5ac7859a9b6a1de7eb": {
+            "text": "Module install option “%s”",
+            "line": 51
+        },
+        "ccb108ad977122d69f8bbc7758997ff2": {
+            "text": "Make sure /site/assets/cache/ directory is writeable for PHP.",
+            "line": 59
+        },
+        "cfe1ee62b0efc597562d0b78c5196d47": {
+            "text": "Make sure your site modules directory (/site/modules/) is writeable for PHP.",
+            "line": 63
+        },
+        "34484ec9b680d2670f6c0d0a6ea5cb5a": {
+            "text": "ZipArchive class is required and your PHP does not appear to have it.",
+            "line": 67
+        },
+        "d83612969f53282acff312397c6d8fa8": {
+            "text": "Extracted: %s",
+            "line": 304
+        },
+        "43b2e82a51daa1adee20374e35b3caa9": {
+            "text": "Extracted %d file",
+            "line": 307,
+            "plural": "singular"
+        },
+        "aeb9dc1c219e430958416b2390306776": {
+            "text": "Extracted %d files",
+            "line": 307,
+            "plural": "plural"
+        },
+        "af32834e6517e929e3993eb018b46ac0": {
+            "text": "Unable to find any module files",
+            "line": 318
+        },
+        "2a3cd9a18eaf3b274b4fa40068fff003": {
+            "text": "Successfully copied files to new directory:",
+            "line": 342
+        },
+        "5bb84f541cde4c248e5f6f58ae92c49e": {
+            "text": "Unable to copy files to new directory:",
+            "line": 346
+        },
+        "5a3527463defe3c1e1ab721c4942f331": {
+            "text": "Could not create directory:",
+            "line": 350
+        },
+        "a7e401f040fc37065b5d7a8b01e5a592": {
+            "text": "Unable to copy module files:",
+            "line": 354
+        },
+        "82d70ccfc2a2e0bb66507a3f90c4690e": {
+            "text": "Could not delete failed module dir:",
+            "line": 356
+        },
+        "04abd66e622f247f079329fcbc51b97c": {
+            "text": "Please note that %s was a symbolic link and has been converted to a regular directory",
+            "line": 390
+        },
+        "0e30f791217cbeee87323db58731e58f": {
+            "text": "Backed up existing %s",
+            "line": 399
+        },
+        "34e8dc0a73d373618c591be38800cd3c": {
+            "text": "Restored backup of %s",
+            "line": 422
+        },
+        "21b1483780050057a84adbf35ec57c05": {
+            "text": "Unable to complete upload",
+            "line": 439
+        },
+        "e7df9a3e1460bdfcaabe5b2e451a6594": {
+            "text": "No uploads found",
+            "line": 462
+        },
+        "a4e29333ef852fef776eecdb5b3ac6a1": {
+            "text": "Invalid download URL specified",
+            "line": 487
+        },
+        "c8d7cc9fd8f6298a8ee52a937c29c97d": {
+            "text": "Your %s path is currently not writable.",
+            "line": 546
+        },
+        "58c9ef751665d75133cd9f06c2e99f71": {
+            "text": "It must be made writable to ProcessWire before you can enable this module installation option.",
+            "line": 547
+        },
+        "5fcb2e65954f268db4a5e500f8187817": {
+            "text": "to enable always",
+            "line": 551
+        },
+        "5e13c331fbe3baf04626f93b56d7fb30": {
+            "text": "temporarily",
+            "line": 552
+        },
+        "a1af683d99a3a6a621a2c27ec9e468fb": {
+            "text": "to enable in debug mode only",
+            "line": 553
+        },
+        "060aa54c407428fd1b33c89d00abb0db": {
+            "text": "To enable, edit file %1$s and specify: %2$s …or… %3$s",
+            "line": 555
+        },
+        "7c67236ffb79ce4bb59a4ec3b5a3de0e": {
+            "text": "This install option is configured to be available only in debug mode.",
+            "line": 558
+        },
+        "3d32978a99cfd1c17aa9effcace86b1c": {
+            "text": "This install option is currently disabled.",
+            "line": 563
+        }
+    }
+}

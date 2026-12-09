@@ -1,0 +1,46 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFile/FieldtypeFile.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefile--fieldtypefile-module",
+    "translations": {
+        "91f3a2c0e4424c87689525da44c4db11": {
+            "text": "Files",
+            "line": 21
+        },
+        "2cb39a29b55cb3b4480c782dbe367518": {
+            "text": "Field that stores one or more files",
+            "line": 23
+        },
+        "3e560c05ba6d07bcd41ac1053b5b9437": {
+            "text": "Field \"%s\" is not yet ready to use and needs to be configured.",
+            "line": 185
+        },
+        "a8d5114d10f7846bf0263c4e4207137e": {
+            "text": "Settings have not yet been committed.",
+            "line": 189
+        },
+        "d950e30995efd1abcc2dc812404f03c5": {
+            "text": "Please review the settings on this page and save once more (even if you do not change anything) to confirm you accept them.",
+            "line": 190
+        },
+        "54bf039e6e56c708e1b84c590ac81ea2": {
+            "text": "Single file",
+            "line": 208
+        },
+        "e4adda44aef254f7c658a623c973eae2": {
+            "text": "Multiple files",
+            "line": 213
+        },
+        "435ed7e9f07f740abf511a62c00eef6e": {
+            "text": "filename",
+            "line": 1143
+        },
+        "421cbdd7bacaf7fc3eef0cfadb94b8f3": {
+            "text": "Cloned fields template - %1$s => %2$s",
+            "line": 1463
+        },
+        "8b844396e686bb466640ca0be39c2739": {
+            "text": "Error cloning template - %1$s => %2$s",
+            "line": 1465
+        }
+    }
+}

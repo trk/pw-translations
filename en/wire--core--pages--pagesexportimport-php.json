@@ -1,0 +1,54 @@
+{
+    "file": "wire/core/Pages/PagesExportImport.php",
+    "textdomain": "wire--core--pages--pagesexportimport-php",
+    "translations": {
+        "624939f6a7a76d86e0b0e0938aacd940": {
+            "text": "Removed old directory",
+            "line": 97
+        },
+        "97da05bb97ff56336c27fa114d6b0207": {
+            "text": "Removed old file",
+            "line": 102
+        },
+        "9b1cc00dbcf068b1122b605e857eaa09": {
+            "text": "Added %d file",
+            "line": 1302,
+            "plural": "singular"
+        },
+        "083adbc0f513ffcbf1b3d027b729d86b": {
+            "text": "Added %d files",
+            "line": 1302,
+            "plural": "plural"
+        },
+        "bdecf31cb76eacb6caf0208cfbbb592b": {
+            "text": "Updated %s for %d file",
+            "line": 1309,
+            "plural": "singular"
+        },
+        "da66c53d674b9fa0de56b687a0bfa5aa": {
+            "text": "Updated %s for %d files",
+            "line": 1309,
+            "plural": "plural"
+        },
+        "3a7a95fd4d51c39124770ea8b6118b15": {
+            "text": "Removed %d file",
+            "line": 1315,
+            "plural": "singular"
+        },
+        "d92a31c9965349af72b77222b20eff0d": {
+            "text": "Removed %d files",
+            "line": 1315,
+            "plural": "plural"
+        },
+        "f303c7e39b87bd05f15c54af9495df45": {
+            "text": "Added %d file via %s",
+            "line": 1325,
+            "plural": "singular"
+        },
+        "619e03cdcca42ac2af53e413ad13c264": {
+            "text": "Added %d files via %s",
+            "line": 1325,
+            "plural": "plural"
+        }
+    }
+}

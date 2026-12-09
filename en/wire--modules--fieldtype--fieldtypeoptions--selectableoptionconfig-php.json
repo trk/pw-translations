@@ -1,0 +1,80 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/SelectableOptionConfig.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--selectableoptionconfig-php",
+    "translations": {
+        "d5d394071928f1f25b0e3c0f0a336d13": {
+            "text": "Please confirm that you want to delete options",
+            "line": 134
+        },
+        "c3524d56fb147114b84d6e9dd56110a9": {
+            "text": "Delete this option",
+            "line": 135,
+            "plural": "singular"
+        },
+        "c766e5be484b0e0a2104bc2fe925000c": {
+            "text": "Delete these options",
+            "line": 135,
+            "plural": "plural"
+        },
+        "69e27cd6eff790dbbd4b6f65275ebaf7": {
+            "text": "DELETE:",
+            "line": 138
+        },
+        "1465fa2b1c38fd4e8579e84e2b31a6d6": {
+            "text": "What should be used for input?",
+            "line": 170
+        },
+        "a088b8e4d1d572f82e2661ab0862f00b": {
+            "text": "Depending on what input type you choose, the user will be able to select either a single option or multiple options. Some input types (like AsmSelect) also support user-sortable selections. Some input types also provide more settings on the *Input* tab (visible after you save).",
+            "line": 171
+        },
+        "2b19b4791a203f60ffe7369493dd7b5f": {
+            "text": "What are the selectable options?",
+            "line": 181
+        },
+        "7ca00a9ac9a521d8e1d62919da2e66c6": {
+            "text": "Enter one selectable option per line. After you save, an ID number will be assigned to each of your options, which you will see as `123=title`, for example. Please see our [instructions for using this field](%s).",
+            "line": 182
+        },
+        "ebe68b1a7edd199230885058ca3f3351": {
+            "text": "Multi-language note: define options in the default language and save before translating them into other languages.",
+            "line": 183
+        },
+        "0581f7830fb426e1d56efadbc1a09edb": {
+            "text": "What options do you want pre-selected? (if any)",
+            "line": 202
+        },
+        "ad560982b535502d63dbf2f46ea8b3a6": {
+            "text": "This field also serves as a preview of your selected input type (%s) and options.",
+            "line": 204
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "None",
+            "line": 205
+        },
+        "69a114a946943d26c4ea03ba031b4124": {
+            "text": "Please note: Your pre-selection is not active, as this field is not a required field. Activate the option “required” in the input tab of the field.",
+            "line": 213
+        },
+        "67f541f6547ed8217b9d81909acc241f": {
+            "text": "The pre-selection is active because this field is a required field.",
+            "line": 215
+        },
+        "7a55572484844c1b337505ee266d3007": {
+            "text": "API usage example",
+            "line": 230
+        },
+        "9786dd72ff72c22b5cde66e2ef3a6c6a": {
+            "text": "Output a single selection:",
+            "line": 234
+        },
+        "c575fc08137bccf13da4fff3117ff3e2": {
+            "text": "Output multiple selection:",
+            "line": 236
+        },
+        "d51f7ee41ebdd5252b9a4410e297b306": {
+            "text": "If you want to output values rather than titles, then replace “title” with “value” in the examples above.",
+            "line": 242
+        }
+    }
+}

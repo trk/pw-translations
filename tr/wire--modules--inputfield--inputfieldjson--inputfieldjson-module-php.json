@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldJson/InputfieldJson.module.php",
+    "textdomain": "wire--modules--inputfield--inputfieldjson--inputfieldjson-module-php",
+    "translations": {
+        "d6a6d393040fe53b20243c9abeee036b": {
+            "text": "Zorunlu değer eksik"
+        },
+        "c983ac6772ab19208fb309df5bb0ab32": {
+            "text": "Geçersiz JSON (metin dizgesi bekleniyordu)"
+        },
+        "567833aa67f3f1df6ceede02373fa319": {
+            "text": "önceki değer geri yüklendi"
+        },
+        "be04bd879a4fff70dacb75686ac54163": {
+            "text": "Ağaç | ağaç yapısını düzenle ve ekle"
+        },
+        "bfa885022ac7903172c8d3661b0139ad": {
+            "text": "Form | ağaç yapısını düzenle"
+        },
+        "8c3a27cf6996b3fd88fc514f3bf9efc8": {
+            "text": "Metin | ham metin olarak düzenle"
+        },
+        "190578412d141f6979e0920bad88f377": {
+            "text": "Kod | kod yardımcılarıyla ham metin düzenle"
+        },
+        "48653706eae30179138eb6720a5875bf": {
+            "text": "Görünüm | salt okunur ağaç yapısı"
+        },
+        "650be61892bf690026089544abbd9d26": {
+            "text": "Mod"
+        },
+        "f34b752002ca2eb303ed095cb858f1d2": {
+            "text": "Menü çubuğu etkinleştirilsin mi?"
+        },
+        "3809253f74733f3c968db15677752928": {
+            "text": "Gezinti çubuğu etkinleştirilsin mi?"
+        }
+    }
+}

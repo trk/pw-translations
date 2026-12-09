@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Session/SessionHandlerDB/SessionHandlerDB.module",
+    "textdomain": "wire--modules--session--sessionhandlerdb--sessionhandlerdb-module",
+    "translations": {
+        "6514b2122a2e569491dccb69eebe383c": {
+            "text": "Bu kutunun işaretlenmesi, verilerin yönetim panelindeki oturumlar listenizde görüntülenmesini sağlar."
+        },
+        "262f42ad28e2d01d7dc5afa698716099": {
+            "text": "Oturum verilerinde IP adresleri izlensin mi?"
+        },
+        "ab5b4b2116f61fda9325e6deb591bb8f": {
+            "text": "Oturum verilerinde kullanıcı istemcisi izlensin mi?"
+        },
+        "703fdc8134134754f6630df73ee50572": {
+            "text": "Kullanıcı istemcisi genellikle kullanılan tarayıcı hakkında bilgi içerir."
+        },
+        "ba361c497e1c5943748b4df7933d353f": {
+            "text": "Eşzamanlı oturumlara izin verilmesin mi?"
+        },
+        "34fde9e07a3a1cae09017ec0a9ae2c31": {
+            "text": "Etkinleştirildiğinde, başarılı bir giriş işlemi ilgili kullanıcının diğer cihazlardaki/tarayıcılardaki tüm diğer oturumlarını sonlandırır."
+        },
+        "d95cdb1f2c4fd9c3c22f548068589fa3": {
+            "text": "Bu kutunun işaretlenmesi, giriş yapmış bir kullanıcı için aynı anda yalnızca tek bir oturuma izin verir."
+        },
+        "38c612b0c7404dbf10629354dfc1ec43": {
+            "text": "Oturum kilidi zaman aşımı (saniye)"
+        },
+        "b0736da4c0683db9382ba750a5f0073b": {
+            "text": "Oturum için veritabanı kilidi bu süre (saniye) içinde alınamazsa, istemciye %2$d saniye sonra tekrar denemesini bildiren bir “%1$s” hatası gönderilir."
+        },
+        "c1ab83af87ac0bb0dab8511d14260c73": {
+            "text": "429: Çok Fazla İstek"
+        },
+        "8883240d9c18322fd43dfd39c8b32e14": {
+            "text": "“%s” kullanıcısına ait önceki giriş oturumu kaldırıldı/sonlandırıldı."
+        }
+    }
+}

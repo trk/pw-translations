@@ -1,0 +1,16 @@
+{
+    "file": "wire/modules/Process/ProcessPageView.module",
+    "textdomain": "wire--modules--process--processpageview-module",
+    "translations": {
+        "ba53c4481b0a7190fdf6407fd2e636d7": {
+            "text": "Page View",
+            "line": 29,
+            "comment": "getModuleInfo title"
+        },
+        "a479e6c423ecad082c067f87a37c152a": {
+            "text": "All page views are routed through this Process",
+            "line": 30,
+            "comment": "getModuleInfo summary"
+        }
+    }
+}

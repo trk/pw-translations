@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFloat/FieldtypeFloat.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefloat--fieldtypefloat-module",
+    "translations": {
+        "22ae0e2b89e5e3d477f988cc36d3272b": {
+            "text": "Nombre à virgule flottante"
+        },
+        "21ddca6ecb798f48a109c2289ff413ec": {
+            "text": "Champ qui stocke un nombre à virgule flottante"
+        },
+        "4fd285f4c0dd28b1380d1c8c00dd0c8f": {
+            "text": "Type de colonne de base de données"
+        },
+        "c97dfa29a441110b29e6f9454053896a": {
+            "text": "Nombre à virgule flottante (simple précision)"
+        },
+        "95fe32193e1075703452913edb854e9c": {
+            "text": "Double (double précision)"
+        },
+        "211efcb1aa9b0567969d0ce5a18d850c": {
+            "text": "Nombre de décimales d'arrondi"
+        },
+        "bf8de207806af36f5a5834a4318f7818": {
+            "text": "Ou utilisez un nombre négatif tel que `-1` pour désactiver l'arrondi."
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Page/PagePaths/PagePaths.module",
+    "textdomain": "wire--modules--page--pagepaths--pagepaths-module",
+    "translations": {
+        "d6fee4e5741568290c0f4c4edc81f70f": {
+            "text": "Se actualizó %d ruta"
+        },
+        "b198072961bf47ed9c790c1006f98372": {
+            "text": "Se actualizaron %d rutas"
+        },
+        "065841e0c8ff52e2dab2200f62d36832": {
+            "text": "Genere el índice de rutas de página para sus %d páginas, ya sea desde la configuración de este módulo o desde la línea de comandos: %s"
+        },
+        "1d957f5760c9e0d6b7aff1049eeb3c03": {
+            "text": "Reconstrucción completada en %01.1f segundos"
+        },
+        "197b94887c65d8aa396bb5080f7d66ff": {
+            "text": "Reconstruir el índice de rutas de página para %d páginas"
+        },
+        "2eac6090faeb03e3bc9dab9323642864": {
+            "text": "Reconstruir ahora"
+        },
+        "0a46c92779efe41f4b79884f93906225": {
+            "text": "El tiempo estimado de reconstrucción es de aproximadamente 1 segundo por cada 5000 páginas (más tiempo con varios idiomas)."
+        },
+        "c46d2f416d22eb335a7f85725b516a6d": {
+            "text": "Hay %d páginas por procesar."
+        },
+        "99ffa5d449bb0d96811cbca0f60bd612": {
+            "text": "En un sitio grande, es posible que prefiera reconstruir desde la línea de comandos en su lugar: %s"
+        },
+        "059ede5738edbc41d9d2037e1785f3a9": {
+            "text": "Actualmente hay %d filas almacenadas por este módulo (rutas de páginas y versiones de rutas de páginas)."
+        },
+        "fff87d4b1b8c614ab3389cb892a53361": {
+            "text": "Seleccione la opción “reconstruir ahora” para crear el índice de rutas de páginas."
+        }
+    }
+}

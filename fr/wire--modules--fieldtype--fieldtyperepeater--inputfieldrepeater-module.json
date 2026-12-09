@@ -1,0 +1,90 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/InputfieldRepeater.module",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--inputfieldrepeater-module",
+    "translations": {
+        "7264d8c26ac9671a31cd3eb3ddd4a447": {
+            "text": "Cet élément deviendra modifiable après l'enregistrement."
+        },
+        "03c2e7e41ffc181a4e84080b4710e81e": {
+            "text": "Nouveau"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Supprimer"
+        },
+        "6b46ae48421828d9973deec5fa9aa0c3": {
+            "text": "Trier"
+        },
+        "675056ad1441b6375b2c5abd48c27ef1": {
+            "text": "Profondeur"
+        },
+        "4ee8d3067ffde7991e2c009f775ceb75": {
+            "text": "Avertissement : seuls les %d premier(s) élément(s) seront utilisés."
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Ajouter"
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Coller"
+        },
+        "84b9f1e68847c185ca36db3bc2f8de18": {
+            "text": "Cliquez pour supprimer cet élément, ou double-cliquez pour tout supprimer"
+        },
+        "9a04ad51e71ca7e14841c880abe89a44": {
+            "text": "Supprimer tous les éléments ?"
+        },
+        "485c9b5a61ede20a8ccc332f120da1f9": {
+            "text": "Cliquez pour activer/désactiver l'élément, ou double-cliquez pour tout ouvrir/réduire"
+        },
+        "b08aa2661c47b855f0d19241bbcd533d": {
+            "text": "Actions de clonage, copie et collage"
+        },
+        "2ca001ee3992ee08c53099d65cbde4eb": {
+            "text": "Afficher les paramètres ?"
+        },
+        "b5fab487adaf66b676d31b8fd16af85b": {
+            "text": "Ouvrir tous les éléments ?"
+        },
+        "d7280b1cbbae6481f050a9184b8fa445": {
+            "text": "Réduire tous les éléments ?"
+        },
+        "28deaa9cdfe4f45e2a939dc59571818f": {
+            "text": "Insérer un nouvel élément avant celui-ci"
+        },
+        "393953d8fb0ef2812c824d0289a6374f": {
+            "text": "Insérer un nouvel élément après celui-ci"
+        },
+        "202f13dbe40c7bc01cc962912fdd9947": {
+            "text": "Insérer un nouvel élément ici"
+        },
+        "44a3084a1ce251fb76ba7fe540a18863": {
+            "text": "Cette action est désactivée selon les paramètres de nombre minimum et/ou maximum d'éléments."
+        },
+        "2020359603b0f865a5403d499d17cd63": {
+            "text": "Sélectionnez une action pour cet élément "
+        },
+        "12f7a820373a9eaf83b664efcd81cf5b": {
+            "text": "COPIER cet élément en mémoire pour le coller ailleurs"
+        },
+        "f56fa1882f668e5cd2b2eedcc372a4cc": {
+            "text": "Élément en mémoire copier-coller"
+        },
+        "1be669e51975cbb293eb0f681a8231f2": {
+            "text": "CLONER cet élément et l'insérer AU-DESSUS"
+        },
+        "e99d82e0ea1ce2a652c0f37bd32535dc": {
+            "text": "CLONER cet élément et l'insérer EN DESSOUS"
+        },
+        "644415464da017bcc4ee5387c90f98b6": {
+            "text": "COLLER l'élément copié AU-DESSUS"
+        },
+        "36e5afb31c8d93603a1f4a38ae05c342": {
+            "text": "COLLER l'élément copié EN DESSOUS"
+        },
+        "b374d8e1bbf5987f273d3e5c49b1086b": {
+            "text": "VIDER la mémoire copier-coller"
+        },
+        "be3fb8f18ddcd8f47b92e020f1474b1b": {
+            "text": "Erreurs dans « %s », élément %d"
+        }
+    }
+}

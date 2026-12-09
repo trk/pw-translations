@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeSelector/FieldtypeSelector.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeselector--fieldtypeselector-module",
+    "translations": {
+        "edcca7404d60fa39e1e56bbb6c85c519": {
+            "text": "Başlangıç Seçici Değeri"
+        },
+        "7705e5655113c7b4e5b224010ac7af38": {
+            "text": "Bu alandan oluşturulan tüm seçiciler için zorunlu başlangıç noktası olarak kullanılacak bir başlangıç seçici dizgesi girin. Kullanıcı seçicisiyle eşleşen tüm sayfalar burada girdiğiniz seçiciyle sınırlandırılacaktır."
+        },
+        "4795bb99893dc26981eb889746b21499": {
+            "text": "Örnek: template=product"
+        },
+        "8de040fe605622e9683d5c72a79d28b4": {
+            "text": "Önizleme Sütunları"
+        },
+        "e4dad406b489c052036f2de2bd7dc3a5": {
+            "text": "Bu alandan oluşturulan önizlemelerde gösterilecek sütun veya alan adlarını CSV biçiminde girin."
+        },
+        "9079d8cb5302982d2d861798bc2a2d38": {
+            "text": "Örnek: name, template, parent, id"
+        }
+    }
+}

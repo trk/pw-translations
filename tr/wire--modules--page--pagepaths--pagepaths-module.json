@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Page/PagePaths/PagePaths.module",
+    "textdomain": "wire--modules--page--pagepaths--pagepaths-module",
+    "translations": {
+        "d6fee4e5741568290c0f4c4edc81f70f": {
+            "text": "%d yol güncellendi"
+        },
+        "b198072961bf47ed9c790c1006f98372": {
+            "text": "%d yol güncellendi"
+        },
+        "065841e0c8ff52e2dab2200f62d36832": {
+            "text": "Lütfen %d sayfanız için sayfa yolları dizinini bu modülün ayarlarından veya komut satırından oluşturun: %s"
+        },
+        "1d957f5760c9e0d6b7aff1049eeb3c03": {
+            "text": "Yeniden oluşturma %01.1f saniye içinde tamamlandı"
+        },
+        "197b94887c65d8aa396bb5080f7d66ff": {
+            "text": "%d sayfa için sayfa yolları dizinini yeniden oluştur"
+        },
+        "2eac6090faeb03e3bc9dab9323642864": {
+            "text": "Şimdi yeniden oluştur"
+        },
+        "0a46c92779efe41f4b79884f93906225": {
+            "text": "Tahmini yeniden oluşturma süresi her 5000 sayfa için yaklaşık 1 saniyedir (birden fazla dil olduğunda daha uzun sürer)."
+        },
+        "c46d2f416d22eb335a7f85725b516a6d": {
+            "text": "İşlenecek %d sayfa var."
+        },
+        "99ffa5d449bb0d96811cbca0f60bd612": {
+            "text": "Büyük bir sitede bunun yerine komut satırından yeniden oluşturmayı tercih edebilirsiniz: %s"
+        },
+        "059ede5738edbc41d9d2037e1785f3a9": {
+            "text": "Bu modül tarafından saklanan şu anda %d satır bulunuyor (sayfa yolları ve sayfa yolu sürümleri)."
+        },
+        "fff87d4b1b8c614ab3389cb892a53361": {
+            "text": "Sayfa yolları dizininizi oluşturmak için lütfen “Şimdi yeniden oluştur” seçeneğini belirleyin."
+        }
+    }
+}

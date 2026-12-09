@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldURL/InputfieldURL.module",
+    "textdomain": "wire--modules--inputfield--inputfieldurl--inputfieldurl-module",
+    "translations": {
+        "e6b391a8d2c4d45902a23a8b6585703d": {
+            "text": "URL"
+        },
+        "1a30197ddff7dc9d65d91f285125cdc2": {
+            "text": "URL dans un format valide"
+        },
+        "5edb7300e25ff8ec5431cabe04c82592": {
+            "text": "Commencez les URL locales par « / » et omettez la partie « %s »."
+        },
+        "31d3da8cb2ee3f26243a6157ce0e5634": {
+            "text": "Erreur détectée - veuillez vérifier qu'il s'agit d'une URL valide"
+        },
+        "d3900709c4f1a95486e071e072d412c5": {
+            "text": "Veuillez noter que %s a été ajouté"
+        }
+    }
+}

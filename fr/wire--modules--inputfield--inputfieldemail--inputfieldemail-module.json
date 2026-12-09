@@ -1,0 +1,78 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldEmail/InputfieldEmail.module",
+    "textdomain": "wire--modules--inputfield--inputfieldemail--inputfieldemail-module",
+    "translations": {
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "E-mail"
+        },
+        "3918809b01dd88b1c1c892aec102512b": {
+            "text": "Adresse e-mail au format valide"
+        },
+        "70d9be9b139893aa6c69b5e77e614311": {
+            "text": "Confirmer"
+        },
+        "082e55a73f10496681c84231dc1c88f7": {
+            "text": "E-mail"
+        },
+        "16f09bacbf690906417db0a60cda359c": {
+            "text": "Veuillez saisir une adresse e-mail valide"
+        },
+        "729be41e3a896b691a703fda562f4c98": {
+            "text": "Les adresses e-mail saisies ne correspondent pas, veuillez réessayer"
+        },
+        "14d866744fd30744389cd711c4a8d4c7": {
+            "text": "L'adresse e-mail « %s » est déjà utilisée, veuillez en utiliser une autre"
+        },
+        "0b3011446bcaaad42a9a544dbb09a3ed": {
+            "text": "Les adresses e-mail contenant des caractères étendus dans la partie locale de local-part@domain.com ne sont pas activées"
+        },
+        "2e24bd715edd4dbbff781d4aa0355e99": {
+            "text": "Les adresses e-mail avec nom de domaine internationalisé (IDN) ne sont pas activées, veuillez utiliser une adresse e-mail non IDN"
+        },
+        "f462a55cf22cc9382696a17a198c2aae": {
+            "text": "L'adresse e-mail dépasse la longueur maximale autorisée de %d caractères"
+        },
+        "afce6fcb2d736e43b0bf509e385d477a": {
+            "text": "Confirmer l'adresse e-mail ?"
+        },
+        "f98e5e5fd93bc01f60e2a0a30c90618a": {
+            "text": "Lorsque cette option est cochée, deux champs de saisie d'adresse e-mail s'affichent et l'utilisateur doit saisir son adresse deux fois pour la confirmer. Cela permet de réduire les risques d'erreur de frappe."
+        },
+        "dbc0ea7ae14b0b77eca995f4ba7aa9e8": {
+            "text": "Autoriser les adresses e-mail avec nom de domaine internationalisé (IDN) ?"
+        },
+        "35faac2c070c8d9722bc01c2c60509e3": {
+            "text": "Veuillez noter que tous les systèmes de messagerie ne prennent pas en charge l'envoi ou la réception d'e-mails contenant des IDN et/ou des caractères UTF-8."
+        },
+        "7dd390401b61e8e6e4a7559e5fa9a4cb": {
+            "text": "Choisissez les e-mails au standard ASCII pour une compatibilité maximale."
+        },
+        "d906bf971f8572d11f7b4d040b3fbf2d": {
+            "text": "Utilisez le standard ASCII si l'adresse e-mail sert à une authentification ou une connexion."
+        },
+        "b038597ded41c029ae3476c546aad739": {
+            "text": "Nous recommandons également les e-mails au standard ASCII si vous devez envoyer des messages à cette adresse."
+        },
+        "4f514521d7af0462558b76d5d3417c98": {
+            "text": "Utiliser des e-mails au standard ASCII"
+        },
+        "53de25d6c86c7b2cbb480abafaeba140": {
+            "text": "nom@domaine.com"
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(recommandé)"
+        },
+        "949a6edbe4db961f93c5a31476e8b8b3": {
+            "text": "Autoriser les hôtes/domaines IDN"
+        },
+        "9375e41f23d4749e59b3e9dffd4018d4": {
+            "text": "bob@dømaine.com"
+        },
+        "ec06902273583078f0de63360295d321": {
+            "text": "Autoriser la partie locale UTF-8 et l’hôte/domaine IDN"
+        },
+        "6273f560e9ae747701c150abeff0e331": {
+            "text": "bøb@dømaine.com"
+        }
+    }
+}

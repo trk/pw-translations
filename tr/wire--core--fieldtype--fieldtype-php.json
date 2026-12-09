@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Fieldtype/Fieldtype.php",
+    "textdomain": "wire--core--fieldtype--fieldtype-php",
+    "translations": {
+        "a528ac2d2f326703f458dec14cba03e5": {
+            "text": "Otomatik Yükle"
+        },
+        "2af316156c9ea64d6d56bfe221486efd": {
+            "text": "İşaretlendiğinde, o anda kullanılıp kullanılmadığına bakılmaksızın bu alanın verileri sayfanın her örneğiyle birlikte yüklenir. İşaretlenmediğinde, veriler yalnızca alana özel olarak erişildiğinde isteğe bağlı olarak yüklenir."
+        },
+        "4cc6684df7b4a92b1dec6fce3264fac8": {
+            "text": "Genel"
+        },
+        "ad1bc8634063998074151ecfaaf2e6a1": {
+            "text": "İşaretlendiğinde, TÜM sayfaların bu alana sahip olması zorunlu olur. Bu alan, kendisine henüz sahip olmayan tüm alan gruplarına/şablonlara otomatik olarak eklenir. Bu durum alana değer girilmesinin zorunlu olduğu anlamına gelmez; yalnızca düzenlenebilir alanın tüm sayfalarda bulunacağı anlamına gelir."
+        },
+        "cacb4064843717606a3301b974b6f959": {
+            "text": "Halihazırda kullanımda olduğu için “%s” alanında bu değere izin verilmiyor"
+        }
+    }
+}

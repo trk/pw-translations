@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/Page/PagePathHistory/PagePathHistory.module",
+    "textdomain": "wire--modules--page--pagepathhistory--pagepathhistory-module",
+    "translations": {
+        "112a51baa056cba6320b36b7a71bcb1c": {
+            "text": "En az yaş (saniye)"
+        },
+        "6f6974b30b7af85a0b0b8e3382fc9345": {
+            "text": "Bir sayfa oluşturulduktan bu kadar saniye sonra sayfa için geçmiş kaydı tutmaya başla. En az 2 saniye veya daha fazlası önerilir."
+        },
+        "b26126a5fdfea23d379aa813c392d533": {
+            "text": "Varsayılan: %s"
+        },
+        "2bcf586c695b0ada1781efb8ac78d294": {
+            "text": "%d geçmiş sayfa yolu silindi"
+        },
+        "c6d134febe49205b49a3d50c095359e1": {
+            "text": "Tüm sayfa yolu geçmişi silinsin mi?"
+        },
+        "49ec38867ac66d1ebc5e03d7d27b5939": {
+            "text": "Veritabanında şu anda %d geçmiş sayfa yolu bulunuyor."
+        },
+        "729a51874fe901b092899e9e8b31c97a": {
+            "text": "Emin misiniz?"
+        },
+        "7d77cfb1efb2f2ae3b3870708b58d7ee": {
+            "text": "Bu bilgi otomatik yönlendirmeler ve diğer işlemler için kullanılır. Silindikten sonra geri getirilemez. Bunu gerçekten yapmak istediğinizi onaylamak için kutuyu işaretleyin."
+        }
+    }
+}

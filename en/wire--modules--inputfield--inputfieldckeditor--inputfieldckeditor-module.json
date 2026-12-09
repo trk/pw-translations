@@ -1,0 +1,386 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCKEditor/InputfieldCKEditor.module",
+    "textdomain": "wire--modules--inputfield--inputfieldckeditor--inputfieldckeditor-module",
+    "translations": {
+        "b6c2682ed322b5c3625338a5849b9794": {
+            "text": "CKEditor textarea rich text editor.",
+            "line": 47
+        },
+        "ddb1f53de8a1598fb3d52552d6246b85": {
+            "text": "en",
+            "line": 371,
+            "context": "language-pack",
+            "comment": "CKEditor default language pack to use"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 476,
+            "comment": "Cancel button label"
+        },
+        "68835c69c5818fea532f3ad00a91be00": {
+            "text": "en",
+            "line": 489,
+            "context": "language-code",
+            "comment": "2 character language code, lowercase"
+        },
+        "259738ca35a086ce9d269623e5ab5d37": {
+            "text": "Insert Link",
+            "line": 494,
+            "comment": "Insert link label, window headline and button text"
+        },
+        "ff15d4e97d08c2ab0351169af757b0f2": {
+            "text": "Edit Link",
+            "line": 495,
+            "comment": "Edit link label"
+        },
+        "446a6000511ab6fb0711400379a62a04": {
+            "text": "Select Image",
+            "line": 500
+        },
+        "03274f27f51f0c39e06e0e6cd07e01a9": {
+            "text": "Edit Image",
+            "line": 501
+        },
+        "c97c12dea7825a2fa7f2b23032c6aeb4": {
+            "text": "Your caption text here",
+            "line": 502
+        },
+        "586dfebdb944d7af7c4720be84d7fa50": {
+            "text": "Saving Image",
+            "line": 503
+        },
+        "7038eac66e387c3b3a0834d786a88757": {
+            "text": "Insert Image",
+            "line": 505
+        },
+        "0d1fae9f57cbc9a014f1c96baeef3911": {
+            "text": "Select Another",
+            "line": 506
+        },
+        "a2a62a977b1825230f76d3ba2a6bf3df": {
+            "text": "CKEditor inline mode requires the MarkupHTMLPurifier module. Using normal mode instead.",
+            "line": 606
+        },
+        "c0f3672718e5216548a369b4fa6d8baf": {
+            "text": "Settings have been imported from field \"%s\".",
+            "line": 980
+        },
+        "dd3cb0e0ae693323923326112f52c5c0": {
+            "text": "Review the settings on the “Input” tab “CKEditor Settings” fieldset and then Save to commit them.",
+            "line": 981
+        },
+        "562a0d4331a8219587e48d0dca0efba5": {
+            "text": "YOU MUST SAVE AGAIN TO COMMIT THESE SETTINGS.",
+            "line": 982
+        },
+        "34cebadb188dcc37e52cd4c7468f94a0": {
+            "text": "Changes: %s",
+            "line": 983
+        },
+        "55194ee969e62a0c12386b05cc68c8a8": {
+            "text": "No changes detected from settings import.",
+            "line": 986
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 1026
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No",
+            "line": 1027
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Example:",
+            "line": 1028
+        },
+        "2ae61d29b7247ef3679ced4aa729fb27": {
+            "text": "CKEditor Settings",
+            "line": 1045
+        },
+        "8ab1ca6059220b941a20c75c28c3ac55": {
+            "text": "Inherit settings from another CKE field",
+            "line": 1052
+        },
+        "5d35e5c18c01ae09021c67387e6d525e": {
+            "text": "When a field is selected CKEditor settings will be inherited from that field rather than those configured here.",
+            "line": 1053
+        },
+        "8a797b000e826cb39b4f8fc54ce59934": {
+            "text": "After making a selection and saving this field, all of the settings below will no longer appear.",
+            "line": 1054
+        },
+        "4d354f5b452ecc54b1e8fa44b7d40b14": {
+            "text": "Import settings from another CKE field",
+            "line": 1070
+        },
+        "45e9c209c6f0967b6a41db728068f04a": {
+            "text": "Settings will be imported from selected field when you save, replacing the current CKEditor settings below.",
+            "line": 1071
+        },
+        "29c6f6d4517d673b2003e604b4efb687": {
+            "text": "CKEditor Toolbar",
+            "line": 1106
+        },
+        "9022c2878a60d1f4ebc0f9f83a09975f": {
+            "text": "Separate each toolbar item with a comma. Group items by placing them on the same line and use a hyphen \"-\" where you want a separator to appear within a group. If you want more than one toolbar row, separate each row with a blank line.",
+            "line": 1107,
+            "comment": "Toolbar options description"
+        },
+        "e8ddfb44ace2866e54880497acd251e3": {
+            "text": "Insert a hash \"#\" at the beginning of a line if you want it to be ignored.",
+            "line": 1108
+        },
+        "f05a8abeb447b6720621d879a9197d00": {
+            "text": "Available core toolbar items:",
+            "line": 1109
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Inline editor",
+            "line": 1119
+        },
+        "cece69f97e96edb257b883fcf95e4230": {
+            "text": "Regular editor",
+            "line": 1120
+        },
+        "dfabf65177db13369e6f60e33d626a25": {
+            "text": "Editor Mode",
+            "line": 1125
+        },
+        "5876f9779e64d0cac98b54f9885e4f84": {
+            "text": "(flexible height, user adjustable)",
+            "line": 1126
+        },
+        "ea87bd3358b07649df3149bfffc791c8": {
+            "text": "(variable height, matches content)",
+            "line": 1127
+        },
+        "47d8cf2fe51854ad3028ba151ef9f3a1": {
+            "text": "(fixed height, uses rows setting)",
+            "line": 1128
+        },
+        "f4bbbce516de30f80d2025ca9cc9a595": {
+            "text": "When inline mode is enabled, the editor will not be loaded until you click in the text. This is faster and more efficient when there are numerous CKEditor fields on the page. However, it may not support as many features or editor customizations as regular mode.",
+            "line": 1130,
+            "comment": "Mode selection description"
+        },
+        "1c4caab2cc11e882c71d23c8365e23f5": {
+            "text": "*Inline mode requires that the HTML Purifier module is installed (MarkupHTMLPurifier).",
+            "line": 1131
+        },
+        "5131613c3ef9d562a3e0e095e0f1fba8": {
+            "text": "*The required HTML Purifier module is installed.",
+            "line": 1132
+        },
+        "86c0b99d54c2b5c2bbcdc74844dbb5cf": {
+            "text": "WARNING: it is not currently installed. You should install it before enabling inline mode.",
+            "line": 1133
+        },
+        "fb946d5480a9eb75edd868079b14cfac": {
+            "text": "Counter is supported for regular CKEditor fields, but not inline CKEditor fields.",
+            "line": 1138
+        },
+        "b71ae00b212e1c450146b7263bb791bb": {
+            "text": "Use ACF?",
+            "line": 1142
+        },
+        "60f803fa7569e56d3f76d2f622e4130b": {
+            "text": "When yes, the CKEditor Advanced Content Filter (ACF) will be active. This filter automatically strips any unrecognized markup or attributes from your HTML. Recommended.",
+            "line": 1143
+        },
+        "086f4ea637a29573ed5e10e106040ab5": {
+            "text": "Use HTML Purifier?",
+            "line": 1154
+        },
+        "cab4c54f1577378e89ca8dc055075ae4": {
+            "text": "When yes, submitted content is run through [HTML Purifier](http://htmlpurifier.org/) for sanitization. This is a must have when using CKEditor for either inline mode or non-trusted users. Recommended either way.",
+            "line": 1155
+        },
+        "2eba31ae40d6ac1bd4d48c72f1977364": {
+            "text": "Images fields that may be used for dragged-in or pasted-in images",
+            "line": 1168
+        },
+        "556255b8390dd04b90c0dca2b07da0aa": {
+            "text": "If no fields are selected then an available images field will be automatically chosen at runtime. If the option labeled “None” is selected, then the feature will be disabled.",
+            "line": 1169
+        },
+        "ba5c4d2fefb66dfdc969030e8d4726a6": {
+            "text": "None (disable drag/paste image uploads)",
+            "line": 1179
+        },
+        "27580e5542fe0d14d78016023f38829f": {
+            "text": "Page to use for image/asset storage",
+            "line": 1187
+        },
+        "d17026399e4b0283ab382defdc5ac109": {
+            "text": "By default, uploaded images will be stored with the page being edited. If you want to use a shared page for these assets instead, select it here.",
+            "line": 1188
+        },
+        "4a4b882ebec0013773373d7983935b1c": {
+            "text": "Beautify Markup Toggles",
+            "line": 1196
+        },
+        "dbb9e7f934e4def553f1d3065635377e": {
+            "text": "Convert div tags to paragraph tags",
+            "line": 1198
+        },
+        "ed97424627acfa23d899d27908115be3": {
+            "text": "Remove empty paragraph tags",
+            "line": 1199
+        },
+        "ed654cac16ad0b016c80b1e0e04a86fa": {
+            "text": "Remove non-breaking spaces (nbsp)",
+            "line": 1200
+        },
+        "e3e03267810478ccd824a13309388549": {
+            "text": "These are extra cleaning options (beyond ACF and HTML Purifier) that we have found helpful in many situations. They are applied when the page is saved. Checking all of these is recommended, unless you have a need to let any of these through in the markup.",
+            "line": 1201
+        },
+        "187cc7fdfc18d7eee937fb34cd6641dc": {
+            "text": "Format Tags",
+            "line": 1207
+        },
+        "eb58d10bb9587ab21ba79859997ea7f9": {
+            "text": "Semicolon-separated list of selectable tags shown in the \"format\" dropdown.",
+            "line": 1208
+        },
+        "73dd33fa6157ee6008e269d67a2843e3": {
+            "text": "Default format tags are:",
+            "line": 1209
+        },
+        "c6fd363ed202c7dd44b9a3d1b6065adc": {
+            "text": "Extra Allowed Content",
+            "line": 1218
+        },
+        "988677b6c211741551df50fd57a5d3f4": {
+            "text": "Allowed content rules per CKEditor [extraAllowedContent](http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent) option. Applies only if the \"Use ACF\" checkbox above is checked.",
+            "line": 1219
+        },
+        "69262424661d8b544ebcba617e5772c6": {
+            "text": "You may enter multiple rules by putting each on its own line.",
+            "line": 1220
+        },
+        "378f7539f13b958d62e92c063772ee37": {
+            "text": "The above example would allow alt, src, width and height attributes for img tags, with the src attribute always required.",
+            "line": 1221
+        },
+        "86981868980ec998b671432713a7b65b": {
+            "text": "See [details](http://docs.ckeditor.com/#!/guide/dev_allowed_content_rules-section-2) in CKEditor documentation.",
+            "line": 1222
+        },
+        "60eaab37de096deaa26bb3ff7b706095": {
+            "text": "Paths should be relative to your ProcessWire installation root (i.e. if site is running from a subdirectory, exclude that part).",
+            "line": 1229
+        },
+        "b67b49a021c8f28a0be44e276cdcb145": {
+            "text": "This option enables you to modify the way that text and other elements appear in your editor. This covers how they look in the administrative environment only, and has nothing to do with the front-end of your site.",
+            "line": 1230,
+            "comment": "contents.css description"
+        },
+        "7a20fe498ae5ceab6766124b9cb7b2a9": {
+            "text": "Please see our [instructions](%s) on how to use this.",
+            "line": 1231,
+            "comment": "custom editor css instructions",
+            "lines": [
+                1231,
+                1264
+            ]
+        },
+        "c329380c093af757e030c47c58fc31ae": {
+            "text": "Custom Editor CSS File (regular mode)",
+            "line": 1235
+        },
+        "1f2a49f98f9868b764037314b9a0a2a0": {
+            "text": "Custom Editor CSS File (inline mode)",
+            "line": 1247
+        },
+        "1100db92626b135374ca3ad30025a3d5": {
+            "text": "Custom Editor JS Styles Set",
+            "line": 1259
+        },
+        "749b7a2316f526ff2ec75692749211ad": {
+            "text": "This option enables you to specify custom styles for selection in your editor. It requires that you have a \"Styles\" item in your toolbar settings above.",
+            "line": 1260,
+            "comment": "styles set description"
+        },
+        "2c3077a1dd5833c9dc6f49fe48e3ab71": {
+            "text": "If used, enter one per line of **property: value**, or use a JSON string.",
+            "line": 1273
+        },
+        "0d26e4905e21b238948dc724daade146": {
+            "text": "Custom Config Options",
+            "line": 1278
+        },
+        "0361833f130e526c7475f0bbcda324f3": {
+            "text": "Use this when you want to specify CKEditor config settings beyond those available on this screen.",
+            "line": 1279
+        },
+        "8b6ac858b8ce3c2724d267695c732325": {
+            "text": "Custom Config Options failed JSON validation.",
+            "line": 1285
+        },
+        "d662e23e83bdb75f4e25b3bb7afa2324": {
+            "text": "If preferred, these settings can also be set in one of these files:",
+            "line": 1290
+        },
+        "4cf63a5e6c4eff831c232b0eb238b4ae": {
+            "text": "for all CKEditor fields",
+            "line": 1292
+        },
+        "bb87b90b3b4cf5290402d36011056951": {
+            "text": "only for this CKEditor field",
+            "line": 1294
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Plugins",
+            "line": 1300
+        },
+        "7a6472fdd6090236270ada56951bb4ad": {
+            "text": "Extra Plugins",
+            "line": 1306,
+            "lines": [
+                1306,
+                1341
+            ]
+        },
+        "8cd140c060d298234e0079cb77ee8190": {
+            "text": "The following plugins were found. Check the box next to each plugin you would like to load.",
+            "line": 1307
+        },
+        "08b808bc7661d755f526f70fbcc07e44": {
+            "text": "At least one plugin must be checked.",
+            "line": 1308
+        },
+        "9252446fff7e6ba650e51955cb0dc1ad": {
+            "text": "To add more plugins, place them in **/site/modules/InputfieldCKEditor/plugins/[name]/**, replacing **[name]** with the name of the plugin.",
+            "line": 1309
+        },
+        "0aef2da721f0ab14676f8d6ffb9e7e8c": {
+            "text": "recommended",
+            "line": 1314
+        },
+        "7ae98f3a4b96e522d75992c305a4ec2b": {
+            "text": "%s settings",
+            "line": 1325
+        },
+        "ced89926ebd1c95b56710b6a873b1e93": {
+            "text": "Plugin settings for \"%s\" failed JSON validation.",
+            "line": 1332
+        },
+        "9048e64caaebf67509d533265f44414b": {
+            "text": "Comma separated list of extra plugins that CKEditor should load.",
+            "line": 1342
+        },
+        "7540434dd897a8f6f8118c31f2a931ab": {
+            "text": "Example: pwlink,pwimage,myplugin,anotherplugin",
+            "line": 1343
+        },
+        "973ed59e27ee4824370eaf8150cbeec9": {
+            "text": "Remove Plugins",
+            "line": 1353
+        },
+        "3b9d2511fcd0e4afc3cc8c6c61b42d23": {
+            "text": "Comma separated list of removed plugins that CKEditor should not load.",
+            "line": 1354
+        }
+    }
+}

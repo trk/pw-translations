@@ -1,0 +1,57 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldInteger/InputfieldInteger.module",
+    "textdomain": "wire--modules--inputfield--inputfieldinteger--inputfieldinteger-module",
+    "translations": {
+        "a0faef0851b4294c06f2b94bb1cb2044": {
+            "text": "Número entero"
+        },
+        "15b920388c8c88882ae50ac7e68a52ad": {
+            "text": "Número entero (positivo o negativo)"
+        },
+        "100b8cad7cf2a56f6df78f171f97a1ec": {
+            "text": "cualquiera"
+        },
+        "004d36e4fa95eec8357b066aa20e9d8d": {
+            "text": "Se eliminó el valor especificado %3$s porque está fuera de los límites (mín.=%1$s, máx.=%2$s)"
+        },
+        "ddf1608e4f7def4fd584f806267255d4": {
+            "text": "Tipo de entrada numérica"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texto"
+        },
+        "edb082a8145b0705db7f2b843ed57471": {
+            "text": "Número (HTML5)"
+        },
+        "339f8a8a3ec4255e3982690df6c764fc": {
+            "text": "Al elegir el tipo \"Número\", se habilita validación adicional del lado del cliente en los navegadores compatibles."
+        },
+        "bf23ca4feca536a9667209e45869c2f1": {
+            "text": "Tamaño de entrada"
+        },
+        "320e94493eb997536f4ec1eb75a61c38": {
+            "text": "Especifique el atributo size para el campo de entrada, o especifique 0 para ancho completo."
+        },
+        "08adfc4e3f75347c88b665609425d43a": {
+            "text": "El valor predeterminado es %d."
+        },
+        "702a538a7348a9e52b08913558867f70": {
+            "text": "Valor mínimo"
+        },
+        "e9aac774de6f4b2d481938ff2403e5a8": {
+            "text": "El valor mínimo permitido para este campo. Déjelo en blanco para ignorar."
+        },
+        "48b0ece3cdd23c3605c8d7ee617c43ca": {
+            "text": "Valor máximo"
+        },
+        "41f052267baa5d7342df9bad1b957733": {
+            "text": "El valor máximo permitido para este campo. Déjelo en blanco para ignorar."
+        },
+        "3a5dcb943d6bc607c6b2658350526bc5": {
+            "text": "Valor inicial"
+        },
+        "6b2dbf9c383cf3fcf4cc27147020c3b5": {
+            "text": "Valor inicial asignado."
+        }
+    }
+}

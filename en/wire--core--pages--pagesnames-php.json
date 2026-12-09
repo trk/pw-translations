@@ -1,0 +1,22 @@
+{
+    "file": "wire/core/Pages/PagesNames.php",
+    "textdomain": "wire--core--pages--pagesnames-php",
+    "translations": {
+        "b0c7034324356a3debb02f65432da4cb": {
+            "text": "Another page is using name “%s” and requires it to be globally unique",
+            "line": 821
+        },
+        "0bfad70a433eea8a1d6211bc771098b5": {
+            "text": "Another user is already using the name “%s”",
+            "line": 827
+        },
+        "dc4285f03b7d0a9a40a437530f567e94": {
+            "text": "Another page with same parent is already using name “%s”",
+            "line": 833
+        },
+        "fca123eb0b6f4465da6e62e5b07927e9": {
+            "text": "Cannot use name “%s” as globally unique because it is already used by other page(s)",
+            "line": 840
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldMarkup/InputfieldMarkup.module",
+    "textdomain": "wire--modules--inputfield--inputfieldmarkup--inputfieldmarkup-module",
+    "translations": {
+        "e51e08a727173e8719e480316459991e": {
+            "text": "Разметка"
+        },
+        "29513c0a079504b7b1ba10953d7270ac": {
+            "text": "Содержит любую разметку и, при необходимости, дочерние поля ввода"
+        },
+        "2ea61fab9633ba2efc3af0e85f8859f9": {
+            "text": "Текст разметки"
+        },
+        "82829c5912f395b029a87c565359835c": {
+            "text": "Форматировщики текста"
+        },
+        "7b332ecb7817aa0e0d772e9220b5eae9": {
+            "text": "Выберите формат текста разметки или форматировщики текста, которые нужно к нему применить, в нужном порядке."
+        },
+        "0a803ca330899c7b7eb07d290ebbb5e8": {
+            "text": "Если текст разметки представляет собой обычный HTML, выбирать форматировщики текста не требуется."
+        }
+    }
+}

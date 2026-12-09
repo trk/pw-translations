@@ -1,0 +1,120 @@
+{
+    "file": "wire/modules/System/SystemUpdater/SystemUpdaterChecks.php",
+    "textdomain": "wire--modules--system--systemupdater--systemupdaterchecks-php",
+    "translations": {
+        "b39229143b1147a73a48df31c1231d8c": {
+            "text": "Se detectaron varios problemas, revíselos:"
+        },
+        "cea2995cd3259dca15a20b501b1e458b": {
+            "text": "Tenga en cuenta que su archivo raíz %s no está actualizado con esta versión de ProcessWire; actualícelo cuando sea posible."
+        },
+        "18dd427864e5d5894d6427b120729661": {
+            "text": "Para suprimir esta advertencia, reemplace o añada lo siguiente al principio de su archivo .htaccess existente:"
+        },
+        "00146110e54292132937e7963d2a8658": {
+            "text": "Tenga en cuenta que su configuración de %1$s no está actualizada con las directivas de %2$s (incluido con ProcessWire) para esta versión de ProcessWire; actualícela cuando sea posible."
+        },
+        "3c26c2edc90079eba9221af32a6105c4": {
+            "text": "Tenga en cuenta que su configuración de %1$s no parece tener las directivas de %2$s (incluido con ProcessWire), que protegen los archivos que no deberían ser accesibles desde la web."
+        },
+        "628820c3863bc2b7fc3ffe06bd70da21": {
+            "text": "Después de actualizar, asegúrese de que el bloque php_fastcgi en su Caddyfile tenga la siguiente línea y luego recargue Caddy:"
+        },
+        "c0cb11e1751b73c4e88e33e7aab30c2f": {
+            "text": "Después de actualizar, asegúrese de que el bloque location de PHP en nginx tenga la siguiente línea y luego recargue nginx:"
+        },
+        "3ce93c026eb9e6490b97440cb30648ac": {
+            "text": "¡Bienvenido a ProcessWire!"
+        },
+        "b5e8bf8e4ff52c6a5284ed10f7951738": {
+            "text": "Si esta instalación se está utilizando actualmente para desarrollo o pruebas, recomendamos activar el modo de depuración."
+        },
+        "ecd4a06df60ea2b6392432bbd11f1d76": {
+            "text": "El modo de depuración garantiza que todos los errores sean visibles, lo que puede ser útil durante el desarrollo o la resolución de problemas."
+        },
+        "917cf9b7a671b533087c8f7b0bf8d157": {
+            "text": "También permite que aparezca información adicional para desarrolladores aquí en el panel de administración."
+        },
+        "cb6a03bb5f07396e7eca71a86ad46e43": {
+            "text": "Puede activar el modo de depuración editando su archivo %s y añadiendo lo siguiente:"
+        },
+        "f1d50e08fba3212773302367c8513449": {
+            "text": "Tenga en cuenta que esta notificación no se volverá a mostrar. Recuerde desactivar el modo de depuración antes de publicar el sitio en producción."
+        },
+        "233b54b5df8647fadbfb62e9c4def925": {
+            "text": "Advertencia de seguridad: el archivo '%s' existe y debe eliminarse lo antes posible."
+        },
+        "af80a5c155ef19f812145cab6f2ea8a0": {
+            "text": "El archivo '%s' corresponde a un servidor web que este sitio no está utilizando y debe eliminarse."
+        },
+        "7ba9982e6cae459db14db8bad5ad68b9": {
+            "text": "Advertencia: su archivo %s especifica permisos de archivo demasiado permisivos para muchos entornos:"
+        },
+        "748befe7a5d432caba8b6cadc4076e92": {
+            "text": "Lea \"Protección de permisos de archivos\" para obtener más detalles"
+        },
+        "5ff81a1ae7c80f730595ed1100007665": {
+            "text": "Para suprimir esta advertencia, añada lo siguiente a su archivo %s:"
+        },
+        "359a712bdea64131ff4e83fbc7233af6": {
+            "text": "Advertencia: tiene un campo llamado “published” que entra en conflicto con la propiedad “published” de la página."
+        },
+        "e51b9afa44f26fb147585eda2b708808": {
+            "text": "Cambie el nombre de su campo a otro diferente y actualice las plantillas que hagan referencia a él."
+        },
+        "60d0f1128804dfd5fa013c3d02c67012": {
+            "text": "Su configuración regional actual es “%s”."
+        },
+        "9cdeee8e8a463c558dc372434cc5dbb1": {
+            "text": "Nota: la configuración regional actual de su servidor no está funcionando como se esperaba con el juego de caracteres UTF-8 y puede causar problemas menores."
+        },
+        "0d61f8370cad1d412f80b84d143e1257": {
+            "text": "C"
+        },
+        "f8239d6a9013fae244731a805aa50b09": {
+            "text": "Traduzca el ajuste de configuración regional “C” de cada idioma a la configuración regional compatible en %s"
+        },
+        "d5877d284caca4c9b4d55adb8e6e758c": {
+            "text": "Por ejemplo, la configuración regional para inglés de EE. UU. podría ser: %s"
+        },
+        "7ca79a1980d88028a56fcee7c711685e": {
+            "text": "Añada esto a su archivo %1$s (ajuste “%2$s” según sea necesario):"
+        },
+        "6ed94bc4b5b5d4c1bfd4c90792c39c68": {
+            "text": "El sitio está en modo de depuración, adecuado para sitios en desarrollo"
+        },
+        "1ffd655d9788eba2b285e4363eab7b51": {
+            "text": "Si este es un sitio en producción, debe desactivar el modo de depuración en %1$s con: %2$s"
+        },
+        "bac4951f14a17b95173f02192629e8b3": {
+            "text": "Su parámetro memory_limit de PHP está configurado actualmente en %s."
+        },
+        "c57b443779cf3185492a1248dbead5a0": {
+            "text": "Recomendamos aumentarlo al menos a %s."
+        },
+        "cec93480f3d9c56dd41deb0dd62594bf": {
+            "text": "Como optimización de rendimiento, considere aumentarlo al menos a %s."
+        },
+        "87d16ab6475fc685c551a3deb26b0314": {
+            "text": "Advertencia: la hora de la base de datos difiere de la hora de PHP en %s."
+        },
+        "47d93b16dbcd03998421dc17103a206c": {
+            "text": "%s - hora de la base de datos"
+        },
+        "c43fe72c10f6c324e4f7bbbace58084e": {
+            "text": "%s - hora de PHP"
+        },
+        "ccd3671a8af3a1c2f505db9228bf30b3": {
+            "text": "Edite su archivo %1$s y actualice su %2$s para que coincida con el de su base de datos."
+        },
+        "0c56b1743edd58151ac157e68e28aed4": {
+            "text": "Ver la lista de zonas horarias de PHP"
+        },
+        "8f0362971b64ae326b6a57f21f9d5ce4": {
+            "text": "Versión requerida: %1$s, Versión encontrada: %2$s."
+        },
+        "d331f06185da085f65656f31a7a8a795": {
+            "text": "No se pudo localizar el archivo requerido: %s"
+        }
+    }
+}

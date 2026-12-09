@@ -1,0 +1,25 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldName/InputfieldName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldname--inputfieldname-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 16,
+            "comment": "default field label",
+            "lines": [
+                16,
+                35
+            ]
+        },
+        "e5e43bcb90e7ae502c28ecb1089b3aa7": {
+            "text": "Text input validated as a ProcessWire name field",
+            "line": 18,
+            "comment": "Module Summary"
+        },
+        "a04db16158cda2989364540920140f87": {
+            "text": "Letters, numbers, underscores, hyphens and periods. Spaces and unsupported characters are converted to underscores.",
+            "line": 36,
+            "comment": "default field description"
+        }
+    }
+}

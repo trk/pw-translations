@@ -1,0 +1,45 @@
+{
+    "file": "wire/modules/Process/ProcessPageEdit/PageBookmarks.php",
+    "textdomain": "wire--modules--process--processpageedit--pagebookmarks-php",
+    "translations": {
+        "7a69d6b27362b48011a2a09c56e04bce": {
+            "text": "Favoris"
+        },
+        "d0b0f5485a703781d56c4c55bdce4da7": {
+            "text": "Modifier les signets"
+        },
+        "a181a603769c1f98ad927e7367c7aa51": {
+            "text": "tous"
+        },
+        "e0748a9891a21b21d3c6f6376ab12f8f": {
+            "text": "Aucun signet n'est actuellement défini"
+        },
+        "ed881bac6397ede33c0a285c9f50bb83": {
+            "text": "tout le monde"
+        },
+        "d5a8dcb24e93ee00847e32750d56eca5": {
+            "text": "Signets pour : %s"
+        },
+        "9a013ed2472d5e17678963b8a653a0ac": {
+            "text": "Éditeur de signets : %s"
+        },
+        "cfbe50a1f9e891f884e3e6318d635a89": {
+            "text": "Notez que seuls les super-administrateurs peuvent voir cet éditeur."
+        },
+        "7317631eaad804856acd03ce85bd8ef7": {
+            "text": "Ajouter un signet"
+        },
+        "1aaddfb42057a3f42fbd26b95d3b9c78": {
+            "text": "Cliquez sur l'action « Ajouter un signet » ci-dessous pour sélectionner la ou les pages à ajouter aux signets. Si vous souhaitez que les signets n'apparaissent que pour un rôle d'utilisateur spécifique, sélectionnez d'abord ce rôle ci-dessus."
+        },
+        "09c3829dccd8e7db10887f1ec26c7431": {
+            "text": "Signets enregistrés"
+        },
+        "e750f199f551e1b0b52dd0f5228da48d": {
+            "text": "Autoriser l'utilisation des signets ?"
+        },
+        "53b820d38e547eb253a74a242a29e16f": {
+            "text": "Les signets vous permettent de créer des raccourcis vers des pages depuis ce module, configurables par rôle d'utilisateur. Utile pour les applications volumineuses."
+        }
+    }
+}

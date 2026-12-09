@@ -1,0 +1,26 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguagePorter.php",
+    "textdomain": "wire--modules--languagesupport--languageporter-php",
+    "translations": {
+        "e29dcc5c9ac228a6986599e4ec13613c": {
+            "text": "CSV Import:",
+            "line": 79
+        },
+        "b817c7fc9a774b9a22172e59c228a9cb": {
+            "text": "%s does not exist or is not a directory",
+            "line": 235
+        },
+        "b012fb6e4f8ea5ec13a5797b60145bb3": {
+            "text": "Unrecognized textdomain for file: %s",
+            "line": 676
+        },
+        "8d8b8c1b707b1cc979c41ca7cb2a2020": {
+            "text": "%d total translations, %d total changes",
+            "line": 718
+        },
+        "610d28b5e07bce623b5dcbcefc043344": {
+            "text": "Saved %d change(s) for file: %s",
+            "line": 743
+        }
+    }
+}

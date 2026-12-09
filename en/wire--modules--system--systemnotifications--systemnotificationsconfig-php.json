@@ -1,0 +1,186 @@
+{
+    "file": "wire/modules/System/SystemNotifications/SystemNotificationsConfig.php",
+    "textdomain": "wire--modules--system--systemnotifications--systemnotificationsconfig-php",
+    "translations": {
+        "521c36a31c2762741cf0f8890cbe05e3": {
+            "text": "On",
+            "line": 57
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Off",
+            "line": 58
+        },
+        "64930416d9c5663de5d4ef880d8e0b0e": {
+            "text": "Notifications status",
+            "line": 62
+        },
+        "2e9cdb9adc7f7c13f750d7fe7ab46979": {
+            "text": "When turned off, notifications will not be rendered.",
+            "line": 63
+        },
+        "1983cbef846882d5eb60db0f1af3cf4a": {
+            "text": "Track page edits?",
+            "line": 72
+        },
+        "6f089aa14345991d2dc5234b61b2841c": {
+            "text": "Notifies users when they try to edit a page that is already being edited.",
+            "line": 73
+        },
+        "51bcb0deba18f3c17526ac9589275a1b": {
+            "text": "Notification order",
+            "line": 82
+        },
+        "452fe939bf3b82240e39d4e32402f191": {
+            "text": "Select what order the notifications should display in.",
+            "line": 83
+        },
+        "dbc0773df87763dba658c0718cb23cbd": {
+            "text": "Newest to oldest",
+            "line": 84
+        },
+        "795c06257e98282a98f9b4372343154c": {
+            "text": "Oldest to newest",
+            "line": 85
+        },
+        "2871a976bc7a1ed674bc578c34af81ee": {
+            "text": "Active automatic notification hooks",
+            "line": 92
+        },
+        "b106396b3992fc580dd88f36d98c32b5": {
+            "text": "Whenever one of these events occurs, the system user above will be notified.",
+            "line": 93
+        },
+        "53af239ee5d3e261545dededcb6ffd57": {
+            "text": "404 page not found",
+            "line": 94
+        },
+        "926febaa3f486221378c09d2fb900eff": {
+            "text": "User login success and failure",
+            "line": 95
+        },
+        "6d204ddabcf344603448790344217ec5": {
+            "text": "User logout",
+            "line": 96
+        },
+        "1bb51316162ffaecdae67003acc36d00": {
+            "text": "These are primarily just examples of notifications for the purpose of demonstration.",
+            "line": 97
+        },
+        "d9b71f69d8afdf5b522a5529ec7434f5": {
+            "text": "Name of user that receives system notifications",
+            "line": 103
+        },
+        "2495a34a1379d1325ca518e3c0b2b098": {
+            "text": "Time between updates",
+            "line": 109
+        },
+        "d4f7e0a594dd8d1eb92264b3d43c507d": {
+            "text": "How often to check for notification updates (in milliseconds). Example: 5000 means 5 seconds.",
+            "line": 110
+        },
+        "534fd46732986cba0efeda8701592427": {
+            "text": "Date format",
+            "line": 116
+        },
+        "414f2eb480e8f38b6f93f41ca28279fb": {
+            "text": "Date format used for notifications. Use date() or strftime() format, or \"relative\" for relative date/time, \"rel\" for abbreviated date/time.",
+            "line": 117
+        },
+        "64a87d656e89eca4f73f4ecda74480f5": {
+            "text": "Message icon",
+            "line": 123
+        },
+        "b454aae1916829fd90512b2c31a01e68": {
+            "text": "Warning icon",
+            "line": 129
+        },
+        "c59e636f1291af56f91d53c3a51ac8f8": {
+            "text": "Error icon",
+            "line": 135
+        },
+        "b386baeabf452105b52ddd8a8dbebf1c": {
+            "text": "Ghost delay",
+            "line": 141
+        },
+        "fa3ed13e0d1d3606900f0d0fcb96b94e": {
+            "text": "How long ghost messages appear for (in ms).",
+            "line": 142
+        },
+        "a24efc3293365b4ca44161c70fffe1b7": {
+            "text": "Ghost error delay",
+            "line": 148
+        },
+        "0673410c6de314e9317a7f593f6a99b6": {
+            "text": "How long ghost errors appear for (in ms).",
+            "line": 149
+        },
+        "cc7148e90f03a6539cd11c343d8fdf8a": {
+            "text": "Ghost full opacity",
+            "line": 155
+        },
+        "4f8b65fe69b4b13c2a02bf47648c9a34": {
+            "text": "Full opacity of ghosts (0.1-1.0)",
+            "line": 156
+        },
+        "333da8687b16a586812b92b6acda8674": {
+            "text": "Ghost Limit",
+            "line": 162
+        },
+        "8a1cf8cf2597193851e727307d3d3b31": {
+            "text": "Show summary ghost if more this.",
+            "line": 163
+        },
+        "a2736075ee5bcaeaad4650b9a1bb7d43": {
+            "text": "Ghost fade speed",
+            "line": 169
+        },
+        "c4f9ba7565ccdd1b1ec3e06265ef4995": {
+            "text": "Speed at which ghosts fade in or out.",
+            "line": 170
+        },
+        "081b98759749efbb07052c62da920324": {
+            "text": "Immediate (no fade in/out)",
+            "line": 171
+        },
+        "e16b5b7f26f54214445cbe38d72c2828": {
+            "text": "Fast",
+            "line": 172
+        },
+        "960b44c579bc2f6818d2daaf9e4c16f0": {
+            "text": "Normal",
+            "line": 173
+        },
+        "efa5397985b8609a5dbeb430a4bcadd3": {
+            "text": "Slow",
+            "line": 174
+        },
+        "4b3f62787ef2a663f5af7c2a25c0c617": {
+            "text": "Ghost position",
+            "line": 180
+        },
+        "22c3a11778dfb998611f45125023b39c": {
+            "text": "What side of the screen ghosts should float on.",
+            "line": 181
+        },
+        "945d5e233cf7d6240f6b783b36a374ff": {
+            "text": "Left",
+            "line": 182
+        },
+        "92b09c7c48c520c3c55e497875da437c": {
+            "text": "Right",
+            "line": 183
+        },
+        "d6e7bc4caa8b68af7f00ff457e4d3344": {
+            "text": "Runtime/single-request notices",
+            "line": 189
+        },
+        "a2e68070d70d39ee23fe1edf9767c11c": {
+            "text": "Display as notifications",
+            "line": 190
+        },
+        "9650b6be51970b497f28b3f079f7bf79": {
+            "text": "Leave them alone",
+            "line": 191
+        }
+    }
+}

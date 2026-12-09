@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeToggle/FieldtypeToggle.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetoggle--fieldtypetoggle-module",
+    "translations": {
+        "87947648d1451650784ef832cbdc0983": {
+            "text": "Anahtar (Evet/Hayır)"
+        },
+        "ed4f448d518712aadb3a62be1b48236e": {
+            "text": "Onay kutusuna alternatif olarak yapılandırılabilir evet/hayır, açık/kapalı anahtar ve isteğe bağlı “diğer” seçeneği."
+        },
+        "261e3b04ea1f3b5603314ddcc479e0cc": {
+            "text": "Anahtar alanınızın biçimlendirilmiş değerinin ne olmasını istiyorsunuz?"
+        },
+        "6309837e6ce0a3f0fa946345c7167eb3": {
+            "text": "%s tarafından döndürülecek biçimlendirilmiş değeri seçin."
+        },
+        "be626e72635b0ea8fbdafa5d3028fcb4": {
+            "text": "Diğer tüm Anahtar alanı ayarları için lütfen “Girdi” sekmesine de bakın."
+        },
+        "f94e479441f41c15b899438240ca67d1": {
+            "text": "Yukarıdakilerin tümünde, seçim yapılmaması her zaman boş bir metin dizgesiyle temsil edilir."
+        },
+        "fa3b8249dcb2b9a523c69ba62614753f": {
+            "text": "3./diğer seçeneği etkinleştirildiğinde bu seçenek 2 tam sayısıyla temsil edilir."
+        },
+        "5e17d8d5bf6e642f015706c44be5b32c": {
+            "text": "Sayfanın çıktı biçimlendirmesi kapalıyken değer her zaman 0, 1, 2 tam sayısıdır (Hayır, Evet, Diğer için) veya seçim yapılmadığında boş bir metin dizgesidir."
+        },
+        "3826ef10fef22663ed856d6a34ae4991": {
+            "text": "**Tam sayı:** 0=hayır, 1=evet (biçimlendirme kapalıyken olduğu gibi)."
+        },
+        "e4233a81c5260370b0c97ab1ee5364ba": {
+            "text": "**Mantıksal:** Evet/hayır durumları için true veya false."
+        },
+        "53559d654a38f34b067b188cde584853": {
+            "text": "**Metin dizgesi:** “Girdi” ayarlarında yapılandırılan metin etiketlerini kullan."
+        },
+        "047f245cdf987a38461e1a12559ff71a": {
+            "text": "**HTML varlıkları:** Yukarıdakiyle (metin dizgesi) aynıdır ancak HTML çıktısı için varlık kodlamalıdır."
+        }
+    }
+}

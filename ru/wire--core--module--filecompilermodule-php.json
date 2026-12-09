@@ -1,0 +1,12 @@
+{
+    "file": "wire/core/Module/FileCompilerModule.php",
+    "textdomain": "wire--core--module--filecompilermodule-php",
+    "translations": {
+        "e774dc32721ed4babc1996a83868058f": {
+            "text": "Порядок выполнения"
+        },
+        "26ca6e7fb5ade62330c73e93dc083cab": {
+            "text": "Порядок запуска этого модуля относительно других модулей FileCompiler. Модули с меньшим номером запускаются первыми."
+        }
+    }
+}

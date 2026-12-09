@@ -1,0 +1,62 @@
+{
+    "file": "wire/core/Tools/WireUpload/WireUpload.php",
+    "textdomain": "wire--core--tools--wireupload--wireupload-php",
+    "translations": {
+        "c4d20a850d6031b61534f75058ae320d": {
+            "text": "Successful Upload",
+            "line": 190
+        },
+        "827ac42f1bc60fab16ae517ddb410e31": {
+            "text": "The uploaded file exceeds the upload_max_filesize directive in php.ini.",
+            "line": 191
+        },
+        "8d9086cb60c50b568ba57e0951dc4025": {
+            "text": "The uploaded file exceeds the MAX_FILE_SIZE directive that was specified in the HTML form.",
+            "line": 192
+        },
+        "4f12b222c9659d62afa795987259933f": {
+            "text": "The uploaded file was only partially uploaded.",
+            "line": 193
+        },
+        "8c9067e52e4440d8a20e74fdc745b0c6": {
+            "text": "No file was uploaded.",
+            "line": 194
+        },
+        "7623dae1dc1a0906e7062e209e36cbdb": {
+            "text": "Missing a temporary folder.",
+            "line": 195
+        },
+        "93252348cf3a42ca5e38b70d5f866d33": {
+            "text": "Failed to write file to disk.",
+            "line": 196
+        },
+        "361e040fc0355a657b76e6727118e6e9": {
+            "text": "File upload stopped by extension.",
+            "line": 197
+        },
+        "b896cdc3267a288d8a0082126a91cb06": {
+            "text": "Max file upload limit reached",
+            "line": 244
+        },
+        "3317b878f497a7508ea5c2a02cdf8000": {
+            "text": "Invalid file extension, please use one of:",
+            "line": 403
+        },
+        "1cd97c3760708f05e24ee5eb7e6034ce": {
+            "text": "Exceeds max allowed file size",
+            "line": 408
+        },
+        "eed87c4e1eba86a6cf5b5024572c3dd5": {
+            "text": "File content does not match its extension",
+            "line": 571,
+            "lines": [
+                571,
+                641
+            ]
+        },
+        "acb6c0f25cc888a8d4e3cdc1dc2c247b": {
+            "text": "No files found in ZIP file",
+            "line": 615
+        }
+    }
+}

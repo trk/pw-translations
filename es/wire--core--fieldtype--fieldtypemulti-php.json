@@ -1,0 +1,36 @@
+{
+    "file": "wire/core/Fieldtype/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtype--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "recuento"
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Ordenación y paginación"
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "Estos ajustes se aplican tanto al front-end (sitio) como al back-end (editor)."
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(inverso)"
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Ordenación automática"
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Seleccione a continuación uno o más campos por los que ordenar. Para una ordenación manual, deje este ajuste en blanco."
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Límite de paginación / elementos por página"
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "Esto limita la cantidad de elementos cargados o editados por paginación. El valor “0” indica sin límite (predeterminado)."
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "Se recomienda la paginación si va a trabajar con cientos o miles de elementos (o más)."
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "Este ajuste no surte efecto a menos que se seleccione una opción en “Ordenación automática”."
+        }
+    }
+}

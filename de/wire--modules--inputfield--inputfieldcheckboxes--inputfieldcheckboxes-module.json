@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCheckboxes/InputfieldCheckboxes.module",
+    "textdomain": "wire--modules--inputfield--inputfieldcheckboxes--inputfieldcheckboxes-module",
+    "translations": {
+        "7bcfe5241d76d75be6c2edd188a3c8d4": {
+            "text": "Spaltenbreite der Optionen"
+        },
+        "7eb9cb961fc6bd6179e41f543c3d7551": {
+            "text": "Verwenden Sie diese Einstellung, um Optionen in Spalten mit fester Breite darzustellen, die je nach Viewport-Breite umbrechen oder untereinander angeordnet werden."
+        },
+        "f1a23bf1974a4b1cbbeaddc284117fd9": {
+            "text": "Geben Sie eine CSS-Breite mit Zahl und Einheit ein, z. B. `100px` oder `10em`. Wenn keine Einheit angegeben wird, wird `px` (Pixel) angenommen."
+        },
+        "434bbaa0ab37f1ebd26e7509715e1aa3": {
+            "text": "Geben Sie die Zahl `1` ein, um zur Laufzeit automatisch eine geeignete Breite zu berechnen."
+        },
+        "e2698e70a4505aa9809823dda815aaa0": {
+            "text": "Für eine optimale Darstellung geben Sie eine Breite ein, in die die längste Option ohne Zeilenumbruch passt, oder geben Sie `1` für eine automatische Breite ein."
+        },
+        "730f32bc95f78291755d63422278eea6": {
+            "text": "Spaltenanzahl der Optionen"
+        },
+        "4628aba09e517657ce64b1604e3156c5": {
+            "text": "Wenn die Optionen in Spalten angezeigt werden sollen, geben Sie die gewünschte Spaltenanzahl ein (bis zu 10)."
+        },
+        "197eb3e7501c01299bce92e0abaace6c": {
+            "text": "Um Optionen fortlaufend nebeneinander darzustellen, geben Sie die Zahl `1` ein."
+        },
+        "9593e6f3bc34b5f5866e4f69f54ac96f": {
+            "text": "Beachten Sie, dass die Einstellung „Spaltenbreite der Optionen“ für ein responsives Verhalten vorzuziehen ist."
+        }
+    }
+}

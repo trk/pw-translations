@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeInteger/FieldtypeInteger.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeinteger--fieldtypeinteger-module",
+    "translations": {
+        "91c09f074736481876ccf2f97e04ed07": {
+            "text": "Are blank and 0 equivalent?",
+            "line": 220
+        },
+        "e128ed87f9f0d6401b081dd75b2dad03": {
+            "text": "This affects how ProcessWire matches pages during database find operations.",
+            "line": 221
+        },
+        "07be370e5cef3ea5961cdf07cb34f390": {
+            "text": "If 0 and blank are equivalent (the Yes option) then a search for **field=0** or **field=\"\"** will produce the same results.",
+            "line": 222
+        },
+        "b4e4ee05aeb0d5812f77886c29c4bb53": {
+            "text": "If they are not equivalent (the No option) then a search for **field=0** will only match fields containing the value 0, and **field=\"\"** will only match fields with no value.",
+            "line": 223
+        },
+        "47ae95efefc63fa28854884d8c871228": {
+            "text": "As another example, with the Yes option **field<1** would match both the value 0 and no value, and with the No option it would match only 0.",
+            "line": 224
+        },
+        "50c5d87b02ad1694c7b4603240402ef9": {
+            "text": "Yes - Blank and 0 are equivalent",
+            "line": 226
+        },
+        "dce91550511a9cfef6fe1bc4d2e93b1b": {
+            "text": "No - Blank and 0 have different meanings",
+            "line": 227
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Default value",
+            "line": 234
+        },
+        "382ee7815f7200f67e7a5735816c78d2": {
+            "text": "This value is assigned as the default for this field on pages with no value entered.",
+            "line": 235
+        }
+    }
+}

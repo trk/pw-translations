@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Fieldtype/Fieldtype.php",
+    "textdomain": "wire--core--fieldtype--fieldtype-php",
+    "translations": {
+        "a528ac2d2f326703f458dec14cba03e5": {
+            "text": "Chargement automatique"
+        },
+        "2af316156c9ea64d6d56bfe221486efd": {
+            "text": "Si cette case est cochée, les données de ce champ seront chargées avec chaque instance de la page, qu'elles soient utilisées ou non. Si elle est décochée, les données seront chargées à la demande, uniquement lorsque le champ est explicitement consulté."
+        },
+        "4cc6684df7b4a92b1dec6fce3264fac8": {
+            "text": "Global"
+        },
+        "ad1bc8634063998074151ecfaaf2e6a1": {
+            "text": "Si cette case est cochée, TOUTES les pages devront posséder ce champ. Il sera automatiquement ajouté aux groupes de champs/modèles qui ne le contiennent pas encore. Cela ne signifie pas qu'une valeur est obligatoire dans ce champ, mais uniquement que le champ modifiable existera sur toutes les pages."
+        },
+        "cacb4064843717606a3301b974b6f959": {
+            "text": "Valeur non autorisée pour le champ « %s » car elle est déjà utilisée"
+        }
+    }
+}

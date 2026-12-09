@@ -1,0 +1,54 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldFile/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldfile--config-php",
+    "translations": {
+        "7ed67c541834e8611ff12de806594362": {
+            "text": "Yükleme için izin verilen dosya uzantıları"
+        },
+        "f95a2203d4668a44286d8955c270b809": {
+            "text": "Boşlukla ayrılmış bir veya daha fazla dosya uzantısı."
+        },
+        "6231c154d164f467041abbb0151816dc": {
+            "text": "İzin verilen en fazla dosya sayısı"
+        },
+        "2383ea51d67a0b84eda10737be272a9e": {
+            "text": "0=Sınır yok"
+        },
+        "831c1d34e1624ee969c96e66273a5b8a": {
+            "text": "Dosya yüklemeleri"
+        },
+        "bed8a5795ff53ecfd7b9dab0face84b6": {
+            "text": "ZIP dosyaları açılsın mı?"
+        },
+        "fab7f7d0de48baa58342b39e975c9aab": {
+            "text": "İşaretlendiğinde, ZIP arşivleri açılır ve içindeki tüm geçerli dosyalar yükleme olarak eklenir (barındırma ortamı destekliyorsa). ZIP yüklemelerinin çalışabilmesi için en fazla dosya sayısı 0 (sınır yok) olarak ayarlanmalıdır."
+        },
+        "4839f7d2588943e6763c3c91cbd8d7f2": {
+            "text": "Mevcut dosyaların üzerine yazılsın mı?"
+        },
+        "35a96944722fb825db8bf04ab791c209": {
+            "text": "İşaretlendiğinde, mevcut bir dosyayla aynı ada sahip yüklenen bir dosya mevcut dosyanın yerini alır (açıklama ve etiketler korunur). İşaretlenmediğinde, yüklenen dosya adları benzersiz olacak şekilde yeniden adlandırılır."
+        },
+        "2713d4f20fb5e7947fb2bb844d57322d": {
+            "text": "Bu seçenek etkinleştirildiğinde, AJAX ile yüklenen dosyaların \"Kaydet\" düğmesine tıkladığınızda değil, yükleme anında sayfayla birlikte hemen kaydedildiğini lütfen unutmayın. Bu nedenle özel bir gereksiniminiz olmadıkça bu seçeneği işaretsiz bırakmanız önerilir."
+        },
+        "43628388b79e6369717cab54df99fc62": {
+            "text": "Dosya açıklamaları"
+        },
+        "91015caeadb6afed86544257b5d796f5": {
+            "text": "Açıklama alanı için satır sayısı?"
+        },
+        "27eebd9281cfaa6f4173d02986c9ad71": {
+            "text": "Dosya açıklaması alanı için görüntülenecek satır sayısını girin veya açıklama alanı olmaması için 0 girin."
+        },
+        "1aac69c83eb57d215a710401956430f1": {
+            "text": "Çok dilli açıklamalar devre dışı bırakılsın mı?"
+        },
+        "d2bb3cb572d2e8478e3f5eed6cd914aa": {
+            "text": "Dil Desteği kurulu olduğunda açıklamalar varsayılan olarak çok dillidir."
+        },
+        "e1b05eaa8a39a1ff5b825c94b80e77db": {
+            "text": "Dosyalar için çok dilli açıklamalara ihtiyacınız yoksa buradan devre dışı bırakabilirsiniz."
+        }
+    }
+}

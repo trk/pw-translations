@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportInstall.php",
+    "textdomain": "wire--modules--languagesupport--languagesupportinstall-php",
+    "translations": {
+        "3ae44849cea119dd44333ce66ad5b388": {
+            "text": "Cliquez pour installer :"
+        },
+        "f62784baf73b04e9986e5e2e5141c1ac": {
+            "text": "Ajouter et configurer de nouvelles langues"
+        },
+        "b326de895188c390f00d3e3165a4e183": {
+            "text": "Modifiez le type de votre champ \"title\" de « Titre de page » vers « Titre de page (multilingue) »"
+        },
+        "38655673ed547e757e9275d9132e8002": {
+            "text": "Modifiez le type de tout autre champ « Texte » souhaité vers « Texte (multilingue) »"
+        },
+        "e28586cd56c48fc4522b6f5838c69781": {
+            "text": "Modifiez le type de tout autre champ « Zone de texte » souhaité vers « Zone de texte (multilingue) »"
+        },
+        "cce78dc6ebbec7385a01f2146d6d01c8": {
+            "text": "Étapes suivantes"
+        },
+        "11073190b7d624dffd2b0ed1d24e99be": {
+            "text": "Pour poursuivre la configuration de la prise en charge multilingue, nous vous recommandons les étapes suivantes."
+        },
+        "03936c46ccc75e527d1c061c9307cb2b": {
+            "text": "Les liens ci-dessous s'ouvriront dans une nouvelle fenêtre ou un nouvel onglet. Fermez chacun d'eux une fois terminé pour revenir ici."
+        },
+        "02860eb2acccc8d47fc0503ceae2b550": {
+            "text": "Installez le module LanguageSupportFields avant d'essayer de modifier les types des champs texte."
+        }
+    }
+}

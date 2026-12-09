@@ -1,0 +1,317 @@
+{
+    "file": "wire/modules/Process/ProcessPageEditImageSelect/ProcessPageEditImageSelect.module",
+    "textdomain": "wire--modules--process--processpageeditimageselect--processpageeditimageselect-module",
+    "translations": {
+        "48ccf48dcf2218a413ce473262f21a0c": {
+            "text": "Width:",
+            "line": 172
+        },
+        "e933dc24fb245d863a43b4fefe9b45f5": {
+            "text": "Height:",
+            "line": 173
+        },
+        "e254a34f3a1001f00adc55aba5552783": {
+            "text": "Top:",
+            "line": 174
+        },
+        "52c9a1be3c0e025b4aa30857a474fea5": {
+            "text": "Left:",
+            "line": 175
+        },
+        "f586a5b42bcd327bea09641d0ac4a06a": {
+            "text": "HiDPI/Retina",
+            "line": 176
+        },
+        "a547432ab25b830c51cb8a560e4e4f62": {
+            "text": "Image description (alt attribute)",
+            "line": 177
+        },
+        "f8927cab12c03e7537c735cd3117fba2": {
+            "text": "Link to larger/original version",
+            "line": 178
+        },
+        "9d723d04c40bfd81835c0766a698cf63": {
+            "text": "Resize",
+            "line": 179
+        },
+        "77fb47f76c22aae57cce393488dfee23": {
+            "text": "Save at this size?",
+            "line": 180
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Crop",
+            "line": 181
+        },
+        "9639e32cab248434a17ab32237cb3b71": {
+            "text": "Apply",
+            "line": 182
+        },
+        "2c968d3065f948e7d3e6086c46fdcb68": {
+            "text": "Maximize/full width",
+            "line": 183
+        },
+        "2d43ecd8d6e1e6e4bd564dd3b15515bc": {
+            "text": "Minimize/fit to screen",
+            "line": 184
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 185
+        },
+        "811398cb1e49b4f45851cc25fcc6501f": {
+            "text": "Align Left",
+            "line": 186
+        },
+        "ad68675da1db2fb44a8d1cabcbbbb65e": {
+            "text": "Align Right",
+            "line": 187
+        },
+        "e36098607b9dd3b6d7107a449b6a25bd": {
+            "text": "Align Center",
+            "line": 188
+        },
+        "3f67a6c93bc61e24e9ba2a9b47712010": {
+            "text": "Save and Replace",
+            "line": 189
+        },
+        "c87935037e12cf6f0302989fd23bcf37": {
+            "text": "Save as Copy",
+            "line": 190
+        },
+        "575f5f86d2c7ea113c6710c1037c4465": {
+            "text": "Saving...",
+            "line": 191
+        },
+        "a7d784a6301793f61c070496d6988d36": {
+            "text": "Updating...",
+            "line": 192
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Yes",
+            "line": 193
+        },
+        "b1a0a023c5df1b1928e1176fca487837": {
+            "text": "No, use %s",
+            "line": 194
+        },
+        "a7ef116917746995c6efb74b77261e93": {
+            "text": "Caption?",
+            "line": 195
+        },
+        "82e8dd04a8fd3563e8e703b0ab6620d4": {
+            "text": "Caption text is entered in the editor after you insert the image.",
+            "line": 196
+        },
+        "b9869a2e0129f044fca87d4b4f7664f0": {
+            "text": "Caption text here",
+            "line": 197
+        },
+        "5e470c96fb73af827111043d60af3dbe": {
+            "text": "Rotate to the right",
+            "line": 198
+        },
+        "f3d4b8039718518b45713ae64c12de37": {
+            "text": "Rotate to the left",
+            "line": 199
+        },
+        "2f96dd2b9788ed9ecbc6f41c312bf455": {
+            "text": "Flip horizontal",
+            "line": 200
+        },
+        "8373d2f18e29920f78459f34d71040ad": {
+            "text": "Flip vertical",
+            "line": 201
+        },
+        "575acda05a24ee8b606cee4f25024afe": {
+            "text": "You do not have access to edit images on this page.",
+            "line": 202
+        },
+        "5d13ae1a65403891ac0fe044f3acc865": {
+            "text": "There are no image fields on this page. Choose another page to select images from.",
+            "line": 527,
+            "comment": "Message when page has no image fields"
+        },
+        "d695a4d4ae7091badbe5c20c5b064bac": {
+            "text": "There are no images present on this page. Upload an image, or select images from another page.",
+            "line": 529,
+            "comment": "Message when page has no images"
+        },
+        "83ea3ed3245ed2ce30aabecdc6b4d354": {
+            "text": "Images on Page:",
+            "line": 639,
+            "comment": "Headline for page selection, precedes current page title/url"
+        },
+        "48448404ecc9e95975b334dbe421c0bd": {
+            "text": "If you would like to select images from another page, select the page below.",
+            "line": 640,
+            "comment": "Instruction on how to select another page"
+        },
+        "1f98842c354dc496970446bce14f4c50": {
+            "text": "Upload Image",
+            "line": 656
+        },
+        "e853a6aca1b442d161c2642e88346bf9": {
+            "text": "No Alignment",
+            "line": 1088
+        },
+        "8524de963f07201e5c086830d370797f": {
+            "text": "Loading...",
+            "line": 1157
+        },
+        "fef2a86d13179e1022a0f692ad9f521b": {
+            "text": "No changes necessary to image variations.",
+            "line": 1378
+        },
+        "46ce1195125fefcac9df32093fb8f238": {
+            "text": "No changes made",
+            "line": 1384
+        },
+        "22d91b3ee72df9b221703cad281c2b5d": {
+            "text": "Unable to insert image because the browser is using an outdated copy of the editor script. Please reload the page (clearing the browser cache if necessary) and try again.",
+            "line": 1458
+        },
+        "0a52da7a03a6de3beefe54f8c03ad80d": {
+            "text": "Original",
+            "line": 1594
+        },
+        "4ea9ef823adbf374c74a5ef6316a18e2": {
+            "text": "%s of above",
+            "line": 1595
+        },
+        "a39537e1c6a1b744127450b81c4f8173": {
+            "text": "Deleted image variation",
+            "line": 1636
+        },
+        "966c5c54ae383420f05957c520436202": {
+            "text": "Error deleting image variation",
+            "line": 1639
+        },
+        "0220ca2a43c59a70842cafc215b6430e": {
+            "text": "Created for placement in textarea",
+            "line": 1685,
+            "context": "notes"
+        },
+        "4e5c9b873df1e8716656250c63342361": {
+            "text": "HiDPI/Retina",
+            "line": 1686,
+            "context": "notes"
+        },
+        "8cc1cfd47373070e2d8f4fc7d367abf3": {
+            "text": "Auto-generated admin thumbnail",
+            "line": 1688,
+            "context": "notes"
+        },
+        "671bf4e51334fa684ae31fdaa130b6db": {
+            "text": "API-generated variation",
+            "line": 1690,
+            "context": "notes"
+        },
+        "1c8ce444e68e56abf58edd178ed3bf54": {
+            "text": "Cropped version",
+            "line": 1691,
+            "context": "notes"
+        },
+        "a3921791372620c674562de0f5b0f9ed": {
+            "text": "Inserted from page:",
+            "line": 1700,
+            "context": "notes"
+        },
+        "792530c475571d1e0faf0c94f333e6f2": {
+            "text": "Image",
+            "line": 1768,
+            "context": "th"
+        },
+        "41aecd06bffa8d91e4b860af01295890": {
+            "text": "File",
+            "line": 1769,
+            "context": "th"
+        },
+        "57728bfeef48fd1206314f0cd1c2576a": {
+            "text": "Size",
+            "line": 1770,
+            "context": "th"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Modified",
+            "line": 1771,
+            "context": "th"
+        },
+        "4f42496817221234f2297f3605183f29": {
+            "text": "Notes",
+            "line": 1772,
+            "context": "th"
+        },
+        "8df4dcb71975633a0a9e60b4d05c37d8": {
+            "text": "%1$d variation for image %2$s",
+            "line": 1792,
+            "plural": "singular"
+        },
+        "02b1a8c5ed34fba75d6ce56f68435743": {
+            "text": "%1$d variations for image %2$s",
+            "line": 1792,
+            "plural": "plural"
+        },
+        "a2c7bdf75d9141ef485ca345d5a3b50c": {
+            "text": "Delete Checked",
+            "line": 1807
+        },
+        "d3d2e617335f08df83599665eef8a418": {
+            "text": "Close",
+            "line": 1815
+        },
+        "68155ca6e2858626c370f0fb3ea9bfc5": {
+            "text": "HiDPI/Retina checkbox default checked?",
+            "line": 1856
+        },
+        "3608b24ec08977c76c40c8514f3bcbd5": {
+            "text": "Check this box to have the HiDPI/Retina checkbox checked by default for newly inserted images.",
+            "line": 1857
+        },
+        "6cefecef91de145c3ca72fb3d5e59702": {
+            "text": "Do not generate thumbnail images",
+            "line": 1865
+        },
+        "a60c49010df18fff7f99db0d0d5a1522": {
+            "text": "When checked, image selection will use full-size images rather than thumbnail images.",
+            "line": 1866
+        },
+        "36171be725b020fde0f22b3ceb047280": {
+            "text": "Field names to skip for selection",
+            "line": 1875
+        },
+        "fd8d17a2ebc3643f78fc97b8e5c3a7f3": {
+            "text": "Enter the names of any image fields (separated by a space) that you do not want to allow for selection with this module.",
+            "line": 1876
+        },
+        "0bedb7a49466cc5abddacd2003be55b3": {
+            "text": "Skip width attributes on image tags?",
+            "line": 1884,
+            "comment": "noSizeAttr label"
+        },
+        "522779383d7b7d46168fcc8ae1c5d4a5": {
+            "text": "By default, this module will include width attributes in the img tag. If you are using responsive images, you might want to disable this behavior. Check the box to disable width and height attributes.",
+            "line": 1885,
+            "comment": "noSizeAttr description"
+        },
+        "66e1d61daf21cfd5a9a0c3c172d7215d": {
+            "text": "We do not recommend checking this box as it will interfere with some features (like use of HiDPI/retina images).",
+            "line": 1886
+        },
+        "7fde437e01b597d729484cfc830eb4c5": {
+            "text": "Recommended value:",
+            "line": 1889
+        },
+        "9909fb0aacb4a219f4b3cb8f57f63a87": {
+            "text": "Align Image Left Class",
+            "line": 1894
+        },
+        "9d2836f3ff372cd7964b90d118710202": {
+            "text": "Align Image Center Class",
+            "line": 1903
+        },
+        "5e37ad68682589a77a924cdffb018f23": {
+            "text": "Align Image Right Class",
+            "line": 1912
+        }
+    }
+}

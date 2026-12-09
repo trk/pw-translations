@@ -1,0 +1,309 @@
+{
+    "file": "wire/modules/Process/ProcessCommentsManager/ProcessCommentsManager.module",
+    "textdomain": "wire--modules--process--processcommentsmanager--processcommentsmanager-module",
+    "translations": {
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Comentarios"
+        },
+        "37128d5a4c6200152c60cd46c829d635": {
+            "text": "Administre los comentarios de su sitio fuera del editor de páginas."
+        },
+        "6f8063417ab31f38d864c28302f3de2f": {
+            "text": "Aprobado"
+        },
+        "2d13df6f8b5e4c5af9f87e0dc39df69d": {
+            "text": "Pendiente"
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Todos"
+        },
+        "15422d54ec0d47000dc86a9820a5237e": {
+            "text": "Destacado"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Eliminar"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "No"
+        },
+        "8cc46df5ae23686a6fbb8e132f4aaf26": {
+            "text": "Respuestas"
+        },
+        "98a0736c51255f757cf109bccfa1d7e2": {
+            "text": "No hay campos de comentarios instalados"
+        },
+        "adf240c38c161d42244e9eb21f515ba2": {
+            "text": "Seleccione un campo de comentarios"
+        },
+        "9f97f1e4ae9c77faa2f4d30bb84dd69b": {
+            "text": "No se especificó ningún campo de comentarios en la URL"
+        },
+        "4f85d037300d5f7efcf7fdc3f973db7f": {
+            "text": "Campo no reconocido"
+        },
+        "b718adec73e04ce3ec720dd11a06a308": {
+            "text": "ID"
+        },
+        "6a65e2235642194467bf83001d23639d": {
+            "text": "En respuesta a"
+        },
+        "193cfc9be3b995831c6af2fea6650e60": {
+            "text": "Página"
+        },
+        "d63635a63603e4ef806df97294a902ed": {
+            "text": "Metadatos del comentario #%d"
+        },
+        "ca962ca6f37c2772794953e327cd7cb2": {
+            "text": "El comentario no tiene metadatos actualmente"
+        },
+        "78159fc614d1e3df7d39aa351f0578e2": {
+            "text": "Editor JSON de metadatos"
+        },
+        "daa6b483e9f6ca081ec7e0b4a352f9e9": {
+            "text": "Guardar cambios"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancelar"
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "No se detectaron cambios"
+        },
+        "646282aa96109d00b491937c02c1753a": {
+            "text": "Metadatos actualizados para el comentario #%d"
+        },
+        "7126c205afb1135079ad7a47630a2cba": {
+            "text": "Error al actualizar los metadatos del comentario #%d"
+        },
+        "663cac8a406b356e671fb273a143ab84": {
+            "text": "No se puede guardar porque el JSON no es válido"
+        },
+        "5d25563c1a89451d742876569bc17e1c": {
+            "text": "Editar comentario #%d"
+        },
+        "a8232bdb3f7f5bd453b463e79fbf9864": {
+            "text": "Comentario #%d de %s"
+        },
+        "d754a9e8cb640da12849a040f3ca8176": {
+            "text": "Su respuesta"
+        },
+        "90f2f5cb0d375a1b5d2ef2888c551e1e": {
+            "text": "La página seleccionada no es editable"
+        },
+        "62f6fe8b39b423d3d3c6056557b86f78": {
+            "text": "La página seleccionada no tiene el campo: %s"
+        },
+        "301fdff99e595b9e55d94b9b51b24277": {
+            "text": "Comentario #%d eliminado"
+        },
+        "9ee770091bc28969ca49eb8b60826002": {
+            "text": "Comentario #%d actualizado"
+        },
+        "42c2e3ae4b782ca91970d7420496f69f": {
+            "text": "Comentario #%d añadido"
+        },
+        "30d34af303a36cdbee9d37d27980cdfe": {
+            "text": "Error al guardar el comentario"
+        },
+        "b692fa2b57872b7a287d9acb6c616828": {
+            "text": "Cita / autor"
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "Correo electrónico"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Estado"
+        },
+        "0eceeb45861f9585dd7a97a3e36f85c6": {
+            "text": "Creado"
+        },
+        "4c9d8240b71a9037b069004ccaa62aad": {
+            "text": "Sitio web/URL"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texto"
+        },
+        "63e90287fd383e2e42e4778c0e9d7a71": {
+            "text": "Votos positivos"
+        },
+        "b45352aeca3646b5fb15baa385d44224": {
+            "text": "Votos negativos"
+        },
+        "d37c550d781bfb93b0088a2470598bcf": {
+            "text": "Estrellas"
+        },
+        "5d97927a6eed8f7f5a628428615d1174": {
+            "text": "Notificar al correo electrónico indicado arriba cuando"
+        },
+        "6e7b34fa59e1bd229b207892956dc41c": {
+            "text": "Nunca"
+        },
+        "988c8ef2841b65928303615052466c17": {
+            "text": "Haya una respuesta a este comentario"
+        },
+        "67ac3c361b7fe0ebf62c067bf3e31500": {
+            "text": "Se publique un nuevo comentario en esta página"
+        },
+        "7cc293f9e7daf09af51e3e04210059af": {
+            "text": "¿Permitir notificaciones a otros?"
+        },
+        "1a595440a8aebad5a30f09f2fd73cf66": {
+            "text": "Si elige “Sí”, se enviarán correos electrónicos sobre este nuevo comentario a los usuarios que hayan aceptado recibir notificaciones."
+        },
+        "54370b79c5171298a76fecdc5bb56e8e": {
+            "text": "No se pudo encontrar la página: %d"
+        },
+        "13cda2cfc29efb3f6a7b8b9f7c24acd9": {
+            "text": "La página %d no tiene el campo: %s"
+        },
+        "36099fd1f86153fbe98d6d09ad5c64fd": {
+            "text": "Comentario #%1$d movido de la página %2$d a la página %3$d"
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "editar"
+        },
+        "1bda80f2be4d3658e0baa43fbe7ae8c1": {
+            "text": "ver"
+        },
+        "e9a23cbc455158951716b440c3d165e0": {
+            "text": "metadatos"
+        },
+        "4e97aeeaa8b15ca1180fcd1f3ac478d1": {
+            "text": "Cuándo"
+        },
+        "004bf6c9a40003140292e97330236c53": {
+            "text": "Acción"
+        },
+        "6f9e04c43332fd4945f2c933c8eea611": {
+            "text": "Autor"
+        },
+        "c6e190b284633c48e39e55049da3cce8": {
+            "text": "Web"
+        },
+        "4dfbb099eafd3c82e033bf92946d3ce6": {
+            "text": "Correo electrónico"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Comentario superior"
+        },
+        "b3c5b21d2cb47cc950fd4667edaf404c": {
+            "text": "Dónde"
+        },
+        "e84afaab83ecb301b3d97ce4174d2773": {
+            "text": "responder"
+        },
+        "06d9d9227a6c26ee0148439a24dd351f": {
+            "text": "Responder a %s"
+        },
+        "8c3560971347019d5f97199e943831f0": {
+            "text": "Votos"
+        },
+        "aaf9ed605d0193362321ba0def15c9b7": {
+            "text": "Notificar"
+        },
+        "9b4a46700a216e7f86402b5a11722f5f": {
+            "text": "ID del comentario"
+        },
+        "5aee9dbd2a188839105073571bee1b1f": {
+            "text": "editor"
+        },
+        "2eaf1946befd8d1cec85046ac88324e3": {
+            "text": "d/m/Y H:i"
+        },
+        "0b5be322b470d22de5cd2ecdf9e9361f": {
+            "text": "ID del comentario al que responde este."
+        },
+        "e8108834c7ffb39092e8284f6ebeae5d": {
+            "text": "ID de la página en la que se encuentra este comentario."
+        },
+        "824d3f8e2abf1d4d5501516dafa0797c": {
+            "text": "Ver todos con este valor"
+        },
+        "f64f516a321829f21a8686d7411c184e": {
+            "text": "Ver página"
+        },
+        "5bcd278346ef0ee9a549bd38478ed1e6": {
+            "text": "Editar valor"
+        },
+        "3fa4031425bbfdb55a03849422d8d9dc": {
+            "text": "Editar página"
+        },
+        "436ab3711aae372f3890d1885f4d4d2a": {
+            "text": "Mostrar solo comentarios de la página"
+        },
+        "cd8c15f27abadeefe68a23b7333543aa": {
+            "text": "Editor de comentarios"
+        },
+        "bc9e60a9d89ccff64f5282425aa1374e": {
+            "text": "Responder a este comentario"
+        },
+        "02334c757771bda658242d624c167dc7": {
+            "text": "Ver/editar metadatos"
+        },
+        "a690f09cec7c496921a55201d25b9a09": {
+            "text": "Responder al #"
+        },
+        "43ffce869929998c02ec3de3dd218d03": {
+            "text": "%d respuesta"
+        },
+        "af617b357692e5cded9ff1dd859080b3": {
+            "text": "%d respuestas"
+        },
+        "a35fa72f9544ae5e79a5ec2fab77a292": {
+            "text": "%d valor"
+        },
+        "98c29131727c2ed01bf8da85368e996b": {
+            "text": "%d valores"
+        },
+        "d442d63d91aee0c27fffe480c591f6d8": {
+            "text": "Establecer estado:"
+        },
+        "4f5d5f295ddc8fd8673e74dd5fbe114a": {
+            "text": "por página"
+        },
+        "1ef29a5a234edee09d7e54a321740181": {
+            "text": "Marcar/desmarcar todos"
+        },
+        "67148361142da466e462aed78d201888": {
+            "text": "No hay elementos marcados"
+        },
+        "a46e2270222c49988714ec7916109fc4": {
+            "text": "Acciones (elementos marcados)"
+        },
+        "e8eaf777c8e1f5b4e219d2e79cfd755f": {
+            "text": "Restablecer: Votos positivos"
+        },
+        "cf2dd3571dc6f61216f9f14785d7e227": {
+            "text": "Restablecer: Votos negativos"
+        },
+        "dec8ba3ab6e0a24199eb5b6c43a9c846": {
+            "text": "Fecha (reciente–antiguo)"
+        },
+        "33abd1fd65941eb346da43ae77afbbb0": {
+            "text": "Fecha (antiguo–reciente)"
+        },
+        "ff138d55cfc1cb9ad05eff795e830b6c": {
+            "text": "Estrellas (mayor–menor)"
+        },
+        "5a4745441b4ca1eaecd9d27664d7a667": {
+            "text": "Estrellas (menor–mayor)"
+        },
+        "a4c295f303bd3ad4c69344a18dc68420": {
+            "text": "Ordenar:"
+        },
+        "eee1a3d85e91b9944c98c7558f706b27": {
+            "text": "¡Tiene cambios sin guardar!"
+        },
+        "aa55eeb3bfe951eb9d56e8a919d80781": {
+            "text": "de %d"
+        },
+        "30f29dc6505d24512de6f3189a5bda62": {
+            "text": "Nada que mostrar"
+        }
+    }
+}

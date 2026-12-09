@@ -1,0 +1,243 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "\"%s\" yinelenen alanında \"yalnızca şu koşulda zorunlu\" bağımlılık ayarı bulunuyor ve bu ayar Yinelenen Alanlarda desteklenmiyor."
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Lütfen \"ayrıntılar\" sekmesinden bu yinelenen alana alanlar ekleyin."
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Yinelenen alanın alanları"
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Bu yinelenen alan tarafından kullanılan alanları tanımlayın. Ayrıca alanları sürükleyip bırakarak istediğiniz sıraya getirebilirsiniz."
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Alan Ekle"
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Yinelenen öğe etiketleri"
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Sayfa düzenleyicide yinelenen öğe etiketleri için kullanılacak alan adını girin veya otomatik oluşturulması için boş bırakın."
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "Birden fazla alan kullanmak veya kendi biçim dizgenizi belirtmek için alan adlarını {süslü parantez} içine alın."
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "Her etikete yinelenen öğe sıra numarasını eklemek için biçim dizgenizin bir yerine \"#n\" ekleyin."
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Örnek: #n: {title}"
+        },
+        "adaafad29d53a9d0cd52885adf34e542": {
+            "text": "Yinelenen öğe derinlikleri/girintileri"
+        },
+        "d0deefb333b608453cbec94b81a136de": {
+            "text": "Öğe derinliği"
+        },
+        "e316c9556c1be5b536576ce4b27d0575": {
+            "text": "Derinlikli öğeleri desteklemek için izin verilen en yüksek derinliği girin veya devre dışı bırakmak için boş bırakın."
+        },
+        "ea3a2c41fc47d9150f65147b030a3ad8": {
+            "text": "Yinelenen alanı düzenlerken, yinelenen öğenin sürükleme oklarına tıklayıp öğeyi sağa veya sola sürükleyerek öğe derinliğini değiştirebilirsiniz."
+        },
+        "c8a9e54dcabe5cdebed9c5bd1fa334d4": {
+            "text": "Derinlikler sıfır tabanlıdır; yani 3 derinlik değeri 0, 1, 2 ve 3 derinliklerine izin verir."
+        },
+        "8b3964c39c4eb2db458965c40689f5a0": {
+            "text": "Derinlik değerine yinelenen sayfa öğesi üzerinden `$item->depth` ile erişilebilir."
+        },
+        "b88543bf2626f096ed455b862390b4e3": {
+            "text": "Hiyerarşi (ebeveyn/alt öğe) uyumlu derinlik kullanılsın mı?"
+        },
+        "9b7bbf35ecde2744bc2b120d7a19e425": {
+            "text": "Bu ayar, yönetim panelindeki sayfa düzenleyicinin öğe derinliğini üst/alt öğe ilişkisi olarak ele almasını sağlar."
+        },
+        "fc26899013e5130bf0f035bcb6645e36": {
+            "text": "Böylece bir öğeyi taşıdığınızda/sıraladığınızda alt öğeleri de onunla birlikte taşınır."
+        },
+        "239509c1f5621ac1d950faf5de9d9111": {
+            "text": "Ayrıca bir alt öğenin, üst öğesinin derinliğini 1'den fazla aşacak şekilde sürüklenmesini de engeller."
+        },
+        "0c5235bde3e119593538bdd38e7d7e9f": {
+            "text": "“Evet” önerilir."
+        },
+        "329e08faaa82f435d1570a807a5d07de": {
+            "text": "Öğeler üst/alt grup halinde açılıp kapatılsın mı?"
+        },
+        "683cefb3e294cd3ddcf26b334b6dd982": {
+            "text": "Etkinleştirildiğinde, bir yinelenen öğeyi açmak (veya kapatmak), görsel olarak onun alt öğesi konumundaki sonraki öğeleri de açar (veya kapatır)."
+        },
+        "011b09153e93ecdf827b80eedee84b74": {
+            "text": "Bu seçenek en iyi sonucu hiyerarşi uyumlu öğe derinliği moduyla birlikte kullanıldığında verir."
+        },
+        "8b0903520e5aa78b9cb3e5627016d562": {
+            "text": "Bu ayarın akordeon moduyla uyumlu olmadığını unutmayın."
+        },
+        "1037c53410252db4ea92a9851015c46b": {
+            "text": "Yinelenen alan düzenleyici ayarları"
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Yeni öğe ekleme etiketi"
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "\"Yeni Öğe Ekle\" metni/düğmesi için kullanmak istediğiniz etiketi girin veya varsayılan değer için boş bırakın."
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Düzenleyicide yinelenen öğe görünürlüğü"
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Yinelenen öğeler açık veya daraltılmış (açmak için tıklama gerektiren) durumda olabilir. Daraltılmış mod, sıralama yapmak ve tüm öğelerinizi bir arada görmek için daha kullanışlıdır."
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "Yeni öğeler açık, mevcut öğeler daraltılmış (çoğu durum için önerilir)"
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Öğeler her zaman açık (mevcut öğeler için dinamik yüklemeyi devre dışı bırakır)"
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Öğeler her zaman daraltılmış"
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Düzenleyicide yinelenen alan dinamik yüklemesi (AJAX)"
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "Sayfa düzenleyicide hangi öğeler AJAX ile dinamik olarak yüklensin? Yinelenen alanınızda dinamik yüklemeyle çalışmayan bir alan bulunduğunu fark ederseniz bu özelliği kapatmanız gerekebilir."
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Mevcut ve yeni öğeler (özellikle ÇOK SAYIDA öğe içerebilecek yinelenen alanlar için önerilir)"
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "Yalnızca yeni öğeler (yalnızca AZ SAYIDA öğe içerecek yinelenen alanlar için uygundur)"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Kapalı"
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "Hangi yinelenen öğelerin açık olduğu hatırlansın mı?"
+        },
+        "193b66f657e8f7ca202b160e8e701923": {
+            "text": "Etkinleştirildiğinde, açılan yinelenen öğeler sayfa düzenleyicide kaydedildikten veya sayfa yeniden yüklendikten sonra (kullanıcı kapatmadığı sürece) açık kalır."
+        },
+        "fc47b04d62211ce6992143d1e92e2fbe": {
+            "text": "Akordeon modu kullanılsın mı?"
+        },
+        "d0244dd7d1408e009350fb0bef887af2": {
+            "text": "Etkinleştirildiğinde, aynı anda yalnızca bir yinelenen öğe açık olur."
+        },
+        "aefc9b4c2d25085021b0a1df54aeff00": {
+            "text": "Yinelenen öğe denetimleri/işlemleri ne zaman gösterilsin"
+        },
+        "68eec46437c384d8dad18d5464ebc35c": {
+            "text": "Her zaman"
+        },
+        "eee0168be69b854c20621fc6f01cc3fc": {
+            "text": "Üzerine gelindiğinde"
+        },
+        "6799fc53119a06c09eecac05d013dbf3": {
+            "text": "Üzerine gelindiğinde seçeneği, yinelenen öğe işlemlerini/denetimlerini (çoğaltma, ekleme, silme vb.) yalnızca öğe başlığının üzerine gelindiğinde göstererek arayüzdeki kalabalığı azaltabilir."
+        },
+        "9e6025a2fc5d0a32028e42373c622d66": {
+            "text": "Bu ayardan bağımsız olarak dokunmatik cihazlarda denetimlerin her zaman gösterildiğini unutmayın."
+        },
+        "248e638a0f93c14ffe8c5b5d623ff1fe": {
+            "text": "Yeni öğe eklendiğinde ona doğru kaydırılsın mı?"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Devre Dışı"
+        },
+        "00d23a76e43b46dae9ec7aa9dcbebb32": {
+            "text": "Etkin"
+        },
+        "90ed744894b90ce9c561d6a428cad4ee": {
+            "text": "En fazla öğe sayısı"
+        },
+        "528f529d4617eb805a332c782f8666fe": {
+            "text": "İzin verilen öğe sayısını sınırlandırmanız gerekiyorsa sınırı buraya girin (0=sınır yok)."
+        },
+        "f504e6acf8424e003e90434b8f4ada08": {
+            "text": "En az öğe sayısı"
+        },
+        "d167f14d9682362265c133aca323b335": {
+            "text": "Bu sayıda öğe her zaman açık ve düzenlemeye hazır olur (0=alt sınır yok)."
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Yinelenen Alan Türü"
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "'Bağlı' olduğunda, yinelenen alan kendi şablonunu ve üst sayfasını sizin görmenize veya düşünmenize gerek kalmadan kendisi yönetir."
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "'Bağımsız' olduğunda, yinelenen alanın üst sayfasını ve şablonunu uygun gördüğünüz şekilde taşıyabilir ve değiştirebilirsiniz."
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Bağımsız hale getirildikten sonra, alan silinse bile ProcessWire üst sayfayı veya şablonu silmeyecektir."
+        },
+        "ee6e6bb07faa02ed6526f941bc76b535": {
+            "text": "Yinelenen alan depolaması"
+        },
+        "a9bc2694fa474ffcd7962d6f71a90f08": {
+            "text": "Depolama için daha az sayfa kullanılsın mı?"
+        },
+        "4f0061e295e09ef19a1f549c23b04d0c": {
+            "text": "İşaretlendiğinde, en az bir alt yinelenen öğe oluşana kadar yinelenen alan üst sayfaları oluşturulmaz."
+        },
+        "80bb7f5b0c8adda2dbafd0c186d3d162": {
+            "text": "Buna ek olarak, hiç yinelenen öğesi kalmayan yinelenen alan üst sayfaları uygun olduğunda kaldırılır."
+        },
+        "ea27ba365637d101a399ee5ee91c95b3": {
+            "text": "Şu anda test amaçlı deneysel bir seçenektir (lazyParents), ancak ileride varsayılan olacaktır."
+        },
+        "d99d7ccd3f9f6604af4c37a3368dcac3": {
+            "text": "%d gereksiz sayfa silinsin mi?"
+        },
+        "fe38bd0bebd8cb2322a5fbced275bcc5": {
+            "text": "Aşağıdaki gereksiz sayfalar bulundu:"
+        },
+        "847ec015263f8b4dc8f6065f6b7c3909": {
+            "text": "0 yinelenen öğeye sahip veya sahibi olan bir sayfası bulunmayan %d gereksiz yinelenen alan üst sayfası bulundu."
+        },
+        "07077b028489c0f29f7433928bb27c32": {
+            "text": "Toplu silme işlemleri yapmadan önce her zaman yedek alın."
+        },
+        "96508e17d64d763df5bc4f802b25e99b": {
+            "text": "%d gereksiz yinelenen alan üst sayfası bulundu"
+        },
+        "8e281790c58e48326e41a303674aab12": {
+            "text": "Gereksiz sayfa bulunamadı"
+        },
+        "57939466ad1ae6358cadab32c9b04c15": {
+            "text": "İstek başına en fazla %d öğe sınırına ulaşıldı; bu işlemi tekrar çalıştırmanız önerilir."
+        },
+        "88574909be3f083f32ba1fa6a0e4dcf1": {
+            "text": "%d gereksiz sayfa silindi"
+        },
+        "421b560a931ce0e4ec1b8018d0205b8e": {
+            "text": "Gereksiz sayfalar bulunsun ve isteğe bağlı olarak silinsin mi?"
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "Eski/kullanılmayan yinelenen öğeler silinsin mi?"
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "**%d** eski/kullanılmayan yinelenen öğe var; bunları silmek için bu kutuyu işaretleyin."
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "Bir yinelenen öğe en az 3 günlükse ve henüz doldurulmamış veya yayınlanmamışsa eski kabul edilir."
+        },
+        "c79558badd020f417f148d0a7751e6e4": {
+            "text": "\"%2$s\" alanına \"%1$s\" alanı eklendi"
+        },
+        "5222d983bada8088d0a86ac0ff1e5871": {
+            "text": "\"%2$s\" alanından \"%1$s\" alanı kaldırıldı"
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "%d eski/kullanılmayan yinelenen öğe silindi"
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "%s üst sayfası artık bağımsız hale getirildi; taşınabilir veya değiştirilebilir."
+        }
+    }
+}

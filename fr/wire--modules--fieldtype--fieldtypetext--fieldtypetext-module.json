@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeText/FieldtypeText.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetext--fieldtypetext-module",
+    "translations": {
+        "d8519baaabde7d5b04b001afff86b1c9": {
+            "text": "Paramètres du texte"
+        },
+        "41d534244071f567ec8887353f125f86": {
+            "text": "Formateurs de texte"
+        },
+        "9bf6e7e02fcf9320c882455021560f5b": {
+            "text": "Si vous souhaitez appliquer un formatage automatique au champ lors de sa préparation pour la sortie, sélectionnez un ou plusieurs formateurs de texte ici."
+        },
+        "8b77c2ae8c7851a0bbc6c4a7914815c2": {
+            "text": "Si vous en sélectionnez plusieurs, faites-les glisser dans l'ordre dans lequel ils doivent être appliqués."
+        },
+        "7c09c7fa6cd2ade15be9247528c4d4e9": {
+            "text": "Trouvez-en davantage dans le [répertoire des modules de formateurs de texte](%s)."
+        },
+        "ed0f8be4615cf14dc76c1bb2629edf41": {
+            "text": "Pour les champs de texte brut qui ne contiendront ni HTML ni balisage, nous vous recommandons de sélectionner l'option **HTML Entity Encoder** ci-dessus."
+        },
+        "6fb98d2426f4f6bbaf507e9033c89d5b": {
+            "text": "Ce champ autorise actuellement le balisage/HTML dans la sortie formatée."
+        },
+        "47fd39f8a1299b77e81a238129154c95": {
+            "text": "Si vous n'avez pas l'intention d'autoriser le balisage/HTML, veuillez sélectionner « HTML Entity Encoder » pour « Formateurs de texte »."
+        },
+        "7a1920d61156abc05a60135aefe8bc67": {
+            "text": "Par défaut"
+        },
+        "8642da31c9c6a7ef78514cac2276dac9": {
+            "text": "Module de saisie"
+        },
+        "9f66b905cac6adfee97389b0d11b2db2": {
+            "text": "Enregistrez après avoir modifié ce paramètre, car cela peut affecter les options disponibles dans l'onglet « Saisie »."
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texte"
+        }
+    }
+}

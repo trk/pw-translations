@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Textformatter/TextformatterEntities.module",
+    "textdomain": "wire--modules--textformatter--textformatterentities-module",
+    "translations": {
+        "895d280780a54e8c5561dea1f6a4b34d": {
+            "text": "HTML Varlık Kodlayıcı (htmlspecialchars)"
+        },
+        "9bb1720cc990c910fd69b4b3690cfbce": {
+            "text": "htmlspecialchars(str, ENT_QUOTES) kullanarak ve (&) işaretlerini, tırnakları (tek ve çift) ve büyüktür/küçüktür işaretlerini HTML varlıklarına kodlar. Zengin metin düzenleyici veya Markdown gibi bir işaretleme dili kullananlar dışındaki tüm metin (text/textarea) alanlarında kullanılması önerilir."
+        }
+    }
+}

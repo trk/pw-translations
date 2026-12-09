@@ -1,0 +1,98 @@
+{
+    "file": "wire/modules/Process/ProcessProfile/ProcessProfile.module",
+    "textdomain": "wire--modules--process--processprofile--processprofile-module",
+    "translations": {
+        "90b1f6651953fcf8b43ddc0da6760aaf": {
+            "text": "User Profile",
+            "line": 18,
+            "comment": "getModuleInfo title"
+        },
+        "1a59a80bd045dd8cb5a37b841028cc00": {
+            "text": "Enables user to change their password, email address and other settings that you define.",
+            "line": 19,
+            "comment": "getModuleInfo summary"
+        },
+        "2ed85673c671a4f6a96ccccf154dab83": {
+            "text": "User Login Name",
+            "line": 54,
+            "comment": "Label for user login name"
+        },
+        "9fbf3617c6172a75648e9ac0a864bb56": {
+            "text": "Profile:",
+            "line": 78,
+            "comment": "Primary Headline (precedes the username)"
+        },
+        "75ac88c5fefdf1235b5f0484d3c88a2b": {
+            "text": "For security, please enter your current password to save these changes:",
+            "line": 129
+        },
+        "cb6f985e3af3f01a7f7f9e2d3cc6fe77": {
+            "text": "User name may contain lowercase a-z, 0-9, hyphen or underscore.",
+            "line": 141
+        },
+        "f9e0ddbbff17d789d7844835e71e789f": {
+            "text": "Profile not saved",
+            "line": 241
+        },
+        "31ed16771212c1b9c52ea8680a61c5bb": {
+            "text": "Required password was provided but is not correct",
+            "line": 249
+        },
+        "b54db85c5475befbb8e4d05e3985853b": {
+            "text": "Required password was not provided",
+            "line": 252
+        },
+        "d57a97a659253e107095a0ad40576d9f": {
+            "text": "Email address \"%s\" already in use by another user.",
+            "line": 284
+        },
+        "f29de224c874ad891ea1c3627aa468be": {
+            "text": "Profile saved",
+            "line": 324
+        },
+        "c0902bb307af1c623dc07a6070c33261": {
+            "text": "Not allowed",
+            "line": 391
+        },
+        "c41276451b92f986f438a836dd99ed69": {
+            "text": "Sanitized to “%s”, which differs from what you entered",
+            "line": 395
+        },
+        "c012e2a8b9e129403f8b93547086500a": {
+            "text": "Too short",
+            "line": 399
+        },
+        "b2df7887a34999a0fee743420750a9ec": {
+            "text": "Too long",
+            "line": 401
+        },
+        "8d7dadc018de46d934c7f3a9c0ade8b7": {
+            "text": "Already in use",
+            "line": 413
+        },
+        "0be33c8c71eb4cbffd8ff2999d0660db": {
+            "text": "May not start or end with non-alpha, non-digit characters",
+            "line": 422
+        },
+        "642249113906da67a3b9d3d446555c93": {
+            "text": "May not contain adjacent hyphens, underscores or periods",
+            "line": 426
+        },
+        "85337e04345622f27e1230c61efa9fd0": {
+            "text": "What fields can a user edit in their own profile?",
+            "line": 457
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Name",
+            "line": 462
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Label",
+            "line": 463
+        },
+        "a1fa27779242b4902f7ae3bdd5c6d508": {
+            "text": "Type",
+            "line": 464
+        }
+    }
+}

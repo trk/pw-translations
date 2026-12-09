@@ -1,0 +1,21 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/InputfieldDatetime.module",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetime-module",
+    "translations": {
+        "a1af5f0718bfae275ce162362d0e43c5": {
+            "text": "Tarih ve Saat"
+        },
+        "d27357121209bd712604d8af46cd2460": {
+            "text": "Tarih ve isteğe bağlı olarak saat kabul eden girdi alanı"
+        },
+        "a749642e2afeea63aac9d550e51abf64": {
+            "text": "Girdi Türü"
+        },
+        "13f25c1325ea96579dff3ca9b5c408de": {
+            "text": "Varsayılan olarak bugünün tarihi kullanılsın mı?"
+        },
+        "1feebee2f4ca4af215e8b47f37695f99": {
+            "text": "İşaretlendiğinde, herhangi bir değer girilmezse bu alan geçerli tarihi tutar."
+        }
+    }
+}

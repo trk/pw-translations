@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFieldsetOpen/FieldtypeFieldsetTabOpen.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefieldsetopen--fieldtypefieldsettabopen-module",
+    "translations": {
+        "7d46168ae11400e7b496a22b2bfe6c6f": {
+            "text": "Open in modal window?",
+            "line": 80
+        },
+        "fb6e6fc9f3f435218d01763c02dec7c3": {
+            "text": "Check the box to make this tab open in its own modal window. This can improve performance with large forms.",
+            "line": 81
+        },
+        "e9f1e9337e418af0267d9475c5b46940": {
+            "text": "To solve a similar need, you might instead consider the AJAX option, available at: Input (tab) > Visibility > Presentation.",
+            "line": 82
+        }
+    }
+}

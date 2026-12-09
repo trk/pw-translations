@@ -1,0 +1,231 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--config-php",
+    "translations": {
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Devre Dışı"
+        },
+        "b39a035a995fc6597c8eb942210d1527": {
+            "text": "Davranış"
+        },
+        "0c6e8a761530efc7ecfe773a5b5a6f7e": {
+            "text": "Yok - Yorumlar hemen yayınlanır"
+        },
+        "4f214f3246f03a94773427de4f2e7699": {
+            "text": "Tümü - Tüm yorumlar sayfa düzenleme yetkisine sahip bir kullanıcı tarafından onaylanmalıdır"
+        },
+        "d3a76eec189143c6945282d37bd81bb5": {
+            "text": "Yalnızca Yeniler - Yalnızca daha önce onaylanmış yorumu bulunmayan kullanıcıların yorumları onay gerektirir"
+        },
+        "c98106d2a3b2a0a14016f73894f59d10": {
+            "text": "Yorum moderasyonu"
+        },
+        "18800239150e923984ade45f5e961fbd": {
+            "text": "Yeni gönderilen bir yorumun sitenizde ne zaman görüneceğini belirler."
+        },
+        "b7f00c1afdf69f32c12c300c02ac1da7": {
+            "text": "Yorum gönderildikten sonra yönlendirilsin mi?"
+        },
+        "cea2870f162b18b9ab95c8c84da6d05a": {
+            "text": "İşaretlendiğinde, ProcessWire mükerrer gönderimleri önlemek amacıyla yorum gönderildikten sonra bir yönlendirme gerçekleştirir. Önerilir."
+        },
+        "e90234905413e689d67361b8f618b63f": {
+            "text": "Sessiz kayıt?"
+        },
+        "d2c1e7bd67d4253ff76376ed718cf94f": {
+            "text": "İşaretlendiğinde, bir yorum eklendiğinde sayfanın değiştirilme zamanı ve kullanıcısı güncellenmez."
+        },
+        "152cae5f743b4ea655ef70fab6684593": {
+            "text": "Bildirim Türü"
+        },
+        "1df95d9b624496ecb2f4158676c98825": {
+            "text": "Bildirim gönderme"
+        },
+        "eac16a1e6e640d0fd649262cc154287d": {
+            "text": "Bildirimleri belirli bir e-posta adresine gönder"
+        },
+        "56c6193a67167dcdd8befdc1cf3f7958": {
+            "text": "Bildirimleri sayfayı oluşturan kullanıcıya gönder"
+        },
+        "176686fd5ea38cce85007c58bc91861a": {
+            "text": "Bildirimleri belirli bir kullanıcıya gönder"
+        },
+        "a274f4d4670213a9045ce258c6c56b80": {
+            "text": "Bildirimler"
+        },
+        "e3b1a956fff16a2f9b781479bcbea925": {
+            "text": "Yönetici bildirim e-postası"
+        },
+        "f895a3cb718c7d7cacdf08e19c72a19b": {
+            "text": "Yeni bir yorum gönderildiğinde bilgilendirilecek e-posta adresi. Birden fazla e-posta adresini virgül veya boşluk ile ayırın."
+        },
+        "e793b132f67e3437dae254ad00e2cc48": {
+            "text": "Bu e-postayı alan kullanıcılar, doğrudan e-postadaki bağlantılar üzerinden yorumları onaylayabilir veya reddedebilir."
+        },
+        "abf48974ca61ec74f073f2359c29da03": {
+            "text": "E-posta adreslerine ek olarak (veya bunların yerine) aşağıdakilerden birini ya da birkaçını da kullanabilirsiniz:"
+        },
+        "d0ffa91c19a6c97eac905834065a48a4": {
+            "text": "1. Belirli bir kullanıcıya e-posta göndermek için \"karen\" yerine gerçek kullanıcı adını yazarak **user:karen** girin."
+        },
+        "e703c4cbaf0b1030f389f7a3f4c91f34": {
+            "text": "2. E-posta adresini sayfadaki bir alandan çekmek için \"email\" yerine e-posta adresini içeren alanın adını yazarak **field:email** girin."
+        },
+        "0cf8830f9d1aaf42ad9e178f9af4f3d0": {
+            "text": "3. E-posta adresini belirli bir sayfa ID ve alan adından çekmek için \"123\" yerine sayfa ID değerini ve \"email\" yerine e-posta adresini içeren alanın adını yazarak **123:email** girin."
+        },
+        "be4676f05d7147b99e5addd2b27b6889": {
+            "text": "4. E-posta adresini belirli bir sayfa yolu ve alan adından çekmek için \"/path/to/page\" yerine sayfa yolunu ve \"email\" yerine e-posta adresini içeren alanın adını yazarak **/path/to/page:email** girin."
+        },
+        "f6fdd0b4b152fc4fb6fa144eb7718873": {
+            "text": "Bildirim gönderici e-postası"
+        },
+        "a5356041796dfb51e1131f9557cf7225": {
+            "text": "Bildirimlerin göndericisi olarak görünecek isteğe bağlı e-posta adresi. Varsayılan sunucu e-postasını kullanmak için boş bırakın."
+        },
+        "0ad4c8b2b43eb0c8cfa21dd7571401b5": {
+            "text": "Spam durumunda e-posta bildirimi gönderilsin mi?"
+        },
+        "ec8fbd0794fa6fafb9061431f9bffa03": {
+            "text": "İşaretlendiğinde, mesaj spam olarak tespit edilse bile ProcessWire size e-posta bildirimi göndermeye devam eder."
+        },
+        "031de71d8bede5de985c354bbd23cdc6": {
+            "text": "Yorum yapanların e-posta bildirimlerine izin verilsin mi?"
+        },
+        "dc8c7869896eed885ca7b7cc73de8e0a": {
+            "text": "Bu seçenek, yorum gönderen herkesin yeni yorumlar hakkında e-posta bildirimi alabilmesini sağlar."
+        },
+        "0ad051f48ed2ca988a4b60689eb13ad5": {
+            "text": "Kullanıcılar yalnızca kendi yorumlarına gelen yanıtlar için e-posta bildirimi alabilir"
+        },
+        "4795eaf7300ae848d67ca8c64cfa357f": {
+            "text": "Kullanıcılar sayfadaki tüm yeni yorumlar için e-posta bildirimi alabilir"
+        },
+        "13bf9d7a10643fcd246e4c242499f945": {
+            "text": "Bildirimlerde yorum metnine izin verilsin mi?"
+        },
+        "898ded7b2375a02a2642e39971e59cd3": {
+            "text": "İşaretlendiğinde, bildirim e-postalarında yalnızca bağlantı yerine yorum metninin tamamı da yer alır."
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam"
+        },
+        "694c233e3c1cf5b97224bd5fcbebb340": {
+            "text": "Akismet Spam Filtresi Hizmeti kullanılsın mı?"
+        },
+        "13df57b389c6175fd742098a67385895": {
+            "text": "Bu hizmet çoğu istenmeyen yorumu otomatik olarak tespit eder. Kullanmadan önce Modüller > Yorum Filtresi: Akismet altından bir Akismet API anahtarı girdiğinizden lütfen emin olun."
+        },
+        "bf31492fe5d4821b483bc7cb8cfe07a3": {
+            "text": "Spam yorumların silineceği gün sayısı"
+        },
+        "72fe450a750c9f11bf0531e5395e6e75": {
+            "text": "Belirtilen gün sayısının sonunda spam yorumlar otomatik olarak silinir."
+        },
+        "29c2c02a361c9d7028472e5d92cd4a54": {
+            "text": "Çıktı"
+        },
+        "9e6530a34353d7610fd5455767b28df4": {
+            "text": "Yanıt derinliği"
+        },
+        "1f33bbe656fa140ce52347fb0af13a18": {
+            "text": "Geleneksel düz kronolojik yorumlar için 0 belirtin. İç içe (yanıtların yanıtlanan yorumun altında göründüğü) yorumlar için izin verilen en yüksek yanıt derinliğini belirtin (0 ile 4 arası önerilir)."
+        },
+        "9bf3d3d959883d38b84f1990340bff84": {
+            "text": "Yeniden eskiye sıralansın mı?"
+        },
+        "0c9743be855a9e62ab36d4d4eb321932": {
+            "text": "Varsayılan olarak yorumlar kronolojik sırayla (eskiden yeniye) dizilir. Bu davranışı tersine çevirmek için bu kutuyu işaretleyin."
+        },
+        "cba07fe99979c9f01d9c61a39aae3045": {
+            "text": "Yorum formunda web sitesi alanı kullanılsın mı?"
+        },
+        "bb28b3686215b773129c8259cf0e6525": {
+            "text": "İşaretlendiğinde, yorum gönderme formunda bir web sitesi alanı da yer alır."
+        },
+        "b3dc4b8696a26f0852afc3df1785ce24": {
+            "text": "Tarih/saat biçimi (yorum listesi için)"
+        },
+        "d8b14b9294abd99cef7ccd468f92282e": {
+            "text": "Varsayılan yorum listesi çıktısının kullanmasını istediğiniz tarih/saat biçimini girin."
+        },
+        "033acb4cf2bad26f8dc0a9263c3bbe40": {
+            "text": "Bir PHP [date](%s) veya [strftime](%s) biçimi olabilir."
+        },
+        "9b627919cf0a2a80c2feaa17bac8f299": {
+            "text": "Göreli tarih biçimi için \"relative\" değeri de girilebilir."
+        },
+        "9fbc91b8ace5ac4afdc754d6d81d1f28": {
+            "text": "Yorum oylamasına izin verilsin mi?"
+        },
+        "3ffa920a9c00477904f187e62f9d8582": {
+            "text": "Yorum oylaması, ziyaretçilerin yorumlara artı ve/veya eksi oy vermesini sağlar. Oy sayıları her yorumun yanında gösterilir. Saat başına, IP adresi başına ve yorum başına yalnızca bir artı ve/veya eksi oya izin verilir."
+        },
+        "2d020e5cbf014a734c83323e430afce0": {
+            "text": "Oylama kapalı"
+        },
+        "e344d6ca196c888a521047effab607b3": {
+            "text": "Artı oya (beğenmeye) izin ver"
+        },
+        "3404fab8f99ccde53b123699711e6b6c": {
+            "text": "Artı ve eksi oya izin ver"
+        },
+        "40e8db84e220fe9c816eb334d1b42a70": {
+            "text": "Yıldız değerlendirmesi kullanılsın mı?"
+        },
+        "00837cdf48d92331ec9c355847ed9ef5": {
+            "text": "Yıldız değerlendirmeleri, yorum yapan kişinin yorumladığı konuyu 1 ile 5 yıldız arasında bir ölçekle puanlamasını sağlar."
+        },
+        "924daa0b046449bd4fb99af3c97b5f2b": {
+            "text": "Çıktıda kullanılan varsayılan yıldızı değiştirmek için (HTML de kullanılabilir):"
+        },
+        "1f2f44c370f66e4d06d25042e93e39c1": {
+            "text": "Devre Dışı"
+        },
+        "359310b90581d6b9baa3cdccc10607b2": {
+            "text": "Evet (yıldız puanı isteğe bağlı)"
+        },
+        "806e88271605e15a20e9d6d47673f42e": {
+            "text": "Evet (yıldız puanı zorunlu)"
+        },
+        "b70aad8c6cb77fde247be00630d7f5ef": {
+            "text": "G: Her izleyici kitlesine sahip tüm web sitelerinde görüntülenmeye uygundur."
+        },
+        "8e25a98f71c3244890fa8ecf2230fe18": {
+            "text": "PG: Kaba hareketler, kışkırtıcı giyimli kişiler, hafif argo ifadeler veya hafif şiddet içerebilir."
+        },
+        "2900074213d129e33d5d4b6e74076f29": {
+            "text": "R: Ağır küfür, yoğun şiddet, çıplaklık veya ağır uyuşturucu kullanımı gibi unsurlar içerebilir."
+        },
+        "043cab853d189bb505d101c3c7ab3176": {
+            "text": "X: Açık cinsel içerikli görseller veya aşırı rahatsız edici şiddet içerebilir."
+        },
+        "a4949d12f429ca4af2feb4e30c1e84e4": {
+            "text": "Gravatar kullanılsın mı?"
+        },
+        "c5fce56aee82d2bc007cbf213998945b": {
+            "text": "Bu hizmet her yorumla birlikte (e-posta adresine özgü) bir profil görseli sağlar. Etkinleştirmek için izin verilen en yüksek Gravatar derecelendirmesini seçin. Bunlar sinema derecelendirmeleriyle aynıdır; G aile dostu en uygun seviyeyken X değildir."
+        },
+        "e9f6051c655ca4a6773af3f2d8458815": {
+            "text": "Derecelendirme açıklamaları [Gravatar](https://en.gravatar.com/site/implement/images/) tarafından sağlanmıştır."
+        },
+        "b672f52ade975e864ae6b58722c03689": {
+            "text": "Uygulama"
+        },
+        "309ccca9b8ae5408ee15a28c2bd2c9c2": {
+            "text": "Bu bölüm, sitenizin ön yüzünde yorumları göstermeye başlamanıza yardımcı olmak için hazırlanmıştır. Buradaki her şey isteğe bağlıdır."
+        },
+        "c0cf19f012781de14679b0d857fe4cbd": {
+            "text": "Çıktı için önbellek kullanıyorsanız, \"comment_success\" GET değişkeni mevcut olduğunda önbelleği atlayacak şekilde yapılandırın."
+        },
+        "e2ee73419f58949b9fdfb97f23a8a6ac": {
+            "text": "Yorumları yazdırmak için PHP kodu"
+        },
+        "2b961475041b8a085eae4ed1a597f76a": {
+            "text": "Ön yüz yorum çıktısı için CSS"
+        },
+        "4a08db526853d7aa35400a97c968e60d": {
+            "text": "Ön yüz yorum çıktısı için JS"
+        }
+    }
+}

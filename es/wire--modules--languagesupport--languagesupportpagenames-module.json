@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportPageNames.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportpagenames-module",
+    "translations": {
+        "ae739a236065a45c64ad51aacb19498c": {
+            "text": "¿Activo?"
+        },
+        "d5af3f8c985a3592422462cce67bc86c": {
+            "text": "Una página hermana (id=%1$d) ya está utilizando el nombre \"%2$s\" para el idioma: %3$s"
+        },
+        "35b837a5674ea74e192fc0fa8b68f46c": {
+            "text": "Prefijo de número de página para la paginación"
+        },
+        "68d765216e3092d42524f9f6f14ce93c": {
+            "text": "El número de página se añade a esta palabra en las URL paginadas para este idioma. Si se omite, se utilizará \"%s\"."
+        },
+        "5b5fec43bb1313c56d2e944d9567cd96": {
+            "text": "¿La URL de la página de inicio del idioma predeterminado es la misma que la URL raíz?"
+        },
+        "6fbae724946d15c837d8d88af35ed18c": {
+            "text": "Elija **Sí** si desea que la página de inicio de su idioma predeterminado se sirva desde la URL raíz **/** (recomendado). Elija **No** si desea que su URL raíz realice una redirección a **/name/** (donde /name/ es el nombre de su página de inicio en el idioma predeterminado)."
+        },
+        "fccde8e7592dffb93fe985bc462771c0": {
+            "text": "Esta configuración solo afecta al comportamiento de la página de inicio. Si selecciona No, también debe asegurarse de que su página de inicio tenga un nombre definido para el idioma predeterminado."
+        },
+        "ff88cd079dc8d2fb836b8807f5d266a4": {
+            "text": "Sí - La URL raíz sirve la página de inicio del idioma predeterminado (recomendado)"
+        },
+        "f1bd84fbcee1b287fe538f7df1cbd700": {
+            "text": "No - La URL raíz realiza una redirección a: /name/"
+        },
+        "47a71e39bf348953dfdfb22317c3e29c": {
+            "text": "Comportamiento cuando la página no está disponible en el idioma solicitado (pero sí en el idioma predeterminado)"
+        },
+        "fdee766baf806159afbcd542efbe9b3d": {
+            "text": "Esta configuración no se aplica si el usuario puede editar la página, ya que siempre estará disponible para su vista previa."
+        },
+        "34529e0f7f3dd583b0aed3b8a46bff6e": {
+            "text": "Lanzar un error 404 (página no encontrada) - comportamiento predeterminado"
+        },
+        "395c201c2729d5c7c5e9c1c6cbc2889b": {
+            "text": "Permitir que se muestre en el idioma de todos modos (si se accede directamente por URL)"
+        },
+        "ac7c3f2fbc9e8f4fa1d719d6319ee58b": {
+            "text": "Realizar una redirección 301 (permanente) a la página en el idioma predeterminado"
+        },
+        "483bb77bebead8ed45f75192b8ea3d78": {
+            "text": "Realizar una redirección 302 (temporal) a la página en el idioma predeterminado"
+        }
+    }
+}

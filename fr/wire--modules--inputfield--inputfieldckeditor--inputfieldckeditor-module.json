@@ -1,0 +1,276 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldCKEditor/InputfieldCKEditor.module",
+    "textdomain": "wire--modules--inputfield--inputfieldckeditor--inputfieldckeditor-module",
+    "translations": {
+        "b6c2682ed322b5c3625338a5849b9794": {
+            "text": "Éditeur de texte enrichi CKEditor pour zone de texte."
+        },
+        "ddb1f53de8a1598fb3d52552d6246b85": {
+            "text": "fr"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Annuler"
+        },
+        "68835c69c5818fea532f3ad00a91be00": {
+            "text": "fr"
+        },
+        "259738ca35a086ce9d269623e5ab5d37": {
+            "text": "Insérer un lien"
+        },
+        "ff15d4e97d08c2ab0351169af757b0f2": {
+            "text": "Modifier le lien"
+        },
+        "446a6000511ab6fb0711400379a62a04": {
+            "text": "Sélectionner une image"
+        },
+        "03274f27f51f0c39e06e0e6cd07e01a9": {
+            "text": "Modifier l'image"
+        },
+        "c97c12dea7825a2fa7f2b23032c6aeb4": {
+            "text": "Votre texte de légende ici"
+        },
+        "586dfebdb944d7af7c4720be84d7fa50": {
+            "text": "Enregistrement de l'image"
+        },
+        "7038eac66e387c3b3a0834d786a88757": {
+            "text": "Insérer une image"
+        },
+        "0d1fae9f57cbc9a014f1c96baeef3911": {
+            "text": "En sélectionner une autre"
+        },
+        "a2a62a977b1825230f76d3ba2a6bf3df": {
+            "text": "Le mode intégré de CKEditor nécessite le module MarkupHTMLPurifier. Le mode normal est utilisé à la place."
+        },
+        "c0f3672718e5216548a369b4fa6d8baf": {
+            "text": "Les paramètres ont été importés depuis le champ « %s »."
+        },
+        "dd3cb0e0ae693323923326112f52c5c0": {
+            "text": "Vérifiez les paramètres dans l'ensemble de champs « Paramètres CKEditor » de l'onglet « Saisie », puis cliquez sur Enregistrer pour les appliquer."
+        },
+        "562a0d4331a8219587e48d0dca0efba5": {
+            "text": "VOUS DEVEZ ENREGISTRER DE NOUVEAU POUR APPLIQUER CES PARAMÈTRES."
+        },
+        "34cebadb188dcc37e52cd4c7468f94a0": {
+            "text": "Modifications : %s"
+        },
+        "55194ee969e62a0c12386b05cc68c8a8": {
+            "text": "Aucune modification détectée lors de l'importation des paramètres."
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Oui"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Non"
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Exemple :"
+        },
+        "2ae61d29b7247ef3679ced4aa729fb27": {
+            "text": "Paramètres CKEditor"
+        },
+        "8ab1ca6059220b941a20c75c28c3ac55": {
+            "text": "Hériter des paramètres d'un autre champ CKE"
+        },
+        "5d35e5c18c01ae09021c67387e6d525e": {
+            "text": "Lorsqu'un champ est sélectionné, les paramètres CKEditor sont hérités de ce champ plutôt que de ceux configurés ici."
+        },
+        "8a797b000e826cb39b4f8fc54ce59934": {
+            "text": "Après avoir effectué une sélection et enregistré ce champ, tous les paramètres ci-dessous n'apparaîtront plus."
+        },
+        "4d354f5b452ecc54b1e8fa44b7d40b14": {
+            "text": "Importer les paramètres d'un autre champ CKE"
+        },
+        "45e9c209c6f0967b6a41db728068f04a": {
+            "text": "Les paramètres seront importés depuis le champ sélectionné lors de l'enregistrement, remplaçant les paramètres CKEditor actuels ci-dessous."
+        },
+        "29c6f6d4517d673b2003e604b4efb687": {
+            "text": "Barre d'outils CKEditor"
+        },
+        "9022c2878a60d1f4ebc0f9f83a09975f": {
+            "text": "Séparez chaque élément de la barre d'outils par une virgule. Regroupez les éléments en les plaçant sur la même ligne et utilisez un trait d'union « - » là où vous souhaitez afficher un séparateur dans un groupe. Si vous souhaitez plusieurs lignes dans la barre d'outils, séparez chaque ligne par une ligne vide."
+        },
+        "e8ddfb44ace2866e54880497acd251e3": {
+            "text": "Insérez un dièse « # » au début d'une ligne si vous souhaitez qu'elle soit ignorée."
+        },
+        "f05a8abeb447b6720621d879a9197d00": {
+            "text": "Éléments principaux disponibles pour la barre d'outils :"
+        },
+        "ddfa2d60092cf3c924e8e03b1d2749ad": {
+            "text": "Éditeur intégré"
+        },
+        "cece69f97e96edb257b883fcf95e4230": {
+            "text": "Éditeur standard"
+        },
+        "dfabf65177db13369e6f60e33d626a25": {
+            "text": "Mode d'éditeur"
+        },
+        "5876f9779e64d0cac98b54f9885e4f84": {
+            "text": "(hauteur flexible, ajustable par l'utilisateur)"
+        },
+        "ea87bd3358b07649df3149bfffc791c8": {
+            "text": "(hauteur variable, adaptée au contenu)"
+        },
+        "47d8cf2fe51854ad3028ba151ef9f3a1": {
+            "text": "(hauteur fixe, utilise le paramètre de lignes)"
+        },
+        "f4bbbce516de30f80d2025ca9cc9a595": {
+            "text": "Lorsque le mode intégré est activé, l'éditeur n'est chargé que lorsque vous cliquez dans le texte. C'est plus rapide et plus efficace lorsqu'il y a de nombreux champs CKEditor sur la page. Toutefois, il peut ne pas prendre en charge autant de fonctionnalités ou de personnalisations que le mode standard."
+        },
+        "1c4caab2cc11e882c71d23c8365e23f5": {
+            "text": "*Le mode intégré nécessite que le module HTML Purifier soit installé (MarkupHTMLPurifier)."
+        },
+        "5131613c3ef9d562a3e0e095e0f1fba8": {
+            "text": "*Le module HTML Purifier requis est installé."
+        },
+        "86c0b99d54c2b5c2bbcdc74844dbb5cf": {
+            "text": "AVERTISSEMENT : il n'est pas installé actuellement. Vous devriez l'installer avant d'activer le mode intégré."
+        },
+        "fb946d5480a9eb75edd868079b14cfac": {
+            "text": "Le compteur est pris en charge pour les champs CKEditor standard, mais pas pour les champs CKEditor intégrés."
+        },
+        "b71ae00b212e1c450146b7263bb791bb": {
+            "text": "Utiliser ACF ?"
+        },
+        "60f803fa7569e56d3f76d2f622e4130b": {
+            "text": "Si oui, le filtre de contenu avancé CKEditor (ACF) sera actif. Ce filtre supprime automatiquement tout balisage ou attribut non reconnu de votre HTML. Recommandé."
+        },
+        "086f4ea637a29573ed5e10e106040ab5": {
+            "text": "Utiliser HTML Purifier ?"
+        },
+        "cab4c54f1577378e89ca8dc055075ae4": {
+            "text": "Si oui, le contenu envoyé est nettoyé par [HTML Purifier](http://htmlpurifier.org/). C'est indispensable lorsque vous utilisez CKEditor en mode intégré ou pour des utilisateurs non fiables. Recommandé dans tous les cas."
+        },
+        "2eba31ae40d6ac1bd4d48c72f1977364": {
+            "text": "Champs d'images pouvant être utilisés pour les images glissées-déposées ou collées"
+        },
+        "556255b8390dd04b90c0dca2b07da0aa": {
+            "text": "Si aucun champ n'est sélectionné, un champ d'images disponible sera choisi automatiquement lors de l'exécution. Si l'option libellée « Aucun » est sélectionnée, la fonctionnalité sera désactivée."
+        },
+        "ba5c4d2fefb66dfdc969030e8d4726a6": {
+            "text": "Aucun (désactiver le téléversement d'images par glisser-déposer ou collage)"
+        },
+        "27580e5542fe0d14d78016023f38829f": {
+            "text": "Page à utiliser pour le stockage des images/ressources"
+        },
+        "d17026399e4b0283ab382defdc5ac109": {
+            "text": "Par défaut, les images téléversées sont enregistrées avec la page en cours d'édition. Si vous souhaitez plutôt utiliser une page partagée pour ces ressources, sélectionnez-la ici."
+        },
+        "4a4b882ebec0013773373d7983935b1c": {
+            "text": "Interrupteurs d'embellissement du balisage"
+        },
+        "dbb9e7f934e4def553f1d3065635377e": {
+            "text": "Convertir les balises div en balises de paragraphe"
+        },
+        "ed97424627acfa23d899d27908115be3": {
+            "text": "Supprimer les balises de paragraphe vides"
+        },
+        "ed654cac16ad0b016c80b1e0e04a86fa": {
+            "text": "Supprimer les espaces insécables (nbsp)"
+        },
+        "e3e03267810478ccd824a13309388549": {
+            "text": "Il s'agit d'options de nettoyage supplémentaires (au-delà d'ACF et de HTML Purifier) qui se sont révélées utiles dans de nombreuses situations. Elles sont appliquées lors de l'enregistrement de la page. Il est recommandé de toutes les cocher, sauf si vous devez conserver certains de ces éléments dans le balisage."
+        },
+        "187cc7fdfc18d7eee937fb34cd6641dc": {
+            "text": "Balises de format"
+        },
+        "eb58d10bb9587ab21ba79859997ea7f9": {
+            "text": "Liste de balises sélectionnables séparées par des points-virgules, affichées dans la liste déroulante « format »."
+        },
+        "73dd33fa6157ee6008e269d67a2843e3": {
+            "text": "Les balises de format par défaut sont :"
+        },
+        "c6fd363ed202c7dd44b9a3d1b6065adc": {
+            "text": "Contenu autorisé supplémentaire"
+        },
+        "988677b6c211741551df50fd57a5d3f4": {
+            "text": "Règles de contenu autorisé selon l'option [extraAllowedContent](http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent) de CKEditor. S'applique uniquement si la case « Utiliser ACF » ci-dessus est cochée."
+        },
+        "69262424661d8b544ebcba617e5772c6": {
+            "text": "Vous pouvez saisir plusieurs règles en en plaçant une par ligne."
+        },
+        "378f7539f13b958d62e92c063772ee37": {
+            "text": "L'exemple ci-dessus autorise les attributs alt, src, width et height pour les balises img, l'attribut src étant toujours requis."
+        },
+        "86981868980ec998b671432713a7b65b": {
+            "text": "Consultez les [détails](http://docs.ckeditor.com/#!/guide/dev_allowed_content_rules-section-2) dans la documentation de CKEditor."
+        },
+        "60eaab37de096deaa26bb3ff7b706095": {
+            "text": "Les chemins doivent être relatifs à la racine de votre installation ProcessWire (c'est-à-dire que si le site fonctionne depuis un sous-répertoire, excluez cette partie)."
+        },
+        "b67b49a021c8f28a0be44e276cdcb145": {
+            "text": "Cette option vous permet de modifier l'apparence du texte et des autres éléments dans votre éditeur. Cela concerne uniquement leur rendu dans l'interface d'administration et n'a aucune incidence sur la partie publique de votre site."
+        },
+        "7a20fe498ae5ceab6766124b9cb7b2a9": {
+            "text": "Veuillez consulter nos [instructions](%s) sur la façon d'utiliser cette option."
+        },
+        "c329380c093af757e030c47c58fc31ae": {
+            "text": "Fichier CSS personnalisé de l'éditeur (mode standard)"
+        },
+        "1f2a49f98f9868b764037314b9a0a2a0": {
+            "text": "Fichier CSS personnalisé de l'éditeur (mode en ligne)"
+        },
+        "1100db92626b135374ca3ad30025a3d5": {
+            "text": "Jeu de styles JS personnalisé de l'éditeur"
+        },
+        "749b7a2316f526ff2ec75692749211ad": {
+            "text": "Cette option vous permet de définir des styles personnalisés à sélectionner dans votre éditeur. Elle nécessite la présence de l'élément « Styles » dans les paramètres de votre barre d'outils ci-dessus."
+        },
+        "2c3077a1dd5833c9dc6f49fe48e3ab71": {
+            "text": "Le cas échéant, saisissez une paire **propriété: valeur** par ligne ou utilisez une chaîne JSON."
+        },
+        "0d26e4905e21b238948dc724daade146": {
+            "text": "Options de configuration personnalisées"
+        },
+        "0361833f130e526c7475f0bbcda324f3": {
+            "text": "Utilisez ceci lorsque vous souhaitez définir des paramètres de configuration CKEditor autres que ceux disponibles sur cet écran."
+        },
+        "8b6ac858b8ce3c2724d267695c732325": {
+            "text": "La validation JSON des options de configuration personnalisées a échoué."
+        },
+        "d662e23e83bdb75f4e25b3bb7afa2324": {
+            "text": "Si vous le préférez, ces paramètres peuvent également être définis dans l'un de ces fichiers :"
+        },
+        "4cf63a5e6c4eff831c232b0eb238b4ae": {
+            "text": "pour tous les champs CKEditor"
+        },
+        "bb87b90b3b4cf5290402d36011056951": {
+            "text": "uniquement pour ce champ CKEditor"
+        },
+        "bb38096ab39160dc20d44f3ea6b44507": {
+            "text": "Extensions"
+        },
+        "7a6472fdd6090236270ada56951bb4ad": {
+            "text": "Extensions supplémentaires"
+        },
+        "8cd140c060d298234e0079cb77ee8190": {
+            "text": "Les extensions suivantes ont été trouvées. Cochez la case en regard de chaque extension que vous souhaitez charger."
+        },
+        "08b808bc7661d755f526f70fbcc07e44": {
+            "text": "Au moins une extension doit être cochée."
+        },
+        "9252446fff7e6ba650e51955cb0dc1ad": {
+            "text": "Pour ajouter d'autres extensions, placez-les dans **/site/modules/InputfieldCKEditor/plugins/[name]/**, en remplaçant **[name]** par le nom de l'extension."
+        },
+        "0aef2da721f0ab14676f8d6ffb9e7e8c": {
+            "text": "recommandé"
+        },
+        "7ae98f3a4b96e522d75992c305a4ec2b": {
+            "text": "Paramètres de %s"
+        },
+        "ced89926ebd1c95b56710b6a873b1e93": {
+            "text": "La validation JSON des paramètres d'extension pour « %s » a échoué."
+        },
+        "9048e64caaebf67509d533265f44414b": {
+            "text": "Liste d'extensions supplémentaires séparées par des virgules que CKEditor doit charger."
+        },
+        "7540434dd897a8f6f8118c31f2a931ab": {
+            "text": "Exemple : pwlink,pwimage,myplugin,anotherplugin"
+        },
+        "973ed59e27ee4824370eaf8150cbeec9": {
+            "text": "Supprimer des extensions"
+        },
+        "3b9d2511fcd0e4afc3cc8c6c61b42d23": {
+            "text": "Liste d'extensions supprimées séparées par des virgules que CKEditor ne doit pas charger."
+        }
+    }
+}

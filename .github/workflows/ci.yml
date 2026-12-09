@@ -1,0 +1,58 @@
+name: "CI"
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-and-build:
+    name: "Validate & Build (PHP ${{ matrix.php }})"
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ["8.4", "8.5"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: zip
+          coverage: none
+
+      - name: Validate PHP syntax
+        run: |
+          php -l bin/pw-translate
+          find src -name "*.php" -exec php -l {} +
+
+      - name: Validate manifest, base catalog, and language packs
+        run: php bin/pw-translate validate --sync-check
+
+      - name: Print language pack status
+        run: php bin/pw-translate status
+
+      - name: Build downloadable language pack ZIPs
+        run: |
+          php bin/pw-translate build --out=dist
+          (cd dist && sha256sum -c checksums.sha256)
+
+      - name: Upload built language pack artifacts
+        if: matrix.php == '8.4'
+        uses: actions/upload-artifact@v4
+        with:
+          name: language-packs
+          path: |
+            dist/*.zip
+            dist/checksums.sha256
+          retention-days: 14

@@ -1,0 +1,108 @@
+{
+    "file": "wire/modules/Process/ProcessPageAdd/ProcessPageAdd.module",
+    "textdomain": "wire--modules--process--processpageadd--processpageadd-module",
+    "translations": {
+        "c4f4f1adddc771c086745ca04050d415": {
+            "text": "Ajout de page"
+        },
+        "e1622ba9f41f5b695bddc69e3ceaa204": {
+            "text": "Ajouter une nouvelle page"
+        },
+        "a3e80c9c5e2dfb9f58712a83e2006a5e": {
+            "text": "Où souhaitez-vous ajouter le nouveau %s ?"
+        },
+        "100e1438e523c6553ac21fd872262d56": {
+            "text": "Veuillez sélectionner une page parente %s ci-dessous :"
+        },
+        "2298e69a8c95260f81457d8bb74b91ba": {
+            "text": "Il n'existe actuellement aucun modèle avec des relations page parente/sous-page définies pour afficher les raccourcis « Ajouter » ici."
+        },
+        "bf4ac1b27288d052237b266bafed78a5": {
+            "text": "Pour configurer cela, modifiez n'importe quel modèle (Configuration > Modèles) et cliquez sur l'onglet « Famille »."
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "OK"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Ajouter"
+        },
+        "46b60bab6d1b7ba1219e3e973f798bb8": {
+            "text": "Le modèle de la page parente indique qu'aucune sous-page ne peut être ajoutée ici"
+        },
+        "4adda0ba499618f088c016218590568a": {
+            "text": "Le modèle « %1$s » n'autorise pas les pages parentes de type « %2$s »"
+        },
+        "8ac79db907beb1536bae6c8bebcd2d8f": {
+            "text": "La page parente de type « %1$s » n'autorise pas les sous-pages de type « %2$s »"
+        },
+        "66734a327a9407446a6c13da6d7e88ad": {
+            "text": "Vous n'avez pas l'autorisation d'ajouter des pages à la page parente %s"
+        },
+        "950464785f49f016bb3488b4bead5c7e": {
+            "text": "La page parente spécifiée n'est pas autorisée (%s)"
+        },
+        "5ffb937a7aaced6b2c652cd8b8650135": {
+            "text": "Le nom saisi est déjà utilisé. Si vous ne le modifiez pas, il sera rendu unique automatiquement après l'enregistrement."
+        },
+        "d337f7f6b3b52602b84f206e80fc6a85": {
+            "text": "Aucun modèle n'est autorisé pour ajouter de nouvelles pages ici."
+        },
+        "76effbf5625101a8e29d5720e986ee6a": {
+            "text": "Le modèle « %s » n'est pas autorisé ici."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Modèle"
+        },
+        "30269022e9d8f51beaabb52e5d0de2b7": {
+            "text": "Page parente"
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Enregistrer"
+        },
+        "7d4be9f67818bd22d064880270a3e4af": {
+            "text": "Enregistrer + Publier"
+        },
+        "591d3e7786bdfa26890da22a5565f1f5": {
+            "text": "Enregistrer + Publier + Ajouter une autre"
+        },
+        "41553b358b6daba19bf079d5ad3eefb1": {
+            "text": "Page temporaire inutilisée"
+        },
+        "9c99ecab6aa8967c077e01a0b3f51668": {
+            "text": "Page %1$s créée avec le modèle : %2$s"
+        },
+        "bd71df4fde063d60b0fe33d87f52f7ff": {
+            "text": "Attention, le nom « %1$s » que vous avez choisi était déjà utilisé et a été modifié en « %2$s »."
+        },
+        "abc32b2bc5cd1b61b5d3738f09405c0d": {
+            "text": "Champ obligatoire manquant : nom"
+        },
+        "9d9c4e8d05601024166b9a3b0cb46ad6": {
+            "text": "La sélection d'un modèle est obligatoire"
+        },
+        "a713b3cf3828f00d541e6ae14b294a8f": {
+            "text": "Les pages que vous sélectionnez ci-dessus représentent des favoris vers les pages parentes auxquelles vous souhaitez ajouter des sous-pages. Notez que si un utilisateur n'a pas l'autorisation d'ajouter une page à une page parente donnée (en raison du contrôle d'accès ou des paramètres de famille du modèle), le favori n'apparaîtra pas."
+        },
+        "e0f8c45404ac3252900cc035530cd905": {
+            "text": "Ordre de tri des raccourcis de modèles"
+        },
+        "94eef4670f102676a952d0989f852649": {
+            "text": "Pour modifier l'ordre des raccourcis de modèles de page « Ajouter », faites glisser et déposez les options dans l'ordre souhaité."
+        },
+        "557335482992652fdefe6cc17332688f": {
+            "text": "Pour ajouter ou supprimer des modèles de ces raccourcis, consultez l'onglet Famille de l'éditeur de modèles."
+        },
+        "bb8bbda58833ce19eef6193e1918e8cf": {
+            "text": "Désactiver la publication automatique"
+        },
+        "b2a25c3747d55c5c17c8fdd9df6b4fb5": {
+            "text": "Par défaut, les pages ne contenant que des champs globaux (le plus souvent « title ») sont publiées automatiquement lors de leur ajout."
+        },
+        "586ac396098f671914f6d39ca427dfe8": {
+            "text": "Cela évite l'état non publié, ce qui peut représenter un gain de temps appréciable dans certains cas."
+        },
+        "fdea6cb8047656097fa26264565210a0": {
+            "text": "Vous pouvez éventuellement annuler ce comportement en cochant la case ci-dessous."
+        }
+    }
+}

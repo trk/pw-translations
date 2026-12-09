@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeInteger/FieldtypeInteger.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeinteger--fieldtypeinteger-module",
+    "translations": {
+        "91c09f074736481876ccf2f97e04ed07": {
+            "text": "Boş değer ile 0 eşdeğer mi?"
+        },
+        "e128ed87f9f0d6401b081dd75b2dad03": {
+            "text": "Bu ayar, veritabanı bulma işlemleri sırasında ProcessWire'ın sayfaları nasıl eşleştirdiğini etkiler."
+        },
+        "07be370e5cef3ea5961cdf07cb34f390": {
+            "text": "0 ile boş değer eşdeğerse (Evet seçeneği), **field=0** veya **field=\"\"** araması aynı sonuçları üretir."
+        },
+        "b4e4ee05aeb0d5812f77886c29c4bb53": {
+            "text": "Eşdeğer değillerse (Hayır seçeneği), **field=0** araması yalnızca 0 değerini içeren alanlarla, **field=\"\"** araması ise yalnızca değeri olmayan alanlarla eşleşir."
+        },
+        "47ae95efefc63fa28854884d8c871228": {
+            "text": "Başka bir örnek olarak, Evet seçeneğinde **field<1** hem 0 değerini hem de boş alanları eşleştirirken, Hayır seçeneğinde yalnızca 0 değerini eşleştirir."
+        },
+        "50c5d87b02ad1694c7b4603240402ef9": {
+            "text": "Evet - Boş değer ile 0 eşdeğerdir"
+        },
+        "dce91550511a9cfef6fe1bc4d2e93b1b": {
+            "text": "Hayır - Boş değer ile 0 farklı anlamlara sahiptir"
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Varsayılan değer"
+        },
+        "382ee7815f7200f67e7a5735816c78d2": {
+            "text": "Bu değer, değer girilmemiş sayfalarda bu alan için varsayılan olarak atanır."
+        }
+    }
+}

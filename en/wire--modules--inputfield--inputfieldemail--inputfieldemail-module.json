@@ -1,0 +1,110 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldEmail/InputfieldEmail.module",
+    "textdomain": "wire--modules--inputfield--inputfieldemail--inputfieldemail-module",
+    "translations": {
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "Email",
+            "line": 21,
+            "comment": "Module Title"
+        },
+        "3918809b01dd88b1c1c892aec102512b": {
+            "text": "E-Mail address in valid format",
+            "line": 23,
+            "comment": "Module Summary"
+        },
+        "70d9be9b139893aa6c69b5e77e614311": {
+            "text": "Confirm",
+            "line": 38
+        },
+        "082e55a73f10496681c84231dc1c88f7": {
+            "text": "E-Mail",
+            "line": 52,
+            "comment": "label headline when no default specified"
+        },
+        "16f09bacbf690906417db0a60cda359c": {
+            "text": "Please enter a valid e-mail address",
+            "line": 102,
+            "comment": "Error message when email address is invalid",
+            "lines": [
+                102,
+                170
+            ]
+        },
+        "729be41e3a896b691a703fda562f4c98": {
+            "text": "The emails you entered did not match, please enter again",
+            "line": 137
+        },
+        "14d866744fd30744389cd711c4a8d4c7": {
+            "text": "Email “%s” is already in use, please use a different one",
+            "line": 145
+        },
+        "0b3011446bcaaad42a9a544dbb09a3ed": {
+            "text": "Email with extended characters in the local-part of local-part@domain.com is not enabled",
+            "line": 163
+        },
+        "2e24bd715edd4dbbff781d4aa0355e99": {
+            "text": "Internationalized domain name (IDN) emails are not enabled, please use a non-IDN email",
+            "line": 165
+        },
+        "f462a55cf22cc9382696a17a198c2aae": {
+            "text": "Email exceeded max allowed length of %d characters",
+            "line": 176
+        },
+        "afce6fcb2d736e43b0bf509e385d477a": {
+            "text": "Confirm email address?",
+            "line": 219
+        },
+        "f98e5e5fd93bc01f60e2a0a30c90618a": {
+            "text": "When checked, two email inputs will appear and the user will have to enter their email address twice to confirm it. This helps reduce the possibility of typos.",
+            "line": 220
+        },
+        "dbc0ea7ae14b0b77eca995f4ba7aa9e8": {
+            "text": "Allow internationalized domain name (IDN) emails?",
+            "line": 231
+        },
+        "35faac2c070c8d9722bc01c2c60509e3": {
+            "text": "Please note that not all email systems support sending/receiving emails that contain IDNs and/or UTF-8 characters.",
+            "line": 233
+        },
+        "7dd390401b61e8e6e4a7559e5fa9a4cb": {
+            "text": "Choose ASCII standard emails for broadest compatibility.",
+            "line": 234
+        },
+        "d906bf971f8572d11f7b4d040b3fbf2d": {
+            "text": "Use ASCII standard if the email address is used for any kind of authentication or login.",
+            "line": 236
+        },
+        "b038597ded41c029ae3476c546aad739": {
+            "text": "We also recommend ASCII standard emails if you will be sending messages to the email address.",
+            "line": 237
+        },
+        "4f514521d7af0462558b76d5d3417c98": {
+            "text": "Use ASCII standard emails",
+            "line": 239
+        },
+        "53de25d6c86c7b2cbb480abafaeba140": {
+            "text": "bob@domain.com",
+            "line": 240
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(recommended)",
+            "line": 241
+        },
+        "949a6edbe4db961f93c5a31476e8b8b3": {
+            "text": "Allow IDN host/domain",
+            "line": 244
+        },
+        "9375e41f23d4749e59b3e9dffd4018d4": {
+            "text": "bob@dømain.com",
+            "line": 245
+        },
+        "ec06902273583078f0de63360295d321": {
+            "text": "Allow UTF-8 local-part and IDN host/domain",
+            "line": 248
+        },
+        "6273f560e9ae747701c150abeff0e331": {
+            "text": "bøb@dømain.com",
+            "line": 249
+        }
+    }
+}

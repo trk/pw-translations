@@ -1,0 +1,705 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessField.module",
+    "textdomain": "wire--modules--process--processfield--processfield-module",
+    "translations": {
+        "a4ca5edd20d0b5d502ebece575681f58": {
+            "text": "Champs"
+        },
+        "4b2bcb0478b24201a7d60fed561d1b42": {
+            "text": "Modifier les champs individuels contenant les données des pages"
+        },
+        "de6cabd848e9a9b758f636776675696d": {
+            "text": "L'accès super-administrateur est requis pour administrer les champs."
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Enregistrer"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Supprimer"
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Importer"
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Exporter"
+        },
+        "a60852f204ed8028c1c58808b746d115": {
+            "text": "OK"
+        },
+        "0b6c421579ca54de1ee2d79df5df6f05": {
+            "text": "Nom"
+        },
+        "83cfa166d441c1b47108e5d6b3f21cbe": {
+            "text": "Libellé"
+        },
+        "516a15631804c8878a63ecc155a067fa": {
+            "text": "Type"
+        },
+        "c101058e7ea21bbbf2a5ac893088e90b": {
+            "text": "Étiquette"
+        },
+        "189f63f277cd73395561651753563065": {
+            "text": "Étiquettes"
+        },
+        "c145e5825899a7a53cf8a14b64e53639": {
+            "text": "Gérer les étiquettes"
+        },
+        "b342aa8cb5e92300b8b0bda3eaf8076d": {
+            "text": "Modèles"
+        },
+        "1cdcfe223f7fb1cc15748a347bf161b2": {
+            "text": "Oui"
+        },
+        "b26a4731ede28b0686cf017804aa3574": {
+            "text": "Non"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Tout afficher"
+        },
+        "f3f43e30c8c7d78c6ac0173515e57a00": {
+            "text": "Filtres"
+        },
+        "f62aef3d1bcf85a63cf9af0e03a46c0f": {
+            "text": "Filtrer par modèle"
+        },
+        "410267bd4e3c99784bab90c5e64b5209": {
+            "text": "Lorsque cette option est sélectionnée, seuls les champs d'un modèle spécifique sont affichés. Les champs intégrés sont également affichés lors du filtrage par modèle. Un astérisque (*) indique les modèles système."
+        },
+        "363746a770985e537565b276b37c438e": {
+            "text": "Affichage des champs du modèle : %s"
+        },
+        "a81c2112e97c64099ff86d5b97cb13c6": {
+            "text": "Champs par modèle"
+        },
+        "8870ba7044d8bb0fd95686ec955f9109": {
+            "text": "Filtrer par type"
+        },
+        "db2b4f5915e2053955edfec38776a17f": {
+            "text": "Lorsque cette option est sélectionnée, seuls les champs du type choisi sont affichés. Les champs intégrés sont également affichés lors du filtrage par type de champ."
+        },
+        "cca90d2e0854b62dc0c77ad0e1679be4": {
+            "text": "Affichage des champs de type : %s"
+        },
+        "a922cb7ffa163fa26dfe9e44aaa24d32": {
+            "text": "Afficher les champs système ?"
+        },
+        "2a7b956033d031e555889f8ddd52754f": {
+            "text": "Lorsque cette case est cochée, les champs intégrés sont également affichés. Cela inclut les champs système et les champs permanents. Les champs système sont requis par le système ; ils ne peuvent pas être supprimés ni renommés. Les champs permanents ne peuvent pas être retirés d'un modèle. Ces champs sont utilisés en interne par ProcessWire."
+        },
+        "7db27839ce9f9208f2b52bb9a48220a9": {
+            "text": "Affichage de tous les champs, y compris les champs système et permanents intégrés."
+        },
+        "4cca2a863deef0fc4de9115b9164537b": {
+            "text": "Sans étiquette"
+        },
+        "6855bfdf44496210543dabeb8f88a1c0": {
+            "text": "Système"
+        },
+        "1bd8f22fdbf8e9e0ca28f3f1e276b085": {
+            "text": "Étiquette : %s"
+        },
+        "d665a1b10e02b9de8f4115d5b7078976": {
+            "text": "Ajouter un champ"
+        },
+        "57020ebc4e816481c2fd141b4bcca835": {
+            "text": "Le champ « %s » ne peut pas être supprimé car il est actuellement utilisé"
+        },
+        "497db2bfe73864055c60f55095d94707": {
+            "text": "%d champ(s) supprimé(s) : %s"
+        },
+        "b9c496c6140fa0fd4855d0c51b75c41f": {
+            "text": "Aucun champ n'a été supprimé."
+        },
+        "ce47594d53bbd0db00c2aed9a9e60694": {
+            "text": "Cochez un ou plusieurs champs pour les supprimer."
+        },
+        "f9757067733747aed406043e5915f1d7": {
+            "text": "Nom de l'étiquette"
+        },
+        "5da3b0e9c19f86443f6ad42f6d0d1456": {
+            "text": "Sélectionnez tous les champs devant recevoir cette étiquette"
+        },
+        "2eea24744a636478929cd8cbbe444ded": {
+            "text": "Afficher replié dans la liste des champs ?"
+        },
+        "cd83a77df71e48e6273b925549e0af71": {
+            "text": "Pour supprimer cette étiquette, retirez-en tous les champs."
+        },
+        "ed4def612e69863794dc9c98db08b464": {
+            "text": "Étiquette « %1$s » ajoutée au champ : %2$s"
+        },
+        "ab7c81ccbce2415afa58b092a3c58162": {
+            "text": "Étiquette « %1$s » retirée du champ : %2$s"
+        },
+        "d80b6b9388a3f3767f80be5c2ab78976": {
+            "text": "Les étiquettes vous permettent de créer des groupes de champs pour l'affichage en liste ou la recherche."
+        },
+        "718bd4be79fcb0bac1a4ff2e4528d45d": {
+            "text": "Avertissement : l'étiquette « %s » porte le même nom qu'un champ."
+        },
+        "9fc8691fab39cc1433cd39430edb0501": {
+            "text": "Ajouter une nouvelle étiquette"
+        },
+        "0056888ec574ec487da813f9c577b27c": {
+            "text": "Vous pouvez utiliser des lettres, des chiffres ou des tirets bas."
+        },
+        "288fc0452049b753c8a75464d299ffe3": {
+            "text": "Aucun champ ne correspond à votre filtre"
+        },
+        "678cad4866392ed0961cbce7d6ff550d": {
+            "text": "chargement automatique"
+        },
+        "f1cb39a9250fe6002851375559d8bd85": {
+            "text": "global"
+        },
+        "f44c0dcd3537024ab1be348dffe383de": {
+            "text": "système"
+        },
+        "46c5d71a7ab758f0ce5b9124cd8c53a4": {
+            "text": "permanent"
+        },
+        "b1100a1a039c319674c740cdc6382e92": {
+            "text": "obligatoire"
+        },
+        "06dacbad9c7587cdace10537b20b43ca": {
+            "text": "afficher si..."
+        },
+        "e2159a4c36a7a7881992637d1da6e379": {
+            "text": "accès"
+        },
+        "0151b4b3cfa88e85b9387dc9490961cf": {
+            "text": "unique"
+        },
+        "ab17e61adc90fe446ec49fe7cd795864": {
+            "text": "surcharges/contextes"
+        },
+        "2e97680673e9f48756601bd5672b0d45": {
+            "text": "%d modèle"
+        },
+        "f78cb52b393842a378dcbee7bd241ffe": {
+            "text": "%d modèles"
+        },
+        "133027c82744d7b44344c6d2fdd3cd2e": {
+            "text": "(non utilisé)"
+        },
+        "dcd217d86ebc19480f6602a1835f440d": {
+            "text": "Modifier le champ : %s"
+        },
+        "f98b1dd6f292ac2dfa3f8b0f9a8df9b0": {
+            "text": "Ajouter un nouveau champ"
+        },
+        "4b170345be16c4cee0984c08ab54614d": {
+            "text": "lorsqu'il est utilisé avec : %s"
+        },
+        "aa4c25b56e75fc2bb56256932d820a04": {
+            "text": "lorsqu'il est utilisé avec le modèle « %1$s » dans le contexte « %2$s »"
+        },
+        "113304cf8780906880d1e29935deab16": {
+            "text": "lorsqu'il est utilisé avec le modèle : %s"
+        },
+        "94f0fa1e6b7f766dc6432b4d8fd960ae": {
+            "text": "La vérification du champ a signalé :"
+        },
+        "64348e0f887e58c6002080b6153add90": {
+            "text": "%d lignes orphelines trouvées dans la table"
+        },
+        "4fd5d5323fc3d2535f351e46ba740d3c": {
+            "text": "...et ainsi de suite..."
+        },
+        "f46277b28f420e695210233a9f1401fc": {
+            "text": "Veuillez exécuter « Actions > Vérifier les données du champ » sur le champ %s"
+        },
+        "bd5aef6293f875aa908466a69c08a14a": {
+            "text": "Aucun problème détecté pour le champ %s"
+        },
+        "cb4e4304ce3fbf227cdae7fecc193fbf": {
+            "text": "Alerte"
+        },
+        "8334c41e37dbbfb061177998028c6d0d": {
+            "text": "Propriétés inconnues"
+        },
+        "50092a77c044bc5d91bb703429c29157": {
+            "text": "Les propriétés suivantes ont été détectées sur ce champ sans aucun accès lors de la configuration. Cela peut parfois indiquer qu'elles ne sont plus utilisées. Cochez la case en regard de chaque propriété que vous souhaitez supprimer. En cas de doute, vous pouvez les laisser sans risque."
+        },
+        "b2ab31c6f8fbc066d4840baa6c081821": {
+            "text": "Des propriétés potentiellement inconnues ont été détectées dans ce champ. Veuillez consulter l'onglet « Alerte »."
+        },
+        "292694f229d9162dd0a6510ff0745d4f": {
+            "text": "Supprimer %d lignes de table orphelines ?"
+        },
+        "d94836b689b2cd95f920084c5f27e770": {
+            "text": "Des lignes de données ont été trouvées dans la table de ce champ sans correspondance avec aucune page, ou correspondant à des pages qui ne possèdent pas ce champ."
+        },
+        "cca387b459a5b38bdc63657a1c52c82b": {
+            "text": "Surcharger par modèle"
+        },
+        "1f2b73286f18ea71c594652199e86dff": {
+            "text": "Annuler"
+        },
+        "0ca08f8f4a8a19f7f1ae87c119494327": {
+            "text": "Surcharges"
+        },
+        "b98e1358fd47b54afceecd12ace8e18c": {
+            "text": "Les paramètres suivants sont surchargés pour ce champ par le ou les modèles indiqués. Cochez la case à droite d'une ligne pour supprimer la surcharge du paramètre (et rétablir la valeur d'origine)."
+        },
+        "be777931cbea33cf8f3a5f5cd994ea93": {
+            "text": "Surcharges de paramètres pour l'espace de noms de champ : %s"
+        },
+        "4eea024c6b0c3cd104fe2b37edf668f9": {
+            "text": "Surcharges de paramètres pour le modèle : %s"
+        },
+        "7d10eb77b41ac086ecfca9a7d417b1c6": {
+            "text": "Surcharges de paramètres par modèle"
+        },
+        "62d09c342e50351059153e99a2fdbb47": {
+            "text": "Pour modifier un paramètre surchargé ou surcharger d'autres paramètres, modifiez un modèle et cliquez sur le nom du champ dans la liste des champs."
+        },
+        "f08b82b9bcde7ff240df5ed0057e7b08": {
+            "text": "Pour ajuster les paramètres pouvant être surchargés, consultez le champ ci-dessous."
+        },
+        "760b4bbc37693597edf00f9eeda38cd0": {
+            "text": "Aucun paramètre n'est actuellement surchargé par un modèle."
+        },
+        "47ee982b17f699a3dffff43c76df78ec": {
+            "text": "Modèle"
+        },
+        "a360c947f7ea8bd51220987c073edf15": {
+            "text": "Paramètre"
+        },
+        "e036648db74b48abc2b6af1d56d4596c": {
+            "text": "Modifications"
+        },
+        "ecd6ac32b4369912ca3321c1dd169dc9": {
+            "text": "Paramètres autorisés à être surchargés par modèle"
+        },
+        "7710897a6218283716118180cd494f1e": {
+            "text": "Les paramètres cochés apparaîtront comme options de configuration lors de la modification de ce champ dans le contexte d'un modèle particulier."
+        },
+        "089ff074f0a08e950aae098cce20eff4": {
+            "text": "**AVERTISSEMENT :** l’activation de paramètres allant au-delà de ceux spécifiés par le module de type de champ ou de champ de saisie peut ne pas toujours fonctionner ou provoquer des problèmes."
+        },
+        "8b55debf249cfc13cc6dc6791ee5d69f": {
+            "text": "Par conséquent, nous vous recommandons de tester d’abord toute modification de ces paramètres dans un environnement hors production (développement)."
+        },
+        "a28cb5dda04811b1ee1749f8b7a5b51d": {
+            "text": "Remarque :"
+        },
+        "cb69676cc6783d1f5bf44dc1680f6e2a": {
+            "text": "Les paramètres en **gras** sont ceux que le module de type de champ ou de champ de saisie a désignés comme toujours autorisés à être remplacés."
+        },
+        "efd28a1fcd7d855ff111e2f110ae0b20": {
+            "text": "Les autres paramètres peuvent fonctionner ou non pour les remplacements contextuels."
+        },
+        "da23f7900566628f7658f3a693d6bfda": {
+            "text": "Vous devez décocher tout paramètre qui ne fonctionne pas ou qui provoque des problèmes."
+        },
+        "2babe53026309ed1bc4d26626dbaf9b3": {
+            "text": "Détails :"
+        },
+        "c4e024e71ba191d41926d9fcfa7cde3a": {
+            "text": "Saisie :"
+        },
+        "4759b9b64d72e5a1a226e72b31ff919e": {
+            "text": "Édition en front-end"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Installer"
+        },
+        "b35a1460619c7aebb19fddf043d4953d": {
+            "text": "Veuillez installer le module d’éditeur de page en front-end pour activer l’édition des champs en front-end. Après l’installation, rechargez la page et revenez ici pour accéder à plus d’options."
+        },
+        "c64f8a38fc13441f6cc860a4cbae887a": {
+            "text": "Supprimer le champ"
+        },
+        "8bcb61f8472471a1619f7bd55e2c9ad2": {
+            "text": "Ce champ n’est pas utilisé et peut être supprimé sans risque."
+        },
+        "1fa78a97c113bed4e867ec21d9ca918f": {
+            "text": "Ce champ ne peut pas être supprimé car il est utilisé par un ou plusieurs modèles."
+        },
+        "a90b5efafea041e94da7fffd2bd530a3": {
+            "text": "Général"
+        },
+        "9ea1f3769ad9c72e3ebf7de539b53aa1": {
+            "text": "Description"
+        },
+        "405231013da488699f3761636027e651": {
+            "text": "La description s’affiche ici et ressemble à ceci."
+        },
+        "d421f74dd8c605a337e57a6224f23478": {
+            "text": "Informations complémentaires décrivant ce champ et/ou instructions sur la manière de saisir le contenu."
+        },
+        "a6f1b7f6b210b19d1d4ff7722c8fd790": {
+            "text": "Notes"
+        },
+        "64a747bce9561ce24781600d47b1cd66": {
+            "text": "Notes d’utilisation ou informations complémentaires affichées sous le champ de saisie."
+        },
+        "d3528910cb9ca888a0c859b37fe3cb28": {
+            "text": "Les notes s’affichent ici et ressemblent à ceci."
+        },
+        "db1620090ae1c6d74219a84f00a71360": {
+            "text": "Libellé de l’onglet"
+        },
+        "4cadbe25399aaee62e9d2f735703a5ec": {
+            "text": "Si le champ est affiché dans son propre onglet, vous pouvez indiquer un autre libellé d’onglet s’il diffère du libellé du champ."
+        },
+        "9578890ecca660be2de225f2a4339c8d": {
+            "text": "Le libellé de l’onglet doit idéalement être très court, par exemple un seul mot."
+        },
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Icône"
+        },
+        "263155881b5cd9ecb7fb0698bfe6aa20": {
+            "text": "Si vous souhaitez associer une icône au champ, sélectionnez-en une ci-dessous. Utilisez le champ de recherche pour trouver des icônes par nom, ou [parcourez la galerie d’icônes](https://fontawesome.com/v6/search?ic=free-collection)."
+        },
+        "c64518704ce0c0d5501a45763f464276": {
+            "text": "Utilisation"
+        },
+        "5b3a50aadfa94048d38820473b25ec57": {
+            "text": "Ensemble de champs"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Texte"
+        },
+        "b2ee912b91d69b435159c7c3f6df7f5f": {
+            "text": "Nombre"
+        },
+        "f9ce9fb40f59e6e3f902d37ce9a6d869": {
+            "text": "Autres types natifs"
+        },
+        "27b392b00c460ef1af0f0607105eb198": {
+            "text": "Autres types non natifs"
+        },
+        "4c70e4df2e78286835669f9b70900ba5": {
+            "text": "Pas encore installé"
+        },
+        "158b56553ee2e91623b2568e46a4fb82": {
+            "text": "Cloner un champ existant"
+        },
+        "a698a809093ad1c25ea277ff03ae5fc7": {
+            "text": "Actions"
+        },
+        "c32404a847502e9920d7582aa7fcd811": {
+            "text": "Ajouter ou retirer le champ des modèles"
+        },
+        "bd4e327785b1573fd5108da2d97210b5": {
+            "text": "Ce champ est utilisé dans les modèles cochés ci-dessous."
+        },
+        "1abe66d94bd2d1029f681142e99454a3": {
+            "text": "Ce champ n’est actuellement utilisé dans aucun modèle."
+        },
+        "50a4257e8c785ebeb46a186bb2c3e08e": {
+            "text": "Vous pouvez rapidement ajouter ou retirer ce champ des modèles en cochant ou décochant les cases correspondantes, puis en cliquant sur Enregistrer."
+        },
+        "8e4fd886f63504810bb594b41a48d32b": {
+            "text": "Il vous sera demandé de confirmer les ajouts et les retraits à l’écran suivant après l’enregistrement."
+        },
+        "995ed8becc596409849c6a652fbf5cd4": {
+            "text": "Pages renseignées"
+        },
+        "ceb446e97d336c84d1f870ce7840e4ba": {
+            "text": "Lignes de données"
+        },
+        "5920c0593225b73a0d667fe26c95d0f7": {
+            "text": "%d modèles système ne sont pas affichés car le mode avancé est désactivé."
+        },
+        "278c491bdd8a53618c149c4ac790da34": {
+            "text": "Modèle"
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Libellé"
+        },
+        "4dd35391663d2adc8123a95b3d725399": {
+            "text": "Consultez l’onglet Actions pour l’ajouter ou le retirer des modèles."
+        },
+        "f0165e158f427105fe57cb91d5fa53df": {
+            "text": "Ce champ n’est actuellement pas utilisé."
+        },
+        "983f66857047c1e6fc8878e54c5c9939": {
+            "text": "Dupliquer/cloner ce champ ?"
+        },
+        "4debafe5cde021385dce21b063054b59": {
+            "text": "Pour cloner ce champ, saisissez le nom du nouveau champ que vous souhaitez créer."
+        },
+        "ff0d9fae2d1ae47cb2e3c16ce883ed4e": {
+            "text": "Notez que vous modifierez votre copie clonée après l’envoi de ce formulaire."
+        },
+        "011e30aea1ad8c8e81405e295f032cc8": {
+            "text": "Vérifier les données du champ"
+        },
+        "494bfa7cbe1a6aaf0e24e92c54664859": {
+            "text": "Vérifiez le champ pour détecter des données inutilisées ou d’autres optimisations possibles. Si des problèmes sont détectés, vous pourrez les corriger depuis l’onglet Alerte après l’enregistrement."
+        },
+        "799ef6a367b3b36deb5be25ef8e7c91a": {
+            "text": "Accès"
+        },
+        "65bd83537129be15c8027ec94bec5bd3": {
+            "text": "Contrôle d’accès"
+        },
+        "430b7f8bb1e788c4a26b87cdb0e4e902": {
+            "text": "Il s’agit d’un champ système. L’activation du contrôle d’accès pour les champs système n’est pas recommandée sur les sites en production. Pour activer cette option, ajoutez %s à votre fichier %s et revenez sur cet onglet."
+        },
+        "94109d0b682a5ee9086924792ab5d349": {
+            "text": "Souhaitez-vous gérer le contrôle d’accès pour ce champ ?"
+        },
+        "8c234d4afc42f71cef48c0093be30aa5": {
+            "text": "Lorsque cette option est activée, vous pouvez limiter l’accès en lecture et en modification à ce champ par rôle d’utilisateur."
+        },
+        "545e847ceb606c0b8140374590f0bdc2": {
+            "text": "Il s’agit d’un champ système ; l’activation du contrôle d’accès N’EST PAS recommandée."
+        },
+        "146cec6f36689ef0531abb613c24f68d": {
+            "text": "Quels rôles peuvent consulter et/ou modifier ce champ ?"
+        },
+        "f66ca574111495a45f458a04c77f3c03": {
+            "text": "Les utilisateurs doivent également disposer d’un accès en lecture ou en modification sur la page où se trouve le champ pour que ces autorisations s’appliquent."
+        },
+        "d39bf1bfbc9aef37bb8d6b935d73e53d": {
+            "text": "Lorsqu’aucune case n’est cochée, seul le super-administrateur peut consulter ou modifier le contenu du champ."
+        },
+        "afd2f2d22bac5fd1faf1abf753685366": {
+            "text": "Rôle"
+        },
+        "904c279e535c872896eab899b55e9c46": {
+            "text": "Voir"
+        },
+        "32bcbddae2df658b6d193932ab97720e": {
+            "text": "Modifier"
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(tout le monde)"
+        },
+        "f41f3f2472b654b9853580182a36144a": {
+            "text": "Options d’accès"
+        },
+        "2a154a6134b85f7f936aac0194df1bc0": {
+            "text": "Afficher le champ dans l’éditeur de page s’il est consultable mais non modifiable (l’utilisateur peut le voir mais pas le modifier)"
+        },
+        "8a643d587e2bf89aa615d22c5e9efa6a": {
+            "text": "Rendre la valeur du champ accessible depuis l’API même s’il n’est pas consultable (voir ci-dessous)*"
+        },
+        "517e6c314a1ee61caa35000768dca057": {
+            "text": "Lorsqu’un champ n’est pas consultable (en front-end avec le formatage de sortie activé), la valeur $page->%s sera une version vide du type attendu, ce qui empêche son affichage."
+        },
+        "5dab87f5242c802765e397e82db0840b": {
+            "text": "Cochez la case ci-dessus pour contourner ce comportement et rendre la valeur toujours accessible via l’API. Il vous appartiendra alors d’effectuer les vérifications d’accès."
+        },
+        "d96a1b8071d5f5f8eb8bc96839d85407": {
+            "text": "Vous pouvez vérifier l'accès en lecture depuis l'API pour ce champ comme ceci :"
+        },
+        "3be3efa6643b5a3f2af79ace0a5145c4": {
+            "text": "Avancé"
+        },
+        "3df354a032179f36ea493c3df6643ce1": {
+            "text": "Si vous souhaitez regrouper visuellement ce champ avec d'autres dans la liste des champs, saisissez une étiquette d'un seul mot. Saisissez la même étiquette sur les autres champs avec lesquels vous souhaitez le regrouper. Pour indiquer plusieurs étiquettes, séparez chacune par un espace. L'utilisation d'étiquettes peut être utile si votre site comporte un grand nombre de champs."
+        },
+        "c6e44f0384ed0d130e044f153e7b772f": {
+            "text": "Chaque étiquette doit être un seul mot (les tirets bas sont acceptés)."
+        },
+        "89e1299f98120a24c999cdffa860d2cb": {
+            "text": "Champ supprimé"
+        },
+        "7d09843a01448bd5ac4ad4bcfb2c388e": {
+            "text": "Le nom du champ est obligatoire"
+        },
+        "a9c97bb1362d6960df5b6489b9454678": {
+            "text": "Le type de champ est obligatoire"
+        },
+        "584afda122df1e41e3a533afdc1b3f6e": {
+            "text": "Champ ajouté"
+        },
+        "f173ffbd0f010d4e164484785d07b7c1": {
+            "text": "Propriété inutilisée supprimée : %s"
+        },
+        "1d44463bf74c66ac465f0f51cee9a827": {
+            "text": "%d lignes orphelines supprimées"
+        },
+        "d4a2d56009360cb3a587f17538631ce9": {
+            "text": "Champ enregistré"
+        },
+        "acdd6513356b1414e6d7ec0181240672": {
+            "text": "Vous modifiez maintenant le champ que vous avez cloné."
+        },
+        "f2b83b9c6e7b4b10852e2920effd3433": {
+            "text": "Erreur lors de la création du clone de ce champ"
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(copie)"
+        },
+        "2f449cde553921e24ebc7b252209b1dc": {
+            "text": "Champ cloné"
+        },
+        "48cf9aec9ee1cd5173596f31f65b83e5": {
+            "text": "Le nom du champ est vide"
+        },
+        "4072bd91cd44efb5ae4ef51a319fbd79": {
+            "text": "Les noms de champs ne peuvent contenir que des lettres ASCII, des chiffres ou le tiret bas."
+        },
+        "2d596b898eecf76afa1f7cca2490f219": {
+            "text": "Le nom de champ « %s » est déjà utilisé"
+        },
+        "d0de87a477316bfd58f0bf2b1ae2d40d": {
+            "text": "Le nom de champ « %s » est un mot réservé"
+        },
+        "65016ddfb236155b595fb479c695866b": {
+            "text": "Les noms de champs ne peuvent pas commencer par « _ » ou par un chiffre"
+        },
+        "7d21b87f847b61b92648b2050c3c0529": {
+            "text": "Le nom du champ ne peut pas être identique au nom d'une langue"
+        },
+        "6ed7cdaf5655ad6feaf61425896fca0e": {
+            "text": "Erreur dans le paramètre « %s »"
+        },
+        "86cdc0e0ad458e6450b25153b0ca0248": {
+            "text": "(vous avez spécifié « %s »)"
+        },
+        "ce1e5086faa587952093bfb31f7af1c1": {
+            "text": "Impossible de valider"
+        },
+        "07f32475d23721446e940087c7e26b53": {
+            "text": "Cela ne fonctionnera pas car les valeurs doivent être des identifiants de page"
+        },
+        "71f8bd77c0780518e62960d62ebd72bd": {
+            "text": "Surcharge de contexte supprimée"
+        },
+        "e49f1e280534321564ea8d40be20e4d0": {
+            "text": "Changer le type du champ : %s"
+        },
+        "a3d843d337eabebe3e81df9bfef414ea": {
+            "text": "Changer le type de champ de « %1$s » à « %2$s »"
+        },
+        "7d04592612713885f95f51cca38d5708": {
+            "text": "Veuillez noter que le changement de type de champ modifie le schéma de la base de données. Si le nouveau type de champ n'est pas compatible avec l'ancien, ou s'il possède un schéma très différent, une perte de données est possible. Par conséquent, il est recommandé de sauvegarder la base de données avant d'effectuer un changement de type de champ."
+        },
+        "cc84c47ce264c6a27bd49ff004d4c555": {
+            "text": "Confirmer le changement de type de champ"
+        },
+        "c2311f219b7dc0a845a537a7a26fa8b3": {
+            "text": "Si vous êtes sûr de vouloir changer le type de champ, cochez la case ci-dessous et validez ce formulaire."
+        },
+        "58425be3f17ffb9574fd3e5947653330": {
+            "text": "Conserver les paramètres du champ ?"
+        },
+        "7d912a6056deaad44add9eda5494d120": {
+            "text": "Cochez cette case pour conserver tous les paramètres personnalisés de ce champ (issus des onglets Détails et Saisie). Cela est souhaitable si le nouveau type de champ possède des propriétés de configuration identiques ou similaires à celles de l'ancien type. Toutefois, cela peut aussi laisser des données de configuration inutiles ou redondantes occuper de l'espace dans le champ. Vous pourrez toujours analyser cela plus tard depuis : Avancé > Vérifier les données du champ."
+        },
+        "c2fd10d6fa7d3e1e8bd7c83de24c4d95": {
+            "text": "Changement de type de champ annulé"
+        },
+        "b3dd3da27d2927b5c36e28d771388c7d": {
+            "text": "Type de champ modifié"
+        },
+        "28eb476c70bc0a64840525602cc5ab69": {
+            "text": "Un accès Super-administrateur est requis pour importer des champs."
+        },
+        "b9b9ac08c6bde335d1b5758d4dfcd1da": {
+            "text": "Retirer le champ « %1$s » du modèle « %2$s »"
+        },
+        "e84730e92daf0ff6f2ff21874c281f4e": {
+            "text": "Confirmer le retrait du champ « %1$s » du modèle « %2$s »"
+        },
+        "d3abfd9fce44bd366ad49c2614136c14": {
+            "text": "AVERTISSEMENT : Cela entraînera la suppression définitive des données associées à ce champ."
+        },
+        "c869dd452643fae1887833d527dc86d0": {
+            "text": "Cela supprimera également %d ligne de données."
+        },
+        "59da98ece56eec26f5f9edd6f051da0b": {
+            "text": "Cela supprimera également %d lignes de données."
+        },
+        "cdd2e54d443ebc672c6a53d756e682cd": {
+            "text": "Après avoir validé, veuillez patienter car cette opération peut prendre un certain temps."
+        },
+        "501a7415f8881524421e7a19287a2c62": {
+            "text": "Il ne semble y avoir aucune ligne de données associée à cette combinaison champ/modèle"
+        },
+        "cbf08d0edf67562708d7ce679defc030": {
+            "text": "Veuillez cocher la case pour confirmer."
+        },
+        "4da66962948d7a922e24b9821417f14f": {
+            "text": "Modèle : %s"
+        },
+        "8aa6cad0a41ed8f9776dd6a09805c5ae": {
+            "text": "Ajouter le champ « %1$s » au modèle « %2$s »"
+        },
+        "968c4c39df4617d7356ee14137658f3f": {
+            "text": "Où souhaitez-vous ajouter « %s » ?"
+        },
+        "6620d0d6ed9996e374e77091f72102be": {
+            "text": "Avant %s"
+        },
+        "631a909b3eb785b8b3ae6d4d1a0ed886": {
+            "text": "Après %s"
+        },
+        "57a9412e7a9b1f328ffef4cd468dabeb": {
+            "text": "Ajouter en premier champ"
+        },
+        "c40f632e4b3c69bbd1af89f5c5f5c617": {
+            "text": "Ne pas ajouter"
+        },
+        "7c88547fdcfb8db979ff8e01a8af3cab": {
+            "text": "Ajouter ou retirer de modèle(s)"
+        },
+        "c7d0e111bad6f0fd32c701944fb16475": {
+            "text": "Veuillez vérifier et ajuster ou confirmer vos modifications"
+        },
+        "368f6a2142a5d1f203ccd1a9bd8d974f": {
+            "text": "Champ « %1$s » ajouté au modèle « %2$s » avant « %3$s »"
+        },
+        "43f591d56700e6bc6184a8457711d4ed": {
+            "text": "Champ « %1$s » ajouté au modèle « %2$s » après « %3$s »"
+        },
+        "2dc7474fc7cd98da4c757c25d5acd451": {
+            "text": "Champ « %1$s » retiré du modèle « %2$s »"
+        },
+        "092a2d93903f42f67e257ba6fb82d6a2": {
+            "text": "Erreur lors du retrait de « %1$s » du modèle « %2$s »"
+        },
+        "521c36a31c2762741cf0f8890cbe05e3": {
+            "text": "Activé"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Désactivé"
+        },
+        "b1c94ca2fbc3e78fc30069c8d0f01680": {
+            "text": "Tous"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[vide]"
+        },
+        "8db6f3dfa2f2e5da6a736ec49e54f6f9": {
+            "text": "Présentation/visibilité du champ"
+        },
+        "722302e393e0ef80cae21af3a433fd64": {
+            "text": "Rôles autorisés à consulter ce champ"
+        },
+        "7c5a8ae55e59746ba619775959127870": {
+            "text": "Rôles autorisés à modifier ce champ"
+        },
+        "b1176bb4251df736f9046c88f2752937": {
+            "text": "Activer le contrôle d'accès"
+        },
+        "d8b6bdb4b7004ffa8118daf92c70085d": {
+            "text": "Supprimer le contrôle d'accès"
+        },
+        "4ed588740999fc9926706a97d3e6b3ff": {
+            "text": "Rendre la valeur du champ accessible via l'API même lorsqu'elle n'est pas consultable"
+        },
+        "03161f60700feb1e18fcb34de842c31a": {
+            "text": "Rendre la valeur du champ NON accessible via l'API lorsqu'elle n'est pas consultable"
+        },
+        "23831f621c230fae228ca5bccd05b83e": {
+            "text": "Afficher dans l'éditeur de page même s'il n'est pas modifiable"
+        },
+        "7a3d219a780c47deeba29f396adfc6d0": {
+            "text": "Masquer dans l'éditeur de page lorsqu'il n'est pas modifiable"
+        },
+        "7cdb55d0d84a64ee84c14621892d8e10": {
+            "text": "Revenir à la liste des champs après l'enregistrement d'un champ ?"
+        },
+        "503eff76a9f0b3c0c78997aa4370e2f0": {
+            "text": "Par défaut, vous restez dans l'éditeur de champs après avoir enregistré un champ. Cochez cette case si vous préférez revenir à la liste des champs."
+        }
+    }
+}

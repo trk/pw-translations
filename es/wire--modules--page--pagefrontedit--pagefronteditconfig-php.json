@@ -1,0 +1,120 @@
+{
+    "file": "wire/modules/Page/PageFrontEdit/PageFrontEditConfig.php",
+    "textdomain": "wire--modules--page--pagefrontedit--pagefronteditconfig-php",
+    "translations": {
+        "2e3924cdf708580effa1682a30cc024c": {
+            "text": "Antes de usar la edición en el frontend, consulte la [ayuda de edición en el frontend](%s)."
+        },
+        "728f08c6a5722017ce7fb9747da7bac3": {
+            "text": "Configuración del editor en línea"
+        },
+        "180efa8a9b1cfee25988715f7d673dbc": {
+            "text": "Opción A: campos editables en el frontend"
+        },
+        "6e8a63eb8616bdb680f111e0b1a5bea3": {
+            "text": "Estos campos de texto podrán editarse directamente en la página del frontend con solo marcar las casillas siguientes."
+        },
+        "d0526ac74110f73ee2926fd2d650c4a9": {
+            "text": "**Tenga cuidado con esta opción:** si muestra el valor de un campo en más de un lugar de una página, debe usar en su lugar la [Opción B, C o D](https://processwire.com/api/modules/front-end-editing/)."
+        },
+        "78badcbc932189f3c876e9f2f55350cd": {
+            "text": "(no recomendado)"
+        },
+        "f16845125537677cf6b52cc53b2e1ee7": {
+            "text": "Opción A: ámbito del editor"
+        },
+        "5fd733ebd21770ef2dff6a0382db2117": {
+            "text": "Cuando se muestren los campos marcados arriba, ¿dónde deben ser editables?"
+        },
+        "2fac3d64842df30df607c68da216acd7": {
+            "text": "Campos editables solo si pertenecen a la página que se está renderizando (recomendado)"
+        },
+        "aa27ca4492b42802705a21889bb9a27e": {
+            "text": "Campos editables independientemente de la página"
+        },
+        "8b0326c326b1dddbdc4bf7b3519c02f6": {
+            "text": "Botones de guardar/cancelar"
+        },
+        "046d8235ad520c64afae23d7aaa4ffcc": {
+            "text": "Ubicación de los botones"
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Automático"
+        },
+        "a4d0d101d6a34bf80ffeee601c3ff84a": {
+            "text": "Superior izquierda"
+        },
+        "d3708546a929dfcf66eaeaba794486eb": {
+            "text": "Superior derecha"
+        },
+        "b67554192c50f4f6a4c1bd4797f6c3f8": {
+            "text": "Inferior izquierda"
+        },
+        "5968e3c37145f57587afcba727d2b120": {
+            "text": "Inferior derecha"
+        },
+        "61a4338583e41efc9ecde01cc622f21c": {
+            "text": "Tipo de botones"
+        },
+        "de39b6da18c671eec0524a2bfc0da0c2": {
+            "text": "Automático (iconos y texto en escritorio, iconos en dispositivos táctiles)"
+        },
+        "fb8bc05d9bb7a27307aff0d799f995fd": {
+            "text": "Iconos y texto"
+        },
+        "e01d2e7e85c1522149ddd1abead1167f": {
+            "text": "Solo texto"
+        },
+        "bf1079a9cc453b4caaa03e1b4d3c41d7": {
+            "text": "Solo iconos"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Más"
+        },
+        "fdf8ef9fa133d1852bef33c7c85144cb": {
+            "text": "Hay varias formas de habilitar la edición en el frontend para este campo. Independientemente de la opción que elija, la edición en el frontend solo aparecerá cuando el usuario tenga los permisos adecuados sobre la página y el campo."
+        },
+        "4cb305eca1333573edc880819fc7c977": {
+            "text": "Los permisos necesarios son [page-edit](%s) y [page-edit-front](%s)."
+        },
+        "5e7f95d663a3711b9965a6fa8707ef6f": {
+            "text": "Cuando un campo es editable, al pasar el cursor sobre él se muestra un puntero contextual en lugar del puntero normal. Para editar el campo en el frontend, debe hacer **doble clic** sobre él."
+        },
+        "17dc7a031f9540dbeb3cf9e10a7a1ebf": {
+            "text": "Esta opción no es compatible con este campo."
+        },
+        "5f858c76077c44036b1442243b30ac34": {
+            "text": "Opción A: Edición automática"
+        },
+        "88dad1b60aca7105bd5e7e185fa221ec": {
+            "text": "Cuando se obtenga el valor con formato del campo desde un $page, será editable sin que tenga que escribir marcado ni código para ello, siempre que el usuario tenga permiso para editarlo."
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Configurar"
+        },
+        "c214147662040e46e52c3cd0006a1122": {
+            "text": "Esta opción está ACTIVADA actualmente para este campo."
+        },
+        "c4755719068ffa0049bab373cee32aef": {
+            "text": "Opción B: Llamada a método de la API"
+        },
+        "b4da834069eb28c98cdf74c0dd7179d3": {
+            "text": "Use $page->edit(\"%s\"); en lugar de $page->%s; cuando desee mostrar el valor."
+        },
+        "a88ea479a9d66a019262dbfd5b4879b7": {
+            "text": "Se admite cualquiera de las siguientes opciones de sintaxis (elija una). El valor \"1001\" puede ser cualquier ID o ruta de página y \"...\" puede ser cualquier marcado o código, normalmente donde muestra el valor del campo."
+        },
+        "48f403566075715027bd7fc9e1902cbc": {
+            "text": "Opción C: Añadir etiquetas HTML de edición para crear una región editable"
+        },
+        "ee885b8843c6c111129d0eaca536bbbe": {
+            "text": "Opción D: Añadir atributos HTML de edición a una etiqueta de marcado existente para crear una región editable"
+        },
+        "0e060a7eca98daf0e3c2e5280319e907": {
+            "text": "La etiqueta div que se muestra a continuación puede ser cualquier etiqueta HTML existente que envuelva la región editable."
+        },
+        "5c23fae6f3e37e699b6663a4fa6dbf08": {
+            "text": "Tenga en cuenta que, al usar atributos de edición, siempre se utiliza el editor en ventana modal. Todas las demás opciones usarán el editor en línea cuando sea compatible."
+        }
+    }
+}

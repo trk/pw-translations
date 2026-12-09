@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFieldsetOpen/FieldtypeFieldsetTabOpen.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefieldsetopen--fieldtypefieldsettabopen-module",
+    "translations": {
+        "7d46168ae11400e7b496a22b2bfe6c6f": {
+            "text": "Im Modalfenster öffnen?"
+        },
+        "fb6e6fc9f3f435218d01763c02dec7c3": {
+            "text": "Aktivieren Sie das Kontrollkästchen, um diesen Reiter in einem eigenen Modalfenster zu öffnen. Dies kann die Leistung bei großen Formularen verbessern."
+        },
+        "e9f1e9337e418af0267d9475c5b46940": {
+            "text": "Für einen ähnlichen Zweck können Sie stattdessen die AJAX-Option unter „Eingabe (Reiter) > Sichtbarkeit > Darstellung“ in Betracht ziehen."
+        }
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeDefault/AdminThemeDefaultHelpers.php",
+    "textdomain": "wire--modules--admintheme--adminthemedefault--adminthemedefaulthelpers-php",
+    "translations": {
+        "aa0e46d2e05217acb9d70a1bbb546845": {
+            "text": "FOR TRANSLATORS: please translate the file /wire/templates-admin/default.php rather than this one.",
+            "line": 8
+        },
+        "7421d68c70dfc346497573bf4e08acc5": {
+            "text": "Debug Mode Tools",
+            "line": 74
+        },
+        "3b0c14770e6bd663518496da60f524da": {
+            "text": "Tree",
+            "line": 82
+        },
+        "5e248eb2e87e649e91cc3168e20adf90": {
+            "text": "View Site",
+            "line": 464
+        },
+        "cce99c598cfdb9773ab041d54c3d973a": {
+            "text": "Profile",
+            "line": 470
+        },
+        "0323de4f66a1700e2173e9bcdce02715": {
+            "text": "Logout",
+            "line": 474
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 580
+        }
+    }
+}

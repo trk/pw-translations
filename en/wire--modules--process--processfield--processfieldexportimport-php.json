@@ -1,0 +1,231 @@
+{
+    "file": "wire/modules/Process/ProcessField/ProcessFieldExportImport.php",
+    "textdomain": "wire--modules--process--processfield--processfieldexportimport-php",
+    "translations": {
+        "71eaa2b13692809e39c2f0c36e7f1d7f": {
+            "text": "Select the fields that you want to export",
+            "line": 65
+        },
+        "ad32e604e17467fc435538334fbddf3e": {
+            "text": "NAME",
+            "line": 79
+        },
+        "6f434c508ad901b8667ed22f713e52bb": {
+            "text": "LABEL",
+            "line": 80
+        },
+        "948495146facadfe8859789036313d79": {
+            "text": "TYPE",
+            "line": 81
+        },
+        "e5d07991c975607a12edce23c0da9824": {
+            "text": "Shift+Click to select multiple in sequence. Ctrl+Click (or Cmd+Click) to select multiple individually. Ctrl+A (or Cmd+A) to select all.",
+            "line": 98
+        },
+        "19b7fb53a85de3c8ba85672a91a7398b": {
+            "text": "Export",
+            "line": 106,
+            "context": "button"
+        },
+        "2f1fb3d9f25082e7fdb0befdad16da5f": {
+            "text": "Export Data",
+            "line": 114
+        },
+        "6af8cf07d769a110f0b2483692ef424c": {
+            "text": "Copy and paste this data into the \"Import\" box of another installation.",
+            "line": 115
+        },
+        "9d823cda278191490c2a99bbb912cc9d": {
+            "text": "Click anywhere in the box to select all export data. Once selected, copy the data with CTRL-C or CMD-C.",
+            "line": 116
+        },
+        "722034114c47bfa859a1be8200469fcf": {
+            "text": "Ok",
+            "line": 122,
+            "context": "button",
+            "lines": [
+                122,
+                344
+            ]
+        },
+        "e37dfad06455f0c5d79778a5020d946d": {
+            "text": "Import",
+            "line": 146,
+            "context": "button"
+        },
+        "dce8c8fe6bdf804f2a98384dedea1360": {
+            "text": "Paste in the data from an export.",
+            "line": 148
+        },
+        "139ef19d3b2f902827257b2ebc33d708": {
+            "text": "Copy the export data from another installation and then paste into the box above with CTRL-V or CMD-V.",
+            "line": 150
+        },
+        "31fde7b05ac8952dacf4af8a704074ec": {
+            "text": "Preview",
+            "line": 156
+        },
+        "22af645d1859cb5ca6da0c484f1f37ea": {
+            "text": "new",
+            "line": 220
+        },
+        "c112bb3542e98308d12d5ecb10a67abc": {
+            "text": "Changes",
+            "line": 243
+        },
+        "5ad234cb2cde4266195252a23ca7d84e": {
+            "text": "Property",
+            "line": 245
+        },
+        "56f05ff480907494bd933f4ad4faf9e2": {
+            "text": "Old Value",
+            "line": 246
+        },
+        "943f335b83ec6549ef45388ececff4e1": {
+            "text": "New Value",
+            "line": 247
+        },
+        "939704657d1c6c48005bdb67bc14ee75": {
+            "text": "We recommend changing the type of this field to \"%s\" manually, then coming back here to apply additional changes.",
+            "line": 252
+        },
+        "c3005b0d579421afe9654e94b7f60c41": {
+            "text": "%d error",
+            "line": 282,
+            "plural": "singular"
+        },
+        "2169b4627df97333ed94d1e30a9b8148": {
+            "text": "%d errors",
+            "line": 282,
+            "plural": "plural"
+        },
+        "8ba486983cfbf272f154102c788863e6": {
+            "text": "Found %d property to apply.",
+            "line": 289,
+            "plural": "singular"
+        },
+        "dbda450b59595e4fd37fd581d205334f": {
+            "text": "Found %d properties to apply.",
+            "line": 289,
+            "plural": "plural"
+        },
+        "34eb90456e45e06048e287f649c4fba0": {
+            "text": "No changes pending.",
+            "line": 293
+        },
+        "c4fd77379e1e463339786fbbc671068c": {
+            "text": "Modify this field?",
+            "line": 304
+        },
+        "2f4ddf245d305802ffed479ba3b88451": {
+            "text": "Create this field?",
+            "line": 305
+        },
+        "a7820bfdb5b31eb4ee4165f2c8bef779": {
+            "text": "Yes",
+            "line": 309,
+            "context": "yes-import"
+        },
+        "1354eb301e2c7c55f79a7f13adb363e3": {
+            "text": "No",
+            "line": 310,
+            "context": "no-import"
+        },
+        "83e14aace19687fe9e1fbb8f913bf569": {
+            "text": "click yes to show changes",
+            "line": 311
+        },
+        "47a35a358887cc2c9994fb517d6a2b0b": {
+            "text": "Sometimes it may take two commits before all changes are applied. Please review any pending changes below and commit them as needed.",
+            "line": 322
+        },
+        "b2ba5835eaaa55607da59f696dcd4a87": {
+            "text": "Please review the changes below and commit them when ready. If there are any changes that you do not want applied, uncheck the boxes where appropriate.",
+            "line": 324
+        },
+        "b604e6f64e19eea098f6d87c63552c53": {
+            "text": "Commit Changes",
+            "line": 330
+        },
+        "16babeb0401a3e00da9891b97e94d6fe": {
+            "text": "Your changes have been applied!",
+            "line": 337
+        },
+        "15055fb4c054396bf293c21c12c578be": {
+            "text": "No changes were found",
+            "line": 339
+        },
+        "9e06b5dbfb31f1828888bca905c2e88e": {
+            "text": "Errors were found in %d field",
+            "line": 349,
+            "plural": "singular"
+        },
+        "68949530f08adb8c1a98b2a452c25604": {
+            "text": "Errors were found in %d fields",
+            "line": 349,
+            "plural": "plural"
+        },
+        "98e916ede6d185f77336fd8e0c08bfe0": {
+            "text": "Found %d new field to add",
+            "line": 350,
+            "plural": "singular"
+        },
+        "9bdf5048d07cd31f11ccd839cc2d077a": {
+            "text": "Found %d new fields to add",
+            "line": 350,
+            "plural": "plural"
+        },
+        "927d189873b1f34075deb20406d33644": {
+            "text": "Found %d existing field to update",
+            "line": 351,
+            "plural": "singular"
+        },
+        "5cc06b731a19a2b34a1e3a0e79e35690": {
+            "text": "Found %d existing fields to update",
+            "line": 351,
+            "plural": "plural"
+        },
+        "426de2596501a3cff8977e60c271889c": {
+            "text": "Saved:",
+            "line": 399
+        },
+        "22e3e6ff427708ffbb7a54e2e91bc99e": {
+            "text": "Added field",
+            "line": 403
+        },
+        "9de8e0c21384ddfd634fd87a48f6b3b2": {
+            "text": "Modified field",
+            "line": 406
+        },
+        "99dc52a2961a9de2d42d6dbd498b0103": {
+            "text": "Added %d field",
+            "line": 418,
+            "plural": "singular"
+        },
+        "46b6c6eede6b98b8ac580770f6215f35": {
+            "text": "Added %d fields",
+            "line": 418,
+            "plural": "plural"
+        },
+        "0ecf1cc5ca067272faabd8c0900efe68": {
+            "text": "Modified %d field",
+            "line": 419,
+            "plural": "singular"
+        },
+        "18e7924633aa136c8b5ba3827b3f7058": {
+            "text": "Modified %d fields",
+            "line": 419,
+            "plural": "plural"
+        },
+        "c9185726324b2953e521ff596b287f25": {
+            "text": "Skipped %d field",
+            "line": 420,
+            "plural": "singular"
+        },
+        "0cf5f939a615a083962e96f06b8ed6ea": {
+            "text": "Skipped %d fields",
+            "line": 420,
+            "plural": "plural"
+        }
+    }
+}

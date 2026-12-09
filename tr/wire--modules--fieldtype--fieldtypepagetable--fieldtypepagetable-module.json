@@ -1,0 +1,84 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypePageTable/FieldtypePageTable.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepagetable--fieldtypepagetable-module",
+    "translations": {
+        "56d29e2358c489ca2ba085412d22b543": {
+            "text": "Öğeler için bir veya daha fazla şablon seçin"
+        },
+        "23eb7651d596fbeec11e64a6c67925d9": {
+            "text": "Bunlar, bu alandan yönetilen sayfalar tarafından kullanılacak şablonlardır. Bu alanın gereksinimlerine özel yeni bir şablon oluşturmak isteyebilirsiniz."
+        },
+        "cc338cc1f9035c657183288e8a8679c4": {
+            "text": "Lütfen bir şablon seçtikten sonra Kaydet düğmesine basın; böylece Girdi sekmesindeki kalan yapılandırma daha fazla bağlam içerecektir."
+        },
+        "280bdbf9e514764e2b558c5a45b03ba3": {
+            "text": "Öğeler için bir üst sayfa seçin"
+        },
+        "0aa782b2995bb478abdc16ebbb4a3e12": {
+            "text": "Bu alandan oluşturulan ve yönetilen tüm öğeler burada seçtiğiniz üst sayfanın altında yer alır."
+        },
+        "5243227b5f4a58e7cc1be6b30f4bbce8": {
+            "text": "Üst sayfa seçilmezse öğeler düzenlenen sayfanın alt sayfaları olarak yerleştirilir."
+        },
+        "7a25f2fb1df8b415ae376a1bc744ddc1": {
+            "text": "Sayfa davranışları"
+        },
+        "f80a4ad87fee7c9fdc19b7769495fdb5": {
+            "text": "Hiçbir şey yapma"
+        },
+        "4cfd1fcdeecdd1e6acb46393d787316c": {
+            "text": "Çöpe taşı"
+        },
+        "6ac9a034dc3a8b4cf5a3902d2b7755d4": {
+            "text": "Sil"
+        },
+        "eb2f5e1930872f2aed78a2ffca4af260": {
+            "text": "Yayından kaldır"
+        },
+        "8840e48a3c2b71738f5a52d5ae1e084f": {
+            "text": "Gizle"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Sil"
+        },
+        "88ab1471027561ff02fc8cfbd073ebc2": {
+            "text": "Kapsayıcı sayfa kalıcı olarak silindiğinde \"%s\" öğelerine ne yapılmalı?"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Çöpe Taşı"
+        },
+        "bdea0eb389c61e57930d661c74b21423": {
+            "text": "Kapsayıcı sayfa çöp kutusuna taşındığında \"%s\" öğelerine ne yapılmalı?"
+        },
+        "181e9a13059454fb2212f1bf10f394ac": {
+            "text": "Yayından Kaldır"
+        },
+        "22b094a7d09fdb1839dbfe384a0f4fac": {
+            "text": "Kapsayıcı sayfa yayından kaldırıldığında \"%s\" öğelerine ne yapılmalı?"
+        },
+        "113931420c7a2560f63fcd9af198df3f": {
+            "text": "Sıralama alanları"
+        },
+        "b72b1e7470d1bbec8cb9ae2eb8843131": {
+            "text": "Tablonuzun sıralanmasını istediğiniz alan adını girin. Azalan sıralama için alan adının başına kısa çizgi ekleyin; örneğin \"date\" yerine \"-date\"."
+        },
+        "bad3d943c1f7443d2205de6edd995d6e": {
+            "text": "Her birini virgülle ayırarak birden fazla sıralama alanı belirtebilirsiniz; örneğin \"last_name, first_name, -birthday\"."
+        },
+        "8198f788c0d53d819605c0dcdfdfe413": {
+            "text": "Elle sürükle ve bırak sıralaması için boş bırakın (varsayılan)."
+        },
+        "45d73190974ac3630e646d1171fc39ed": {
+            "text": "Birlikte yüklenecek alanlar"
+        },
+        "add6aa65011565f0ae1ae3cc01b4841c": {
+            "text": "Öğelerle birlikte yüklenecek alanların adlarını virgülle ayırarak girin; örneğin \"summary, date\"."
+        },
+        "1cf699ef3a54f8f4c12842d712379426": {
+            "text": "Bu seçenek, öğeler üzerinde döngü kurup bu alanlara erişirken her öğe ve alan için ek sorgu çalıştırılmasını önler."
+        },
+        "610d5ab39c987ccd3390df5a61a41912": {
+            "text": "Sıralama alanları ve “otomatik yükleme” seçeneği etkin olan alanlar her zaman öğelerle birlikte yüklenir."
+        }
+    }
+}

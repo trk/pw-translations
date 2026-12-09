@@ -1,0 +1,24 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeSelector/FieldtypeSelector.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeselector--fieldtypeselector-module",
+    "translations": {
+        "edcca7404d60fa39e1e56bbb6c85c519": {
+            "text": "Valeur initiale du sélecteur"
+        },
+        "7705e5655113c7b4e5b224010ac7af38": {
+            "text": "Saisissez une chaîne de sélecteur initiale qui servira de point de départ imposé pour tous les sélecteurs générés à partir de ce champ. Toutes les pages correspondant au sélecteur de l'utilisateur seront limitées au périmètre du sélecteur saisi ici."
+        },
+        "4795bb99893dc26981eb889746b21499": {
+            "text": "Exemple : template=product"
+        },
+        "8de040fe605622e9683d5c72a79d28b4": {
+            "text": "Colonnes d'aperçu"
+        },
+        "e4dad406b489c052036f2de2bd7dc3a5": {
+            "text": "Saisissez une liste CSV de noms de colonnes/champs à afficher dans les aperçus générés à partir de ce champ."
+        },
+        "9079d8cb5302982d2d861798bc2a2d38": {
+            "text": "Exemple : name, template, parent, id"
+        }
+    }
+}

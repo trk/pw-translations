@@ -1,0 +1,129 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldPageTable/InputfieldPageTable.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagetable--inputfieldpagetable-module",
+    "translations": {
+        "fd77179553ab23331a3bb360662cbf47": {
+            "text": "ProFields: Seitentabelle"
+        },
+        "0a897fae6e81285f1da55dd87457ec94": {
+            "text": "Eingabefeld passend zu FieldtypePageTable"
+        },
+        "30069b6e08c01b280dea5aec4bf871e0": {
+            "text": "[leer]"
+        },
+        "26fbcf76e1954ff7641a38a979ac4b62": {
+            "text": "ID"
+        },
+        "ab11deae48aaa0e5cadf227120ed4ade": {
+            "text": "Name"
+        },
+        "848656e110ec0bd90b47b5bf7c961c95": {
+            "text": "Erstellt"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Geändert"
+        },
+        "f45cf450f2435b8e50cee88a4ac15112": {
+            "text": "Veröffentlicht"
+        },
+        "036eabaedf4f638437a5ecdf7582d541": {
+            "text": "Geändert von"
+        },
+        "5058207150146a31a3722ea410dac987": {
+            "text": "Erstellt von"
+        },
+        "6ca734172827db670a1e2ea88e6c5401": {
+            "text": "URL"
+        },
+        "fab3cb63defc8837e34f8ff45d16299f": {
+            "text": "Pfad"
+        },
+        "df286bfb6dd8fa62b0271fac208797fe": {
+            "text": "Vorlage"
+        },
+        "615d41dc9054191178b392de366b7168": {
+            "text": "Übergeordnete Seite"
+        },
+        "1817eacf444b166d0c26160f2176ae96": {
+            "text": "Unterseiten"
+        },
+        "8e1c1f71742a04abf811af399e149b72": {
+            "text": "Status"
+        },
+        "140092f149378fe66bcd1b7e472cde79": {
+            "text": "Bitte konfigurieren Sie für dieses Feld eine Vorlagenauswahl, bevor Sie es verwenden."
+        },
+        "541d5efe9732bde27704a4d578691629": {
+            "text": "Bitte geben Sie in den Feldeinstellungen eine oder mehrere Spalten an, bevor Sie dieses Feld verwenden."
+        },
+        "17a640fc3f331b66e94bbfaee12f1f08": {
+            "text": "Einträge können nur beim Bearbeiten der Live-Version hinzugefügt oder gelöscht werden."
+        },
+        "d02df721111f58d691538543749d7ce0": {
+            "text": "Neu hinzufügen"
+        },
+        "ff63ad7fe05686c64e062c5c034ad04f": {
+            "text": "Es wurden Unterseiten gefunden, die dieser Tabelle hinzugefügt werden können. Aktivieren Sie das Kontrollkästchen neben den gewünschten Einträgen."
+        },
+        "4c41e0bd957698b58100a5c687d757d9": {
+            "text": "Alle auswählen"
+        },
+        "6a73e132a6818bc067a0cdec443689a1": {
+            "text": "d.m.Y H:i"
+        },
+        "3c59f93c033e789777be18c1ad66b13b": {
+            "text": "%d vorhandene Seite(n) zur Tabelle hinzugefügt"
+        },
+        "9ea0c76f6c8f1bc93ccb7f5825d8da15": {
+            "text": "In der Verwaltung anzuzeigende Tabellenfelder"
+        },
+        "d074a1c108c36f5cd1ad08b7b1af956f": {
+            "text": "Geben Sie die Namen der Felder (eines pro Zeile) ein, die als Spalten in der Tabelle angezeigt werden sollen."
+        },
+        "b4defb37338400f9b9d8fea43ce91d5d": {
+            "text": "Um eine Spaltenbreite für das Feld festzulegen, geben Sie \"field_name=30\" an, wobei \"30\" die Breite der Spalte (in Prozent) ist."
+        },
+        "13d4ce65721e3a572b5f089398240c50": {
+            "text": "Wenn Sie Breiten angeben, achten Sie darauf, dass die Summe aller Spalten 100 ergibt."
+        },
+        "8da668acfc6b5861c2d277e8045dabb8": {
+            "text": "Sie können jedes native oder benutzerdefinierte Feld angeben."
+        },
+        "ef69a322821bbe5d9851f05bd132068d": {
+            "text": "Sie können auch Unterfelder (field.subfield) bei Feldern verwenden, die mehrere Eigenschaften enthalten, wie etwa Seitenreferenzen."
+        },
+        "c775db1b4b86e060f703a4e7cedc292f": {
+            "text": "Die Ihren ausgewählten Vorlagen zugewiesenen benutzerdefinierten Felder umfassen:"
+        },
+        "8ea5a88f78fabcfdc906c9cb8ec013f2": {
+            "text": "Um hier eine Liste möglicher benutzerdefinierter Felder anzuzeigen, wählen Sie auf dem Tab „Details“ eine Vorlage aus, speichern Sie und kehren Sie hierher zurück."
+        },
+        "34ff6bbc0c075f35e92dc68a218b7cc2": {
+            "text": "Automatisches Format für Seitennamen"
+        },
+        "a5049200083d5f9dc1767587f109869f": {
+            "text": "Wenn ausgefüllt, werden Seiten automatisch mit diesem Namensformat erstellt, sobald ein Benutzer auf die Schaltfläche „Neu hinzufügen“ klickt."
+        },
+        "50716328038d96ec903e9aa46536fba9": {
+            "text": "Wenn leer gelassen, wird der Benutzer vor dem Erstellen der Seite aufgefordert, einen Namen dafür einzugeben."
+        },
+        "0c0b6a3b9dd7e6b8885490d74f2306e7": {
+            "text": "Wenn das Namensformat nicht-alphanumerische Zeichen enthält, wird es als [PHP-Datumsformat](%s) interpretiert."
+        },
+        "6fd483af216b700d4e5a1cbaecfc170f": {
+            "text": "Wenn es nur alphanumerische Zeichen enthält, wird es direkt verwendet, wobei bei Bedarf eine Zahl angehängt wird, um die Eindeutigkeit sicherzustellen."
+        },
+        "9ad1067becc6f575ac4c13c7294fdffe": {
+            "text": "Beispiel: **Ymd:His** ist ein gutes Namensformat für datums-/zeitbasierte Seitennamen."
+        },
+        "1b599a361b1d70e9e618b990e78c3bac": {
+            "text": "Verhalten des Modalfensters beim Bearbeiten"
+        },
+        "ddc5451d4ec8474b52d0c29aa3a0d475": {
+            "text": "Beim Speichern automatisch schließen (Standard)"
+        },
+        "7d3bd56da0d093058cd12ccf10411b3d": {
+            "text": "Fenster geöffnet lassen, manuell schließen"
+        }
+    }
+}

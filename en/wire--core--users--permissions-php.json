@@ -1,0 +1,74 @@
+{
+    "file": "wire/core/Users/Permissions.php",
+    "textdomain": "wire--core--users--permissions-php",
+    "translations": {
+        "811deefb4c02a58fd629b05b775dbd3a": {
+            "text": "Hide/unhide pages",
+            "line": 191
+        },
+        "078d02bfb62cf6957d8295c0072eb869": {
+            "text": "Publish/unpublish pages or edit already published pages",
+            "line": 192
+        },
+        "419cb8b2ecc5b9144270ebbbb7e65c92": {
+            "text": "Edit only pages user has created",
+            "line": 193
+        },
+        "7a3c0039ad0f29f74babc54b9d96467d": {
+            "text": "User can trash pages they created (without page-delete permission).",
+            "line": 194
+        },
+        "618400fc1b0f0b7a96f2d0c871bd2c6b": {
+            "text": "Use the image editor to manipulate (crop, resize, etc.) images",
+            "line": 195
+        },
+        "aea865164370da774405c331d6657a6f": {
+            "text": "Change the name of published pages they are allowed to edit",
+            "line": 196
+        },
+        "11872ca557915bb50767c6f91d5483d5": {
+            "text": "Administer users in any role (except superuser)",
+            "line": 197
+        },
+        "5a1dc311dc716c30ccdb008bee94e9d6": {
+            "text": "User can view users in any role (including superuser)",
+            "line": 198
+        },
+        "d341b36940e0a17c1d212ab5b32fafa8": {
+            "text": "User can view themself (when not already by other permission)",
+            "line": 199
+        },
+        "79df97358447942e92d4d6c92d7c0969": {
+            "text": "View users that have no other roles (only the guest role)",
+            "line": 205
+        },
+        "9d7f65dc30d669d9000ef19ed549228e": {
+            "text": "View users in role: %s",
+            "line": 208
+        },
+        "eecc2e81896b43d7a7fad8cd165a8107": {
+            "text": "Administer users in role: %s",
+            "line": 210
+        },
+        "1cde74a0dce30621ce5a3d6541fb428d": {
+            "text": "User can add/edit/delete redirect URLs in the page editor",
+            "line": 214
+        },
+        "8048bbf682a36eb44e24af9d4996ba3d": {
+            "text": "Edit fields on a page in language: %s",
+            "line": 219
+        },
+        "c7ec5d220e7d4a02342efda6f6b2be98": {
+            "text": "(also required to create or delete pages)",
+            "line": 220
+        },
+        "021ae36974d48cf90a6b204c4abe221b": {
+            "text": "Edit single-language fields on multi-language page",
+            "line": 222
+        },
+        "40840d28513eb3dfb7be0a1fdffae9a7": {
+            "text": "Administer languages and static translation files",
+            "line": 228
+        }
+    }
+}

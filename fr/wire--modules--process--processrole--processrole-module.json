@@ -1,0 +1,99 @@
+{
+    "file": "wire/modules/Process/ProcessRole/ProcessRole.module",
+    "textdomain": "wire--modules--process--processrole--processrole-module",
+    "translations": {
+        "a5cd3ed116608dac017f14c046ea56bf": {
+            "text": "Rôles"
+        },
+        "e5e77ccf470959bc6be60127730908b5": {
+            "text": "Gérer les rôles des utilisateurs et les autorisations qui y sont associées"
+        },
+        "73a0430d4108945b73c1d27c8d048339": {
+            "text": "Quels types de pages ce rôle peut-il consulter ?"
+        },
+        "1c572404150327a35e463b4638740073": {
+            "text": "Quels types de pages ce rôle peut-il modifier ?"
+        },
+        "b2295468aae810dba114aeafc6affecc": {
+            "text": "À quels types de pages ce rôle peut-il ajouter des sous-pages ?"
+        },
+        "a94285c99473e5cb477bfebd41f5b479": {
+            "text": "Quels types de pages ce rôle peut-il créer ?"
+        },
+        "2121718f2638e1afe762097a7981ea3c": {
+            "text": "Si vous souhaitez ajouter l'autorisation {permission} uniquement à certains modèles, cochez les cases ci-dessous correspondant aux modèles concernés et laissez la case de l'autorisation {permission} décochée."
+        },
+        "308b65bff5801587885912db1a2aacdf": {
+            "text": "L'autorisation {permission} est cochée, ce qui l'applique à tous les modèles modifiables par ce rôle. Pour révoquer l'autorisation {permission} sur certains modèles, cochez les cases ci-dessous. Pour n'ajouter cette autorisation qu'à des modèles spécifiques, décochez d'abord l'autorisation {permission}."
+        },
+        "0cb74f3f98993beb92d1fa5e9dbdeb64": {
+            "text": "Notez que le rôle doit également disposer de l'autorisation page-edit pour chacun des modèles cochés ci-dessus."
+        },
+        "46e843d341c23fcc923e4057f2011f5e": {
+            "text": "La plupart des autorisations pouvant être attribuées par modèle nécessitent également que l'utilisateur dispose de l'autorisation page-edit sur le modèle. Si un modèle dont vous avez besoin n'est pas répertorié, vous devez d'abord activer son contrôle d'accès (voir l'onglet « Accès » lors de la modification d'un modèle)."
+        },
+        "bd6e3218368542ea8b8ec79e212960c3": {
+            "text": "Contrairement à la plupart des autres autorisations, l'autorisation page-edit sur un modèle n'est pas un prérequis pour celle-ci."
+        },
+        "2c32a8fe6caf47e8f89b0929211639df": {
+            "text": "Les modèles marqués d'un astérisque (*) sont configurés pour que les autorisations liées à la modification soient également héritées par les sous-pages et dans toute l'arborescence des pages, sauf si elles sont remplacées par une page utilisant un autre modèle avec contrôle d'accès."
+        },
+        "1900cd4f8e202940060d2129a70df995": {
+            "text": "Cette autorisation est également héritée par les sous-pages et dans toute l'arborescence des pages, sauf si elle est remplacée par une page utilisant un autre modèle avec contrôle d'accès."
+        },
+        "10928cc0ee4f4ca5cd54b8f7d90fe439": {
+            "text": "Remarque : le rôle super-administrateur dispose toujours de toutes les autorisations ; le champ des autorisations n'est donc pas affiché."
+        },
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "Autorisations"
+        },
+        "e0c8b59640bc35bac606431203d2d9b0": {
+            "text": "Pour obtenir une description détaillée de ces autorisations, veuillez consulter la [documentation de référence des autorisations](%s)."
+        },
+        "e92cdb67062c4b4fa95179b9130677a9": {
+            "text": "nom|description| "
+        },
+        "dc3abfaff3190368a09f01d6589eeeea": {
+            "text": "Ajouter des sous-pages aux pages utilisant le modèle"
+        },
+        "9c281188158fc34cf5afc9d2820a761c": {
+            "text": "Créer des pages utilisant le modèle"
+        },
+        "bdeb3e0cbe3d8f44757a86e8da219abc": {
+            "text": "Cette autorisation ne peut être attribuée que par modèle."
+        },
+        "9bfb6e6af6e6793bfa9387e728187c87": {
+            "text": "(requis)"
+        },
+        "3cac60e98937c01a72ef6e6cfe66f90f": {
+            "text": "Cette autorisation est requise pour tous les rôles."
+        },
+        "1def073965e264ae40ae1d9877290fd3": {
+            "text": "s'applique à tous les modèles modifiables"
+        },
+        "26c77f67debae46ee5b0a12626817076": {
+            "text": "%1$s ajouté par le modèle %2$s, cliquez pour modifier"
+        },
+        "37ef521112472af77d381e834922a7af": {
+            "text": "%1$s révoqué par le modèle %2$s, cliquez pour modifier"
+        },
+        "1754bfdd544e98486c2ed46753ca8edd": {
+            "text": "Cocher cette case accorde l'autorisation à tous les modèles modifiables, mais cette autorisation est déjà appliquée séparément par un ou plusieurs modèles. Pour garder une configuration claire, nous vous conseillons de retirer cette autorisation de ces modèles avant de l'activer pour tous. Voulez-vous vraiment l'activer maintenant ?"
+        },
+        "596d1c90537af3c3c588dceedde6bf03": {
+            "text": "(requis car hérité du rôle invité)"
+        },
+        "76ea2cfb7138b9f6db1ca5385ffd6bec": {
+            "text": "Ajouter à : %s"
+        },
+        "484a603504d7ed70ae95310674989236": {
+            "text": "Révoquer de : %s"
+        },
+        "862ca20a14a289ffa53aa7b458c0f288": {
+            "text": "Cliquez pour ouvrir ou fermer les paramètres d'autorisation par modèle"
+        },
+        "4106d43df925487225450293085f8bad": {
+            "text": "L'autorisation « %1$s » pour le modèle « %2$s » n'est pas autorisée (nécessite l'autorisation « %3$s »)"
+        }
+    }
+}

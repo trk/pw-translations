@@ -1,0 +1,18 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/FieldtypeComments.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--fieldtypecomments-module",
+    "translations": {
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Yorumlar"
+        },
+        "a27c92ebebda4931039636893b5c716d": {
+            "text": "Tek bir Sayfa için kullanıcıların gönderdiği yorumları saklayan alan"
+        },
+        "cf5bd74bd24d341a63cdcf36fba20dbb": {
+            "text": "Bu yorum için zaten oy verdiniz"
+        },
+        "511c09f7e853bcc074d29ba36a8da7f7": {
+            "text": "Oy kaydedilirken hata oluştu"
+        }
+    }
+}

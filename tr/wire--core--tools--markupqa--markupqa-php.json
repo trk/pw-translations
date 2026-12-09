@@ -1,0 +1,21 @@
+{
+    "file": "wire/core/Tools/MarkupQA/MarkupQA.php",
+    "textdomain": "wire--core--tools--markupqa--markupqa-php",
+    "translations": {
+        "2c8c8cc955bc953e099536d83ba3f9be": {
+            "text": "çöp kutusunda bulunuyor"
+        },
+        "246a94be559f0335084685fddb9debf3": {
+            "text": "yönetim paneline işaret ediyor"
+        },
+        "bb07bf84b3c2188ebdc8883e128685f8": {
+            "text": "%1$s sayfasındaki \"%2$s\" alanında bulunan bağlantı çözümlenemedi: %3$s"
+        },
+        "82767b749996ed727738e156e277919f": {
+            "text": "Görsel varyasyonu yeniden oluşturuldu"
+        },
+        "e7f0084e8dc972e4cd7d238f17f5cbce": {
+            "text": "Görsel varyasyonu yeniden oluşturulamadı"
+        }
+    }
+}

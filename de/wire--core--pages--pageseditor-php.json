@@ -1,0 +1,27 @@
+{
+    "file": "wire/core/Pages/PagesEditor.php",
+    "textdomain": "wire--core--pages--pageseditor-php",
+    "translations": {
+        "9ba12390dc16d0bb6b897e136830b4e4": {
+            "text": "Unbenannte Seite"
+        },
+        "659a129a2ef73cd3628cdb82dd2ecfb7": {
+            "text": "Eine Seite mit der Vorlage „%s“ kann nicht verschoben werden."
+        },
+        "de2497c4afe885df1cae702f984bc35d": {
+            "text": "Die gewählte übergeordnete Seite „%1$s“ verwendet die Vorlage „%2$s“, die keine Unterseiten zulässt."
+        },
+        "054467106726884f49f1059fa63c12a7": {
+            "text": "„%1$s“ kann nicht verschoben werden, da die von der Seite „%3$s“ verwendete Vorlage „%2$s“ keine Unterseiten mit der Vorlage „%4$s“ zulässt."
+        },
+        "39f8623f438de062026d1508751a5e3d": {
+            "text": "„%1$s“ kann nicht verschoben werden, da die von der neuen übergeordneten Seite „%3$s“ verwendete Vorlage „%2$s“ von der Vorlage „%4$s“ der verschobenen Seite nicht zugelassen wird."
+        },
+        "f99ff7a362ba2a69eb85a3e3f2bfe1e4": {
+            "text": "Die gewählte übergeordnete Seite „%1$s“ enthält bereits eine Seite namens „%2$s“."
+        },
+        "f7b20059533e8267e92eecda0b6eee8e": {
+            "text": "Fehler beim Speichern des Feldes „%s“"
+        }
+    }
+}

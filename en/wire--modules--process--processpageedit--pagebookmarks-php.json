@@ -1,0 +1,59 @@
+{
+    "file": "wire/modules/Process/ProcessPageEdit/PageBookmarks.php",
+    "textdomain": "wire--modules--process--processpageedit--pagebookmarks-php",
+    "translations": {
+        "7a69d6b27362b48011a2a09c56e04bce": {
+            "text": "Bookmarks",
+            "line": 32
+        },
+        "d0b0f5485a703781d56c4c55bdce4da7": {
+            "text": "Edit Bookmarks",
+            "line": 33
+        },
+        "a181a603769c1f98ad927e7367c7aa51": {
+            "text": "all",
+            "line": 34
+        },
+        "e0748a9891a21b21d3c6f6376ab12f8f": {
+            "text": "There are currently no bookmarks defined",
+            "line": 148
+        },
+        "ed881bac6397ede33c0a285c9f50bb83": {
+            "text": "everyone",
+            "line": 189,
+            "comment": "All roles"
+        },
+        "d5a8dcb24e93ee00847e32750d56eca5": {
+            "text": "Bookmarks for: %s",
+            "line": 193
+        },
+        "9a013ed2472d5e17678963b8a653a0ac": {
+            "text": "%s Bookmark Editor",
+            "line": 201
+        },
+        "cfbe50a1f9e891f884e3e6318d635a89": {
+            "text": "Note that only superusers are able to see this editor.",
+            "line": 203
+        },
+        "7317631eaad804856acd03ce85bd8ef7": {
+            "text": "Add Bookmark",
+            "line": 210
+        },
+        "1aaddfb42057a3f42fbd26b95d3b9c78": {
+            "text": "Click the \"add bookmark\" action below to select page(s) to add as bookmarks. If you want the bookmarks to only appear for a specific user role, first select the role above.",
+            "line": 211
+        },
+        "09c3829dccd8e7db10887f1ec26c7431": {
+            "text": "Saved bookmarks",
+            "line": 253
+        },
+        "e750f199f551e1b0b52dd0f5228da48d": {
+            "text": "Allow use of bookmarks?",
+            "line": 309
+        },
+        "53b820d38e547eb253a74a242a29e16f": {
+            "text": "Bookmarks enable you to create shortcuts to pages from this module, configurable by user role. Useful for large applications.",
+            "line": 310
+        }
+    }
+}

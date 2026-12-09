@@ -1,0 +1,245 @@
+{
+    "file": "wire/modules/LanguageSupport/ProcessLanguageTranslator.module",
+    "textdomain": "wire--modules--languagesupport--processlanguagetranslator-module",
+    "translations": {
+        "4e6dc4bdaf134f7fad78b433b1939a65": {
+            "text": "Language Translator",
+            "line": 27
+        },
+        "1fee8873d9207b652a71dd813056be96": {
+            "text": "Provides language translation capabilities for ProcessWire core and modules.",
+            "line": 28
+        },
+        "2df236e737fce3ea9b2aafd92aefabf8": {
+            "text": "Unknown/invalid language",
+            "line": 161
+        },
+        "c739fa5cd3140c5f6d9c874c9f7f0c06": {
+            "text": "You do not have permission to edit this language",
+            "line": 165
+        },
+        "8c34ba0c56e244ea1276950be05e92a9": {
+            "text": "file",
+            "line": 199,
+            "context": "table-header"
+        },
+        "d701be1df4973dc762ea09d103d876e4": {
+            "text": "phrases",
+            "line": 200,
+            "context": "table-header"
+        },
+        "2de802188057514240806136db489f15": {
+            "text": "last modified",
+            "line": 201,
+            "context": "table-header"
+        },
+        "1cadf174f70d643ae126661933c29496": {
+            "text": "No files in this language for field %s",
+            "line": 215
+        },
+        "cf9b6034d657b9e496cf2507c0ed54b2": {
+            "text": "Select File(s)",
+            "line": 244,
+            "comment": "Headline when adding new translation files"
+        },
+        "97b4a79a9a82063ffc66201622b97961": {
+            "text": "Select a file (or multiple files) and click Submit to create new %s translation files.",
+            "line": 252
+        },
+        "7f4f03f8ce0547dc27519ec6aaba5274": {
+            "text": "Translatable files in %s",
+            "line": 278
+        },
+        "f6da161610e69fd47285a4fb73023161": {
+            "text": "Translation files exist",
+            "line": 284
+        },
+        "9310f3093e8580c52cbbadc2e4298018": {
+            "text": "No translation files exist",
+            "line": 285
+        },
+        "2c1b934717b59076f55e53b7a097efbb": {
+            "text": "Enter file to translate",
+            "line": 336
+        },
+        "ad5156526794edff80df65b5362dd4c1": {
+            "text": "Enter the path and filename to translate. This should be entered relative to the site root installation.",
+            "line": 338
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Example:",
+            "line": 339
+        },
+        "9a7e6c43d5ae842c6aff819f4853ef76": {
+            "text": "Refresh File List",
+            "line": 353
+        },
+        "b259a9c95331e8ade9dca22c5fb2062c": {
+            "text": "Added %s",
+            "line": 372,
+            "comment": "Added [filename]"
+        },
+        "d0a467da1b045cff8ba333833df858bd": {
+            "text": "Found %s",
+            "line": 416,
+            "comment": "Found [filename]"
+        },
+        "56ebdb7fbca39f9ec77bf8e994b127ae": {
+            "text": "That file is already in the system",
+            "line": 425
+        },
+        "4ff5d8112871bb3d23262bb8611f507b": {
+            "text": "That file has no translatable phrases",
+            "line": 428
+        },
+        "e8edb193e1cb171a17efe2765d72af71": {
+            "text": "File does not exist",
+            "line": 432
+        },
+        "201cd1463929afbbd095c4803262ceae": {
+            "text": "Fallback: when untranslated, the text “%1$s” is used, which is translated from “%2$s”.",
+            "line": 542
+        },
+        "b2d2f26148deb14bf22ab1fcd1d231a1": {
+            "text": "If no text is provided, the common translation “**%s**” will be used.",
+            "line": 558
+        },
+        "54380879a24d554e549d4d18f998dfa9": {
+            "text": "Enter a single plus sign “**+**” above to also mark this field as translated.",
+            "line": 559
+        },
+        "c5bd6d3cb3eba13bfb553d4f6cd34d84": {
+            "text": "The following unused translations were found. This means that the original untranslated text was either changed or deleted. It is recommended that you delete abandoned translations unless you need to keep them to copy/paste to a new translation.",
+            "line": 585
+        },
+        "1b296d99ce0be35a6e13ff0465794ea0": {
+            "text": "[empty]",
+            "line": 601
+        },
+        "786a3ffbf64dbd32b887357bfb981ab3": {
+            "text": "Delete?",
+            "line": 602,
+            "comment": "Checkbox label"
+        },
+        "35cce6ee9c7d52816335cd71a8cc8bdd": {
+            "text": "%d abandoned translation",
+            "line": 609,
+            "plural": "singular"
+        },
+        "5f26b7cdb0df95ffde976ce9b5aa776c": {
+            "text": "%d abandoned translations",
+            "line": 609,
+            "plural": "plural"
+        },
+        "efa359764bf5df35c0cf83f31bae2b03": {
+            "text": "Select File(s)",
+            "line": 629,
+            "context": "breadcrumb"
+        },
+        "cea7ade6fb9d07ee7e46b6c003d3ea0a": {
+            "text": "Unable to load textdomain",
+            "line": 646
+        },
+        "96847fc3fd81c6824a46038486c7a966": {
+            "text": "File does not exist:",
+            "line": 654
+        },
+        "620c3d12b2ebf6fba6fc8ca8bd7d5f7e": {
+            "text": "(translation file not needed? textdomain: %s)",
+            "line": 655
+        },
+        "048378af50897cd55a4fba47686151da": {
+            "text": "Translate %1$s to %2$s",
+            "line": 661
+        },
+        "cc3280a236d930bb719b4bbd4e60618b": {
+            "text": "Each of the inputs below represents a block of text to translate.",
+            "line": 679
+        },
+        "2373d8c961aba6c7a710d9e28796fc94": {
+            "text": "The text shown immediately above each input is the text that should be translated to %s.",
+            "line": 680
+        },
+        "2201c8e27207f315872b8dade43506d6": {
+            "text": "If you leave an input blank, the non-translated text will be used.",
+            "line": 681
+        },
+        "28879280857d9ccc118fbd72fc972ad0": {
+            "text": "If the translation will be identical to the original, you may also enter a single \"=\" (equals sign) for the translation and it will be marked as translated.",
+            "line": 682
+        },
+        "24e75fc33422e42d84ba0fc01cdc8579": {
+            "text": "You may also [download](%1$s) or [view](%2$s) a CSV file with these translations, edit them, and then [upload them here](%3$s).",
+            "line": 685
+        },
+        "45f6644c6b04fc718813131f29eb414f": {
+            "text": "The textdomain for this file is: %s",
+            "line": 691
+        },
+        "936fa205069d0afdfda6096184e8479d": {
+            "text": "Only show blocks that are not yet translated",
+            "line": 712
+        },
+        "d5778a8b84efb3233d070016adb93326": {
+            "text": "Save",
+            "line": 719,
+            "context": "button"
+        },
+        "4ec2fa1aa32d93e6fd11a255fc3507bc": {
+            "text": "Save + Exit",
+            "line": 721
+        },
+        "fbf51b23dec9d964dea27ac78b55f042": {
+            "text": "Save + Next",
+            "line": 722
+        },
+        "1a8046c237a8b5598bdbe32fab01c78a": {
+            "text": "%d translation changed",
+            "line": 768,
+            "plural": "singular"
+        },
+        "d551aba9d90e56853a0f2b1c19e57ad1": {
+            "text": "%d translations changed",
+            "line": 768,
+            "plural": "plural"
+        },
+        "958a564da0596b34819d36e7a4c27b0a": {
+            "text": "%d abandoned translation removed",
+            "line": 769,
+            "plural": "singular"
+        },
+        "cdaca5c503d1eb7163af5ec57f2e5bc9": {
+            "text": "%d abandoned translations removed",
+            "line": 769,
+            "plural": "plural"
+        },
+        "6f90a6f3d4f23a403a3ce6988c1ee05b": {
+            "text": "Saved %s",
+            "line": 772
+        },
+        "77ee287e7787dda03867ac2f9b312990": {
+            "text": "There is no next file to edit.",
+            "line": 795
+        },
+        "b817c7fc9a774b9a22172e59c228a9cb": {
+            "text": "%s does not exist or is not a directory",
+            "line": 849
+        },
+        "c5e313f97cfed8076c6f3700a1ebb121": {
+            "text": ", '$this->_n(', '$this->_x(",
+            "line": 876
+        },
+        "569502b1966b126a6efe0caa41995ea1": {
+            "text": "Built search phrase index",
+            "line": 954
+        },
+        "c65348dab3dac8d8eea9c3d8839ce5c6": {
+            "text": "Supported file extensions for translatable files",
+            "line": 995
+        },
+        "dbb38b2c4ea4d2a790c90d6ab74b145d": {
+            "text": "Enter a space-separated list of file extensions (`php` and `module` are required).",
+            "line": 996
+        }
+    }
+}

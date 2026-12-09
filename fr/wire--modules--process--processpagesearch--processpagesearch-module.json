@@ -1,0 +1,117 @@
+{
+    "file": "wire/modules/Process/ProcessPageSearch/ProcessPageSearch.module",
+    "textdomain": "wire--modules--process--processpagesearch--processpagesearch-module",
+    "translations": {
+        "4ecb0055aa1e66535afeaf6093585618": {
+            "text": "Recherche"
+        },
+        "1da914fe3f639d8b3d977a006d2b0c69": {
+            "text": "%1$d page trouvée avec le sélecteur : %2$s"
+        },
+        "dc87414810d43e27f63b89feabadc943": {
+            "text": "%1$d pages trouvées avec le sélecteur : %2$s"
+        },
+        "2c44229630ad7e2758a89bd14435a31b": {
+            "text": "Aucune recherche spécifiée"
+        },
+        "f802f85dd1eb6a1b3fb0591c682807e9": {
+            "text": "Rechercher dans le(s) champ(s) :"
+        },
+        "52b9d143876d2754dd01be52587b1de8": {
+            "text": "Type de recherche :"
+        },
+        "75ecaaafd1f677d07360709be6528768": {
+            "text": "Rechercher :"
+        },
+        "9e230fa5487a0172264f31c0a1b08b61": {
+            "text": "Limiter au modèle :"
+        },
+        "6f9d01a14011f05fffe48559583fc609": {
+            "text": "Trier par :"
+        },
+        "fa4e2f0cea3ceef82c840df64fecb9e4": {
+            "text": "Inverser le tri ?"
+        },
+        "1e9c565e43a1f652a2718003bbad887e": {
+            "text": "Champ(s) à afficher :"
+        },
+        "d27c07f4c0dd15e39cedd91c19cb279f": {
+            "text": "Rechercher"
+        },
+        "b4805a9af05d82889758dda70003cfc6": {
+            "text": "Options de recherche"
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Avancé"
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "modifier"
+        },
+        "8aa55d906b86496efeb66b0eae7d75ce": {
+            "text": "Pages"
+        },
+        "03164877c3d4b788308e3fbfe3199751": {
+            "text": "Recherche instantanée dans l'administration"
+        },
+        "d1032e06eff58a781d56ae06b0ebeb85": {
+            "text": "Ordre de recherche"
+        },
+        "e8159c4a91a92ac26a6c03ef7aaf6dac": {
+            "text": "Voici les types de recherches qui seront effectués lors d'une recherche instantanée dans l'administration."
+        },
+        "e6325f7d83769dd875f667c2dbcd5fd7": {
+            "text": "Faites-les glisser dans l'ordre dans lequel vous souhaitez afficher les résultats de recherche."
+        },
+        "94d8d93a863e2724dc409c7b5771bf76": {
+            "text": "(exclu)"
+        },
+        "8cf4111a5e458360994845128c2b07b3": {
+            "text": "Exclure des types de recherche"
+        },
+        "fbb4e524dc820fa07f82c23211611ad9": {
+            "text": "Sélectionnez les types de recherche que vous souhaitez exclure de la recherche instantanée. Il peut s'agir de types dans lesquels vous n'avez pas souvent besoin de rechercher."
+        },
+        "cee52fb451f657b046988a3535ad9fad": {
+            "text": "Plus vous excluez de types, plus la recherche instantanée sera rapide."
+        },
+        "1b803e4573be96837e8a286f9ba111c4": {
+            "text": "Les types sélectionnés peuvent toujours être recherchés s'ils sont demandés explicitement dans la recherche."
+        },
+        "5b2201bc8bf61333c472ab98b9f3b2c3": {
+            "text": "Par exemple, si vous avez exclu le type « trash », vous pourrez toujours y effectuer une recherche en préfixant votre requête par « trash= », comme « trash=hello »."
+        },
+        "608da9c856f25abd4d2a774f9c5aa9a0": {
+            "text": "(paramètres pour le type pages)"
+        },
+        "e1eee8c1f21fe51aa15f3006cd6419f4": {
+            "text": "Champs de page à rechercher"
+        },
+        "14521e8e790db172e8c476f9d77291c0": {
+            "text": "Ceci s'applique uniquement aux résultats de recherche provenant de « pages » et « trash »."
+        },
+        "4f745aea666e6efcb5ff18f1d9275693": {
+            "text": "Nous vous recommandons de limiter ce choix à 1 ou 2 champs maximum afin de garantir la rapidité de la recherche instantanée. En général, il suffit de rechercher dans le champ « title »."
+        },
+        "719994663f2fff9ce4cd0935acc6c6a5": {
+            "text": "Champs de page à rechercher si l'utilisateur appuie sur « Entrée » dans le champ de recherche"
+        },
+        "50570447523d04b47c7c79f8c135a3ae": {
+            "text": "En général, ce choix est identique à celui ci-dessus, mais vous pouvez également ajouter un ou plusieurs champs supplémentaires."
+        },
+        "72dc6e522da22345e91fd3dde26d792e": {
+            "text": "Par exemple, plutôt que de rechercher uniquement dans le champ « title », vous pouvez également rechercher dans un champ « body »."
+        },
+        "f9702fc01ddd6b314fe6d74ac54995b6": {
+            "text": "Opérateur de recherche par défaut pour les recherches sur un mot unique ou partiel"
+        },
+        "bbeff731bf48359f60959f600e6240c2": {
+            "text": "Opérateur de recherche par défaut pour les recherches sur plusieurs mots (expression)"
+        },
+        "2d29cf36f3ebbd5bab570d70070e5102": {
+            "text": "Nom(s) de champ par défaut à afficher dans les résultats de recherche"
+        },
+        "6cfd6f09104bdac467bb40624aae4e9c": {
+            "text": "Si vous indiquez plusieurs champs, séparez-les par un espace."
+        }
+    }
+}

@@ -1,0 +1,231 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--config-php",
+    "translations": {
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Deshabilitado"
+        },
+        "b39a035a995fc6597c8eb942210d1527": {
+            "text": "Comportamiento"
+        },
+        "0c6e8a761530efc7ecfe773a5b5a6f7e": {
+            "text": "Ninguno - Los comentarios se publican de inmediato"
+        },
+        "4f214f3246f03a94773427de4f2e7699": {
+            "text": "Todos - Todos los comentarios deben ser aprobados por un usuario con permiso de edición de página"
+        },
+        "d3a76eec189143c6945282d37bd81bb5": {
+            "text": "Solo nuevos - Solo requieren aprobación los comentarios de usuarios sin comentarios aprobados previamente"
+        },
+        "c98106d2a3b2a0a14016f73894f59d10": {
+            "text": "Moderación de comentarios"
+        },
+        "18800239150e923984ade45f5e961fbd": {
+            "text": "Determina cuándo aparecerá en su sitio un comentario recién publicado."
+        },
+        "b7f00c1afdf69f32c12c300c02ac1da7": {
+            "text": "¿Redirigir después de publicar un comentario?"
+        },
+        "cea2870f162b18b9ab95c8c84da6d05a": {
+            "text": "Si está marcado, ProcessWire realizará una redirección después de publicar el comentario para evitar envíos duplicados. Recomendado."
+        },
+        "e90234905413e689d67361b8f618b63f": {
+            "text": "¿Guardado silencioso?"
+        },
+        "d2c1e7bd67d4253ff76376ed718cf94f": {
+            "text": "Si está marcado, la fecha de modificación y el usuario de la página no se actualizarán al añadir un comentario."
+        },
+        "152cae5f743b4ea655ef70fab6684593": {
+            "text": "Tipo de notificación"
+        },
+        "1df95d9b624496ecb2f4158676c98825": {
+            "text": "No enviar notificaciones"
+        },
+        "eac16a1e6e640d0fd649262cc154287d": {
+            "text": "Enviar notificaciones a una dirección de correo electrónico específica"
+        },
+        "56c6193a67167dcdd8befdc1cf3f7958": {
+            "text": "Enviar notificaciones al usuario que creó la página"
+        },
+        "176686fd5ea38cce85007c58bc91861a": {
+            "text": "Enviar notificaciones a un usuario específico"
+        },
+        "a274f4d4670213a9045ce258c6c56b80": {
+            "text": "Notificaciones"
+        },
+        "e3b1a956fff16a2f9b781479bcbea925": {
+            "text": "Correo electrónico de notificación al administrador"
+        },
+        "f895a3cb718c7d7cacdf08e19c72a19b": {
+            "text": "Dirección de correo electrónico a la que se notificará cuando se publique un nuevo comentario. Separe varias direcciones con comas o espacios."
+        },
+        "e793b132f67e3437dae254ad00e2cc48": {
+            "text": "Los usuarios que reciban este correo electrónico podrán aprobar o rechazar comentarios directamente desde los enlaces incluidos en él."
+        },
+        "abf48974ca61ec74f073f2359c29da03": {
+            "text": "Además de direcciones de correo electrónico (o en lugar de ellas), también puede utilizar una o más de las siguientes opciones:"
+        },
+        "d0ffa91c19a6c97eac905834065a48a4": {
+            "text": "1. Introduzca **user:karen** para enviar un correo electrónico a un usuario específico, sustituyendo \"karen\" por el nombre del usuario real."
+        },
+        "e703c4cbaf0b1030f389f7a3f4c91f34": {
+            "text": "2. Introduzca **field:email** para obtener el correo electrónico de un campo de la página, sustituyendo \"email\" por el nombre del campo que contiene la dirección de correo electrónico."
+        },
+        "0cf8830f9d1aaf42ad9e178f9af4f3d0": {
+            "text": "3. Introduzca **123:email** para obtener el correo electrónico a partir de un ID de página y un nombre de campo determinados, sustituyendo \"123\" por el ID de la página y \"email\" por el nombre del campo que contiene la dirección de correo electrónico."
+        },
+        "be4676f05d7147b99e5addd2b27b6889": {
+            "text": "4. Introduzca **/path/to/page:email** para obtener el correo electrónico a partir de una ruta de página y un nombre de campo determinados, sustituyendo \"/path/to/page\" por la ruta de la página y \"email\" por el nombre del campo que contiene la dirección de correo electrónico."
+        },
+        "f6fdd0b4b152fc4fb6fa144eb7718873": {
+            "text": "Correo electrónico de origen de las notificaciones"
+        },
+        "a5356041796dfb51e1131f9557cf7225": {
+            "text": "Dirección de correo electrónico opcional desde la que aparecerán enviadas las notificaciones. Déjelo en blanco para usar el correo electrónico predeterminado del servidor."
+        },
+        "0ad4c8b2b43eb0c8cfa21dd7571401b5": {
+            "text": "¿Enviar notificación por correo electrónico en caso de spam?"
+        },
+        "ec8fbd0794fa6fafb9061431f9bffa03": {
+            "text": "Si está marcado, ProcessWire seguirá enviándole una notificación por correo electrónico incluso si el mensaje se identifica como spam."
+        },
+        "031de71d8bede5de985c354bbd23cdc6": {
+            "text": "¿Permitir notificaciones por correo electrónico a los comentaristas?"
+        },
+        "dc8c7869896eed885ca7b7cc73de8e0a": {
+            "text": "Esta opción permite que cualquier persona que publique un comentario reciba notificaciones por correo electrónico sobre nuevos comentarios."
+        },
+        "0ad051f48ed2ca988a4b60689eb13ad5": {
+            "text": "Los usuarios pueden recibir notificaciones por correo electrónico solo de las respuestas a su comentario"
+        },
+        "4795eaf7300ae848d67ca8c64cfa357f": {
+            "text": "Los usuarios pueden recibir notificaciones por correo electrónico de todos los nuevos comentarios de la página"
+        },
+        "13bf9d7a10643fcd246e4c242499f945": {
+            "text": "¿Permitir el texto del comentario en las notificaciones?"
+        },
+        "898ded7b2375a02a2642e39971e59cd3": {
+            "text": "Si está marcado, el texto completo del comentario también aparecerá en los correos electrónicos de notificación, en lugar de solo un enlace."
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Spam"
+        },
+        "694c233e3c1cf5b97224bd5fcbebb340": {
+            "text": "¿Usar el servicio de filtro de spam Akismet?"
+        },
+        "13df57b389c6175fd742098a67385895": {
+            "text": "Este servicio identificará automáticamente la mayoría del spam. Antes de utilizarlo, asegúrese de haber introducido una clave API de Akismet en Módulos > Filtro de comentarios: Akismet."
+        },
+        "bf31492fe5d4821b483bc7cb8cfe07a3": {
+            "text": "Número de días tras los cuales eliminar el spam"
+        },
+        "72fe450a750c9f11bf0531e5395e6e75": {
+            "text": "Transcurrido el número de días indicado, el spam se eliminará automáticamente."
+        },
+        "29c2c02a361c9d7028472e5d92cd4a54": {
+            "text": "Salida"
+        },
+        "9e6530a34353d7610fd5455767b28df4": {
+            "text": "Profundidad de respuestas"
+        },
+        "1f33bbe656fa140ce52347fb0af13a18": {
+            "text": "Especifique 0 para comentarios cronológicos planos tradicionales. Para comentarios anidados (las respuestas aparecen junto al comentario respondido), especifique la profundidad máxima permitida para las respuestas (se recomienda de 0 a 4)."
+        },
+        "9bf3d3d959883d38b84f1990340bff84": {
+            "text": "¿Ordenar del más reciente al más antiguo?"
+        },
+        "0c9743be855a9e62ab36d4d4eb321932": {
+            "text": "De forma predeterminada, los comentarios se ordenarán cronológicamente (del más antiguo al más reciente). Para invertir este comportamiento, marque esta casilla."
+        },
+        "cba07fe99979c9f01d9c61a39aae3045": {
+            "text": "¿Usar el campo de sitio web en el formulario de comentarios?"
+        },
+        "bb28b3686215b773129c8259cf0e6525": {
+            "text": "Cuando está marcado, el formulario de envío de comentarios también incluirá un campo de sitio web."
+        },
+        "b3dc4b8696a26f0852afc3df1785ce24": {
+            "text": "Formato de fecha y hora (para la lista de comentarios)"
+        },
+        "d8b14b9294abd99cef7ccd468f92282e": {
+            "text": "Introduzca el formato de fecha y hora que desea utilizar en la salida predeterminada de la lista de comentarios."
+        },
+        "033acb4cf2bad26f8dc0a9263c3bbe40": {
+            "text": "Puede ser un formato PHP [date](%s) o [strftime](%s)."
+        },
+        "9b627919cf0a2a80c2feaa17bac8f299": {
+            "text": "También puede ser \"relative\" para un formato de fecha relativo."
+        },
+        "9fbc91b8ace5ac4afdc754d6d81d1f28": {
+            "text": "¿Permitir votación de comentarios?"
+        },
+        "3ffa920a9c00477904f187e62f9d8582": {
+            "text": "La votación de comentarios permite a los visitantes votar a favor o en contra de los comentarios. El recuento de votos se muestra junto a cada comentario. Solo se permite un voto a favor o en contra por comentario, por dirección IP y por hora."
+        },
+        "2d020e5cbf014a734c83323e430afce0": {
+            "text": "Votación desactivada"
+        },
+        "e344d6ca196c888a521047effab607b3": {
+            "text": "Permitir votos a favor"
+        },
+        "3404fab8f99ccde53b123699711e6b6c": {
+            "text": "Permitir votos a favor y en contra"
+        },
+        "40e8db84e220fe9c816eb334d1b42a70": {
+            "text": "¿Usar calificación con estrellas?"
+        },
+        "00837cdf48d92331ec9c355847ed9ef5": {
+            "text": "Las calificaciones con estrellas permiten al autor del comentario valorar el tema que comenta mediante una escala de 1 a 5 estrellas."
+        },
+        "924daa0b046449bd4fb99af3c97b5f2b": {
+            "text": "Para cambiar la estrella predeterminada utilizada en la salida (también se admite HTML):"
+        },
+        "1f2f44c370f66e4d06d25042e93e39c1": {
+            "text": "Desactivado"
+        },
+        "359310b90581d6b9baa3cdccc10607b2": {
+            "text": "Sí (calificación con estrellas opcional)"
+        },
+        "806e88271605e15a20e9d6d47673f42e": {
+            "text": "Sí (calificación con estrellas obligatoria)"
+        },
+        "b70aad8c6cb77fde247be00630d7f5ef": {
+            "text": "G: Apto para mostrarse en todos los sitios web con cualquier tipo de público."
+        },
+        "8e25a98f71c3244890fa8ecf2230fe18": {
+            "text": "PG: Puede contener gestos groseros, personas vestidas de forma provocativa, palabras malsonantes leves o violencia moderada."
+        },
+        "2900074213d129e33d5d4b6e74076f29": {
+            "text": "R: Puede contener lenguaje sumamente obsceno, violencia intensa, desnudos o consumo de drogas duras."
+        },
+        "043cab853d189bb505d101c3c7ab3176": {
+            "text": "X: Puede contener imágenes sexuales explícitas o violencia extremadamente perturbadora."
+        },
+        "a4949d12f429ca4af2feb4e30c1e84e4": {
+            "text": "¿Usar Gravatar?"
+        },
+        "c5fce56aee82d2bc007cbf213998945b": {
+            "text": "Este servicio proporciona una imagen de avatar para cada comentario (única para la dirección de correo electrónico). Para activarlo, seleccione la clasificación máxima de Gravatar. Son las mismas que las clasificaciones de películas, donde G es la más apta para toda la familia y X no lo es."
+        },
+        "e9f6051c655ca4a6773af3f2d8458815": {
+            "text": "Descripciones de clasificación proporcionadas por [Gravatar](https://en.gravatar.com/site/implement/images/)."
+        },
+        "b672f52ade975e864ae6b58722c03689": {
+            "text": "Implementación"
+        },
+        "309ccca9b8ae5408ee15a28c2bd2c9c2": {
+            "text": "Esta sección le ayudará a comenzar a mostrar comentarios en el sitio público. Todo lo aquí indicado es opcional."
+        },
+        "c0cf19f012781de14679b0d857fe4cbd": {
+            "text": "Si utiliza una caché para la salida, configúrela para omitir la caché cuando la variable GET \"comment_success\" esté presente."
+        },
+        "e2ee73419f58949b9fdfb97f23a8a6ac": {
+            "text": "Código PHP para mostrar comentarios"
+        },
+        "2b961475041b8a085eae4ed1a597f76a": {
+            "text": "CSS para la salida de comentarios en el sitio público"
+        },
+        "4a08db526853d7aa35400a97c968e60d": {
+            "text": "JS para la salida de comentarios en el sitio público"
+        }
+    }
+}

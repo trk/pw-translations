@@ -1,0 +1,809 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModule.module",
+    "textdomain": "wire--modules--process--processmodule--processmodule-module",
+    "translations": {
+        "bf17ac149e2e7a530c677e9bd51d3fd2": {
+            "text": "Modules",
+            "line": 33,
+            "lines": [
+                33,
+                155
+            ],
+            "comment": "getModuleInfo title"
+        },
+        "b7e2c8a0dd9e5f4ac8848dc0ff32ba0f": {
+            "text": "List, edit or install/uninstall modules",
+            "line": 34,
+            "comment": "getModuleInfo summary"
+        },
+        "801ab24683a4a8c433c6eb40c48bcd9d": {
+            "text": "Download",
+            "line": 152
+        },
+        "c83047e52e84102cde2e46c99f5f2fa5": {
+            "text": "Download and Install",
+            "line": 153
+        },
+        "43e59b407ace3714a7913e09ad22a594": {
+            "text": "Get Module Info",
+            "line": 154
+        },
+        "da50401ad6d0a7e3ec13844538e10864": {
+            "text": "Module Information",
+            "line": 156,
+            "context": "edit"
+        },
+        "3c6392d21eded83348fcd9ba6fbf3784": {
+            "text": "Download Now",
+            "line": 157
+        },
+        "fadeae979278b23b0c0245fe143813ca": {
+            "text": "Add Module From Directory",
+            "line": 158
+        },
+        "9508427b7e6579d141f8c3b79dae6d96": {
+            "text": "Add Module Manually",
+            "line": 159
+        },
+        "91412465ea9169dfd901dd5e7c96dd99": {
+            "text": "Upload",
+            "line": 160
+        },
+        "a97f194fe643428c6e0e5b1d3ea79dbd": {
+            "text": "Add Module From Upload",
+            "line": 161
+        },
+        "5e3f8e6adc33178f32cc7beb6ad19072": {
+            "text": "Add Module From URL",
+            "line": 162
+        },
+        "cc3acbc843dd28f892ae2c9c1211b4cb": {
+            "text": "Check for New Modules",
+            "line": 163
+        },
+        "98dd43dfae05b11befe1f140e0ec787a": {
+            "text": "Installed",
+            "line": 164
+        },
+        "ab216fc1fc240e6ae4a8d9e632b75177": {
+            "text": "Requires",
+            "line": 165,
+            "context": "list",
+            "comment": "Label that precedes list of required prerequisite modules"
+        },
+        "d79883f0aa4bbfa29cfade81d86f4914": {
+            "text": "Also Installs",
+            "line": 166,
+            "context": "list",
+            "comment": "Label that precedes list of other modules a given one installs"
+        },
+        "63a6a88c066880c5ac42394a22803ca6": {
+            "text": "Refresh",
+            "line": 167
+        },
+        "83168e6cb289d732cc78427b51f93153": {
+            "text": "Core",
+            "line": 168
+        },
+        "a7d6475ec8993b7224d6facc8cb0ead6": {
+            "text": "Site",
+            "line": 169
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Configure",
+            "line": 170
+        },
+        "7dadd48b9d04ac2c725c773fb9b845e6": {
+            "text": "Install",
+            "line": 171,
+            "context": "button",
+            "comment": "Label for Install button"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Install",
+            "line": 172,
+            "comment": "Label for Install tab"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 173,
+            "comment": "Label for Cancel button"
+        },
+        "418cab01f270b56053a218c414840ec9": {
+            "text": "Download and Update",
+            "line": 190
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 247
+        },
+        "b14c50cfbdf80ffa1e494282c306a467": {
+            "text": "Module Install",
+            "line": 332,
+            "comment": "Message that precedes the name of the module installed"
+        },
+        "4516572c6fda0d98d0668aecc205fd25": {
+            "text": "Error installing module",
+            "line": 335
+        },
+        "ea90a0c1864c51f82f862a6850c13951": {
+            "text": "Deleted module files",
+            "line": 348
+        },
+        "75a1550235c0efb5d9dedd5f02f1fe86": {
+            "text": "Cleared file compiler cache",
+            "line": 379
+        },
+        "883368e39a6dfd38bba57a0d881c87df": {
+            "text": "Modules cache refreshed (%d modules)",
+            "line": 390
+        },
+        "fdbd482a575730a7abb63cdbf62a0f6c": {
+            "text": "Module \"%s\" has multiple files (bold file is the one in use).",
+            "line": 396
+        },
+        "458268ddfe6f3ace67044ba7f55c7079": {
+            "text": "Click here to change which file is used",
+            "line": 397
+        },
+        "0e1b7d725ac07f97cf9181f6cea25cf5": {
+            "text": "Clear compiled files",
+            "line": 493
+        },
+        "9c67d775a708bbc2a042f878e78cfe2c": {
+            "text": "/site/modules/ - Modules specific to your site",
+            "line": 499
+        },
+        "19d1a8e075651f072ba0771e6cbc831b": {
+            "text": "Browse the modules directory at %s",
+            "line": 504
+        },
+        "326051e869bfb9785613fcb1e957a71e": {
+            "text": "To remove a module, click the module to edit, check the Uninstall box, then save. Once uninstalled, the module's file(s) may be removed from /site/modules/. If it still appears in the list above, you may need to click the Refresh button for ProcessWire to see the change.",
+            "line": 507,
+            "comment": "Instructions on how to remove a module"
+        },
+        "496fe18d4a1185b1236724440ed4ade6": {
+            "text": "The button below clears compiled site modules and template files, forcing them to be re-compiled the next time they are accessed. Note that this may cause a temporary delay for one or more requests while files are re-compiled.",
+            "line": 510
+        },
+        "401aeb1b99895a172d78edfa183114e7": {
+            "text": "/wire/modules/ - Modules included with the ProcessWire core",
+            "line": 527
+        },
+        "385accc7e6612e8dba4e99f22b6876b1": {
+            "text": "Modules that have configuration options",
+            "line": 546
+        },
+        "8c3466d7f1cc1dc4c01a040fe64573d5": {
+            "text": "Modules on the file system that are not currently installed",
+            "line": 565
+        },
+        "f464b54239700029744e7426935c782b": {
+            "text": "Missing module file(s) in: %s",
+            "line": 580
+        },
+        "2aee0be2678ee90fd327cc186826438e": {
+            "text": "Missing",
+            "line": 587
+        },
+        "95044757c9e0df8925fe4a63a324d3d8": {
+            "text": "Modules in database that are not found on the file system. Click any module name below for options to fix.",
+            "line": 597
+        },
+        "03c2e7e41ffc181a4e84080b4710e81e": {
+            "text": "New",
+            "line": 608
+        },
+        "94e84ea867143991751f06bad2b5da30": {
+            "text": "Within the last hour",
+            "line": 623
+        },
+        "a0d5ca48d2aafbe0c044daeedc4ca0e5": {
+            "text": "Within the last day",
+            "line": 624
+        },
+        "dc52e914c681bc112d4a36ed38e37299": {
+            "text": "Within the last week",
+            "line": 625
+        },
+        "12db5f4485378bd2b028b8f67a61533e": {
+            "text": "Within the last month",
+            "line": 626
+        },
+        "21f29ba58fe9059dae498577efb26435": {
+            "text": "Recently Found and Installed Modules",
+            "line": 650
+        },
+        "0900a3f6adfa931e0130c02c436e7e7f": {
+            "text": "Module Class Name",
+            "line": 664
+        },
+        "bb767ff00426d9e68c6a09aef27403b1": {
+            "text": "You may browse the modules directory and locate the module you want to download and install.",
+            "line": 666
+        },
+        "a2eff7125bf22d0665eb96166b471821": {
+            "text": "Type or paste in the class name for the module you want to install, then click the “%s” button to proceed.",
+            "line": 668
+        },
+        "5e836e5f23db2e182bbf94e2c151afd7": {
+            "text": "The modules directory is located at %s",
+            "line": 671
+        },
+        "def68ae90aac3e065c37457bc36d22f8": {
+            "text": "ModuleClassName",
+            "line": 672,
+            "comment": "placeholder"
+        },
+        "dc975a9e6b0112228c42a6abbe82ae93": {
+            "text": "Be absolutely certain that you trust the source of the ZIP file.",
+            "line": 693
+        },
+        "d5f38db4e3d76c9a7cda57c660ac0dad": {
+            "text": "Module ZIP file URL",
+            "line": 699
+        },
+        "29b21610722fa13430132a8d4e757d1f": {
+            "text": "Download a ZIP file containing a module. If you download a module that is already installed, the installed version will be overwritten with the newly downloaded version.",
+            "line": 700
+        },
+        "9ce8cbfc28789646dfd5d735f4da3d0b": {
+            "text": "https://domain.com/ModuleName.zip",
+            "line": 702,
+            "comment": "placeholder"
+        },
+        "e7aef889dd1b168dc269e9ddff6a57a5": {
+            "text": "Module ZIP File",
+            "line": 731
+        },
+        "6010e3962902142283df28e6d1a1d897": {
+            "text": "Upload a ZIP file containing module file(s). If you upload a module that is already installed, it will be overwritten with the one you upload.",
+            "line": 732
+        },
+        "dc54208b35a531502358bc307e9366ed": {
+            "text": "ModuleName",
+            "line": 758,
+            "comment": "Example module class/directory name"
+        },
+        "35d7f630296905e9a75b2419e1b94182": {
+            "text": "1. Copy a module’s files into a new directory %s on the server.",
+            "line": 761
+        },
+        "f7cc8104813457b0243bd76df9c6a3e6": {
+            "text": "2. Click the “%s” button below, which will find the new module.",
+            "line": 762
+        },
+        "850f7ec6c49d2fb734785a8f52ad4a0e": {
+            "text": "3. Locate and click the “%s” button next to the new module.",
+            "line": 763
+        },
+        "aad2eb78d1969fc8b53488a5f5a054ba": {
+            "text": "Replace “%s” with the actual module name, which is typically its PHP class name.",
+            "line": 767
+        },
+        "5975f55a2bcd254c58d9fe16d7a21417": {
+            "text": "If you have placed new modules in /site/modules/ yourself, click this button to find them.",
+            "line": 776
+        },
+        "56f298ec43e271496dd37302c5f2d023": {
+            "text": "No new modules found",
+            "line": 794
+        },
+        "230420a05edcb2323c858d6c410d93cf": {
+            "text": "No modules found.",
+            "line": 833
+        },
+        "70d2b9e888cc1816db79833873ff3a93": {
+            "text": "Module",
+            "line": 841,
+            "context": "list",
+            "comment": "Modules list table header for 'Module' column"
+        },
+        "27a35aaa9bc34010a2a8b5f6e72bc59c": {
+            "text": "Version",
+            "line": 842,
+            "context": "list",
+            "comment": "Modules list table header for 'Version' column"
+        },
+        "397433048c1c0bf93e5c0b270e178cb5": {
+            "text": "Summary",
+            "line": 843,
+            "context": "list",
+            "comment": "Modules list table header for 'Summary' column"
+        },
+        "fe7c3111443178661e69b4b83f04bdfd": {
+            "text": "Invalid module name: “%s”",
+            "line": 863
+        },
+        "ca400fb4206c743189c906d352bd4830": {
+            "text": "Please use uppercase [A-Z] for first character, lowercase [a-z] for 2nd character, and [a-z A-Z 0-9] for the rest.",
+            "line": 864
+        },
+        "4b0877a5e7f5ee4cc39e6fdfc4cd00dd": {
+            "text": "For example: “%s”",
+            "line": 865
+        },
+        "addec426932e71323700afa1911f8f1c": {
+            "text": "more",
+            "line": 895
+        },
+        "0d17be96c4c0a8f101dcaa0ce9c5ee7d": {
+            "text": "Delete %s?",
+            "line": 898
+        },
+        "f83f6b012ba134e5168ab27e4587b2d3": {
+            "text": "Module requirements are not fulfilled so installing may cause problems. Are you sure you want to install?",
+            "line": 899
+        },
+        "744cbb13a2d60fe8be0889a49e0bee00": {
+            "text": "Module class must implement the “ProcessWire\\Module” interface.",
+            "line": 918
+        },
+        "b9c21fa0192c783c8c3d3c48cd251f6c": {
+            "text": "Found new module",
+            "line": 930,
+            "comment": "Message that precedes module name when new module is found"
+        },
+        "abc3baafc079141ff12cc709fd46f471": {
+            "text": "Delete",
+            "line": 973,
+            "context": "button"
+        },
+        "5ef031b334adbb931cf113da0bd6dcea": {
+            "text": "Settings",
+            "line": 986,
+            "context": "button"
+        },
+        "5d695cc28c6a7ea955162fbdd0ae42b9": {
+            "text": "Found",
+            "line": 996
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Show All",
+            "line": 1019
+        },
+        "8395847485c9a34007295da6a4f9d4cf": {
+            "text": "Error retrieving data from web service URL",
+            "line": 1075
+        },
+        "f629d0ec5b19860b76ae88da3ea10273": {
+            "text": "Error decoding JSON from web service",
+            "line": 1081
+        },
+        "8d68afb831b95c0dc23e1457385a983c": {
+            "text": "Error reported by web service:",
+            "line": 1086
+        },
+        "d21a932cf85cfc399d6410838ece9e9c": {
+            "text": "Sorry, modules of type \"%s\" are not installable from the admin.",
+            "line": 1094
+        },
+        "2b0c95ea68acdfcd4e4d995f89bf3b92": {
+            "text": "This module does not indicate compatibility with this version of ProcessWire. It may still work, but you may want to check with the module author.",
+            "line": 1132
+        },
+        "5259630c836d951d40cd2771922dfb5e": {
+            "text": "Current installed version is already up-to-date",
+            "line": 1152
+        },
+        "356025c686f0f84759d1762a071903ad": {
+            "text": "An update to this module is available!",
+            "line": 1158
+        },
+        "822213aa38da92d8819e5c3b4ebe4c71": {
+            "text": "older than the one you already have installed!",
+            "line": 1160
+        },
+        "16cc8e66dedb68f1f49e919c348e3de5": {
+            "text": "Not yet",
+            "line": 1164,
+            "context": "install-table"
+        },
+        "874966d700b2e2cca2577a2eac1d28f0": {
+            "text": "Class",
+            "line": 1170,
+            "context": "install-table"
+        },
+        "f660f5f5478044f06b7c4ff7faf94e22": {
+            "text": "Version",
+            "line": 1171,
+            "context": "install-table"
+        },
+        "64e220482c5957a4bc72eb93fa23c97d": {
+            "text": "Installed?",
+            "line": 1172,
+            "context": "install-table"
+        },
+        "adface9f151f3625734957af4cc90bdc": {
+            "text": "Authors",
+            "line": 1173,
+            "context": "install-table"
+        },
+        "e5f2ca40c235fae5ac687e306de83787": {
+            "text": "Summary",
+            "line": 1174,
+            "context": "install-table"
+        },
+        "e6b6277ba8181bbd1527a9862aac46ec": {
+            "text": "Release State",
+            "line": 1175,
+            "context": "install-table"
+        },
+        "8cdfd203b4ed8d5355ee6f7e2819f1f7": {
+            "text": "Compatibility",
+            "line": 1176,
+            "context": "install-table"
+        },
+        "18206c5add24b8898426959c811b779b": {
+            "text": "More Information",
+            "line": 1218
+        },
+        "eac35422501988079c78c4da694468ff": {
+            "text": "Project Page",
+            "line": 1222
+        },
+        "49ec9b5c06ace9e448b8c7901304c036": {
+            "text": "Support Page",
+            "line": 1227
+        },
+        "6e3ecdf50e3929756d31a4f4a80179da": {
+            "text": "Links",
+            "line": 1230,
+            "context": "install-table"
+        },
+        "48b843a3e9c0825de5170cc33048043f": {
+            "text": "ZIP file",
+            "line": 1234,
+            "context": "install-table"
+        },
+        "baa2c21bbd137636014e8f357698761e": {
+            "text": "Ensure that you trust the source of the ZIP file above before continuing!",
+            "line": 1235
+        },
+        "2d30ce478ce5e77c288d80f804617331": {
+            "text": "This module has no download URL specified and must be installed manually.",
+            "line": 1237
+        },
+        "89f479678076a540904291ac97e7b29c": {
+            "text": "Please Note",
+            "line": 1246,
+            "context": "install-table"
+        },
+        "013ba726c842150ec33822c5a6fc6196": {
+            "text": "Download cancelled",
+            "line": 1293
+        },
+        "67f02952b064d6064216f2639a516eca": {
+            "text": "Requires module \"%s\" before it can be installed",
+            "line": 1343
+        },
+        "321a272463ceb9661e0951f1e3b639d5": {
+            "text": "Downloaded:",
+            "line": 1348
+        },
+        "206fdb3626f498af4b830cbf6c2efc0a": {
+            "text": "%s is ready to install",
+            "line": 1350
+        },
+        "5edb0eb1006e6be6d4cd5609357b4bb3": {
+            "text": "Install Now",
+            "line": 1365
+        },
+        "bfaf55307f89bbad2f781f3ea25fae91": {
+            "text": "Leave Uninstalled",
+            "line": 1372
+        },
+        "bb8985c9a93d30135e0a662d77228e87": {
+            "text": "Updated:",
+            "line": 1380
+        },
+        "5bee92e129673eefc19da149e2b58f15": {
+            "text": "%s was updated successfully.",
+            "line": 1381
+        },
+        "292287e744d21b09f577b3228ef5ce77": {
+            "text": "Continue to module settings",
+            "line": 1385
+        },
+        "4ca1ee2e55f304b56891e55fc0ff7844": {
+            "text": "No module specified",
+            "line": 1428
+        },
+        "6b658422a653aec6309a2e82dab97431": {
+            "text": "%s module info",
+            "line": 1468
+        },
+        "77abd48d0a4b2599252746283cf415bd": {
+            "text": "Module info",
+            "line": 1481
+        },
+        "a2c1d1243d90b2513936d42ad566ac16": {
+            "text": "(regular)",
+            "line": 1486
+        },
+        "ed1c9d7b961f93beba3c196821a7f26e": {
+            "text": "(verbose)",
+            "line": 1496
+        },
+        "e48e0e0aeb991df7402dc118d2567c9b": {
+            "text": "This data comes from the module or is determined at runtime, so it is not editable here.",
+            "line": 1505
+        },
+        "8c0375d91ede4cf009a02a855d5b5f79": {
+            "text": "%s raw config data",
+            "line": 1534
+        },
+        "baa3355dc6e921ef113ec3a5aed662e0": {
+            "text": "This module has no configuration data",
+            "line": 1544
+        },
+        "490f8475055b941d956558bdd4184b1f": {
+            "text": "do not remove this",
+            "line": 1545
+        },
+        "1e99d98a261b2989a7bb70ac5dfeece1": {
+            "text": "Module config (raw/JSON)",
+            "line": 1553
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Save",
+            "line": 1563
+        },
+        "b662bf6fb6b77c6d4fc74b1445ea2362": {
+            "text": "Cannot save because JSON could not be parsed (invalid JSON)",
+            "line": 1573
+        },
+        "5f8e05386fa3c540298134279669bd25": {
+            "text": "Cannot save because JSON not recognized as valid for module",
+            "line": 1578
+        },
+        "fcb02bc2c95c6a16020b5ba42bc7f8f4": {
+            "text": "Updated module config data",
+            "line": 1595
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "No changes detected",
+            "line": 1597
+        },
+        "7c5ba2ccfa62e3851cd8896260765e58": {
+            "text": "Unknown module",
+            "line": 1635
+        },
+        "fb61fc284cf893013b55de02da9c9948": {
+            "text": "Module: %s",
+            "line": 1653
+        },
+        "30d23c0f67dc47f239879658b08c371a": {
+            "text": "Module file to use",
+            "line": 1691
+        },
+        "fc93b2cc57529c815c8810364ec885ea": {
+            "text": "There are multiple copies of this module. Select the module file you want to use.",
+            "line": 1693
+        },
+        "6d1e927236b37ef520bf1e0c06162c61": {
+            "text": "Uninstall",
+            "line": 1726,
+            "context": "checkbox"
+        },
+        "e45037779e7b459b4ea29944f1b2ef5c": {
+            "text": "Uninstall this module? After uninstalling, you may remove the modules files from the server if it is not in use by any other modules.",
+            "line": 1732,
+            "comment": "Uninstall field description"
+        },
+        "a0ab914bff40f68598d99e99d39d859c": {
+            "text": "This will also uninstall other modules",
+            "line": 1736,
+            "comment": "Text that precedes a list of modules that are also uninstalled"
+        },
+        "1f698ebf835d58ef66a38c20e1496fa2": {
+            "text": "(Disabled)",
+            "line": 1742
+        },
+        "c19eca215de858fb52f1067064dc4bba": {
+            "text": "Can't uninstall module",
+            "line": 1743,
+            "comment": "Text that precedes a reason why the module can't be uninstalled"
+        },
+        "7c4ba7a5c907fd803087ccd0da925c45": {
+            "text": "You must first uninstall other modules",
+            "line": 1746,
+            "comment": "Text that precedes a list of modules that must be uninstalled first"
+        },
+        "4cd91aa9e2204807c18ccb578305c357": {
+            "text": "module file not found",
+            "line": 1759
+        },
+        "608c857d1ec057cf85a2776ae9d2e0f1": {
+            "text": "Module “%s” exists in database but not on the file system.",
+            "line": 1762
+        },
+        "3f7ac7b9e02123a6f7ad6b0a30d22b6d": {
+            "text": "Consider placing the module files in %s or removing the module from the database.",
+            "line": 1763
+        },
+        "5726ea1babd2fd38df90eb9181ccc652": {
+            "text": "Remove this module from the database?",
+            "line": 1770
+        },
+        "16e56a7f64aa21e73cf55bd8a6334cf8": {
+            "text": "%s + Exit",
+            "line": 1781
+        },
+        "c6ac99bad720428d69928c160e87c55e": {
+            "text": "This module doesn't have any fields to configure",
+            "line": 1785
+        },
+        "aadb23a524b84262538be0a416d5868f": {
+            "text": "Uninstalled Module",
+            "line": 1838,
+            "comment": "Message shown before the name of a module that was just uninstalled"
+        },
+        "20cdc25923bd223a0616adb565cd34c4": {
+            "text": "Removed module from database",
+            "line": 1843
+        },
+        "9b60baa546e5c978341fd2907b1d5dc9": {
+            "text": "Saved Module",
+            "line": 1850,
+            "comment": "Message shown before the name of a module that was just saved"
+        },
+        "7d571db09020671aab5f5a8eb76c4b06": {
+            "text": "Updated module %1$s to use file: %2$s",
+            "line": 1868
+        },
+        "9c098768612f6e24d58eae6fb38ae756": {
+            "text": "check for updates",
+            "line": 1886
+        },
+        "1ac54e3228009efa1fcf80b8709e1288": {
+            "text": "Title",
+            "line": 1896,
+            "context": "edit"
+        },
+        "6499bebe581347fb21854f07912f1f65": {
+            "text": "Class",
+            "line": 1897,
+            "context": "edit"
+        },
+        "db91f2b6a497a7f2f78f5ef53cc47fab": {
+            "text": "File",
+            "line": 1898,
+            "context": "edit"
+        },
+        "0a5d45b5062fbc6cf7c0fce7c6ecedb7": {
+            "text": "(default namespace)",
+            "line": 1910
+        },
+        "498ba8bc46d453108ed1961748ae5d6c": {
+            "text": "None (root namespace)",
+            "line": 1912
+        },
+        "d9402453cf25d5a1ced0a12d96cc7f98": {
+            "text": "Namespace",
+            "line": 1917,
+            "context": "edit"
+        },
+        "7f05cd7d695e4a911a436478a8f0cdfc": {
+            "text": "ID",
+            "line": 1919,
+            "context": "edit"
+        },
+        "289aa00733ebcfd0bae827af29d01356": {
+            "text": "Version",
+            "line": 1923,
+            "context": "edit"
+        },
+        "f09023872796deae6f1373d8a9d31a1e": {
+            "text": "Author",
+            "line": 1931,
+            "context": "edit"
+        },
+        "633ce9b9b1a0e5b2f37bcc433eda6073": {
+            "text": "Summary",
+            "line": 1935,
+            "context": "edit"
+        },
+        "a954570dccb58d6a3edeb19736234655": {
+            "text": "Requires",
+            "line": 1939,
+            "context": "edit"
+        },
+        "c3beb2f9b875c79f76cf703ad3659d68": {
+            "text": "Required By",
+            "line": 1943,
+            "context": "edit"
+        },
+        "4d9ea4616e8b425d256a718c7686ed2b": {
+            "text": "Required Permission",
+            "line": 1947,
+            "context": "edit"
+        },
+        "76ff1156be021b9f8cc2597febd46133": {
+            "text": "Hooks To",
+            "line": 1951,
+            "context": "edit"
+        },
+        "8569fe11869eab4756b242c9cdc6ad92": {
+            "text": "install translations",
+            "line": 1957
+        },
+        "1ce6b5b21ba628d92d00fd22b0c87730": {
+            "text": "Languages",
+            "line": 1958,
+            "context": "edit"
+        },
+        "3ffe0dd3025d49ed76beaaf53f4889ac": {
+            "text": "More Information",
+            "line": 1962,
+            "context": "edit"
+        },
+        "7f3e66ccbb2c396210f9f58ad5a75e39": {
+            "text": "Debug",
+            "line": 1968,
+            "context": "edit"
+        },
+        "1c4336473685430feefceabf2d42669c": {
+            "text": "Autoload disabled?",
+            "line": 1971
+        },
+        "0e7a5c8e978678d4124240dafccdc636": {
+            "text": "Be careful, checking this box can break the module or your site. Use for temporary testing only.",
+            "line": 1974
+        },
+        "8a59745d5142e82bd08e3d1291f7ab8e": {
+            "text": "Advanced",
+            "line": 1981,
+            "context": "edit"
+        },
+        "03ca76fd12db5f3ef297c5d5fe385fa3": {
+            "text": "Raw config",
+            "line": 1982
+        },
+        "9256bf7bb7a45066e51b9d36771ce930": {
+            "text": "Raw info",
+            "line": 1983
+        },
+        "8e7353e270f92a6c107972ea736f0330": {
+            "text": "Support files",
+            "line": 2019
+        },
+        "d4f92a77a92921fb8ffedd71039834c6": {
+            "text": "Options available in advanced mode only.",
+            "line": 2032
+        },
+        "2f44417567bc123bd7c60de8c2a2b444": {
+            "text": "before",
+            "line": 2051
+        },
+        "632a2406bbcbcd553eec45ac14b40a0a": {
+            "text": "after",
+            "line": 2052
+        },
+        "fd50b49603c0cfa8d50d7c2933cc052c": {
+            "text": "Install %s?",
+            "line": 2211
+        },
+        "bf07f89fd86a5f3f7e8adb1833ce11bb": {
+            "text": "No module language files available",
+            "line": 2249
+        },
+        "4ba2c3760d90822344a0ef877706ceca": {
+            "text": "Module language translations",
+            "line": 2253
+        },
+        "b7b039d0210f657d8600e7356ac5016c": {
+            "text": "Import translations for module %s",
+            "line": 2262
+        },
+        "aa62c21c0ac6b3651b220804c8633047": {
+            "text": "Import into %s",
+            "line": 2273
+        },
+        "a73e218ed0a476a4a5ac1a3f5aef776f": {
+            "text": "Cannot find CSV file",
+            "line": 2294
+        }
+    }
+}

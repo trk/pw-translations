@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeToggle/FieldtypeToggle.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetoggle--fieldtypetoggle-module",
+    "translations": {
+        "87947648d1451650784ef832cbdc0983": {
+            "text": "Interruptor (Sí/No)"
+        },
+        "ed4f448d518712aadb3a62be1b48236e": {
+            "text": "Interruptor configurable de sí/no o activado/desactivado como alternativa a una casilla de verificación, además de una opción «otro» opcional."
+        },
+        "261e3b04ea1f3b5603314ddcc479e0cc": {
+            "text": "¿Cuál desea que sea el valor con formato de su campo de interruptor?"
+        },
+        "6309837e6ce0a3f0fa946345c7167eb3": {
+            "text": "Seleccione el valor con formato que devuelve %s."
+        },
+        "be626e72635b0ea8fbdafa5d3028fcb4": {
+            "text": "Consulte también la pestaña «Entrada» para ver el resto de los ajustes del campo Interruptor."
+        },
+        "f94e479441f41c15b899438240ca67d1": {
+            "text": "En todos los casos anteriores, la falta de selección siempre se representa mediante una cadena vacía."
+        },
+        "fa3b8249dcb2b9a523c69ba62614753f": {
+            "text": "Si se habilita una tercera opción u «otro», se representa mediante el número entero 2."
+        },
+        "5e17d8d5bf6e642f015706c44be5b32c": {
+            "text": "Cuando el formato de salida de una página está desactivado, el valor es siempre el número entero 0, 1 o 2 (para No, Sí u Otro), o una cadena vacía si no hay selección."
+        },
+        "3826ef10fef22663ed856d6a34ae4991": {
+            "text": "**Número entero:** 0=no, 1=sí (igual que sin formato)."
+        },
+        "e4233a81c5260370b0c97ab1ee5364ba": {
+            "text": "**Booleano:** Verdadero o falso para los estados sí/no."
+        },
+        "53559d654a38f34b067b188cde584853": {
+            "text": "**Cadena:** Usar las etiquetas de texto configuradas en los ajustes de «Entrada»."
+        },
+        "047f245cdf987a38461e1a12559ff71a": {
+            "text": "**Entidades:** Igual que el anterior (cadena), pero codificado con entidades para salida HTML."
+        }
+    }
+}

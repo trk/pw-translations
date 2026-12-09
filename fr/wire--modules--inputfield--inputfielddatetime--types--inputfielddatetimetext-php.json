@@ -1,0 +1,153 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/types/InputfieldDatetimeText.php",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--types--inputfielddatetimetext-php",
+    "translations": {
+        "ce7581417b903cd7bb99be8785822ce8": {
+            "text": "Saisie de texte avec sélecteur de date jQuery UI"
+        },
+        "7db50c3ca59f3f55260013a5e3481f47": {
+            "text": "timepicker/i18n/jquery-ui-timepicker-fr.js"
+        },
+        "b69f42ea4444ae5aa888b53cf6045710": {
+            "text": "/wire/modules/Jquery/JqueryUI/i18n/jquery.ui.datepicker-fr.js"
+        },
+        "566235c7913fdded5a84d4578758515f": {
+            "text": "Sélecteur de date"
+        },
+        "7962180f3333f0ccaa9e208cccaac049": {
+            "text": "Aucun sélecteur de date/heure"
+        },
+        "aa547f01eea89a5b845b6db3870ba757": {
+            "text": "Sélecteur de date/heure au focus du champ"
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(recommandé)"
+        },
+        "edcc19a354ad1b61e258b993a1ff09c4": {
+            "text": "Sélecteur de date/heure au clic sur le bouton"
+        },
+        "c3119c40400e0c55178bba8a9b8e36d8": {
+            "text": "Sélecteur de date intégré toujours visible (sans sélecteur d'heure)"
+        },
+        "53e628836cd60f6dbb5fe56320f776ef": {
+            "text": "Formats de saisie de date/heure"
+        },
+        "38322714c2bfe9eba81ea980714fd0a6": {
+            "text": "Format de saisie de la date"
+        },
+        "7656e28d6e435ffecc453794149e6a0d": {
+            "text": "Sélectionnez le format utilisé pour la saisie dans ce champ. Votre choix remplira le champ ci-dessous, que vous pourrez personnaliser davantage si nécessaire."
+        },
+        "b4857dd659bf6e86731ccda0a3b581fb": {
+            "text": "(horodatage Unix)"
+        },
+        "91c0a51785efc109b0fdb5d710a2656e": {
+            "text": "Format de saisie de l'heure"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Aucun"
+        },
+        "44d9d932f51a771c8c76c2dc6ff57e1f": {
+            "text": "Sélectionnez un format d'heure facultatif pour la saisie. S'il est utilisé, l'option calendrier inclura un sélecteur d'heure."
+        },
+        "91c4223a8591eed0ecab28c3a1a880b2": {
+            "text": "Type de saisie de l'heure"
+        },
+        "08d3eb379def33331427b243c363eef5": {
+            "text": "Les curseurs (par défaut) permettent de faire glisser des contrôles pour choisir l'heure, tandis que la liste déroulante permet de la sélectionner dans un menu."
+        },
+        "9ad46d2d4f10955abfc9ca97565bba87": {
+            "text": "Curseurs"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Liste déroulante"
+        },
+        "4dc865ad9218b271e212f2656a4415e4": {
+            "text": "Code du format de saisie de la date"
+        },
+        "20f706119fa58d0787ea397d413bf1e0": {
+            "text": "Ce code est généré automatiquement à partir du format de date sélectionné ci-dessus, sauf si vous le modifiez."
+        },
+        "e87ce06927649f8cdfff9e27c4ac8e3d": {
+            "text": "Consultez la documentation de la fonction [PHP date](http://www.php.net/manual/en/function.date.php) pour en savoir plus sur la personnalisation de ces formats."
+        },
+        "3668c3ec43f4b401c6de009e3abb73f9": {
+            "text": "Vous pouvez également indiquer des formats pour d'autres langues ici. Les langues laissées vides hériteront du paramètre par défaut."
+        },
+        "b3641a0b694cd7a82856611ce58d4979": {
+            "text": "Code du format de saisie de l'heure"
+        },
+        "3dd984b18a5880f9279e17ff2e53a5de": {
+            "text": "Ce code est généré automatiquement à partir du format d'heure sélectionné ci-dessus, sauf si vous le modifiez."
+        },
+        "6485c7641245873388f0170f472183c6": {
+            "text": "Texte d'espace réservé"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Texte d'espace réservé facultatif qui s'affiche dans le champ lorsqu'il est vide."
+        },
+        "6f6cb72d544962fa333e2e34ce64f719": {
+            "text": "Taille"
+        },
+        "49e0e66405106d4f9cf741207255476f": {
+            "text": "Largeur affichée de ce champ (en caractères)."
+        },
+        "884a430685af8d28b4ad83b6d266caeb": {
+            "text": "Paramètres du sélecteur de date"
+        },
+        "0825dd56fbac59b910dff90abf30024d": {
+            "text": "Plage d'années"
+        },
+        "105145f02985f6f81d519b78eaca6dfb": {
+            "text": "Lorsque la sélection prédéfinie d'année est activée, la plage est de plus ou moins 10 ans par rapport à l'année en cours."
+        },
+        "57bed892b74c37659d8705088727032e": {
+            "text": "Pour modifier cette plage, indiquez le nombre d'années avant et après l'année en cours au format `-30:+20`, ce qui affichera 30 ans avant et 20 ans après l'année actuelle."
+        },
+        "ef538874da76f56a05956925c0a162bb": {
+            "text": "La valeur par défaut est `-10:+10`, ce qui affiche une plage de 10 ans avant et après l'année actuelle."
+        },
+        "15fb13b130859de11b6d01f6d1989ba3": {
+            "text": "Type d'animation"
+        },
+        "04e0385c10aefee8e4681617d2f3ef40": {
+            "text": "Fondu"
+        },
+        "498f79c4c5bbde77f1bceb6c86fd0f6d": {
+            "text": "Apparition"
+        },
+        "6adac929b615be2e0d213eb9d1ad15ba": {
+            "text": "Découpe"
+        },
+        "3e679cff5b3a6f6f8f32aead541a0a12": {
+            "text": "Chute"
+        },
+        "79083698467c2e5753058afc20884569": {
+            "text": "Souffle"
+        },
+        "85a7cd587d6142dbfc1a4de05af7b75d": {
+            "text": "Échelle"
+        },
+        "6160a53ece50ce6d4f5ef4452549835e": {
+            "text": "Glissement"
+        },
+        "ac17688e4a0919b9c1930f010d80633a": {
+            "text": "Nombre de mois à afficher côte à côte dans le sélecteur de date"
+        },
+        "1c9b99a0d4eb0cab8ac8bdf6033c6c1d": {
+            "text": "Afficher le mois sous forme de liste déroulante plutôt que de texte ?"
+        },
+        "71e339f2d1a245a8449a2997d07e898a": {
+            "text": "Afficher l'année sous forme de liste déroulante plutôt que de texte ?"
+        },
+        "a98b55b7bbee51487c8abfb97827de3f": {
+            "text": "Afficher les boutons « Aujourd'hui » et « Terminé » sous le calendrier ?"
+        },
+        "8fc5108cd2206e6d978b39620c286bc1": {
+            "text": "Afficher le mois après l'année ?"
+        },
+        "73940ede830a37f43f448009d49b8c3f": {
+            "text": "Afficher les jours des autres mois au début et à la fin des mois ?"
+        }
+    }
+}

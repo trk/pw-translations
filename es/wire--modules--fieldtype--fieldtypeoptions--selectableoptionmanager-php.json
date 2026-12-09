@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeOptions/SelectableOptionManager.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--selectableoptionmanager-php",
+    "translations": {
+        "2d69a46d1c7373516d647ec1636d66fd": {
+            "text": "Se ha actualizado %d opción"
+        },
+        "56dc9608d20a7e6e0201b2d25aa76bce": {
+            "text": "Se han actualizado %d opciones"
+        },
+        "015bac68292c77ebb2f20e00bb757cc0": {
+            "text": "Se ha eliminado %d opción"
+        },
+        "21202163b28233f3079e28bcc740d9c0": {
+            "text": "Se han eliminado %d opciones"
+        },
+        "9c002c0cfca97d4b668d259317d293b8": {
+            "text": "Se ha añadido %d opción"
+        },
+        "ab233d34b7f1475903d309a223ceecd1": {
+            "text": "Se han añadido %d opciones"
+        },
+        "0bc11b440658356e9934608095f3cc6c": {
+            "text": "FieldtypeOptions: La tabla %s ha alcanzado el número máximo de índices permitidos por la base de datos, por lo que se omitieron algunos índices. Las opciones afectadas siguen siendo totalmente funcionales y la coincidencia de texto para ellas recurre automáticamente a LIKE."
+        }
+    }
+}

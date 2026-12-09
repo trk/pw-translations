@@ -1,0 +1,12 @@
+{
+    "file": "wire/modules/Process/ProcessHome.module",
+    "textdomain": "wire--modules--process--processhome-module",
+    "translations": {
+        "56cc559d234df2ffabc88b8926592264": {
+            "text": "Главная страница админ-панели"
+        },
+        "3555f18b32d499274ee3fcfb73c15558": {
+            "text": "Выступает в роли процесса-заглушки для корневого раздела админ-панели. Обеспечивает корректное перенаправление после входа."
+        }
+    }
+}

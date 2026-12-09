@@ -1,0 +1,78 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldEmail/InputfieldEmail.module",
+    "textdomain": "wire--modules--inputfield--inputfieldemail--inputfieldemail-module",
+    "translations": {
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "E-posta"
+        },
+        "3918809b01dd88b1c1c892aec102512b": {
+            "text": "Geçerli biçimde e-posta adresi"
+        },
+        "70d9be9b139893aa6c69b5e77e614311": {
+            "text": "Onayla"
+        },
+        "082e55a73f10496681c84231dc1c88f7": {
+            "text": "E-posta"
+        },
+        "16f09bacbf690906417db0a60cda359c": {
+            "text": "Lütfen geçerli bir e-posta adresi girin"
+        },
+        "729be41e3a896b691a703fda562f4c98": {
+            "text": "Girdiğiniz e-posta adresleri eşleşmedi, lütfen tekrar girin"
+        },
+        "14d866744fd30744389cd711c4a8d4c7": {
+            "text": "“%s” e-posta adresi zaten kullanımda, lütfen farklı bir adres kullanın"
+        },
+        "0b3011446bcaaad42a9a544dbb09a3ed": {
+            "text": "local-part@domain.com biçimindeki adresin kullanıcı adı bölümünde genişletilmiş karakter kullanımına izin verilmiyor"
+        },
+        "2e24bd715edd4dbbff781d4aa0355e99": {
+            "text": "Uluslararası alan adı (IDN) içeren e-posta adresleri etkin değil, lütfen IDN içermeyen bir e-posta adresi kullanın"
+        },
+        "f462a55cf22cc9382696a17a198c2aae": {
+            "text": "E-posta adresi izin verilen en fazla %d karakter sınırını aştı"
+        },
+        "afce6fcb2d736e43b0bf509e385d477a": {
+            "text": "E-posta adresi onaylansın mı?"
+        },
+        "f98e5e5fd93bc01f60e2a0a30c90618a": {
+            "text": "İşaretlendiğinde iki e-posta alanı görünür ve kullanıcının doğrulamak için e-posta adresini iki kez girmesi gerekir. Bu özellik yazım hatalarını azaltmaya yardımcı olur."
+        },
+        "dbc0ea7ae14b0b77eca995f4ba7aa9e8": {
+            "text": "Uluslararası alan adı (IDN) içeren e-posta adreslerine izin verilsin mi?"
+        },
+        "35faac2c070c8d9722bc01c2c60509e3": {
+            "text": "Tüm e-posta sistemlerinin IDN ve/veya UTF-8 karakterleri içeren e-postaları göndermeyi veya almayı desteklemediğini lütfen unutmayın."
+        },
+        "7dd390401b61e8e6e4a7559e5fa9a4cb": {
+            "text": "En geniş uyumluluk için ASCII standartlı e-posta adreslerini seçin."
+        },
+        "d906bf971f8572d11f7b4d040b3fbf2d": {
+            "text": "E-posta adresi herhangi bir kimlik doğrulama veya giriş işlemi için kullanılıyorsa ASCII standardını tercih edin."
+        },
+        "b038597ded41c029ae3476c546aad739": {
+            "text": "Bu e-posta adresine ileti gönderecekseniz yine ASCII standartlı e-posta adreslerini öneririz."
+        },
+        "4f514521d7af0462558b76d5d3417c98": {
+            "text": "ASCII standartlı e-posta adreslerini kullan"
+        },
+        "53de25d6c86c7b2cbb480abafaeba140": {
+            "text": "ornek@alanadi.com"
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(önerilen)"
+        },
+        "949a6edbe4db961f93c5a31476e8b8b3": {
+            "text": "IDN sunucu/alan adına izin ver"
+        },
+        "9375e41f23d4749e59b3e9dffd4018d4": {
+            "text": "ornek@alanadı.com"
+        },
+        "ec06902273583078f0de63360295d321": {
+            "text": "UTF-8 kullanıcı adına ve IDN sunucu/alan adına izin ver"
+        },
+        "6273f560e9ae747701c150abeff0e331": {
+            "text": "örnek@alanadı.com"
+        }
+    }
+}

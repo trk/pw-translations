@@ -1,0 +1,80 @@
+{
+    "file": "wire/modules/Process/ProcessPageTrash.module",
+    "textdomain": "wire--modules--process--processpagetrash-module",
+    "translations": {
+        "76c155bf8de0fe17853a8d8c231f72b0": {
+            "text": "Page Trash",
+            "line": 24,
+            "comment": "getModuleInfo title"
+        },
+        "920202a83e840023ebf5ac6e31ccfbf3": {
+            "text": "Handles emptying of Page trash",
+            "line": 25,
+            "comment": "getModuleInfo summary"
+        },
+        "d97ed15efb05fad91c607749ebcab79e": {
+            "text": "You must check the box to confirm",
+            "line": 45
+        },
+        "b246b52c4b32fcf1d8ef0c6144f3fb53": {
+            "text": "Deleted %d page",
+            "line": 60,
+            "plural": "singular"
+        },
+        "adc38f6c0e8a0f6296294e08a2ca3c64": {
+            "text": "Deleted %d pages",
+            "line": 60,
+            "plural": "plural"
+        },
+        "dc097f8cfcf3251cf70e684e28515eb5": {
+            "text": "(%d pages per second)",
+            "line": 63
+        },
+        "7f3d24328c95805774f2fd34fc2a79e2": {
+            "text": "Not all pages could be deleted (%d remain)",
+            "line": 67
+        },
+        "d7dd8da0daa978390eb2d2d08495b0f8": {
+            "text": "Time limit reached (%d seconds)",
+            "line": 72
+        },
+        "2f8f6dfb12d1ccfb64a4bc419130dd5a": {
+            "text": "The trash is empty",
+            "line": 104
+        },
+        "a7ba99f8126601330132e87659987ca3": {
+            "text": "Empty the trash (confirm)",
+            "line": 110
+        },
+        "5f489bcc97cbc73f35cbd127c5c0053a": {
+            "text": "Permanently delete %d page in the trash?",
+            "line": 112,
+            "plural": "singular"
+        },
+        "7d45095d03e58ce1a62afd6e0d149bf0": {
+            "text": "Permanently delete %d pages in the trash?",
+            "line": 112,
+            "plural": "plural"
+        },
+        "4cb363dfd90b57ce6c1b9099ec61d95e": {
+            "text": "Pages emptied from the trash are deleted from the database and file system, and can no longer be restored.",
+            "line": 115
+        },
+        "1012544490a2eae7e9782116062941b6": {
+            "text": "If there are too many items in the trash, you may have to empty it multiple times.",
+            "line": 119
+        },
+        "449d5f439f475ea845545769d93ec42f": {
+            "text": "Pages in the trash",
+            "line": 125
+        },
+        "b7750c7b7ef35775735ea2133810d06b": {
+            "text": "Time limit (in seconds)",
+            "line": 139
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 157
+        }
+    }
+}

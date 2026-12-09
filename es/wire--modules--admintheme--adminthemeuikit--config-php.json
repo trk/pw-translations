@@ -1,0 +1,351 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeUikit/config.php",
+    "textdomain": "wire--modules--admintheme--adminthemeuikit--config-php",
+    "translations": {
+        "ed9bcb3b4e6221f67a2543f66109248a": {
+            "text": "Si se deja en blanco, se utiliza el archivo predeterminado."
+        },
+        "a825c84dec047bf77ef218348c6496ed": {
+            "text": "Introduzca la ruta relativa a la URL de la página de inicio."
+        },
+        "de71102a6c8bba23cf43b10e6dc86adc": {
+            "text": "(RECOMENDADO)"
+        },
+        "ff498dcc16878847ee1d01c38a0138f3": {
+            "text": "(EXPERIMENTAL)"
+        },
+        "1a79a4d60de6718e8e5b326e338ae533": {
+            "text": "ejemplo"
+        },
+        "1bf14ffef5c2b1b59cec6ba434d3323a": {
+            "text": "Tema de estilo Uikit"
+        },
+        "fd9ab98c0a6dec118185eab364051d2d": {
+            "text": "Después de cambiar el tema de estilo, envíe o guarde los cambios antes de configurarlo."
+        },
+        "7fbd655eaeab56b4624d4aa614d72e86": {
+            "text": "Al usar la personalización con `admin.less`, se requiere el estilo “Original del núcleo”."
+        },
+        "571368a2e36e9ad6662d00d70c5b0ef7": {
+            "text": "Original del núcleo"
+        },
+        "40ebabf1893d4844f8e9432b97336551": {
+            "text": "ajustes del tema"
+        },
+        "38cb04b53f3f1cf755ff1bbd9cc88cd1": {
+            "text": "Cabecera + navegación"
+        },
+        "5580ceafc3f05d1b31e318f00e2d187c": {
+            "text": "Avatar de usuario"
+        },
+        "f9a6b1bbc44e674712c33ec4363ca698": {
+            "text": "Gravatar (servicio externo que determina el avatar a partir del correo electrónico)"
+        },
+        "33821a7c07464e5442de3b0aa1836854": {
+            "text": "Seleccione un campo de imagen, Gravatar o un icono para mostrar como avatar de usuario en la cabecera."
+        },
+        "52d59ff487072b976a4e83f890f18c4e": {
+            "text": "Campo de imagen: %s"
+        },
+        "8b5c3dc5e49d1be8ee1648a5bc454559": {
+            "text": "Actualmente no hay campos de imagen en la plantilla “user”, por lo que solo se muestran iconos y Gravatar."
+        },
+        "08c95f3605e4e76b340174ba21b8462d": {
+            "text": "Puede añadir campos de imagen a su plantilla de usuario [aquí](%s)."
+        },
+        "2ff62c17135d9704b59a98881cffa793": {
+            "text": "Icono: %s"
+        },
+        "bb96132ad3ed6087cc9a11da0539a499": {
+            "text": "Formato de la etiqueta de navegación del usuario"
+        },
+        "ef36780437bb9746cb9e4a684be3d0ae": {
+            "text": "Esta etiqueta aparece junto a la imagen o icono del avatar de usuario."
+        },
+        "33f5c52210024a7906c33c262435d813": {
+            "text": "Especifique los campos y el formato a utilizar para la etiqueta de usuario, o déjelo en blanco para no mostrar ninguna."
+        },
+        "9ac50f55fe0eb306162cdde72aee40db": {
+            "text": "Use cualquier campo o propiedad de su plantilla [user](%s) entre {llaves}."
+        },
+        "e4e4bda20c3f3d73a0ab8a162324a5ef": {
+            "text": "Use {Name} para el nombre con inicial en mayúscula (configuración predeterminada), o {name} para el nombre en minúsculas."
+        },
+        "94badcf29c95c51eb93549c399c1c91d": {
+            "text": "Ejemplos: “{name}”, “{Name}”, “{title}”, “{first_name} {last_name}”, “{company.title}”, etc."
+        },
+        "990a068cf660ce4eaf87777c43d07057": {
+            "text": "Archivo de imagen del logotipo"
+        },
+        "35c45261e46b5a1400aef3ecbf237879": {
+            "text": "El archivo debe ser PNG, GIF, JPG o SVG, sobre fondo transparente, y tener al menos 100 px en ambas dimensiones."
+        },
+        "03bc7984b022876df391184e362104c2": {
+            "text": "Si usa SVG, opcionalmente puede añadir “?uk-svg” a la URL para agregar el atributo [uk-svg](%s)."
+        },
+        "9bc773c48947ebcedc8c2e0a4cfe8f8f": {
+            "text": "Acción al hacer clic en el logotipo"
+        },
+        "96f31592de4b37ce5ff61db935fbfa81": {
+            "text": "Lista de páginas raíz de administración"
+        },
+        "2fcf0b21fb2e5b0c2ed8774ca91bd3a0": {
+            "text": "Abrir navegación en panel lateral"
+        },
+        "fd248b03e2d006b305f4a7896defe9cc": {
+            "text": "Diseño + interfaz"
+        },
+        "d4d0ee9985bf14169e809b164524b0b0": {
+            "text": "Tipo de diseño"
+        },
+        "21924d98c4f369c97991af1760e5fc64": {
+            "text": "Tradicional con navegación en cabecera"
+        },
+        "77c0933cca4f9492cb03f4a2d091901e": {
+            "text": "Navegación del árbol de páginas en la barra lateral"
+        },
+        "3c8286b98b6dfd2248df2a3d70cb8fc4": {
+            "text": "(izquierda)"
+        },
+        "45c75f330de92569cb24cebab40a20fc": {
+            "text": "(derecha)"
+        },
+        "cdf0447c0bfca1430af1916d3695665e": {
+            "text": "Navegación en barra lateral (izquierda) + árbol de páginas (derecha)"
+        },
+        "cd49cb29b2424eb2cfa6526153e12f3f": {
+            "text": "*Los diseños con barra lateral no son compatibles con el módulo SystemNotifications y pueden presentar problemas con otros módulos."
+        },
+        "ed81bfff2c494916fd8a4f7f0526e14c": {
+            "text": "Anchos de columna de los campos de entrada"
+        },
+        "5d6497b7aaafbba82795cd9626c2f508": {
+            "text": "Elija la opción B si tiene dificultades para lograr los anchos de columna deseados en los campos de entrada."
+        },
+        "775d588dfe892290c0bfa5e56590577f": {
+            "text": "Clases uk-width de Uikit (hasta 6 columnas)"
+        },
+        "3ae2bf644696505c219965a72b7cbb70": {
+            "text": "Anchos basados en porcentajes (mayor flexibilidad)"
+        },
+        "029ec5ac76207f4e7627a0e3ffbdb15b": {
+            "text": "Ancho máximo del diseño"
+        },
+        "c0a71759159badff6c9c45f730402dd6": {
+            "text": "Especifique el ancho máximo del diseño (en píxeles) o 0 para no establecer un máximo."
+        },
+        "d4b002181224e7985e75a3913eb4ac2d": {
+            "text": "Se aplica únicamente al diseño tradicional."
+        },
+        "37243206806c555c2dbce190b1f49f37": {
+            "text": "Estilo de notificaciones"
+        },
+        "dff1a43f94a6ab1d04bef81420510e6c": {
+            "text": "No se aplica si el módulo SystemNotifications está instalado."
+        },
+        "afae44a9309db56726837157afdd1a2a": {
+            "text": "Agrupar por tipo con control para expandir/contraer"
+        },
+        "9d2e228039bb6eef2e6cbaff5c904b56": {
+            "text": "Mostrar siempre todas"
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Avanzado"
+        },
+        "28fb66ed224d7a166862203d74cacb8b": {
+            "text": "La mayoría de los ajustes avanzados están disponibles en el array de configuración `$config->AdminThemeUikit`."
+        },
+        "c03e0af8dbd18d53753b92b02753e865": {
+            "text": "Puede encontrarlo en /wire/config.php. Cópielo a su archivo /site/config.php para modificarlo."
+        },
+        "6059a6e9b311f4cb4afd60c154f0bef5": {
+            "text": "Archivo CSS principal"
+        },
+        "fd57cabd74aeddd5a95d662e680dd5ef": {
+            "text": "No recomendamos cambiar esto a menos que sea desarrollador de temas de administración."
+        },
+        "59a3041f943c85af8edcf623308809e0": {
+            "text": "Advertencia: esto anulará la configuración personalizada de `$config->AdminThemeUikit`, el estilo base y los estilos personalizados."
+        },
+        "683b41edb2bd91ba816cdbe8b67abed4": {
+            "text": "Formularios + entrada"
+        },
+        "21909eb7e7cbb04d9c804458848a7af3": {
+            "text": "Estos ajustes afectan a todos los campos de formulario en la administración."
+        },
+        "f695996235a3c704a6780cf5515b6fdb": {
+            "text": "Cualquiera de estos ajustes (y otros) también se puede especificar individualmente para un campo concreto."
+        },
+        "0b28aca953c7100643fcacab33dbf502": {
+            "text": "Si especifica un ajuste aquí, anulará la configuración individual del campo."
+        },
+        "15367a85a0239326ebf3b0294edd61ce": {
+            "text": "Consulte: Configuración > Campos > [cualquier campo] > Entrada (pestaña) > Ajustes del tema de administración."
+        },
+        "16b7c3d9f12cdd91bac81d618a62f357": {
+            "text": "Ejemplos de tamaño de entrada"
+        },
+        "8863450d1e8ee628cf02531395c1fb14": {
+            "text": "Ejemplos de tamaño de selección"
+        },
+        "cb4144ba5a55530ecbf14a45c4d0349d": {
+            "text": "Tamaño de entrada predeterminado"
+        },
+        "190d86032ba8b2f2522f36d983700c72": {
+            "text": "Esto afecta la apariencia de muchos campos de texto, área de texto y selección."
+        },
+        "3be905d0e0e23fa3e645f3d70e7d28d3": {
+            "text": "No todos los campos de entrada admiten las opciones “pequeño” o “grande”."
+        },
+        "2660064e68655415da2628c2ae2f7592": {
+            "text": "Pequeño"
+        },
+        "831dfeb03973957261415d12c1509f11": {
+            "text": "Mediano (predeterminado/recomendado)"
+        },
+        "3a69b34ce86dacb205936a8094f6c743": {
+            "text": "Grande"
+        },
+        "6dcf297b0d223e7a27081a7c4bd6497f": {
+            "text": "Tipos de entrada que no deben tener borde"
+        },
+        "141c494a39b11098554fc3d327578895": {
+            "text": "Esta configuración se aplica a cualquiera de los tipos seleccionados cuando se utilizan al 100 % de ancho."
+        },
+        "dcf96c65e2763ec9e77c895af9d25cbe": {
+            "text": "Tipos de entrada que deben desplazarse con un margen superior/inferior adicional."
+        },
+        "0d638e3ac46bc8f0cf58d60281ff4ebc": {
+            "text": "Por ejemplo, los campos de este conjunto de campos utilizan esta opción."
+        },
+        "d63e134e027a638f911ac2e099758c3e": {
+            "text": "Comportamiento de alternancia de la etiqueta del campo de entrada"
+        },
+        "be91d7f8b5e6fd1f0c5cdca8d18a04b5": {
+            "text": "Los elementos de campo de entrada en ProcessWire pueden tener un estado abierto o cerrado."
+        },
+        "0dcb71ef852b35149ab9c3445b480953": {
+            "text": "Esta configuración determina qué sucede cuando un usuario hace clic en la etiqueta de cualquier campo de entrada, que aparece como encabezado encima de la entrada."
+        },
+        "7675e95bb6ab79a2b07bc1d32530e20d": {
+            "text": "La opción “Estándar” hace que al hacer clic en la etiqueta de un campo de entrada abierto se enfoque el elemento de entrada, un comportamiento estándar de los formularios HTML."
+        },
+        "08f2a1074dae6032681157b928a93dac": {
+            "text": "Mientras que al hacer clic en la etiqueta de un campo de entrada cerrado, este se abrirá y luego se enfocará (y se cerrará al hacer clic de nuevo)."
+        },
+        "b18ca92e72ab16203ccf67e4cfffb1c0": {
+            "text": "La opción “Consistente” hace que la etiqueta del campo de entrada se comporte siempre de manera uniforme como un interruptor para abrir y cerrar, independientemente del estado en que se encuentre el campo de entrada."
+        },
+        "c5fb3c81ba85771e0f107fc5a57efc62": {
+            "text": "Independientemente de la configuración que elija, el icono de alternancia en la parte superior derecha de cada campo de entrada siempre alterna el estado abierto/cerrado."
+        },
+        "eb6d8ae6f20283755b339c0dc273988b": {
+            "text": "Estándar"
+        },
+        "30a61870b0726430151d669fd3459ac1": {
+            "text": "Consistente"
+        },
+        "627a242af272f5913c8af08cff4cadf9": {
+            "text": "¿Desplazar verticalmente TODOS los tipos de entrada?"
+        },
+        "0222ce0d1bbe27a8e1cd12c3c7f4814c": {
+            "text": "Cuando está marcado, se añade un margen vertical a cada campo."
+        },
+        "1939d9deea3a9b379eca5948b1b3cfc6": {
+            "text": "Esto puede aportar mayor claridad en algunos casos, pero ocupa más espacio vertical."
+        },
+        "99be59c66e12e86aefeced8b65c1effc": {
+            "text": "Tipos de entrada que deben usar el estilo “Tarjeta”"
+        },
+        "949bcbdc5822582126d426c6f82f4fa4": {
+            "text": "Este campo es un ejemplo del estilo de tarjeta."
+        },
+        "cf83a7d29c286d14e29a97334e9279a5": {
+            "text": "No se aplica a los tipos seleccionados para no tener borde."
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Automático"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        },
+        "b2dd4aca1dc11bb2c4efcbd9ab347789": {
+            "text": "Configuración del tema de administración"
+        },
+        "838ee308c6474d98feac3ebbff4c08a8": {
+            "text": "Esta configuración afecta cómo aparece este campo cuando se usa con el tema de administración Uikit."
+        },
+        "2a94ec4e40704b025161d175bc18fe53": {
+            "text": "Al elegir la opción “Automático”, la configuración se determinará en tiempo de ejecución."
+        },
+        "54e4e4fb8f8494b61dc7407161cff620": {
+            "text": "La configuración “Margen” se aplica solo a los campos de 100 % de ancho."
+        },
+        "741b3715dff40fc66d023ffe7d2ec932": {
+            "text": "La opción “Automático” es la opción predeterminada recomendada para todos los ajustes."
+        },
+        "4c7c5ab57475a86d54c99e99e8cbb5e7": {
+            "text": "Extra pequeño"
+        },
+        "87f8a6ab85c9ced3702b4ea641ad4bb5": {
+            "text": "Mediano"
+        },
+        "5b176800a4fa5f818733bbc47bf50c58": {
+            "text": "Tamaño de entrada"
+        },
+        "81508f718ba3c39f2614a6384da3d565": {
+            "text": "Ancho de entrada"
+        },
+        "db3e3f51c9107e26c9bccf9a188ce2ed": {
+            "text": "Relleno"
+        },
+        "98369609669478919c74c916440e9978": {
+            "text": "Margen"
+        },
+        "070554647306343cbea29ebfdd278ba8": {
+            "text": "Borde"
+        },
+        "7ce481195c78d64795db8cf62a6df04d": {
+            "text": "Contorno"
+        },
+        "0afa7ae71fac97af574e05f44f2296c5": {
+            "text": "Tarjeta"
+        },
+        "8101df5a8d382ef957a02876d08a6f0f": {
+            "text": "Transparente"
+        },
+        "cb5feb1b7314637725a2e73bdc9f7295": {
+            "text": "Color"
+        },
+        "eed661e12b91dcdc202ea5682df87a83": {
+            "text": "Primario"
+        },
+        "702f41f09f0670ea93e1bb7121a835eb": {
+            "text": "Secundario"
+        },
+        "d819318a32ee146ed8fec4feb03aab02": {
+            "text": "Resaltado"
+        },
+        "42d6b04b169e71af86e5bff6ca177f11": {
+            "text": "Advertencia"
+        },
+        "5a9e33ceafdb38535a8dcee28ff0cd68": {
+            "text": "Peligro"
+        },
+        "2bd5addcf7653a473e310fc64bcbac60": {
+            "text": "Minimizar el estilo de los controles de formulario"
+        },
+        "0a52730597fb4ffa01fc117d9e71e3a9": {
+            "text": "Ejemplo"
+        },
+        "c0bfe90a485c1e5db5e8fd63193fe65f": {
+            "text": "Este campo simplemente muestra la configuración que seleccionó anteriormente."
+        },
+        "127278ab533d9fcec53fa6c0947df913": {
+            "text": "Otro campo"
+        },
+        "661262f88b0f998e147baacf8778d340": {
+            "text": "Abra el campo “%s” de arriba para ver un ejemplo en vivo del ancho de columna."
+        }
+    }
+}

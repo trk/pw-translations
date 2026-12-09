@@ -1,0 +1,54 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldFile/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldfile--config-php",
+    "translations": {
+        "7ed67c541834e8611ff12de806594362": {
+            "text": "Extensions de fichier autorisées pour le téléversement"
+        },
+        "f95a2203d4668a44286d8955c270b809": {
+            "text": "Une ou plusieurs extensions de fichier séparées par un espace."
+        },
+        "6231c154d164f467041abbb0151816dc": {
+            "text": "Nombre maximal de fichiers autorisés"
+        },
+        "2383ea51d67a0b84eda10737be272a9e": {
+            "text": "0=Aucune limite"
+        },
+        "831c1d34e1624ee969c96e66273a5b8a": {
+            "text": "Téléversements de fichiers"
+        },
+        "bed8a5795ff53ecfd7b9dab0face84b6": {
+            "text": "Décompresser les fichiers ZIP ?"
+        },
+        "fab7f7d0de48baa58342b39e975c9aab": {
+            "text": "Si cette option est cochée, les archives ZIP seront décompressées et tous les fichiers valides seront ajoutés comme téléversements (si l’environnement d’hébergement le prend en charge). Le nombre maximal de fichiers doit être défini sur 0 (aucune limite) pour que les téléversements ZIP fonctionnent."
+        },
+        "4839f7d2588943e6763c3c91cbd8d7f2": {
+            "text": "Écraser les fichiers existants ?"
+        },
+        "35a96944722fb825db8bf04ab791c209": {
+            "text": "Si cette option est cochée, un fichier téléversé portant le même nom qu’un fichier existant le remplacera (la description et les étiquettes seront conservées). Sinon, les noms des fichiers téléversés seront renommés pour être uniques."
+        },
+        "2713d4f20fb5e7947fb2bb844d57322d": {
+            "text": "Veuillez noter que lorsque cette option est activée, les fichiers téléversés via AJAX sont enregistrés avec la page immédiatement lors du téléversement, plutôt que lorsque vous cliquez sur « Enregistrer ». Il est donc recommandé de laisser cette option décochée, sauf besoin spécifique."
+        },
+        "43628388b79e6369717cab54df99fc62": {
+            "text": "Descriptions de fichiers"
+        },
+        "91015caeadb6afed86544257b5d796f5": {
+            "text": "Nombre de lignes pour le champ de description ?"
+        },
+        "27eebd9281cfaa6f4173d02986c9ad71": {
+            "text": "Saisissez le nombre de lignes disponibles pour le champ de description du fichier, ou saisissez 0 pour ne pas afficher de champ de description."
+        },
+        "1aac69c83eb57d215a710401956430f1": {
+            "text": "Désactiver les descriptions multilingues ?"
+        },
+        "d2bb3cb572d2e8478e3f5eed6cd914aa": {
+            "text": "Par défaut, les descriptions sont multilingues lorsque la prise en charge des langues est installée."
+        },
+        "e1b05eaa8a39a1ff5b825c94b80e77db": {
+            "text": "Si vous n’avez pas besoin de descriptions multilingues pour les fichiers, vous pouvez les désactiver ici."
+        }
+    }
+}

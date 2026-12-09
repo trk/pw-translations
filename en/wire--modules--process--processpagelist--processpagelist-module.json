@@ -1,0 +1,180 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageList.module",
+    "textdomain": "wire--modules--process--processpagelist--processpagelist-module",
+    "translations": {
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Trash",
+            "line": 199,
+            "comment": "Label for 'Trash' page in PageList // Overrides page title if used"
+        },
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Change",
+            "line": 342,
+            "comment": "Change a page selection"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Cancel",
+            "line": 343,
+            "comment": "Cancel a page selection"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Select",
+            "line": 344,
+            "comment": "Select a page"
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Unselect",
+            "line": 345,
+            "comment": "Unselect a page"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "More",
+            "line": 346,
+            "comment": "Show more pages"
+        },
+        "d95deddfb80310ff0d1d63013611777c": {
+            "text": "Click and drag to move",
+            "line": 347,
+            "comment": "Instruction on how to move a page"
+        },
+        "5ca370c3b4f85b5c8308b75ea46984cb": {
+            "text": "Network error, please try again later",
+            "line": 349,
+            "comment": "Network error during AJAX request"
+        },
+        "024dae797f407f0f2bd724f6301999a1": {
+            "text": "Unknown error, please try again later",
+            "line": 350,
+            "comment": "Unknown error during AJAX request"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Show All",
+            "line": 716
+        },
+        "9f8ce5c6cbebc34795f4241c8932573a": {
+            "text": "(%d pages)",
+            "line": 717
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Add New",
+            "line": 727
+        },
+        "411cec7236cb829a791512f1b67a0cc8": {
+            "text": "Hide these pages in page list(s)",
+            "line": 816
+        },
+        "41df189ac4766e373988ce9c915491bc": {
+            "text": "Select one or more pages that you do not want to appear in page list(s).",
+            "line": 817
+        },
+        "7b4ae78013cd06d78b6b04f15dcbf69c": {
+            "text": "Except when (AND condition)",
+            "line": 826
+        },
+        "d60116abe437a67aba5ba11a37144d33": {
+            "text": "System in debug mode",
+            "line": 827
+        },
+        "03ab4ed39b0a2c874ec38105730cad72": {
+            "text": "System in advanced mode",
+            "line": 828
+        },
+        "0f574db5ad2d196b7b0714fb2344a865": {
+            "text": "Current user is superuser",
+            "line": 829
+        },
+        "e834b638a7a5df6f0de0c57b1d6ac901": {
+            "text": "Allow non-superuser editors to use Trash?",
+            "line": 839
+        },
+        "6288d796be4065eb3b00cf1fe1f7b613": {
+            "text": "When checked, users will be able to see pages in the trash (only pages they have access to).",
+            "line": 842
+        },
+        "98ee3deee3a12fa7795a82801d19a020": {
+            "text": "This will also enable the “Trash” and “Restore” actions, where access control allows.",
+            "line": 843
+        },
+        "157fa6b945671169a76bc677977f368d": {
+            "text": "Name of page field to display",
+            "line": 851
+        },
+        "bdfca484a650a86abab2578865834ac3": {
+            "text": "Every page in a PageList is identified by a label, typically a title or headline field. You may specify which field it should use here. To specify multiple fields, separate each field name with a space, or use your own format string with field names surrounded in {brackets}. If the field resolves to an object (like another page), then specify the property with a dot, i.e. {anotherpage.title}. Note that if the format you specify resolves to a blank value then ProcessWire will use the page \"name\" field.",
+            "line": 852,
+            "comment": "pageLabelField description"
+        },
+        "8593fb74b02478b2734e442f86507d7b": {
+            "text": "You may optionally override this setting on a per-template basis in each template \"advanced\" settings.",
+            "line": 853,
+            "comment": "pageLabelField notes"
+        },
+        "7f46e875eed0badd2516b23657f4f320": {
+            "text": "Show page actions on hover?",
+            "line": 871
+        },
+        "04f8c71ea1d550c45b3c987978fe56b3": {
+            "text": "By default, actions for a page appear after a click (at least in the default admin theme). To make them appear on hover instead, check this box.",
+            "line": 872,
+            "comment": "useHoverActions description"
+        },
+        "bcf77f341a0ec5189588bdad819c9ee7": {
+            "text": "For more options here, see the $config->pageList setting in /wire/config.php. You may copy those settings to /site/config.php and override them.",
+            "line": 873,
+            "comment": "useHoverActions notes"
+        },
+        "eceb8bf0921f19bb3ae6972e7902c887": {
+            "text": "Default value is %d.",
+            "line": 879
+        },
+        "f0ebf50a114d563bc9bd51eb8df08f5a": {
+            "text": "If left at the default value, this setting can also be specified in the $config->pageList array.",
+            "line": 880
+        },
+        "43da4fffe875f34908241df94ccb535b": {
+            "text": "Number of pages to display before pagination",
+            "line": 886
+        },
+        "94d3f06b64640bda750ee1d7c7527fe4": {
+            "text": "Animation Speed (in ms)",
+            "line": 894
+        },
+        "453420e78223c3c2ff7a28bfc3a44dde": {
+            "text": "This is the speed at which each branch in the page tree animates up or down. Lower numbers are faster but less visible. For no animation specify 0.",
+            "line": 895,
+            "comment": "Animation speed description"
+        },
+        "a8a530c941af87d6dc1d0d907cd4ee3f": {
+            "text": "Children quantity type",
+            "line": 902
+        },
+        "f472347ec718962a0e4560a410768cf1": {
+            "text": "In the page list, a quantity of children is shown next to each page when applicable. What type of quantity should it show?",
+            "line": 903
+        },
+        "8c06d8c7bf685599eb5de83ad4d79d08": {
+            "text": "When showing descendants, the quantity includes all descendants, whether listable to the user or not.",
+            "line": 904
+        },
+        "1cf8145a75b3d3d0f52759b1808c9cac": {
+            "text": "Immediate children (default)",
+            "line": 905
+        },
+        "f9e98f3e587cf5da4ddb460f0aa52437": {
+            "text": "Descendants: children, grandchildren, great-grandchildren, and on…",
+            "line": 906
+        },
+        "3f842a2d7d72a4f7fb3e400a5b569f0b": {
+            "text": "Both: children/descendants",
+            "line": 907
+        },
+        "d86d2e0723883a6f48c9c0c05d3584b6": {
+            "text": "Both: descendants/children",
+            "line": 908
+        },
+        "69ff054adc667458622b780aabe13d60": {
+            "text": "Show Page ID number instead",
+            "line": 909
+        }
+    }
+}

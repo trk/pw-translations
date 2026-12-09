@@ -1,0 +1,72 @@
+{
+    "file": "wire/modules/Process/ProcessProfile/ProcessProfile.module",
+    "textdomain": "wire--modules--process--processprofile--processprofile-module",
+    "translations": {
+        "90b1f6651953fcf8b43ddc0da6760aaf": {
+            "text": "Profil utilisateur"
+        },
+        "1a59a80bd045dd8cb5a37b841028cc00": {
+            "text": "Permet à l'utilisateur de modifier son mot de passe, son adresse e-mail et d'autres paramètres que vous définissez."
+        },
+        "2ed85673c671a4f6a96ccccf154dab83": {
+            "text": "Nom de connexion de l'utilisateur"
+        },
+        "9fbf3617c6172a75648e9ac0a864bb56": {
+            "text": "Profil :"
+        },
+        "75ac88c5fefdf1235b5f0484d3c88a2b": {
+            "text": "Par mesure de sécurité, veuillez saisir votre mot de passe actuel pour enregistrer ces modifications :"
+        },
+        "cb6f985e3af3f01a7f7f9e2d3cc6fe77": {
+            "text": "Le nom d'utilisateur peut contenir des lettres minuscules a-z, des chiffres 0-9, des tirets ou des tirets bas."
+        },
+        "f9e0ddbbff17d789d7844835e71e789f": {
+            "text": "Profil non enregistré"
+        },
+        "31ed16771212c1b9c52ea8680a61c5bb": {
+            "text": "Le mot de passe requis a été fourni, mais il est incorrect"
+        },
+        "b54db85c5475befbb8e4d05e3985853b": {
+            "text": "Le mot de passe requis n'a pas été fourni"
+        },
+        "d57a97a659253e107095a0ad40576d9f": {
+            "text": "L'adresse e-mail « %s » est déjà utilisée par un autre utilisateur."
+        },
+        "f29de224c874ad891ea1c3627aa468be": {
+            "text": "Profil enregistré"
+        },
+        "c0902bb307af1c623dc07a6070c33261": {
+            "text": "Non autorisé"
+        },
+        "c41276451b92f986f438a836dd99ed69": {
+            "text": "Nettoyé en « %s », ce qui diffère de ce que vous avez saisi"
+        },
+        "c012e2a8b9e129403f8b93547086500a": {
+            "text": "Trop court"
+        },
+        "b2df7887a34999a0fee743420750a9ec": {
+            "text": "Trop long"
+        },
+        "8d7dadc018de46d934c7f3a9c0ade8b7": {
+            "text": "Déjà utilisé"
+        },
+        "0be33c8c71eb4cbffd8ff2999d0660db": {
+            "text": "Ne doit pas commencer ni se terminer par des caractères non alphanumériques"
+        },
+        "642249113906da67a3b9d3d446555c93": {
+            "text": "Ne doit pas contenir de tirets, de traits de soulignement ou de points consécutifs"
+        },
+        "85337e04345622f27e1230c61efa9fd0": {
+            "text": "Quels champs un utilisateur peut-il modifier dans son propre profil ?"
+        },
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Nom"
+        },
+        "b021df6aac4654c454f46c77646e745f": {
+            "text": "Libellé"
+        },
+        "a1fa27779242b4902f7ae3bdd5c6d508": {
+            "text": "Type"
+        }
+    }
+}

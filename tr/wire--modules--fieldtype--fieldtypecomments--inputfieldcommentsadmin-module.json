@@ -1,0 +1,102 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/InputfieldCommentsAdmin.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--inputfieldcommentsadmin-module",
+    "translations": {
+        "4da50726e74180c03ab1cfe637bb590b": {
+            "text": "Yorum Yönetimi"
+        },
+        "9e1775dd11710f1858dc1f9c21174ec8": {
+            "text": "Yorumlarla çalışmak için yönetim arayüzü sağlar"
+        },
+        "0cdfb8480c1dfe5241c042249c4d9fae": {
+            "text": "Öne Çıkan"
+        },
+        "a12b241da69948907eecb3786cedc5a3": {
+            "text": "Onaylandı"
+        },
+        "af4a8ef24b938b7857109b49e38c8969": {
+            "text": "Beklemede"
+        },
+        "39ef1e97d0b7fa0510cd93cd5f2cf99b": {
+            "text": "Spam"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Sil"
+        },
+        "97154f7c3d4195084cbcb58bc5357c7a": {
+            "text": "Yorum #%d (%s)"
+        },
+        "077821dbbc7b778e3fccdb71e1f8cda3": {
+            "text": "TÜM yeni yorumlar"
+        },
+        "a2c889314eecccf6704dd2427f12b478": {
+            "text": "Yalnızca YANITLAR"
+        },
+        "88559a0cfd8250c9d65970cc145c92d4": {
+            "text": "KAPALI"
+        },
+        "5150f466372999feb1c31b868e087dfc": {
+            "text": "Spam yorumlar, alan yapılandırmasında belirtilen süre sonunda otomatik olarak silinir."
+        },
+        "193a4762fa2301d6e5d9fac2730dbe71": {
+            "text": "Bu öğe onaylanmayı veya silinmeyi bekliyor."
+        },
+        "95742f3daaebcf075ad53961b11fc0dd": {
+            "text": "Yorum #%1$d: %2$s %3$s tarafından gönderildi"
+        },
+        "d37c550d781bfb93b0088a2470598bcf": {
+            "text": "Yıldız"
+        },
+        "8922ee2d287d6d1cad3fd33f6341f512": {
+            "text": "E-posta bildirimleri:"
+        },
+        "eebb31a81d2aad4ae64d6dba6909e9eb": {
+            "text": "%d üst veri değeri"
+        },
+        "7ce7f3b84a8535988430017d4c449643": {
+            "text": "%d üst veri değeri"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Durum"
+        },
+        "84c4dfc8fccf9350a9610e366ae769a5": {
+            "text": "Yanıtlanan Yorum"
+        },
+        "6f9e04c43332fd4945f2c933c8eea611": {
+            "text": "Yazan"
+        },
+        "082e55a73f10496681c84231dc1c88f7": {
+            "text": "E-posta"
+        },
+        "15bbb9d0bbf25e8d2978de1168c749dc": {
+            "text": "Web Sitesi"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Metin"
+        },
+        "ece9015e4facb7c419ce80abecfd6852": {
+            "text": "Şu anda görüntülenecek öğe yok."
+        },
+        "4a964c69ef2c96e042a8fec38dc97850": {
+            "text": "%d yorum"
+        },
+        "9c8bfdb79649293332a0195f706f0020": {
+            "text": "%d yorum"
+        },
+        "dea78eecface40ce1489d1acdc31eae4": {
+            "text": "#%d numaralı yorum kaldırıldı"
+        },
+        "58b6f822b062991647cf2e70b0140352": {
+            "text": "#%2$d numaralı yorumun %1$s alanı güncellendi"
+        },
+        "de409f1196a299b23fcbdfaf9efe0740": {
+            "text": "Sayfa içi düzenleyici yerine yorum yöneticisi kullanılsın mı?"
+        },
+        "33c3c08ba0fba5a5c7cf3200a45dd907": {
+            "text": "Etkinleştirildiğinde, kullanıcı yorumları düzenlemek için özel yorum yöneticisine yönlendirilir."
+        },
+        "3857c404875aaaa89b52103fed3f5af6": {
+            "text": "Yorum yöneticisi daha fazla özelliğe sahip olduğu ve sayfalama kullandığı için bu seçenek tercih edilebilir."
+        }
+    }
+}

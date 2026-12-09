@@ -1,0 +1,57 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldInteger/InputfieldInteger.module",
+    "textdomain": "wire--modules--inputfield--inputfieldinteger--inputfieldinteger-module",
+    "translations": {
+        "a0faef0851b4294c06f2b94bb1cb2044": {
+            "text": "Tam Sayı"
+        },
+        "15b920388c8c88882ae50ac7e68a52ad": {
+            "text": "Tam sayı (pozitif veya negatif)"
+        },
+        "100b8cad7cf2a56f6df78f171f97a1ec": {
+            "text": "sınırsız"
+        },
+        "004d36e4fa95eec8357b066aa20e9d8d": {
+            "text": "Belirtilen %3$s değeri sınırların dışında olduğu için kaldırıldı (min=%1$s, maks=%2$s)"
+        },
+        "ddf1608e4f7def4fd584f806267255d4": {
+            "text": "Sayısal Girdi Türü"
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Metin"
+        },
+        "edb082a8145b0705db7f2b843ed57471": {
+            "text": "Sayı (HTML5)"
+        },
+        "339f8a8a3ec4255e3982690df6c764fc": {
+            "text": "\"Sayı\" türünün seçilmesi, destekleyen tarayıcılarda ek istemci tarafı doğrulamalarını etkinleştirir."
+        },
+        "bf23ca4feca536a9667209e45869c2f1": {
+            "text": "Girdi Boyutu"
+        },
+        "320e94493eb997536f4ec1eb75a61c38": {
+            "text": "Girdi alanı için size (boyut) özniteliğini belirtin veya tam genişlik için 0 girin."
+        },
+        "08adfc4e3f75347c88b665609425d43a": {
+            "text": "Varsayılan değer: %d."
+        },
+        "702a538a7348a9e52b08913558867f70": {
+            "text": "En Düşük Değer"
+        },
+        "e9aac774de6f4b2d481938ff2403e5a8": {
+            "text": "Bu alan için izin verilen en düşük değer. Yoksaymak için boş bırakın."
+        },
+        "48b0ece3cdd23c3605c8d7ee617c43ca": {
+            "text": "En Yüksek Değer"
+        },
+        "41f052267baa5d7342df9bad1b957733": {
+            "text": "Bu alan için izin verilen en yüksek değer. Yoksaymak için boş bırakın."
+        },
+        "3a5dcb943d6bc607c6b2658350526bc5": {
+            "text": "Başlangıç değeri"
+        },
+        "6b2dbf9c383cf3fcf4cc27147020c3b5": {
+            "text": "Başlangıçta atanan değer."
+        }
+    }
+}

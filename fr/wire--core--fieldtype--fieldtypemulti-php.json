@@ -1,0 +1,36 @@
+{
+    "file": "wire/core/Fieldtype/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtype--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "nombre"
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Tri et pagination"
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "Ces paramètres s'appliquent à la fois au front-office (site) et au back-office (éditeur)."
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(inversé)"
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Tri automatique"
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Sélectionnez ci-dessous un ou plusieurs champs pour le tri. Pour un tri manuel, laissez ce paramètre vide."
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Limite de pagination / éléments par page"
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "Limite le nombre d'éléments chargés/modifiés par page. La valeur « 0 » indique aucune limite (par défaut)."
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "La pagination est recommandée si vous travaillez avec des centaines ou des milliers d'éléments (ou plus)."
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "Ce paramètre ne prend effet que si une sélection est effectuée pour « Tri automatique »."
+        }
+    }
+}

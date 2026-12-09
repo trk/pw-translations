@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageListRenderJSON.php",
+    "textdomain": "wire--modules--process--processpagelist--processpagelistrenderjson-php",
+    "translations": {
+        "de306d89ec101aba6fb73c6879710e6c": {
+            "text": "Page 404 introuvable"
+        },
+        "e3afed0047b08059d0fada10f400c1e5": {
+            "text": "Administration"
+        },
+        "f413b7eb4ef50a382b0fe0cfe04fdc30": {
+            "text": "Corbeille ouverte : glissez des pages ici pour les mettre à la corbeille"
+        }
+    }
+}

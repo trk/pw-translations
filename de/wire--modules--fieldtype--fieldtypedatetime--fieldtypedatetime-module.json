@@ -1,0 +1,72 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeDatetime/FieldtypeDatetime.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypedatetime--fieldtypedatetime-module",
+    "translations": {
+        "22a396f3a84b3aff1960dbed98c1fb31": {
+            "text": "Datum und Uhrzeit"
+        },
+        "996afaf46e72e3de0d83772e6d54084f": {
+            "text": "j. F Y H:i"
+        },
+        "5016138c85a562108655c5e404dee4eb": {
+            "text": "d.m.Y"
+        },
+        "c320173a826e45ddf8441fb15cef2e27": {
+            "text": "H:i"
+        },
+        "8dad1a7f7165bc81f4c1f3310bb74b85": {
+            "text": "html"
+        },
+        "a6e25708f325c204e3e7e9dfebd1eea7": {
+            "text": "Datum"
+        },
+        "7a8a5dde66084f603f1f42c925ecd0b1": {
+            "text": "j. F Y"
+        },
+        "8e880eba57880269daae24f267c9a97f": {
+            "text": "d.m.Y"
+        },
+        "82abd94b86d047adbaf31374e95f5b43": {
+            "text": "html"
+        },
+        "428e3341e08cd52abb9578cca03936c1": {
+            "text": "Uhrzeit"
+        },
+        "f3235d2266c6746633a2aa592a5aeb27": {
+            "text": "H:i"
+        },
+        "9ba45c7d168b58883ab8bf14cd240de8": {
+            "text": "html"
+        },
+        "eb44c7b0eebc98a8441abb862a254b3d": {
+            "text": "Ausgabeformat für Datum"
+        },
+        "e7033eefffec056f8898dab5295ef2f6": {
+            "text": "Wählen Sie das Format aus, das bei der Ausgabe von Datumswerten dieses Felds verwendet werden soll."
+        },
+        "5bdb46a370b6d6a509c68a76551e5e3d": {
+            "text": "Relative Datums-/Uhrzeitformate finden Sie unter „Ausgabeformat für Uhrzeit“."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Keine"
+        },
+        "b4857dd659bf6e86731ccda0a3b581fb": {
+            "text": "(Unix-Zeitstempel)"
+        },
+        "8a4b7daad69389d978a2ea6bab5b07f8": {
+            "text": "Ausgabeformat für Uhrzeit"
+        },
+        "cce774e589c4c23ce9c8cc7cb958861a": {
+            "text": "Wenn Sie zusätzlich zum Datum auch die Uhrzeit ausgeben möchten, wählen Sie das Format für die Ausgabe der Uhrzeit dieses Felds aus. Dieses wird mit dem Datumsformat kombiniert."
+        },
+        "c1a326c2753f410fad585781390da97f": {
+            "text": "Formatcode für Datums-/Uhrzeitausgabe"
+        },
+        "7b9ea642d1b10d7efc18d2c64a8940f8": {
+            "text": "Datum/Uhrzeit wird gemäß dem folgenden Format ausgegeben. Dieses wird automatisch aus den obigen Datums-/Uhrzeit-Auswahlen erstellt, kann jedoch bei Bedarf angepasst werden."
+        },
+        "933a4e03586f37e44d1daeff7431cf9b": {
+            "text": "Weitere Informationen zum Anpassen dieses Formats finden Sie in der Funktionsreferenz zu [PHP date](https://www.php.net/manual/en/function.date.php). Alternativ können Sie für die Lokalisierung auch ein [PHP strftime](https://www.php.net/manual/en/function.strftime.php)-Format verwenden."
+        }
+    }
+}

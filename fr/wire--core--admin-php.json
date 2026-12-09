@@ -1,0 +1,39 @@
+{
+    "file": "wire/core/admin.php",
+    "textdomain": "wire--core--admin-php",
+    "translations": {
+        "4770143c60d97dbade93239ed205b417": {
+            "text": "Veuillez renseigner le paramètre $config->httpHosts dans /site/config.php"
+        },
+        "b58d50fe19a614eb8efe87161890e31e": {
+            "text": "(la réinitialisation du mot de passe n'est pas disponible tant qu'il n'est pas renseigné)"
+        },
+        "d959bbe25cc020e2db5276cb42927c7c": {
+            "text": "en savoir plus"
+        },
+        "657e7a4fc0a8b4f44a06c216edf02d64": {
+            "text": "Hôte HTTP non reconnu :"
+        },
+        "b6823820033b6cf18c3aa27d252861e0": {
+            "text": "Veuillez mettre à jour le paramètre $config->httpHosts dans /site/config.php"
+        },
+        "3d6623b8d5249788a0d797d4bbc5e5a1": {
+            "text": "Action requise"
+        },
+        "cfdf33cbd93768327b807066fb473750": {
+            "text": "Activer l'authentification à deux facteurs"
+        },
+        "7d1e877f40bcb7e917038fddfbc95043": {
+            "text": "Vous avez atteint la limite PHP « max_input_vars » de %d — veuillez l'augmenter."
+        },
+        "c0e293a452a1d7be53a199d8b0a387bd": {
+            "text": "TRACE D'APPEL DU MODE DÉBOGAGE"
+        },
+        "af1595f0c5186db6cc35577429366e6d": {
+            "text": "Aucun processus n'est assigné à cette page."
+        },
+        "905d286d5f512b563448eedeb744206d": {
+            "text": "Le processus n'a renvoyé aucun contenu."
+        }
+    }
+}

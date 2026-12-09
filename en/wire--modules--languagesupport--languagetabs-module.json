@@ -1,0 +1,22 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageTabs.module",
+    "textdomain": "wire--modules--languagesupport--languagetabs-module",
+    "translations": {
+        "4ee6b922de4a3b1d79036b200520ee37": {
+            "text": "Expand Language Tabs",
+            "line": 98
+        },
+        "c667865dc18e9366c835d279c3192aea": {
+            "text": "Collapse/Convert Back to Tabs",
+            "line": 99
+        },
+        "f69430a321cf6f1a6f0ab31192d94fd2": {
+            "text": "click twice to change all tabs",
+            "line": 226
+        },
+        "72f18bd929af0ac260805811117b85e9": {
+            "text": "Field to use for tab labels",
+            "line": 248
+        }
+    }
+}

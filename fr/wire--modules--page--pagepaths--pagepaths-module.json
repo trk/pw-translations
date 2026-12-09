@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Page/PagePaths/PagePaths.module",
+    "textdomain": "wire--modules--page--pagepaths--pagepaths-module",
+    "translations": {
+        "d6fee4e5741568290c0f4c4edc81f70f": {
+            "text": "%d chemin mis à jour"
+        },
+        "b198072961bf47ed9c790c1006f98372": {
+            "text": "%d chemins mis à jour"
+        },
+        "065841e0c8ff52e2dab2200f62d36832": {
+            "text": "Veuillez générer l’index des chemins de page pour vos %d pages, soit depuis les paramètres de ce module, soit en ligne de commande : %s"
+        },
+        "1d957f5760c9e0d6b7aff1049eeb3c03": {
+            "text": "Reconstruction terminée en %01.1f secondes"
+        },
+        "197b94887c65d8aa396bb5080f7d66ff": {
+            "text": "Reconstruire l’index des chemins de page pour %d pages"
+        },
+        "2eac6090faeb03e3bc9dab9323642864": {
+            "text": "Reconstruire maintenant"
+        },
+        "0a46c92779efe41f4b79884f93906225": {
+            "text": "Le temps de reconstruction estimé est d’environ 1 seconde pour 5 000 pages (plus long avec plusieurs langues)."
+        },
+        "c46d2f416d22eb335a7f85725b516a6d": {
+            "text": "Il y a %d pages à traiter."
+        },
+        "99ffa5d449bb0d96811cbca0f60bd612": {
+            "text": "Sur un site volumineux, vous préférerez peut-être effectuer la reconstruction en ligne de commande : %s"
+        },
+        "059ede5738edbc41d9d2037e1785f3a9": {
+            "text": "Il y a actuellement %d lignes stockées par ce module (chemins de page et versions des chemins de page)."
+        },
+        "fff87d4b1b8c614ab3389cb892a53361": {
+            "text": "Veuillez choisir l’option « reconstruire maintenant » pour créer votre index des chemins de pages."
+        }
+    }
+}

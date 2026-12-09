@@ -1,0 +1,54 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeToggle/FieldtypeToggle.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetoggle--fieldtypetoggle-module",
+    "translations": {
+        "87947648d1451650784ef832cbdc0983": {
+            "text": "Toggle (Yes/No)",
+            "line": 82
+        },
+        "ed4f448d518712aadb3a62be1b48236e": {
+            "text": "Configurable yes/no, on/off toggle alternative to a checkbox, plus optional “other” option.",
+            "line": 84
+        },
+        "261e3b04ea1f3b5603314ddcc479e0cc": {
+            "text": "What do you want the formatted value of your toggle field to be?",
+            "line": 439
+        },
+        "6309837e6ce0a3f0fa946345c7167eb3": {
+            "text": "Select the formatted value returned by %s.",
+            "line": 442
+        },
+        "be626e72635b0ea8fbdafa5d3028fcb4": {
+            "text": "Please also see the “Input” tab for all of the other Toggle field settings.",
+            "line": 443
+        },
+        "f94e479441f41c15b899438240ca67d1": {
+            "text": "For all of the above, no-selection is always represented by a blank string.",
+            "line": 445
+        },
+        "fa3b8249dcb2b9a523c69ba62614753f": {
+            "text": "If a 3rd/other option is enabled, it is represented by integer 2.",
+            "line": 446
+        },
+        "5e17d8d5bf6e642f015706c44be5b32c": {
+            "text": "When a page’s output formatting is off, the value is always integer 0, 1, 2 (for No, Yes, Other) or a blank string when no selection.",
+            "line": 448
+        },
+        "3826ef10fef22663ed856d6a34ae4991": {
+            "text": "**Integer:** 0=no, 1=yes (same as no formatting).",
+            "line": 449
+        },
+        "e4233a81c5260370b0c97ab1ee5364ba": {
+            "text": "**Boolean:** True or false for yes/no states.",
+            "line": 450
+        },
+        "53559d654a38f34b067b188cde584853": {
+            "text": "**String:** Use text labels configured with “Input” settings.",
+            "line": 451
+        },
+        "047f245cdf987a38461e1a12559ff71a": {
+            "text": "**Entities:** Same as above (string) but entity encoded for HTML output.",
+            "line": 452
+        }
+    }
+}

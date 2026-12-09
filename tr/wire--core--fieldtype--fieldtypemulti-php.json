@@ -1,0 +1,36 @@
+{
+    "file": "wire/core/Fieldtype/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtype--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "adet"
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Sıralama ve Sayfalama"
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "Bu ayarlar hem ön yüz (site) hem de yönetim paneli (düzenleyici) için geçerlidir."
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(ters)"
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Otomatik sıralama"
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Sıralama ölçütü olarak aşağıdan bir veya daha fazla alan seçin. Elle sıralama için bu ayarı boş bırakın."
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Sayfalama sınırı / sayfa başına öğe"
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "Bu ayar, her sayfalamada yüklenen/düzenlenen öğe sayısını sınırlar. “0” değeri sınır olmadığını belirtir (varsayılan)."
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "Yüzlerce veya binlerce (ya da daha fazla) öğeyle çalışacaksanız sayfalama kullanılması önerilir."
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "“Otomatik sıralama” için bir seçim yapılmadığı sürece bu ayar etkili olmaz."
+        }
+    }
+}

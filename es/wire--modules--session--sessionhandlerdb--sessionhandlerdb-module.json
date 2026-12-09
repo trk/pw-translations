@@ -1,0 +1,39 @@
+{
+    "file": "wire/modules/Session/SessionHandlerDB/SessionHandlerDB.module",
+    "textdomain": "wire--modules--session--sessionhandlerdb--sessionhandlerdb-module",
+    "translations": {
+        "6514b2122a2e569491dccb69eebe383c": {
+            "text": "Al marcar esta casilla, los datos se mostrarán en la lista de sesiones de administración."
+        },
+        "262f42ad28e2d01d7dc5afa698716099": {
+            "text": "¿Registrar direcciones IP en los datos de sesión?"
+        },
+        "ab5b4b2116f61fda9325e6deb591bb8f": {
+            "text": "¿Registrar el agente de usuario en los datos de sesión?"
+        },
+        "703fdc8134134754f6630df73ee50572": {
+            "text": "El agente de usuario suele contener información sobre el navegador utilizado."
+        },
+        "ba361c497e1c5943748b4df7933d353f": {
+            "text": "¿Impedir sesiones paralelas?"
+        },
+        "34fde9e07a3a1cae09017ec0a9ae2c31": {
+            "text": "Cuando está activado, un inicio de sesión correcto hace expirar todas las demás sesiones de ese usuario en otros dispositivos o navegadores."
+        },
+        "d95cdb1f2c4fd9c3c22f548068589fa3": {
+            "text": "Al marcar esta casilla, solo se permitirá una única sesión simultánea para cada usuario conectado."
+        },
+        "38c612b0c7404dbf10629354dfc1ec43": {
+            "text": "Tiempo de espera de bloqueo de sesión (segundos)"
+        },
+        "b0736da4c0683db9382ba750a5f0073b": {
+            "text": "Si no se puede obtener un bloqueo de base de datos para la sesión en esta cantidad de segundos, se enviará un error «%s» indicando al cliente que vuelva a intentarlo en %d segundos."
+        },
+        "c1ab83af87ac0bb0dab8511d14260c73": {
+            "text": "429: Demasiadas solicitudes"
+        },
+        "8883240d9c18322fd43dfd39c8b32e14": {
+            "text": "La sesión de inicio anterior de «%s» se ha eliminado o cerrado."
+        }
+    }
+}

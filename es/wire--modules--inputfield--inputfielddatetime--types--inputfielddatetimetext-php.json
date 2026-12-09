@@ -1,0 +1,153 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldDatetime/types/InputfieldDatetimeText.php",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--types--inputfielddatetimetext-php",
+    "translations": {
+        "ce7581417b903cd7bb99be8785822ce8": {
+            "text": "Entrada de texto con selector de fecha de jQuery UI"
+        },
+        "7db50c3ca59f3f55260013a5e3481f47": {
+            "text": "timepicker/i18n/jquery-ui-timepicker-es.js"
+        },
+        "b69f42ea4444ae5aa888b53cf6045710": {
+            "text": "/wire/modules/Jquery/JqueryUI/i18n/jquery.ui.datepicker-es.js"
+        },
+        "566235c7913fdded5a84d4578758515f": {
+            "text": "Selector de fecha"
+        },
+        "7962180f3333f0ccaa9e208cccaac049": {
+            "text": "Sin selector de fecha/hora"
+        },
+        "aa547f01eea89a5b845b6db3870ba757": {
+            "text": "Selector de fecha/hora al enfocar el campo"
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(recomendado)"
+        },
+        "edcc19a354ad1b61e258b993a1ff09c4": {
+            "text": "Selector de fecha/hora al hacer clic en el botón"
+        },
+        "c3119c40400e0c55178bba8a9b8e36d8": {
+            "text": "Selector de fecha integrado siempre visible (sin selector de hora)"
+        },
+        "53e628836cd60f6dbb5fe56320f776ef": {
+            "text": "Formatos de entrada de fecha/hora"
+        },
+        "38322714c2bfe9eba81ea980714fd0a6": {
+            "text": "Formato de entrada de fecha"
+        },
+        "7656e28d6e435ffecc453794149e6a0d": {
+            "text": "Seleccione el formato que se utilizará para la entrada del usuario en este campo. Su selección rellenará el campo inferior, que puede personalizar aún más si lo necesita."
+        },
+        "b4857dd659bf6e86731ccda0a3b581fb": {
+            "text": "(marca de tiempo Unix)"
+        },
+        "91c0a51785efc109b0fdb5d710a2656e": {
+            "text": "Formato de entrada de hora"
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Ninguno"
+        },
+        "44d9d932f51a771c8c76c2dc6ff57e1f": {
+            "text": "Seleccione un formato de hora opcional para la entrada. Si se utiliza, la opción de calendario incluirá un selector de hora."
+        },
+        "91c4223a8591eed0ecab28c3a1a880b2": {
+            "text": "Tipo de entrada de hora"
+        },
+        "08d3eb379def33331427b243c363eef5": {
+            "text": "Controles deslizantes (predeterminado) permite al usuario deslizar controles para elegir la hora, mientras que Lista desplegable permite seleccionarla desde un menú desplegable."
+        },
+        "9ad46d2d4f10955abfc9ca97565bba87": {
+            "text": "Controles deslizantes"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Lista desplegable"
+        },
+        "4dc865ad9218b271e212f2656a4415e4": {
+            "text": "Código de formato de entrada de fecha"
+        },
+        "20f706119fa58d0787ea397d413bf1e0": {
+            "text": "Se genera automáticamente a partir de la selección de fecha anterior, a menos que lo modifique."
+        },
+        "e87ce06927649f8cdfff9e27c4ac8e3d": {
+            "text": "Consulte la referencia de la función [PHP date](http://www.php.net/manual/en/function.date.php) para obtener más información sobre cómo personalizar estos formatos."
+        },
+        "3668c3ec43f4b401c6de009e3abb73f9": {
+            "text": "Opcionalmente, también puede especificar formatos para otros idiomas aquí. Cualquier idioma que quede en blanco heredará la configuración predeterminada."
+        },
+        "b3641a0b694cd7a82856611ce58d4979": {
+            "text": "Código de formato de entrada de hora"
+        },
+        "3dd984b18a5880f9279e17ff2e53a5de": {
+            "text": "Se genera automáticamente a partir de la selección de hora anterior, a menos que lo modifique."
+        },
+        "6485c7641245873388f0170f472183c6": {
+            "text": "Texto de marcador de posición"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Texto de marcador de posición opcional que aparece en el campo cuando está vacío."
+        },
+        "6f6cb72d544962fa333e2e34ce64f719": {
+            "text": "Tamaño"
+        },
+        "49e0e66405106d4f9cf741207255476f": {
+            "text": "El ancho visible de este campo (en caracteres)."
+        },
+        "884a430685af8d28b4ad83b6d266caeb": {
+            "text": "Configuración del selector de fecha"
+        },
+        "0825dd56fbac59b910dff90abf30024d": {
+            "text": "Rango de años"
+        },
+        "105145f02985f6f81d519b78eaca6dfb": {
+            "text": "Cuando es posible la selección predefinida de años, existe un rango de más o menos 10 años respecto al año actual."
+        },
+        "57bed892b74c37659d8705088727032e": {
+            "text": "Para modificar este rango, especifique el número de años anteriores y posteriores al año actual con este formato: `-30:+20`, lo que mostraría 30 años antes y 20 años después de la fecha actual."
+        },
+        "ef538874da76f56a05956925c0a162bb": {
+            "text": "El valor predeterminado es `-10:+10`, que muestra un rango de 10 años antes y después de la fecha actual."
+        },
+        "15fb13b130859de11b6d01f6d1989ba3": {
+            "text": "Tipo de animación"
+        },
+        "04e0385c10aefee8e4681617d2f3ef40": {
+            "text": "Desvanecer"
+        },
+        "498f79c4c5bbde77f1bceb6c86fd0f6d": {
+            "text": "Mostrar"
+        },
+        "6adac929b615be2e0d213eb9d1ad15ba": {
+            "text": "Recorte"
+        },
+        "3e679cff5b3a6f6f8f32aead541a0a12": {
+            "text": "Caída"
+        },
+        "79083698467c2e5753058afc20884569": {
+            "text": "Expansión"
+        },
+        "85a7cd587d6142dbfc1a4de05af7b75d": {
+            "text": "Escala"
+        },
+        "6160a53ece50ce6d4f5ef4452549835e": {
+            "text": "Deslizar"
+        },
+        "ac17688e4a0919b9c1930f010d80633a": {
+            "text": "Número de meses que se muestran en paralelo en el selector de fecha"
+        },
+        "1c9b99a0d4eb0cab8ac8bdf6033c6c1d": {
+            "text": "¿Mostrar el mes como lista desplegable en lugar de texto?"
+        },
+        "71e339f2d1a245a8449a2997d07e898a": {
+            "text": "¿Mostrar el año como lista desplegable en lugar de texto?"
+        },
+        "a98b55b7bbee51487c8abfb97827de3f": {
+            "text": "¿Mostrar los botones «Hoy» y «Listo» debajo del calendario?"
+        },
+        "8fc5108cd2206e6d978b39620c286bc1": {
+            "text": "¿Mostrar el mes después del año?"
+        },
+        "73940ede830a37f43f448009d49b8c3f": {
+            "text": "¿Mostrar días de otros meses al principio y al final de cada mes?"
+        }
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "file": "wire/core/admin.php",
+    "textdomain": "wire--core--admin-php",
+    "translations": {
+        "4770143c60d97dbade93239ed205b417": {
+            "text": "Please populate your $config->httpHosts setting in /site/config.php",
+            "line": 54
+        },
+        "b58d50fe19a614eb8efe87161890e31e": {
+            "text": "(password reset is not available until it is populated)",
+            "line": 55
+        },
+        "d959bbe25cc020e2db5276cb42927c7c": {
+            "text": "read more",
+            "line": 56,
+            "lines": [
+                56,
+                76
+            ]
+        },
+        "657e7a4fc0a8b4f44a06c216edf02d64": {
+            "text": "Unrecognized HTTP host:",
+            "line": 73
+        },
+        "b6823820033b6cf18c3aa27d252861e0": {
+            "text": "Please update your $config->httpHosts setting in /site/config.php",
+            "line": 75
+        },
+        "3d6623b8d5249788a0d797d4bbc5e5a1": {
+            "text": "Action required",
+            "line": 92
+        },
+        "cfdf33cbd93768327b807066fb473750": {
+            "text": "Enable two-factor authentication",
+            "line": 94
+        },
+        "7d1e877f40bcb7e917038fddfbc95043": {
+            "text": "You have reached PHP’s “max_input_vars” setting of %d — please increase it.",
+            "line": 108
+        },
+        "c0e293a452a1d7be53a199d8b0a387bd": {
+            "text": "DEBUG MODE BACKTRACE",
+            "line": 213
+        },
+        "af1595f0c5186db6cc35577429366e6d": {
+            "text": "This page has no process assigned.",
+            "line": 230
+        },
+        "905d286d5f512b563448eedeb744206d": {
+            "text": "The process returned no content.",
+            "line": 249
+        }
+    }
+}

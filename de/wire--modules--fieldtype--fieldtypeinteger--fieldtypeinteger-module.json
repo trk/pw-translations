@@ -1,0 +1,33 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeInteger/FieldtypeInteger.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeinteger--fieldtypeinteger-module",
+    "translations": {
+        "91c09f074736481876ccf2f97e04ed07": {
+            "text": "Sind leer und 0 gleichbedeutend?"
+        },
+        "e128ed87f9f0d6401b081dd75b2dad03": {
+            "text": "Dies beeinflusst, wie ProcessWire Seiten bei Datenbanksuchabfragen zuordnet."
+        },
+        "07be370e5cef3ea5961cdf07cb34f390": {
+            "text": "Wenn 0 und leer gleichbedeutend sind (Option „Ja“), liefert eine Suche nach **field=0** oder **field=\"\"** dieselben Ergebnisse."
+        },
+        "b4e4ee05aeb0d5812f77886c29c4bb53": {
+            "text": "Wenn sie nicht gleichbedeutend sind (Option „Nein“), findet eine Suche nach **field=0** nur Felder mit dem Wert 0, und **field=\"\"** findet nur Felder ohne Wert."
+        },
+        "47ae95efefc63fa28854884d8c871228": {
+            "text": "Als weiteres Beispiel würde **field<1** bei der Option „Ja“ sowohl den Wert 0 als auch keinen Wert finden, und bei der Option „Nein“ nur 0."
+        },
+        "50c5d87b02ad1694c7b4603240402ef9": {
+            "text": "Ja – Leer und 0 sind gleichbedeutend"
+        },
+        "dce91550511a9cfef6fe1bc4d2e93b1b": {
+            "text": "Nein – Leer und 0 haben unterschiedliche Bedeutungen"
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Standardwert"
+        },
+        "382ee7815f7200f67e7a5735816c78d2": {
+            "text": "Dieser Wert wird diesem Feld als Standard zugewiesen, wenn auf Seiten kein Wert eingegeben wurde."
+        }
+    }
+}

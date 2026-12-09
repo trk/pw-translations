@@ -1,0 +1,156 @@
+{
+    "file": "wire/modules/Process/ProcessTemplate/ProcessTemplateExportImport.php",
+    "textdomain": "wire--modules--process--processtemplate--processtemplateexportimport-php",
+    "translations": {
+        "adb6c5041788e54ab20e2a3ef58fbe6e": {
+            "text": "Sélectionnez les modèles que vous souhaitez exporter"
+        },
+        "ad32e604e17467fc435538334fbddf3e": {
+            "text": "NOM"
+        },
+        "6f434c508ad901b8667ed22f713e52bb": {
+            "text": "LIBELLÉ"
+        },
+        "60f5cde0d3f7fde81ba481a6a2ea2c49": {
+            "text": "CHAMPS"
+        },
+        "40e3819215b52841e19a7cac06b5f065": {
+            "text": "MODIFIÉ"
+        },
+        "e5d07991c975607a12edce23c0da9824": {
+            "text": "Maj+Clic pour effectuer une sélection multiple en séquence. Ctrl+Clic (ou Cmd+Clic) pour sélectionner plusieurs éléments individuellement. Ctrl+A (ou Cmd+A) pour tout sélectionner."
+        },
+        "19b7fb53a85de3c8ba85672a91a7398b": {
+            "text": "Exporter"
+        },
+        "2f1fb3d9f25082e7fdb0befdad16da5f": {
+            "text": "Données d'exportation"
+        },
+        "6af8cf07d769a110f0b2483692ef424c": {
+            "text": "Copiez et collez ces données dans le champ « Importer » d'une autre installation."
+        },
+        "9d823cda278191490c2a99bbb912cc9d": {
+            "text": "Cliquez n'importe où dans le champ pour sélectionner toutes les données d'exportation. Une fois sélectionnées, copiez les données avec CTRL-C ou CMD-C."
+        },
+        "722034114c47bfa859a1be8200469fcf": {
+            "text": "OK"
+        },
+        "12c658575040446e9b2ffdfaaf7bc115": {
+            "text": "Importer"
+        },
+        "dce8c8fe6bdf804f2a98384dedea1360": {
+            "text": "Collez les données issues d'une exportation."
+        },
+        "139ef19d3b2f902827257b2ebc33d708": {
+            "text": "Copiez les données d'exportation depuis une autre installation, puis collez-les dans le champ ci-dessus avec CTRL-V ou CMD-V."
+        },
+        "31fde7b05ac8952dacf4af8a704074ec": {
+            "text": "Aperçu"
+        },
+        "22af645d1859cb5ca6da0c484f1f37ea": {
+            "text": "nouveau"
+        },
+        "c112bb3542e98308d12d5ecb10a67abc": {
+            "text": "Modifications"
+        },
+        "5ad234cb2cde4266195252a23ca7d84e": {
+            "text": "Propriété"
+        },
+        "56f05ff480907494bd933f4ad4faf9e2": {
+            "text": "Ancienne valeur"
+        },
+        "943f335b83ec6549ef45388ececff4e1": {
+            "text": "Nouvelle valeur"
+        },
+        "1de056630a16e4be557e090c25f5791e": {
+            "text": "%d notification"
+        },
+        "f96edcbe75239be800209c48ae9beb65": {
+            "text": "%d notifications"
+        },
+        "8ba486983cfbf272f154102c788863e6": {
+            "text": "%d propriété à appliquer trouvée."
+        },
+        "dbda450b59595e4fd37fd581d205334f": {
+            "text": "%d propriétés à appliquer trouvées."
+        },
+        "34eb90456e45e06048e287f649c4fba0": {
+            "text": "Aucune modification en attente."
+        },
+        "10683c4dcfaf72824f906297f56bf7a5": {
+            "text": "Modifier ce modèle ?"
+        },
+        "8ed3116cc653ca014c306d4750f6fdb4": {
+            "text": "Créer ce modèle ?"
+        },
+        "a7820bfdb5b31eb4ee4165f2c8bef779": {
+            "text": "Oui"
+        },
+        "1354eb301e2c7c55f79a7f13adb363e3": {
+            "text": "Non"
+        },
+        "83e14aace19687fe9e1fbb8f913bf569": {
+            "text": "cliquez sur Oui pour afficher les modifications"
+        },
+        "47a35a358887cc2c9994fb517d6a2b0b": {
+            "text": "Deux validations peuvent parfois être nécessaires avant que toutes les modifications soient appliquées. Veuillez examiner les modifications en attente ci-dessous et les valider si nécessaire."
+        },
+        "b2ba5835eaaa55607da59f696dcd4a87": {
+            "text": "Veuillez examiner les modifications ci-dessous et les valider lorsque vous êtes prêt. Si certaines modifications ne doivent pas être appliquées, décochez les cases correspondantes."
+        },
+        "b604e6f64e19eea098f6d87c63552c53": {
+            "text": "Valider les modifications"
+        },
+        "16babeb0401a3e00da9891b97e94d6fe": {
+            "text": "Vos modifications ont été appliquées !"
+        },
+        "15055fb4c054396bf293c21c12c578be": {
+            "text": "Aucune modification trouvée"
+        },
+        "55c3a7525ed259e874a6d8f5e7e1b951": {
+            "text": "Notifications dans %d modèle"
+        },
+        "c444fb69a513bb955e7fc6d2743259c0": {
+            "text": "Notifications dans %d modèles"
+        },
+        "941d6506a00bb692b6fef9cd4ae4b5e1": {
+            "text": "%d nouveau modèle à ajouter trouvé"
+        },
+        "5788268970dc1d50bc88a88494487e11": {
+            "text": "%d nouveaux modèles à ajouter trouvés"
+        },
+        "6c0ca3ff5408385efd5418b46d06cd85": {
+            "text": "%d modèle existant à mettre à jour trouvé"
+        },
+        "b51b8d4de5d4fd2422af0fb2ad529875": {
+            "text": "%d modèles existants à mettre à jour trouvés"
+        },
+        "426de2596501a3cff8977e60c271889c": {
+            "text": "Enregistré :"
+        },
+        "9e8f440807ceee9139987ab8fc6af288": {
+            "text": "Ajouté :"
+        },
+        "c5537dee88da6f333d20bfd49cfe1ce4": {
+            "text": "Modifié :"
+        },
+        "9b64d9a70291ddd3f6c42edec1bb9866": {
+            "text": "%d élément ajouté"
+        },
+        "0f1a6168f03f3ac45f46090fef3bf688": {
+            "text": "%d éléments ajoutés"
+        },
+        "1992f81aea256b7d907c455b395d5ea4": {
+            "text": "%d élément modifié"
+        },
+        "91cfce0d08404cef27087ea2d7c9043a": {
+            "text": "%d éléments modifiés"
+        },
+        "c95e1b7b8cdab666cefec077890996f5": {
+            "text": "%d élément ignoré"
+        },
+        "fc9475948584941277524f1216bb18ff": {
+            "text": "%d éléments ignorés"
+        }
+    }
+}

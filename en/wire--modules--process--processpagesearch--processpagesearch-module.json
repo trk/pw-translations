@@ -1,0 +1,162 @@
+{
+    "file": "wire/modules/Process/ProcessPageSearch/ProcessPageSearch.module",
+    "textdomain": "wire--modules--process--processpagesearch--processpagesearch-module",
+    "translations": {
+        "4ecb0055aa1e66535afeaf6093585618": {
+            "text": "Search",
+            "line": 160,
+            "context": "headline",
+            "comment": "Headline for search page"
+        },
+        "1da914fe3f639d8b3d977a006d2b0c69": {
+            "text": "Found %1$d page using selector: %2$s",
+            "line": 735,
+            "plural": "singular"
+        },
+        "dc87414810d43e27f63b89feabadc943": {
+            "text": "Found %1$d pages using selector: %2$s",
+            "line": 735,
+            "plural": "plural"
+        },
+        "2c44229630ad7e2758a89bd14435a31b": {
+            "text": "No search specified",
+            "line": 848
+        },
+        "f802f85dd1eb6a1b3fb0591c682807e9": {
+            "text": "Search in field(s):",
+            "line": 1211
+        },
+        "52b9d143876d2754dd01be52587b1de8": {
+            "text": "Type of search:",
+            "line": 1217
+        },
+        "75ecaaafd1f677d07360709be6528768": {
+            "text": "Search for:",
+            "line": 1231
+        },
+        "9e230fa5487a0172264f31c0a1b08b61": {
+            "text": "Limit to template:",
+            "line": 1243
+        },
+        "6f9d01a14011f05fffe48559583fc609": {
+            "text": "Sort by:",
+            "line": 1261
+        },
+        "fa4e2f0cea3ceef82c840df64fecb9e4": {
+            "text": "Reverse sort?",
+            "line": 1283
+        },
+        "1e9c565e43a1f652a2718003bbad887e": {
+            "text": "Display field(s):",
+            "line": 1291
+        },
+        "d27c07f4c0dd15e39cedd91c19cb279f": {
+            "text": "Search",
+            "line": 1300,
+            "context": "submit",
+            "comment": "Search submit button for advanced search"
+        },
+        "b4805a9af05d82889758dda70003cfc6": {
+            "text": "Search Options",
+            "line": 1311
+        },
+        "9b6545e4cea9b4ad4979d41bb9170e2b": {
+            "text": "Advanced",
+            "line": 1319
+        },
+        "de95b43bceeb4b998aed4aed5cef1ae7": {
+            "text": "edit",
+            "line": 1370
+        },
+        "8aa55d906b86496efeb66b0eae7d75ce": {
+            "text": "Pages",
+            "line": 1433,
+            "context": "match-type"
+        },
+        "03164877c3d4b788308e3fbfe3199751": {
+            "text": "Admin live search",
+            "line": 1562
+        },
+        "d1032e06eff58a781d56ae06b0ebeb85": {
+            "text": "Search order",
+            "line": 1606
+        },
+        "e8159c4a91a92ac26a6c03ef7aaf6dac": {
+            "text": "These are the types of searches that will be performed during an admin live search.",
+            "line": 1608
+        },
+        "e6325f7d83769dd875f667c2dbcd5fd7": {
+            "text": "Drag them to the order you want the search results to be listed in.",
+            "line": 1609
+        },
+        "94d8d93a863e2724dc409c7b5771bf76": {
+            "text": "(excluded)",
+            "line": 1612
+        },
+        "8cf4111a5e458360994845128c2b07b3": {
+            "text": "Exclude search types",
+            "line": 1623
+        },
+        "fbb4e524dc820fa07f82c23211611ad9": {
+            "text": "Select any search types that you want to exclude from live search. These might be types you don’t often need to search.",
+            "line": 1625
+        },
+        "cee52fb451f657b046988a3535ad9fad": {
+            "text": "The more types excluded, the faster the live search will perform.",
+            "line": 1626
+        },
+        "1b803e4573be96837e8a286f9ba111c4": {
+            "text": "Any selected types can still be searched if asked for specifically in the search.",
+            "line": 1627
+        },
+        "5b2201bc8bf61333c472ab98b9f3b2c3": {
+            "text": "For example, if you excluded the “trash” type, it could still be searched if you prefixed your search with “trash=”, like “trash=hello”.",
+            "line": 1628
+        },
+        "608da9c856f25abd4d2a774f9c5aa9a0": {
+            "text": "(settings for pages type)",
+            "line": 1637
+        },
+        "e1eee8c1f21fe51aa15f3006cd6419f4": {
+            "text": "Page fields to search",
+            "line": 1645
+        },
+        "14521e8e790db172e8c476f9d77291c0": {
+            "text": "This applies to search results from “pages” and “trash” only.",
+            "line": 1647
+        },
+        "4f745aea666e6efcb5ff18f1d9275693": {
+            "text": "We recommend limiting this to 1 or 2 fields at the most to ensure the live search is fast. Typically you would just search the “title” field.",
+            "line": 1648,
+            "comment": "Fields to search description"
+        },
+        "719994663f2fff9ce4cd0935acc6c6a5": {
+            "text": "Page fields to search if user hits “enter” in the search box",
+            "line": 1658
+        },
+        "50570447523d04b47c7c79f8c135a3ae": {
+            "text": "Typically this would be the same as above, but you might also want to add additional field(s).",
+            "line": 1660
+        },
+        "72dc6e522da22345e91fd3dde26d792e": {
+            "text": "For instance, rather than just searching the “title” field, you might want to also search a “body” field as well.",
+            "line": 1661
+        },
+        "f9702fc01ddd6b314fe6d74ac54995b6": {
+            "text": "Default search operator for single and partial word searches",
+            "line": 1672
+        },
+        "bbeff731bf48359f60959f600e6240c2": {
+            "text": "Default search operator for multi-word (phrase) searches",
+            "line": 1683
+        },
+        "2d29cf36f3ebbd5bab570d70070e5102": {
+            "text": "Default field name(s) to display in search results",
+            "line": 1695
+        },
+        "6cfd6f09104bdac467bb40624aae4e9c": {
+            "text": "If specifying more than one field, separate each with a space.",
+            "line": 1696
+        }
+    }
+}

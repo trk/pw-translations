@@ -1,0 +1,46 @@
+{
+    "file": "wire/core/Fieldtype/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtype--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "count",
+            "line": 90
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Sorting and Pagination",
+            "line": 1069
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "These settings apply to both front-end (site) and back-end (editor).",
+            "line": 1070
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(reverse)",
+            "line": 1079
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Automatic sorting",
+            "line": 1086
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Select one or more fields to sort by below. For manual sort, leave this setting blank.",
+            "line": 1087
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Pagination limit / items per page",
+            "line": 1099
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "This limits the number of items loaded/edited per pagination. The value “0” indicates no limit (default).",
+            "line": 1100
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "Pagination is recommended if you will be working with hundreds to thousands of items (or more).",
+            "line": 1101
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "This setting does not take effect unless a selection is made for “Automatic sorting”.",
+            "line": 1102
+        }
+    }
+}

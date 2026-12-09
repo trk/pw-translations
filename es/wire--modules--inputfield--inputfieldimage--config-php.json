@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/config.php",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--config-php",
+    "translations": {
+        "fefc3e3c3400216f77f0b3c6b12adfb7": {
+            "text": "Funciones de entrada"
+        },
+        "34ad9feb46d0ae8a8ab105230c7e5e1a": {
+            "text": "Modo de cuadrícula de imágenes predeterminado"
+        },
+        "c53c009277b900e7292c4b49f07ddaec": {
+            "text": "En el panel de administración, la lista de imágenes aparecerá en este modo de forma predeterminada. El usuario puede cambiarlo en cualquier momento haciendo clic en los iconos de la esquina superior derecha del campo."
+        },
+        "e6c7b90087278c53b5361182358a2d92": {
+            "text": "Si ha utilizado recientemente este campo de imágenes, deberá borrar sus cookies antes de ver los cambios en esta configuración."
+        },
+        "a188c29fb8020eee47113073e366f78e": {
+            "text": "Imágenes en cuadrícula cuadrada"
+        },
+        "06d5ddb736061086ad90f364eca1c56d": {
+            "text": "Imágenes en cuadrícula proporcional"
+        },
+        "fa996d5ac4351e7e603f3ab1b9f77afe": {
+            "text": "Lista vertical (detallada)"
+        },
+        "e0f4085735da81540154c2c351147301": {
+            "text": "Selección del punto de enfoque"
+        },
+        "f6a9e8b3977d98dd0e4b7b13720c858b": {
+            "text": "Activa un punto de enfoque arrastrable para seleccionar el sujeto de una imagen. Esto ayuda a generar recortes no proporcionales."
+        },
+        "17450a5a8844e5a36f3911d94bea2b72": {
+            "text": "También se muestra una vista previa del punto de enfoque cuando las imágenes están en el modo “Imágenes en cuadrícula cuadrada”."
+        },
+        "470ede3fd1e5fcf4fca77d7fbf5df11a": {
+            "text": "Punto de enfoque"
+        },
+        "2d07823e1de7d7eb6f09477f9070524f": {
+            "text": "Punto de enfoque y zoom"
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Desactivado"
+        },
+        "84a327773a9172357f703ebdbb28680b": {
+            "text": "Dimensiones máximas de imagen"
+        },
+        "ef375d406da59811c42dc0f5a245dca3": {
+            "text": "Opcionalmente, introduzca el ancho y/o alto máximo de las imágenes subidas. Si se especifica, las imágenes se redimensionarán al subirlas cuando superen el ancho o alto máximo. El redimensionamiento se realiza al subirlas, por lo que no afecta a las imágenes ya existentes en el sistema ni a las añadidas mediante la API."
+        },
+        "16e3e850ce20fe9fa8340e6d27693f61": {
+            "text": "Se aplica a imágenes JPG, PNG y GIF."
+        },
+        "1a2b9bdaad8fc3ebd6b83463a0def69e": {
+            "text": "Introduzca el valor en píxeles o déjelo en blanco para no establecer límite."
+        },
+        "e69ccb31941d2fd7923c6b0c01957db3": {
+            "text": "Ancho máximo de las imágenes subidas"
+        },
+        "c58e466902d0ff945d0677114e41682b": {
+            "text": "Alto máximo de las imágenes subidas"
+        },
+        "9fdc5bac96032d0465aa6cc6543d1871": {
+            "text": "Cómo redimensionar a las dimensiones máximas"
+        },
+        "434352c2b6134b909827f386b3644f0f": {
+            "text": "El redimensionamiento en el lado del cliente permite reducir el tamaño del archivo y las dimensiones antes de subirlo."
+        },
+        "4a5e1c028e0c6d8925f33b1764db442e": {
+            "text": "Cuando utilice el redimensionamiento en el lado del cliente, especifique el ancho máximo y/o el alto máximo en los campos anteriores, o los megapíxeles máximos en el campo siguiente."
+        },
+        "edcf99dacdc6160d6eb8d2efb90ee189": {
+            "text": "Usar redimensionamiento en el lado del cliente cuando sea posible"
+        },
+        "4421a363b922af1808ae2b258c9d11bb": {
+            "text": "Usar solo redimensionamiento en el lado del servidor"
+        },
+        "41d833b452340b52caa65fdcfe181945": {
+            "text": "Megapíxeles máximos de las imágenes subidas"
+        },
+        "86d448ef6f037ce16fc358a22921c45c": {
+            "text": "Se puede utilizar como alternativa al ancho/alto máximo. Especifique un valor de coma flotante."
+        },
+        "bd035d6e1aa04d38e61f36c27150e39d": {
+            "text": "Aplicable solo al redimensionamiento en el lado del cliente."
+        },
+        "fe64c68c1aa30e687be4aa011b33f15f": {
+            "text": "Un buen valor para sitios web es 1.7, que equivale aproximadamente a 1600x1000 píxeles, donde 1600 y 1000 pueden ser tanto el ancho como el alto."
+        },
+        "c719e0f0e40f5193e0bbe6f9afc408e5": {
+            "text": "Otros ejemplos:"
+        },
+        "a29b9e543bb7bc0f4b7e2c04d0a1c820": {
+            "text": "Porcentaje de calidad del redimensionamiento en el lado del cliente para JPEG"
+        },
+        "ab00b0c8eb852647eee9553c75a100fe": {
+            "text": "Especifique un número entre 10 (menor calidad/menor tamaño de archivo) y 100 (mayor calidad/mayor tamaño de archivo). El valor predeterminado es 90."
+        },
+        "dffe78c5f55b8a4187b91c40a03cf904": {
+            "text": "¿Rechazar imágenes que superen las dimensiones máximas?"
+        },
+        "aa09d92fbba4044af814b7504798dec3": {
+            "text": "Si se marca, las imágenes que superen el ancho/alto máximo (y que no puedan redimensionarse en el lado del cliente) serán rechazadas en lugar de redimensionarse."
+        },
+        "2d77facadb02370d5dd7c076b5afbee7": {
+            "text": "Dimensiones mínimas de la imagen"
+        },
+        "a195023920e6ece61b6211755c9af27f": {
+            "text": "Opcionalmente, introduzca el ancho y/o alto mínimo de las imágenes subidas. Si se especifica, las imágenes que no cumplan estos mínimos serán rechazadas."
+        },
+        "d704e5da0e9e4ca2aa3e04201575f44c": {
+            "text": "Ancho mínimo de las imágenes subidas"
+        },
+        "b477617de997199bdd26761085aea486": {
+            "text": "Alto mínimo de las imágenes subidas"
+        },
+        "a39e1de5e7b995d90322ab7d047428bc": {
+            "text": "¿Intercambiar dimensiones mínimas/máximas para imágenes verticales?"
+        },
+        "7f3d934927a1c106f5191c01b36c7766": {
+            "text": "Si se marca, las dimensiones de ancho/alto mínimo y ancho/alto máximo se intercambiarán en las imágenes verticales para adaptarse a su diferente relación de aspecto."
+        },
+        "98ebe60c452735dc2ef2249c835eddfe": {
+            "text": "Se aplica solo a redimensionamientos en el lado del servidor."
+        }
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldImage/InputfieldImage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--inputfieldimage-module",
+    "translations": {
+        "fff0d600f8a0b5e19e88bfb821dd1157": {
+            "text": "Imágenes"
+        },
+        "8a29508fcba587b8af0cfb36c544ee0d": {
+            "text": "Subida de una o más imágenes (ordenable)"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Recortar"
+        },
+        "e24ee2487879116dcab772c0ac4fe341": {
+            "text": "Enfoque"
+        },
+        "a4374740662193b987e63eb5b727c994": {
+            "text": "Variaciones"
+        },
+        "f4843c1c797abf1a256c8802b6cd9f51": {
+            "text": "Dimensiones"
+        },
+        "b18c29b8470190a02813415a04a2191f": {
+            "text": "Tamaño del archivo"
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Editar"
+        },
+        "f6462f94fa453f425245109b06f64d22": {
+            "text": "arrastre y suelte nuevas imágenes arriba"
+        },
+        "382b0f5185773fa0f67a8ed8056c7759": {
+            "text": "N/D"
+        },
+        "f4795ac01103c68bc75e637665b7bd12": {
+            "text": "Este campo de imágenes puede tener cambios sin guardar que podrían perderse tras esta acción. Guarde antes de recortar o haga doble clic en el botón para continuar de todos modos."
+        },
+        "1729a56cfc89021478498fe0c89a843a": {
+            "text": "Visibilidad"
+        },
+        "7acdf85c69cc3c5305456a293524386e": {
+            "text": "Oculto"
+        },
+        "d6a369d29506d3151a76c33791fc80b6": {
+            "text": "suelte un nuevo archivo de imagen para reemplazar"
+        },
+        "819258e827e9ef9ba926940f30b2697e": {
+            "text": "arrastre el círculo al centro de enfoque"
+        },
+        "f0b3dbf5ce5950ff0ecc7dbea5f8a874": {
+            "text": "Hay miniaturas de vista previa antiguas o de baja calidad arriba; marque esta casilla para volver a crearlas."
+        },
+        "126b21ce46c39d12c24058791a236777": {
+            "text": "Imagen no válida"
+        },
+        "41cfe40655c4b51507eff9d22bd777f2": {
+            "text": "La imagen de %s no cumple los requisitos de tamaño mínimo"
+        },
+        "5e244fccb2d4cda18bebf756dacce94c": {
+            "text": "La imagen de %s supera el tamaño máximo permitido"
+        },
+        "7e4cc6c00140cefcecd178df1836fbba": {
+            "text": "Imagen redimensionada para ajustarse a las dimensiones máximas permitidas"
+        },
+        "180481333cbd9cb56beaae68deab6541": {
+            "text": "Haga clic para renombrar"
+        },
+        "3311dff3fd166c37c1bf2e9014cdee71": {
+            "text": "Originalmente:"
+        },
+        "96733a97d96b04ddd6e06cdf3147df1e": {
+            "text": "No editable."
+        },
+        "06df33001c1d7187fdd81ea1f5b277aa": {
+            "text": "Acciones"
+        },
+        "9356bea0f207cd50faacd40798850038": {
+            "text": "La acción se aplicará al guardar."
+        },
+        "9ffbd422925a6839ee820ddbc59278c5": {
+            "text": "Voltear"
+        },
+        "8d2de5368588552fbae54044ac5c7b3d": {
+            "text": "Rotar"
+        },
+        "ed75712b0eb1913c28a3872731ffd48d": {
+            "text": "Duplicar"
+        },
+        "9d639c16d0e22f1f4f9b79593e260ce6": {
+            "text": "Eliminar variaciones"
+        },
+        "baca1adb243ae63002bbb02b3ce5c28d": {
+            "text": "Reconstruir variaciones"
+        },
+        "40c760714d188227815e2e1ed3369c29": {
+            "text": "Eliminar enfoque"
+        },
+        "c9b416167392c2b301810695b92efa12": {
+            "text": "vert."
+        },
+        "2ef2dfb893d25c30e3e2bda1a10c8952": {
+            "text": "horiz."
+        },
+        "f6cb3e816496528d4187db53bc66567f": {
+            "text": "ambos"
+        },
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Copiar"
+        },
+        "36bb6559696dc9124986ae120515984f": {
+            "text": "Pegar"
+        },
+        "e4ddc7e3d69547eea44ee08c02eb350d": {
+            "text": "Reducir 50%"
+        },
+        "60e7841801c8734e320b527cbfa8d022": {
+            "text": "B/N"
+        },
+        "b84a9a38377dc1ab6c6d5005cb461f0d": {
+            "text": "Sepia"
+        },
+        "62a5e490880a92eef74f167d9dc6dca0": {
+            "text": "Ocultar"
+        },
+        "c41263e9868393a11717a8fd89de95f8": {
+            "text": "Mostrar"
+        },
+        "36400352f439e8894099e79dc33fada1": {
+            "text": "Se volvieron a crear todas las miniaturas antiguas"
+        },
+        "0cb9400e4e73f627d6587cf549c60907": {
+            "text": "Archivo duplicado %1$s => %2$s"
+        },
+        "80a599081d30053c4cf6bc91230a9e6c": {
+            "text": "Acción «%1$s» ejecutada en el archivo %2$s"
+        },
+        "a45c16f718396868c97a72efcc571842": {
+            "text": "Error al ejecutar la acción “%1$s” en el archivo %2$s"
+        },
+        "ac8883f9998c8b328a96855575eebcc5": {
+            "text": "No se encontró ningún controlador para la acción “%1$s” en el archivo %2$s"
+        }
+    }
+}

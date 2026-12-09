@@ -1,0 +1,82 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeReno/AdminThemeReno.module",
+    "textdomain": "wire--modules--admintheme--adminthemereno--adminthemereno-module",
+    "translations": {
+        "787989d17c5a57298dd6959fcc70ba1a": {
+            "text": "Admin theme for ProcessWire 2.5+ by Tom Reno (Renobird)",
+            "line": 13
+        },
+        "f0a5fc96d36fdda66a2a10b79be6d7fb": {
+            "text": "Color Set",
+            "line": 52
+        },
+        "77b6e24f5b78b6eb0697aa8994ce15e9": {
+            "text": "Reno",
+            "line": 54
+        },
+        "d35b51b639528d580362ca7042de6a0e": {
+            "text": "Classic",
+            "line": 55
+        },
+        "9594eec95be70e7b1710f730fdda33d9": {
+            "text": "Blue",
+            "line": 56
+        },
+        "3e3780bdd59279494ba0eeed55f551d9": {
+            "text": "User Images",
+            "line": 89
+        },
+        "bbe7b2d443c26552faeb0e0c7d4541fe": {
+            "text": "To use this feature your user template(s) needs to have an image field. If your user template(s) do not have an image field, the avatar will default to an icon. To add an image field to the default user template to go Setup > Templates > Filters (Show System Templates). The \"user\" template will now show in the list. If you have created an additional/alternate user template, you can enable this feature by adding an image field to that template.",
+            "line": 90
+        },
+        "b012c7da60d514a8d126979210fa1f8e": {
+            "text": "Image field for the %s template",
+            "line": 101
+        },
+        "20db21c89b31fa16e87dc79c98dd4afb": {
+            "text": "No image fields assigned to this template",
+            "line": 118
+        },
+        "b30e371dcaa3d2b157ef7566aa157b8a": {
+            "text": "Added field \"%s\" to fields editable by user in their profile.",
+            "line": 125
+        },
+        "c89a8fcd5422ef9d592d35af51ad242d": {
+            "text": "User Display Names",
+            "line": 137
+        },
+        "713128d7e4e2ab180d2126b0cea259b9": {
+            "text": "Comma separated list of fields to use as the display name in the admin. (example: first_name, last_name)",
+            "line": 139
+        },
+        "ebb4a6d411a325b9c4d626f842cd6ed1": {
+            "text": "These can only be text fields. Other field types will be ignored.",
+            "line": 140
+        },
+        "71151aa83128f4189875470f7e2a8d82": {
+            "text": "Display name for the %s template",
+            "line": 146
+        },
+        "8f67973007158337346584551b093be8": {
+            "text": "Icons",
+            "line": 156
+        },
+        "f69110441f08575ffbedd45591ddc4e1": {
+            "text": "Specify icons for navigation items",
+            "line": 157
+        },
+        "0fe8dceda2440ee8d71e0ed8869f075d": {
+            "text": "Top Navigation: Notices",
+            "line": 165
+        },
+        "a5cf3b1e924454eb5f3b0579e2f40830": {
+            "text": "Top Navigation: View Home Page",
+            "line": 175
+        },
+        "c87aacf5673fada1108c9f809d354311": {
+            "text": "Sign out",
+            "line": 185
+        }
+    }
+}

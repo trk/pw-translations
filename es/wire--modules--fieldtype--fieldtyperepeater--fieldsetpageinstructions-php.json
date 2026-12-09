@@ -1,0 +1,51 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeRepeater/FieldsetPageInstructions.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--fieldsetpageinstructions-php",
+    "translations": {
+        "fce8db7e35654f2d39ed13c88caeb595": {
+            "text": "Este es un texto de ejemplo"
+        },
+        "e24b5159feaf11cbc2866fc792dcb205": {
+            "text": "Instrucciones sobre cómo usar este campo"
+        },
+        "dda3c63808783d90468ffc36857b1ad2": {
+            "text": "Este tipo de conjunto de campos utiliza una página independiente (en segundo plano) para almacenar los valores de los campos que seleccione arriba."
+        },
+        "43ef844d717ad05c793ebe3fc0bfa46f": {
+            "text": "Una ventaja es que puede reutilizar campos que ya estén presentes en su página, fuera del conjunto de campos."
+        },
+        "450f315bbf5a730f06d882603e2351ee": {
+            "text": "Por ejemplo, podría tener un campo “title” en su página y otro en su conjunto de campos. Lo mismo aplica a cualquier otro campo."
+        },
+        "082323774f8bcc4a3b546017f4699653": {
+            "text": "Esto es posible porque los campos del conjunto de campos tienen su propio espacio de nombres —otra página— independiente de la página principal."
+        },
+        "1c965c7b269c1b604d6490030b52cb9a": {
+            "text": "A continuación se muestran varios ejemplos de cómo usar este campo en los archivos de plantilla y desde la API."
+        },
+        "2b9532c496c737a7d979ede12021cbfc": {
+            "text": "Obtener un valor:"
+        },
+        "3cdf9e98ed82c4005e72a8d904f2c396": {
+            "text": "Mostrar un valor:"
+        },
+        "e77be29cea913a45c5a64261aab889fe": {
+            "text": "Mostrar un valor dentro del marcado:"
+        },
+        "a1846e66c3581626834fa2b2b713a751": {
+            "text": "Establecer un valor:"
+        },
+        "c17698c4f96778fb0e1c2cf7e08354fa": {
+            "text": "Establecer y guardar un valor:"
+        },
+        "07eb153eceddb68a89d41166e566601a": {
+            "text": "esto desactiva el formato de salida, cuando sea necesario"
+        },
+        "d4dcb894c9c0f44c78175f84b15a0b57": {
+            "text": "Asignar el conjunto de campos a otra variable (más corta) y mostrar un valor:"
+        },
+        "89c8a04262edb041b1d1cf735fd36a4b": {
+            "text": "Buscar páginas que tengan un conjunto de campos con el campo “%s” que contenga el texto “example”:"
+        }
+    }
+}

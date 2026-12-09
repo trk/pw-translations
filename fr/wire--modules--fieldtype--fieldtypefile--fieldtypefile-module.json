@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeFile/FieldtypeFile.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypefile--fieldtypefile-module",
+    "translations": {
+        "91f3a2c0e4424c87689525da44c4db11": {
+            "text": "Fichiers"
+        },
+        "2cb39a29b55cb3b4480c782dbe367518": {
+            "text": "Champ qui stocke un ou plusieurs fichiers"
+        },
+        "3e560c05ba6d07bcd41ac1053b5b9437": {
+            "text": "Le champ « %s » n'est pas encore prêt à l'emploi et doit être configuré."
+        },
+        "a8d5114d10f7846bf0263c4e4207137e": {
+            "text": "Les paramètres n'ont pas encore été validés."
+        },
+        "d950e30995efd1abcc2dc812404f03c5": {
+            "text": "Veuillez vérifier les paramètres sur cette page et enregistrer une nouvelle fois (même sans rien modifier) pour confirmer que vous les acceptez."
+        },
+        "54bf039e6e56c708e1b84c590ac81ea2": {
+            "text": "Fichier unique"
+        },
+        "e4adda44aef254f7c658a623c973eae2": {
+            "text": "Fichiers multiples"
+        },
+        "435ed7e9f07f740abf511a62c00eef6e": {
+            "text": "nom de fichier"
+        },
+        "421cbdd7bacaf7fc3eef0cfadb94b8f3": {
+            "text": "Modèle de champs cloné - %1$s => %2$s"
+        },
+        "8b844396e686bb466640ca0be39c2739": {
+            "text": "Erreur lors du clonage du modèle - %1$s => %2$s"
+        }
+    }
+}

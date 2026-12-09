@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelect/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect--inputfieldselect-module",
+    "translations": {
+        "7c63f89ebf4832b00f3e7365c794b642": {
+            "text": "Önceden seçili varsayılan değer(ler) belirlemek için seçenek değerlerini (her satıra bir tane) aşağıya girin."
+        },
+        "032f6def0f9076885bcd8366ce324178": {
+            "text": "Önceden seçili varsayılan bir değer belirlemek için seçenek değerini aşağıya girin."
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Varsayılan değer"
+        },
+        "d1fd1babab2eaee3f04bcbc5278193d2": {
+            "text": "Varsayılan sayfa seçimi için bu değer sayfanın ID numarası olmalıdır."
+        },
+        "5c6d4a4ac74797a290100dc74f6cd79d": {
+            "text": "ÖNEMLİ: Alan zorunlu olarak işaretlenmedikçe varsayılan değer kullanılmaz (bu ekrandaki “zorunlu” onay kutusuna bakın)."
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Seçenekler"
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Seçilebilecek seçenekleri her satıra bir tane gelecek şekilde girin."
+        },
+        "be1ae5e510797cd29556ba58e16bb3cd": {
+            "text": "Çok dilli seçenek etiketleri kullanmak için lütfen bu alanın altındaki yönergelere bakın."
+        },
+        "e1d42070d11f4e125dd41933a7931336": {
+            "text": "Yönergeler:"
+        },
+        "c3a5b7cc9aad41a355971c9da775b523": {
+            "text": "Her satırda bir seçenek belirtin."
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "Değer ve etiketi ayrı tutmak için aralarına eşittir işareti koyun. Örnek: value=Seçeneğim"
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "Listenin başına boş bir seçenek eklemek için ilk seçenek olarak yalnızca eşittir işareti \"=\" girin."
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "Bir seçeneği seçili yapmak için başına artı işareti koyun. Örnek: +Seçeneğim"
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "Bir optgroup (seçenek grubu) oluşturmak için gruptaki seçeneklerin başına 3 veya daha fazla boşluk bırakın."
+        },
+        "cc56b7dd49d4042aa921e44a93428c3f": {
+            "text": "Yatay ayırıcı çizgi eklemek için tek bir satıra başka hiçbir şey yazmadan 3 veya daha fazla kısa çizgi girin. Örnek: ---"
+        },
+        "318d7ecad4ade4ae80008273a964b97d": {
+            "text": "Çok dilli kullanım yönergeleri:"
+        },
+        "f189fffae88b8e320c77d585dda388d4": {
+            "text": "Diller arasında `value` (değer) kısmının aynı kaldığı ve `label` (etiket) kısmının çevrildiği `value=label` biçimini kullanmanızı öneririz."
+        },
+        "276062e72d8dad493a3c12ee48129c09": {
+            "text": "Önce varsayılan dil seçeneklerinizi tanımlayın, ardından diğer dillere kopyalayıp yapıştırarak etiketleri çevirin."
+        },
+        "1de150b2c32ea78f720ed5680ede3e36": {
+            "text": "Seçili seçenekler ve seçenek grupları (optgroup) varsayılan dilde tanımlanır; diğer dil alanları yalnızca etiket çevirisi içindir."
+        },
+        "6fad098a8ac595a164cf68a53d2669ec": {
+            "text": "Çevrilmeyen etiketler varsayılan dildeki etiketi devralır."
+        },
+        "f645f1e738bbb01f10d1fdbdc5ca2d5f": {
+            "text": "Seçenek grubu etiketleri diğer dillerde `Varsayılan etiket=Çevrilmiş etiket` biçiminde çevrilebilir"
+        }
+    }
+}

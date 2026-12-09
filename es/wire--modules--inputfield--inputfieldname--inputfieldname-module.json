@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldName/InputfieldName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldname--inputfieldname-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Nombre"
+        },
+        "e5e43bcb90e7ae502c28ecb1089b3aa7": {
+            "text": "Entrada de texto validada como un campo de nombre de ProcessWire"
+        },
+        "a04db16158cda2989364540920140f87": {
+            "text": "Letras, números, guiones bajos, guiones y puntos. Los espacios y caracteres no admitidos se convierten en guiones bajos."
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "file": "wire/core/Fieldtype/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtype--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "Anzahl"
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Sortierung und Seitennummerierung"
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "Diese Einstellungen gelten sowohl für das Frontend (Website) als auch für das Backend (Editor)."
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(umgekehrt)"
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Automatische Sortierung"
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Wählen Sie unten ein oder mehrere Felder aus, nach denen sortiert werden soll. Lassen Sie diese Einstellung für eine manuelle Sortierung leer."
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Seitennummerierungslimit / Einträge pro Seite"
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "Begrenzt die Anzahl der pro Seite geladenen/bearbeiteten Einträge. Der Wert „0“ bedeutet kein Limit (Standard)."
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "Seitennummerierung wird empfohlen, wenn Sie mit Hunderten bis Tausenden von Einträgen (oder mehr) arbeiten."
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "Diese Einstellung wird erst wirksam, wenn unter „Automatische Sortierung“ eine Auswahl getroffen wurde."
+        }
+    }
+}

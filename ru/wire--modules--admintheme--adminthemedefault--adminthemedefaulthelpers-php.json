@@ -1,0 +1,27 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeDefault/AdminThemeDefaultHelpers.php",
+    "textdomain": "wire--modules--admintheme--adminthemedefault--adminthemedefaulthelpers-php",
+    "translations": {
+        "aa0e46d2e05217acb9d70a1bbb546845": {
+            "text": "ДЛЯ ПЕРЕВОДЧИКОВ: пожалуйста, переведите файл /wire/templates-admin/default.php вместо этого файла."
+        },
+        "7421d68c70dfc346497573bf4e08acc5": {
+            "text": "Инструменты режима отладки"
+        },
+        "3b0c14770e6bd663518496da60f524da": {
+            "text": "Дерево"
+        },
+        "5e248eb2e87e649e91cc3168e20adf90": {
+            "text": "Открыть сайт"
+        },
+        "cce99c598cfdb9773ab041d54c3d973a": {
+            "text": "Профиль"
+        },
+        "0323de4f66a1700e2173e9bcdce02715": {
+            "text": "Выйти"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Добавить"
+        }
+    }
+}

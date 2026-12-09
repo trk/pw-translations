@@ -1,0 +1,142 @@
+{
+    "file": "wire/modules/Fieldtype/FieldtypeComments/InputfieldCommentsAdmin.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--inputfieldcommentsadmin-module",
+    "translations": {
+        "4da50726e74180c03ab1cfe637bb590b": {
+            "text": "Comments Admin",
+            "line": 20
+        },
+        "9e1775dd11710f1858dc1f9c21174ec8": {
+            "text": "Provides an administrative interface for working with comments",
+            "line": 22
+        },
+        "0cdfb8480c1dfe5241c042249c4d9fae": {
+            "text": "Featured",
+            "line": 46,
+            "context": "comment-status"
+        },
+        "a12b241da69948907eecb3786cedc5a3": {
+            "text": "Approved",
+            "line": 47,
+            "context": "comment-status"
+        },
+        "af4a8ef24b938b7857109b49e38c8969": {
+            "text": "Pending",
+            "line": 48,
+            "context": "comment-status"
+        },
+        "39ef1e97d0b7fa0510cd93cd5f2cf99b": {
+            "text": "Spam",
+            "line": 49,
+            "context": "comment-status"
+        },
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Delete",
+            "line": 90
+        },
+        "97154f7c3d4195084cbcb58bc5357c7a": {
+            "text": "Comment #%d (%s)",
+            "line": 103
+        },
+        "077821dbbc7b778e3fccdb71e1f8cda3": {
+            "text": "ALL new comments",
+            "line": 110
+        },
+        "a2c889314eecccf6704dd2427f12b478": {
+            "text": "REPLIES only",
+            "line": 111
+        },
+        "88559a0cfd8250c9d65970cc145c92d4": {
+            "text": "OFF",
+            "line": 112
+        },
+        "5150f466372999feb1c31b868e087dfc": {
+            "text": "Spam is automatically deleted after the amount of time specified in the field configuration.",
+            "line": 127
+        },
+        "193a4762fa2301d6e5d9fac2730dbe71": {
+            "text": "This item is awaiting approval or deletion.",
+            "line": 134
+        },
+        "95742f3daaebcf075ad53961b11fc0dd": {
+            "text": "Comment #%1$d Posted %2$s by %3$s",
+            "line": 144
+        },
+        "d37c550d781bfb93b0088a2470598bcf": {
+            "text": "Stars",
+            "line": 154
+        },
+        "8922ee2d287d6d1cad3fd33f6341f512": {
+            "text": "Email notifications:",
+            "line": 164
+        },
+        "eebb31a81d2aad4ae64d6dba6909e9eb": {
+            "text": "%d meta value",
+            "line": 174,
+            "plural": "singular"
+        },
+        "7ce7f3b84a8535988430017d4c449643": {
+            "text": "%d meta values",
+            "line": 174,
+            "plural": "plural"
+        },
+        "ec53a8c4f07baed5d8825072c89799be": {
+            "text": "Status",
+            "line": 180
+        },
+        "84c4dfc8fccf9350a9610e366ae769a5": {
+            "text": "Reply To",
+            "line": 184
+        },
+        "6f9e04c43332fd4945f2c933c8eea611": {
+            "text": "Cite",
+            "line": 189
+        },
+        "082e55a73f10496681c84231dc1c88f7": {
+            "text": "E-Mail",
+            "line": 193
+        },
+        "15bbb9d0bbf25e8d2978de1168c749dc": {
+            "text": "Website",
+            "line": 197
+        },
+        "9dffbf69ffba8bc38bc4e01abf4b1675": {
+            "text": "Text",
+            "line": 203
+        },
+        "ece9015e4facb7c419ce80abecfd6852": {
+            "text": "There are currently no items to display.",
+            "line": 247
+        },
+        "4a964c69ef2c96e042a8fec38dc97850": {
+            "text": "%d comment",
+            "line": 269,
+            "plural": "singular"
+        },
+        "9c8bfdb79649293332a0195f706f0020": {
+            "text": "%d comments",
+            "line": 269,
+            "plural": "plural"
+        },
+        "dea78eecface40ce1489d1acdc31eae4": {
+            "text": "Removed comment #%d",
+            "line": 315
+        },
+        "58b6f822b062991647cf2e70b0140352": {
+            "text": "Updated %s for comment #%d",
+            "line": 324
+        },
+        "de409f1196a299b23fcbdfaf9efe0740": {
+            "text": "Use comments manager rather than in-page editor?",
+            "line": 341
+        },
+        "33c3c08ba0fba5a5c7cf3200a45dd907": {
+            "text": "When enabled user will be directed to the dedicated comments manager for editing comments.",
+            "line": 343
+        },
+        "3857c404875aaaa89b52103fed3f5af6": {
+            "text": "This may be preferable because the comments manager has more features and uses pagination.",
+            "line": 344
+        }
+    }
+}

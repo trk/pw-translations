@@ -1,0 +1,42 @@
+{
+    "file": "wire/modules/LanguageSupport/LanguageSupportInstall.php",
+    "textdomain": "wire--modules--languagesupport--languagesupportinstall-php",
+    "translations": {
+        "3ae44849cea119dd44333ce66ad5b388": {
+            "text": "Click to install:",
+            "line": 292
+        },
+        "f62784baf73b04e9986e5e2e5141c1ac": {
+            "text": "Add and configure new languages",
+            "line": 310
+        },
+        "b326de895188c390f00d3e3165a4e183": {
+            "text": "Change the type of your \"title\" field from \"Page Title\" to \"Page Title (Multi-language)\"",
+            "line": 315
+        },
+        "38655673ed547e757e9275d9132e8002": {
+            "text": "Change the type of any other desired \"Text\" fields to \"Text (Multi-language)\"",
+            "line": 319
+        },
+        "e28586cd56c48fc4522b6f5838c69781": {
+            "text": "Change the type of any other desired \"Textarea\" fields to \"Textarea (Multi-language)\"",
+            "line": 321
+        },
+        "cce78dc6ebbec7385a01f2146d6d01c8": {
+            "text": "Next steps",
+            "line": 329
+        },
+        "11073190b7d624dffd2b0ed1d24e99be": {
+            "text": "To continue setting up multi-language support, we recommend the following next steps.",
+            "line": 336
+        },
+        "03936c46ccc75e527d1c061c9307cb2b": {
+            "text": "The links below will open in a new window/tab. Close each after finishing to return here.",
+            "line": 337
+        },
+        "02860eb2acccc8d47fc0503ceae2b550": {
+            "text": "Install the LanguageSupportFields module before attempting to change text field types.",
+            "line": 338
+        }
+    }
+}

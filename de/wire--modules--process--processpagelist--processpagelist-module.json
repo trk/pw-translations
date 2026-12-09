@@ -1,0 +1,126 @@
+{
+    "file": "wire/modules/Process/ProcessPageList/ProcessPageList.module",
+    "textdomain": "wire--modules--process--processpagelist--processpagelist-module",
+    "translations": {
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Papierkorb"
+        },
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Ändern"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Abbrechen"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Auswählen"
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Auswahl aufheben"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Mehr"
+        },
+        "d95deddfb80310ff0d1d63013611777c": {
+            "text": "Klicken und ziehen zum Verschieben"
+        },
+        "5ca370c3b4f85b5c8308b75ea46984cb": {
+            "text": "Netzwerkfehler, bitte versuchen Sie es später erneut"
+        },
+        "024dae797f407f0f2bd724f6301999a1": {
+            "text": "Unbekannter Fehler, bitte versuchen Sie es später erneut"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Alle anzeigen"
+        },
+        "9f8ce5c6cbebc34795f4241c8932573a": {
+            "text": "(%d Seiten)"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Neu hinzufügen"
+        },
+        "411cec7236cb829a791512f1b67a0cc8": {
+            "text": "Diese Seiten in Seitenliste(n) ausblenden"
+        },
+        "41df189ac4766e373988ce9c915491bc": {
+            "text": "Wählen Sie eine oder mehrere Seiten aus, die nicht in der bzw. den Seitenliste(n) erscheinen sollen."
+        },
+        "7b4ae78013cd06d78b6b04f15dcbf69c": {
+            "text": "Außer wenn (UND-Bedingung)"
+        },
+        "d60116abe437a67aba5ba11a37144d33": {
+            "text": "System im Debug-Modus"
+        },
+        "03ab4ed39b0a2c874ec38105730cad72": {
+            "text": "System im erweiterten Modus"
+        },
+        "0f574db5ad2d196b7b0714fb2344a865": {
+            "text": "Aktueller Benutzer ist Superbenutzer"
+        },
+        "e834b638a7a5df6f0de0c57b1d6ac901": {
+            "text": "Redakteuren ohne Superbenutzer-Status die Nutzung des Papierkorbs erlauben?"
+        },
+        "6288d796be4065eb3b00cf1fe1f7b613": {
+            "text": "Wenn aktiviert, können Benutzer Seiten im Papierkorb sehen (nur Seiten, auf die sie Zugriff haben)."
+        },
+        "98ee3deee3a12fa7795a82801d19a020": {
+            "text": "Dies aktiviert auch die Aktionen „In den Papierkorb“ und „Wiederherstellen“, sofern die Zugriffskontrolle dies zulässt."
+        },
+        "157fa6b945671169a76bc677977f368d": {
+            "text": "Name des anzuzeigenden Seitenfelds"
+        },
+        "bdfca484a650a86abab2578865834ac3": {
+            "text": "Jede Seite in der Seitenliste wird durch eine Beschriftung identifiziert, typischerweise ein Titel- oder Überschriftsfeld. Sie können hier festlegen, welches Feld verwendet werden soll. Um mehrere Felder anzugeben, trennen Sie jeden Feldnamen durch ein Leerzeichen oder verwenden Sie Ihre eigene Formatzeichenfolge mit Feldnamen in {Klammern}. Wenn das Feld auf ein Objekt verweist (z. B. eine andere Seite), geben Sie die Eigenschaft mit einem Punkt an, z. B. {anotherpage.title}. Beachten Sie, dass ProcessWire das Seitenfeld \"name\" verwendet, wenn das angegebene Format einen leeren Wert ergibt."
+        },
+        "8593fb74b02478b2734e442f86507d7b": {
+            "text": "Sie können diese Einstellung optional pro Vorlage in den erweiterten Einstellungen jeder Vorlage überschreiben."
+        },
+        "7f46e875eed0badd2516b23657f4f320": {
+            "text": "Seitenaktionen beim Überfahren mit der Maus anzeigen?"
+        },
+        "04f8c71ea1d550c45b3c987978fe56b3": {
+            "text": "Standardmäßig erscheinen Aktionen für eine Seite erst nach einem Klick (zumindest im Standard-Admin-Theme). Aktivieren Sie dieses Kontrollkästchen, damit sie stattdessen beim Überfahren mit der Maus erscheinen."
+        },
+        "bcf77f341a0ec5189588bdad819c9ee7": {
+            "text": "Weitere Optionen hierzu finden Sie in der Einstellung $config->pageList in /wire/config.php. Sie können diese Einstellungen nach /site/config.php kopieren und dort überschreiben."
+        },
+        "eceb8bf0921f19bb3ae6972e7902c887": {
+            "text": "Der Standardwert ist %d."
+        },
+        "f0ebf50a114d563bc9bd51eb8df08f5a": {
+            "text": "Wenn der Standardwert beibehalten wird, kann diese Einstellung auch im Array $config->pageList festgelegt werden."
+        },
+        "43da4fffe875f34908241df94ccb535b": {
+            "text": "Anzahl der Seiten vor der Seitennummerierung"
+        },
+        "94d3f06b64640bda750ee1d7c7527fe4": {
+            "text": "Animationsgeschwindigkeit (in ms)"
+        },
+        "453420e78223c3c2ff7a28bfc3a44dde": {
+            "text": "Dies ist die Geschwindigkeit, mit der jeder Zweig im Seitenbaum ein- oder ausgeklappt wird. Niedrigere Werte sind schneller, aber weniger sichtbar. Geben Sie 0 an, um keine Animation zu verwenden."
+        },
+        "a8a530c941af87d6dc1d0d907cd4ee3f": {
+            "text": "Art der Unterseitenanzahl"
+        },
+        "f472347ec718962a0e4560a410768cf1": {
+            "text": "In der Seitenliste wird gegebenenfalls neben jeder Seite die Anzahl der Unterseiten angezeigt. Welche Art von Anzahl soll angezeigt werden?"
+        },
+        "8c06d8c7bf685599eb5de83ad4d79d08": {
+            "text": "Bei Anzeige aller Nachkommen umfasst die Anzahl sämtliche Nachkommen, unabhängig davon, ob sie für den Benutzer auflistbar sind oder nicht."
+        },
+        "1cf8145a75b3d3d0f52759b1808c9cac": {
+            "text": "Direkte Unterseiten (Standard)"
+        },
+        "f9e98f3e587cf5da4ddb460f0aa52437": {
+            "text": "Nachkommen: direkte Unterseiten, deren Unterseiten und alle weiteren Ebenen…"
+        },
+        "3f842a2d7d72a4f7fb3e400a5b569f0b": {
+            "text": "Beides: Direkte Unterseiten/Nachkommen"
+        },
+        "d86d2e0723883a6f48c9c0c05d3584b6": {
+            "text": "Beides: Nachkommen/Direkte Unterseiten"
+        },
+        "69ff054adc667458622b780aabe13d60": {
+            "text": "Stattdessen Seiten-ID anzeigen"
+        }
+    }
+}

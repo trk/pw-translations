@@ -1,0 +1,15 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldName/InputfieldName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldname--inputfieldname-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Nom"
+        },
+        "e5e43bcb90e7ae502c28ecb1089b3aa7": {
+            "text": "Saisie de texte validée en tant que champ de nom ProcessWire"
+        },
+        "a04db16158cda2989364540920140f87": {
+            "text": "Lettres, chiffres, tirets bas, traits d’union et points. Les espaces et les caractères non pris en charge sont convertis en tirets bas."
+        }
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "file": "wire/modules/Process/ProcessRecentPages/ProcessRecentPages.module",
+    "textdomain": "wire--modules--process--processrecentpages--processrecentpages-module",
+    "translations": {
+        "67ed6ddb7d890b23166c1bef771e9451": {
+            "text": "Edited",
+            "line": 14
+        },
+        "0eceeb45861f9585dd7a97a3e36f85c6": {
+            "text": "Created",
+            "line": 15
+        },
+        "2ff3c4fe971c877ac58d0d2ae6d21a1f": {
+            "text": "Edited by me",
+            "line": 16
+        },
+        "1914dedd048465ec232e765349041af5": {
+            "text": "Created by me",
+            "line": 17
+        },
+        "854a4e1057837e016fa0fd26de810760": {
+            "text": "Add another",
+            "line": 18,
+            "lines": [
+                18,
+                402
+            ]
+        },
+        "fda27fd4e8f31d46c37d6ebb661d4975": {
+            "text": "No pages match (yet)",
+            "line": 100
+        },
+        "0f1af93a396987467471642622b4f372": {
+            "text": "This feature requires page-lister permission",
+            "line": 238
+        },
+        "47d881f2691b3fe7e1aa6ddd1d9362fa": {
+            "text": "Page",
+            "line": 244,
+            "context": "th"
+        },
+        "615d41dc9054191178b392de366b7168": {
+            "text": "Parent",
+            "line": 245,
+            "context": "th",
+            "lines": [
+                245,
+                406
+            ]
+        },
+        "df286bfb6dd8fa62b0271fac208797fe": {
+            "text": "Template",
+            "line": 246,
+            "context": "th",
+            "lines": [
+                246,
+                405
+            ]
+        },
+        "848656e110ec0bd90b47b5bf7c961c95": {
+            "text": "Created",
+            "line": 247,
+            "context": "th"
+        },
+        "872db811a5e431cc819ba322361af380": {
+            "text": "Modified",
+            "line": 248,
+            "context": "th"
+        },
+        "0cd816a2b17a6fd85120a4ffc417ef52": {
+            "text": "Recent pages",
+            "line": 252
+        },
+        "e8ec3c5a66a1458617d385c211485937": {
+            "text": "Pages recently created by %s",
+            "line": 268
+        },
+        "6164ab6f0d40bf0dbb4d016d70f22451": {
+            "text": "Recently created pages",
+            "line": 269
+        },
+        "0fa9b1da7af6dc7c17300d2696d4e840": {
+            "text": "Pages recently edited by %s",
+            "line": 271
+        },
+        "727d0685214d2e29837bf220bd336876": {
+            "text": "Recently edited pages",
+            "line": 272
+        },
+        "0d52952360bedad458af277a8f2aeb1e": {
+            "text": "in %s",
+            "line": 348
+        },
+        "7a194bb4dc7991f70455c1068bc10d94": {
+            "text": "Last Created",
+            "line": 407,
+            "context": "th"
+        },
+        "587e304d5de9c56ac7833cb11fbbbcf9": {
+            "text": "Click any item to add another of the same type",
+            "line": 416
+        }
+    }
+}

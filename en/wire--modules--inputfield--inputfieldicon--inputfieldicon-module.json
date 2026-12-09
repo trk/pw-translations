@@ -1,0 +1,20 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldIcon/InputfieldIcon.module",
+    "textdomain": "wire--modules--inputfield--inputfieldicon--inputfieldicon-module",
+    "translations": {
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Icon",
+            "line": 13,
+            "comment": "Module Title"
+        },
+        "da16f4b493c9497089a9572292a48002": {
+            "text": "Select an icon",
+            "line": 14,
+            "comment": "Module Summary"
+        },
+        "0688a8098567785a05cb4cf937cbb880": {
+            "text": "Search icons…",
+            "line": 86
+        }
+    }
+}

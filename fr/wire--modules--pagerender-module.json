@@ -1,0 +1,30 @@
+{
+    "file": "wire/modules/PageRender.module",
+    "textdomain": "wire--modules--pagerender-module",
+    "translations": {
+        "3a160df105e3d9d54575466354bdd312": {
+            "text": "Rendu de page"
+        },
+        "d2c5ea4202c4c692852b7e10fbceabd3": {
+            "text": "Ajoute une méthode render à Page et met en cache le rendu des pages."
+        },
+        "22a38306ce7556a0a5eeebca65cd9b58": {
+            "text": "Cache des pages expiré pour l’ensemble du site"
+        },
+        "af4137a5254dfe8654d87ff05286b80e": {
+            "text": "Fichier de cache vidé :"
+        },
+        "f3fbe32b9b2f8a4b6b3eecc5084e999c": {
+            "text": "Fichier de cache vidé pour %d page(s)"
+        },
+        "403c89515b16b3417cd2e426612b4a53": {
+            "text": "%d fichiers de cache vidés pour %d pages"
+        },
+        "0c22fad509c478c3442a310a7a2b2c52": {
+            "text": "Vider le cache disque de rendu de page ?"
+        },
+        "b4999a543edcfefc8c56ed6eafdcb98f": {
+            "text": "Il y a actuellement %d pages en cache dans %s"
+        }
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "file": "wire/modules/AdminTheme/AdminThemeReno/AdminThemeReno.module",
+    "textdomain": "wire--modules--admintheme--adminthemereno--adminthemereno-module",
+    "translations": {
+        "787989d17c5a57298dd6959fcc70ba1a": {
+            "text": "Admin-Theme für ProcessWire 2.5+ von Tom Reno (Renobird)"
+        },
+        "f0a5fc96d36fdda66a2a10b79be6d7fb": {
+            "text": "Farbschema"
+        },
+        "77b6e24f5b78b6eb0697aa8994ce15e9": {
+            "text": "Reno"
+        },
+        "d35b51b639528d580362ca7042de6a0e": {
+            "text": "Klassisch"
+        },
+        "9594eec95be70e7b1710f730fdda33d9": {
+            "text": "Blau"
+        },
+        "3e3780bdd59279494ba0eeed55f551d9": {
+            "text": "Benutzerbilder"
+        },
+        "bbe7b2d443c26552faeb0e0c7d4541fe": {
+            "text": "Um diese Funktion zu nutzen, benötigt Ihre Benutzervorlage ein Bildfeld. Wenn Ihre Benutzervorlage(n) kein Bildfeld enthält, wird standardmäßig ein Symbol als Avatar angezeigt. Um der Standard-Benutzervorlage ein Bildfeld hinzuzufügen, gehen Sie zu Einrichtung > Vorlagen > Filter (Systemvorlagen anzeigen). Die Vorlage \"user\" erscheint nun in der Liste. Wenn Sie eine zusätzliche oder alternative Benutzervorlage erstellt haben, können Sie diese Funktion aktivieren, indem Sie dieser Vorlage ein Bildfeld hinzufügen."
+        },
+        "b012c7da60d514a8d126979210fa1f8e": {
+            "text": "Bildfeld für die Vorlage %s"
+        },
+        "20db21c89b31fa16e87dc79c98dd4afb": {
+            "text": "Dieser Vorlage sind keine Bildfelder zugewiesen"
+        },
+        "b30e371dcaa3d2b157ef7566aa157b8a": {
+            "text": "Feld \"%s\" zu den vom Benutzer im Profil bearbeitbaren Feldern hinzugefügt."
+        },
+        "c89a8fcd5422ef9d592d35af51ad242d": {
+            "text": "Anzeigenamen der Benutzer"
+        },
+        "713128d7e4e2ab180d2126b0cea259b9": {
+            "text": "Kommagetrennte Liste von Feldern, die als Anzeigename im Admin-Bereich verwendet werden sollen. (Beispiel: first_name, last_name)"
+        },
+        "ebb4a6d411a325b9c4d626f842cd6ed1": {
+            "text": "Dies können nur Textfelder sein. Andere Feldtypen werden ignoriert."
+        },
+        "71151aa83128f4189875470f7e2a8d82": {
+            "text": "Anzeigename für die Vorlage %s"
+        },
+        "8f67973007158337346584551b093be8": {
+            "text": "Symbole"
+        },
+        "f69110441f08575ffbedd45591ddc4e1": {
+            "text": "Symbole für Navigationselemente festlegen"
+        },
+        "0fe8dceda2440ee8d71e0ed8869f075d": {
+            "text": "Obere Navigation: Hinweise"
+        },
+        "a5cf3b1e924454eb5f3b0579e2f40830": {
+            "text": "Obere Navigation: Startseite ansehen"
+        },
+        "c87aacf5673fada1108c9f809d354311": {
+            "text": "Abmelden"
+        }
+    }
+}

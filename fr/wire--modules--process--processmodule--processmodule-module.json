@@ -1,0 +1,561 @@
+{
+    "file": "wire/modules/Process/ProcessModule/ProcessModule.module",
+    "textdomain": "wire--modules--process--processmodule--processmodule-module",
+    "translations": {
+        "bf17ac149e2e7a530c677e9bd51d3fd2": {
+            "text": "Modules"
+        },
+        "b7e2c8a0dd9e5f4ac8848dc0ff32ba0f": {
+            "text": "Lister, modifier ou installer/désinstaller des modules"
+        },
+        "801ab24683a4a8c433c6eb40c48bcd9d": {
+            "text": "Télécharger"
+        },
+        "c83047e52e84102cde2e46c99f5f2fa5": {
+            "text": "Télécharger et installer"
+        },
+        "43e59b407ace3714a7913e09ad22a594": {
+            "text": "Obtenir les informations du module"
+        },
+        "da50401ad6d0a7e3ec13844538e10864": {
+            "text": "Informations sur le module"
+        },
+        "3c6392d21eded83348fcd9ba6fbf3784": {
+            "text": "Télécharger maintenant"
+        },
+        "fadeae979278b23b0c0245fe143813ca": {
+            "text": "Ajouter un module depuis le répertoire"
+        },
+        "9508427b7e6579d141f8c3b79dae6d96": {
+            "text": "Ajouter un module manuellement"
+        },
+        "91412465ea9169dfd901dd5e7c96dd99": {
+            "text": "Téléverser"
+        },
+        "a97f194fe643428c6e0e5b1d3ea79dbd": {
+            "text": "Ajouter un module par téléversement"
+        },
+        "5e3f8e6adc33178f32cc7beb6ad19072": {
+            "text": "Ajouter un module depuis une URL"
+        },
+        "cc3acbc843dd28f892ae2c9c1211b4cb": {
+            "text": "Rechercher de nouveaux modules"
+        },
+        "98dd43dfae05b11befe1f140e0ec787a": {
+            "text": "Installés"
+        },
+        "ab216fc1fc240e6ae4a8d9e632b75177": {
+            "text": "Requiert"
+        },
+        "d79883f0aa4bbfa29cfade81d86f4914": {
+            "text": "Installe également"
+        },
+        "63a6a88c066880c5ac42394a22803ca6": {
+            "text": "Actualiser"
+        },
+        "83168e6cb289d732cc78427b51f93153": {
+            "text": "Noyau"
+        },
+        "a7d6475ec8993b7224d6facc8cb0ead6": {
+            "text": "Site"
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Configurer"
+        },
+        "7dadd48b9d04ac2c725c773fb9b845e6": {
+            "text": "Installer"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Installation"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Annuler"
+        },
+        "418cab01f270b56053a218c414840ec9": {
+            "text": "Télécharger et mettre à jour"
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Ajouter"
+        },
+        "b14c50cfbdf80ffa1e494282c306a467": {
+            "text": "Installation du module"
+        },
+        "4516572c6fda0d98d0668aecc205fd25": {
+            "text": "Erreur lors de l'installation du module"
+        },
+        "ea90a0c1864c51f82f862a6850c13951": {
+            "text": "Fichiers du module supprimés"
+        },
+        "75a1550235c0efb5d9dedd5f02f1fe86": {
+            "text": "Cache du compilateur de fichiers vidé"
+        },
+        "883368e39a6dfd38bba57a0d881c87df": {
+            "text": "Cache des modules actualisé (%d modules)"
+        },
+        "fdbd482a575730a7abb63cdbf62a0f6c": {
+            "text": "Le module « %s » possède plusieurs fichiers (le fichier en gras est celui utilisé)."
+        },
+        "458268ddfe6f3ace67044ba7f55c7079": {
+            "text": "Cliquez ici pour modifier le fichier utilisé"
+        },
+        "0e1b7d725ac07f97cf9181f6cea25cf5": {
+            "text": "Effacer les fichiers compilés"
+        },
+        "9c67d775a708bbc2a042f878e78cfe2c": {
+            "text": "/site/modules/ - Modules spécifiques à votre site"
+        },
+        "19d1a8e075651f072ba0771e6cbc831b": {
+            "text": "Parcourez le répertoire des modules sur %s"
+        },
+        "326051e869bfb9785613fcb1e957a71e": {
+            "text": "Pour supprimer un module, cliquez sur celui-ci pour le modifier, cochez la case Désinstaller, puis enregistrez. Une fois désinstallé, les fichiers du module peuvent être supprimés de /site/modules/. S'il apparaît toujours dans la liste ci-dessus, vous devrez peut-être cliquer sur le bouton Actualiser pour que ProcessWire prenne en compte le changement."
+        },
+        "496fe18d4a1185b1236724440ed4ade6": {
+            "text": "Le bouton ci-dessous efface les modules du site et les fichiers de modèles compilés, les forçant à être recompilés lors de leur prochain accès. Notez que cela peut entraîner un délai temporaire sur une ou plusieurs requêtes pendant la recompilation des fichiers."
+        },
+        "401aeb1b99895a172d78edfa183114e7": {
+            "text": "/wire/modules/ - Modules inclus avec le noyau ProcessWire"
+        },
+        "385accc7e6612e8dba4e99f22b6876b1": {
+            "text": "Modules disposant d'options de configuration"
+        },
+        "8c3466d7f1cc1dc4c01a040fe64573d5": {
+            "text": "Modules présents sur le système de fichiers qui ne sont pas actuellement installés"
+        },
+        "f464b54239700029744e7426935c782b": {
+            "text": "Fichier(s) de module manquant(s) dans : %s"
+        },
+        "2aee0be2678ee90fd327cc186826438e": {
+            "text": "Manquants"
+        },
+        "95044757c9e0df8925fe4a63a324d3d8": {
+            "text": "Modules présents dans la base de données mais introuvables sur le système de fichiers. Cliquez sur le nom d'un module ci-dessous pour voir les options de correction."
+        },
+        "03c2e7e41ffc181a4e84080b4710e81e": {
+            "text": "Nouveaux"
+        },
+        "94e84ea867143991751f06bad2b5da30": {
+            "text": "Au cours de la dernière heure"
+        },
+        "a0d5ca48d2aafbe0c044daeedc4ca0e5": {
+            "text": "Au cours du dernier jour"
+        },
+        "dc52e914c681bc112d4a36ed38e37299": {
+            "text": "Au cours de la dernière semaine"
+        },
+        "12db5f4485378bd2b028b8f67a61533e": {
+            "text": "Au cours du dernier mois"
+        },
+        "21f29ba58fe9059dae498577efb26435": {
+            "text": "Modules récemment trouvés et installés"
+        },
+        "0900a3f6adfa931e0130c02c436e7e7f": {
+            "text": "Nom de classe du module"
+        },
+        "bb767ff00426d9e68c6a09aef27403b1": {
+            "text": "Vous pouvez parcourir le répertoire des modules et localiser le module que vous souhaitez télécharger et installer."
+        },
+        "a2eff7125bf22d0665eb96166b471821": {
+            "text": "Saisissez ou collez le nom de classe du module que vous souhaitez installer, puis cliquez sur le bouton « %s » pour continuer."
+        },
+        "5e836e5f23db2e182bbf94e2c151afd7": {
+            "text": "Le répertoire des modules se trouve à l'adresse %s"
+        },
+        "def68ae90aac3e065c37457bc36d22f8": {
+            "text": "NomDeClasseDuModule"
+        },
+        "dc975a9e6b0112228c42a6abbe82ae93": {
+            "text": "Assurez-vous absolument de faire confiance à la source du fichier ZIP."
+        },
+        "d5f38db4e3d76c9a7cda57c660ac0dad": {
+            "text": "URL du fichier ZIP du module"
+        },
+        "29b21610722fa13430132a8d4e757d1f": {
+            "text": "Téléchargez un fichier ZIP contenant un module. Si vous téléchargez un module déjà installé, la version installée sera remplacée par la version nouvellement téléchargée."
+        },
+        "9ce8cbfc28789646dfd5d735f4da3d0b": {
+            "text": "https://domaine.com/NomDuModule.zip"
+        },
+        "e7aef889dd1b168dc269e9ddff6a57a5": {
+            "text": "Fichier ZIP du module"
+        },
+        "6010e3962902142283df28e6d1a1d897": {
+            "text": "Téléversez un fichier ZIP contenant les fichiers du module. Si vous téléversez un module déjà installé, il sera remplacé par celui que vous téléversez."
+        },
+        "dc54208b35a531502358bc307e9366ed": {
+            "text": "NomDuModule"
+        },
+        "35d7f630296905e9a75b2419e1b94182": {
+            "text": "1. Copiez les fichiers d'un module dans un nouveau répertoire %s sur le serveur."
+        },
+        "f7cc8104813457b0243bd76df9c6a3e6": {
+            "text": "2. Cliquez sur le bouton « %s » ci-dessous, qui détectera le nouveau module."
+        },
+        "850f7ec6c49d2fb734785a8f52ad4a0e": {
+            "text": "3. Localisez et cliquez sur le bouton « %s » à côté du nouveau module."
+        },
+        "aad2eb78d1969fc8b53488a5f5a054ba": {
+            "text": "Remplacez « %s » par le nom réel du module, qui est généralement son nom de classe PHP."
+        },
+        "5975f55a2bcd254c58d9fe16d7a21417": {
+            "text": "Si vous avez placé vous-même de nouveaux modules dans /site/modules/, cliquez sur ce bouton pour les détecter."
+        },
+        "56f298ec43e271496dd37302c5f2d023": {
+            "text": "Aucun nouveau module trouvé"
+        },
+        "230420a05edcb2323c858d6c410d93cf": {
+            "text": "Aucun module trouvé."
+        },
+        "70d2b9e888cc1816db79833873ff3a93": {
+            "text": "Module"
+        },
+        "27a35aaa9bc34010a2a8b5f6e72bc59c": {
+            "text": "Version"
+        },
+        "397433048c1c0bf93e5c0b270e178cb5": {
+            "text": "Résumé"
+        },
+        "fe7c3111443178661e69b4b83f04bdfd": {
+            "text": "Nom de module invalide : « %s »"
+        },
+        "ca400fb4206c743189c906d352bd4830": {
+            "text": "Veuillez utiliser une majuscule [A-Z] pour le premier caractère, une minuscule [a-z] pour le deuxième caractère, et [a-z A-Z 0-9] pour la suite."
+        },
+        "4b0877a5e7f5ee4cc39e6fdfc4cd00dd": {
+            "text": "Par exemple : « %s »"
+        },
+        "addec426932e71323700afa1911f8f1c": {
+            "text": "plus"
+        },
+        "0d17be96c4c0a8f101dcaa0ce9c5ee7d": {
+            "text": "Supprimer %s ?"
+        },
+        "f83f6b012ba134e5168ab27e4587b2d3": {
+            "text": "Les prérequis du module ne sont pas remplis ; son installation peut donc causer des problèmes. Voulez-vous vraiment l'installer ?"
+        },
+        "744cbb13a2d60fe8be0889a49e0bee00": {
+            "text": "La classe du module doit implémenter l'interface « ProcessWire\\Module »."
+        },
+        "b9c21fa0192c783c8c3d3c48cd251f6c": {
+            "text": "Nouveau module trouvé"
+        },
+        "abc3baafc079141ff12cc709fd46f471": {
+            "text": "Supprimer"
+        },
+        "5ef031b334adbb931cf113da0bd6dcea": {
+            "text": "Paramètres"
+        },
+        "5d695cc28c6a7ea955162fbdd0ae42b9": {
+            "text": "Trouvé"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Tout afficher"
+        },
+        "8395847485c9a34007295da6a4f9d4cf": {
+            "text": "Erreur lors de la récupération des données depuis l'URL du service web"
+        },
+        "f629d0ec5b19860b76ae88da3ea10273": {
+            "text": "Erreur lors du décodage JSON depuis le service web"
+        },
+        "8d68afb831b95c0dc23e1457385a983c": {
+            "text": "Erreur signalée par le service web :"
+        },
+        "d21a932cf85cfc399d6410838ece9e9c": {
+            "text": "Désolé, les modules de type « %s » ne peuvent pas être installés depuis l'administration."
+        },
+        "2b0c95ea68acdfcd4e4d995f89bf3b92": {
+            "text": "Ce module n'indique pas sa compatibilité avec cette version de ProcessWire. Il peut tout de même fonctionner, mais vous devriez vérifier auprès de son auteur."
+        },
+        "5259630c836d951d40cd2771922dfb5e": {
+            "text": "La version actuellement installée est déjà à jour"
+        },
+        "356025c686f0f84759d1762a071903ad": {
+            "text": "Une mise à jour de ce module est disponible !"
+        },
+        "822213aa38da92d8819e5c3b4ebe4c71": {
+            "text": "plus ancienne que celle déjà installée !"
+        },
+        "16cc8e66dedb68f1f49e919c348e3de5": {
+            "text": "Pas encore"
+        },
+        "874966d700b2e2cca2577a2eac1d28f0": {
+            "text": "Classe"
+        },
+        "f660f5f5478044f06b7c4ff7faf94e22": {
+            "text": "Version"
+        },
+        "64e220482c5957a4bc72eb93fa23c97d": {
+            "text": "Installé ?"
+        },
+        "adface9f151f3625734957af4cc90bdc": {
+            "text": "Auteurs"
+        },
+        "e5f2ca40c235fae5ac687e306de83787": {
+            "text": "Résumé"
+        },
+        "e6b6277ba8181bbd1527a9862aac46ec": {
+            "text": "État de publication"
+        },
+        "8cdfd203b4ed8d5355ee6f7e2819f1f7": {
+            "text": "Compatibilité"
+        },
+        "18206c5add24b8898426959c811b779b": {
+            "text": "Plus d'informations"
+        },
+        "eac35422501988079c78c4da694468ff": {
+            "text": "Page du projet"
+        },
+        "49ec9b5c06ace9e448b8c7901304c036": {
+            "text": "Page d'assistance"
+        },
+        "6e3ecdf50e3929756d31a4f4a80179da": {
+            "text": "Liens"
+        },
+        "48b843a3e9c0825de5170cc33048043f": {
+            "text": "Fichier ZIP"
+        },
+        "baa2c21bbd137636014e8f357698761e": {
+            "text": "Assurez-vous de faire confiance à la source du fichier ZIP ci-dessus avant de continuer !"
+        },
+        "2d30ce478ce5e77c288d80f804617331": {
+            "text": "Ce module n'a aucune URL de téléchargement spécifiée et doit être installé manuellement."
+        },
+        "89f479678076a540904291ac97e7b29c": {
+            "text": "Remarque"
+        },
+        "013ba726c842150ec33822c5a6fc6196": {
+            "text": "Téléchargement annulé"
+        },
+        "67f02952b064d6064216f2639a516eca": {
+            "text": "Nécessite le module « %s » avant de pouvoir être installé"
+        },
+        "321a272463ceb9661e0951f1e3b639d5": {
+            "text": "Téléchargé :"
+        },
+        "206fdb3626f498af4b830cbf6c2efc0a": {
+            "text": "%s est prêt à être installé"
+        },
+        "5edb0eb1006e6be6d4cd5609357b4bb3": {
+            "text": "Installer maintenant"
+        },
+        "bfaf55307f89bbad2f781f3ea25fae91": {
+            "text": "Laisser non installé"
+        },
+        "bb8985c9a93d30135e0a662d77228e87": {
+            "text": "Mis à jour :"
+        },
+        "5bee92e129673eefc19da149e2b58f15": {
+            "text": "%s a été mis à jour avec succès."
+        },
+        "292287e744d21b09f577b3228ef5ce77": {
+            "text": "Continuer vers les paramètres du module"
+        },
+        "4ca1ee2e55f304b56891e55fc0ff7844": {
+            "text": "Aucun module spécifié"
+        },
+        "6b658422a653aec6309a2e82dab97431": {
+            "text": "Informations sur le module %s"
+        },
+        "77abd48d0a4b2599252746283cf415bd": {
+            "text": "Informations sur le module"
+        },
+        "a2c1d1243d90b2513936d42ad566ac16": {
+            "text": "(standard)"
+        },
+        "ed1c9d7b961f93beba3c196821a7f26e": {
+            "text": "(détaillé)"
+        },
+        "e48e0e0aeb991df7402dc118d2567c9b": {
+            "text": "Ces données proviennent du module ou sont déterminées à l'exécution ; elles ne sont donc pas modifiables ici."
+        },
+        "8c0375d91ede4cf009a02a855d5b5f79": {
+            "text": "Données de configuration brutes de %s"
+        },
+        "baa3355dc6e921ef113ec3a5aed662e0": {
+            "text": "Ce module n'a aucune donnée de configuration"
+        },
+        "490f8475055b941d956558bdd4184b1f": {
+            "text": "ne pas supprimer ceci"
+        },
+        "1e99d98a261b2989a7bb70ac5dfeece1": {
+            "text": "Configuration du module (brut/JSON)"
+        },
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Enregistrer"
+        },
+        "b662bf6fb6b77c6d4fc74b1445ea2362": {
+            "text": "Impossible d'enregistrer car le JSON n'a pas pu être analysé (JSON invalide)"
+        },
+        "5f8e05386fa3c540298134279669bd25": {
+            "text": "Impossible d'enregistrer car le JSON n'est pas reconnu comme valide pour le module"
+        },
+        "fcb02bc2c95c6a16020b5ba42bc7f8f4": {
+            "text": "Données de configuration du module mises à jour"
+        },
+        "40fe8d33d2cf8c5f10422b0b229dbcc4": {
+            "text": "Aucune modification détectée"
+        },
+        "7c5ba2ccfa62e3851cd8896260765e58": {
+            "text": "Module inconnu"
+        },
+        "fb61fc284cf893013b55de02da9c9948": {
+            "text": "Module : %s"
+        },
+        "30d23c0f67dc47f239879658b08c371a": {
+            "text": "Fichier du module à utiliser"
+        },
+        "fc93b2cc57529c815c8810364ec885ea": {
+            "text": "Il existe plusieurs copies de ce module. Sélectionnez le fichier du module que vous souhaitez utiliser."
+        },
+        "6d1e927236b37ef520bf1e0c06162c61": {
+            "text": "Désinstaller"
+        },
+        "e45037779e7b459b4ea29944f1b2ef5c": {
+            "text": "Désinstaller ce module ? Après la désinstallation, vous pourrez supprimer les fichiers du module du serveur s'il n'est utilisé par aucun autre module."
+        },
+        "a0ab914bff40f68598d99e99d39d859c": {
+            "text": "Cela désinstallera également d'autres modules"
+        },
+        "1f698ebf835d58ef66a38c20e1496fa2": {
+            "text": "(Désactivé)"
+        },
+        "c19eca215de858fb52f1067064dc4bba": {
+            "text": "Impossible de désinstaller le module"
+        },
+        "7c4ba7a5c907fd803087ccd0da925c45": {
+            "text": "Vous devez d'abord désinstaller d'autres modules"
+        },
+        "4cd91aa9e2204807c18ccb578305c357": {
+            "text": "fichier du module introuvable"
+        },
+        "608c857d1ec057cf85a2776ae9d2e0f1": {
+            "text": "Le module « %s » existe dans la base de données, mais pas dans le système de fichiers."
+        },
+        "3f7ac7b9e02123a6f7ad6b0a30d22b6d": {
+            "text": "Envisagez de placer les fichiers du module dans %s ou de supprimer le module de la base de données."
+        },
+        "5726ea1babd2fd38df90eb9181ccc652": {
+            "text": "Supprimer ce module de la base de données ?"
+        },
+        "16e56a7f64aa21e73cf55bd8a6334cf8": {
+            "text": "%s + Quitter"
+        },
+        "c6ac99bad720428d69928c160e87c55e": {
+            "text": "Ce module n'a aucun champ à configurer"
+        },
+        "aadb23a524b84262538be0a416d5868f": {
+            "text": "Module désinstallé"
+        },
+        "20cdc25923bd223a0616adb565cd34c4": {
+            "text": "Module supprimé de la base de données"
+        },
+        "9b60baa546e5c978341fd2907b1d5dc9": {
+            "text": "Module enregistré"
+        },
+        "7d571db09020671aab5f5a8eb76c4b06": {
+            "text": "Module %1$s mis à jour pour utiliser le fichier : %2$s"
+        },
+        "9c098768612f6e24d58eae6fb38ae756": {
+            "text": "vérifier les mises à jour"
+        },
+        "1ac54e3228009efa1fcf80b8709e1288": {
+            "text": "Titre"
+        },
+        "6499bebe581347fb21854f07912f1f65": {
+            "text": "Classe"
+        },
+        "db91f2b6a497a7f2f78f5ef53cc47fab": {
+            "text": "Fichier"
+        },
+        "0a5d45b5062fbc6cf7c0fce7c6ecedb7": {
+            "text": "(espace de noms par défaut)"
+        },
+        "498ba8bc46d453108ed1961748ae5d6c": {
+            "text": "Aucun (espace de noms racine)"
+        },
+        "d9402453cf25d5a1ced0a12d96cc7f98": {
+            "text": "Espace de noms"
+        },
+        "7f05cd7d695e4a911a436478a8f0cdfc": {
+            "text": "ID"
+        },
+        "289aa00733ebcfd0bae827af29d01356": {
+            "text": "Version"
+        },
+        "f09023872796deae6f1373d8a9d31a1e": {
+            "text": "Auteur"
+        },
+        "633ce9b9b1a0e5b2f37bcc433eda6073": {
+            "text": "Résumé"
+        },
+        "a954570dccb58d6a3edeb19736234655": {
+            "text": "Requiert"
+        },
+        "c3beb2f9b875c79f76cf703ad3659d68": {
+            "text": "Requis par"
+        },
+        "4d9ea4616e8b425d256a718c7686ed2b": {
+            "text": "Autorisation requise"
+        },
+        "76ff1156be021b9f8cc2597febd46133": {
+            "text": "Points d'accroche sur"
+        },
+        "8569fe11869eab4756b242c9cdc6ad92": {
+            "text": "installer les traductions"
+        },
+        "1ce6b5b21ba628d92d00fd22b0c87730": {
+            "text": "Langues"
+        },
+        "3ffe0dd3025d49ed76beaaf53f4889ac": {
+            "text": "Plus d'informations"
+        },
+        "7f3e66ccbb2c396210f9f58ad5a75e39": {
+            "text": "Débogage"
+        },
+        "1c4336473685430feefceabf2d42669c": {
+            "text": "Chargement automatique désactivé ?"
+        },
+        "0e7a5c8e978678d4124240dafccdc636": {
+            "text": "Attention : cocher cette case peut perturber le fonctionnement du module ou de votre site. À utiliser uniquement pour des tests temporaires."
+        },
+        "8a59745d5142e82bd08e3d1291f7ab8e": {
+            "text": "Avancé"
+        },
+        "03ca76fd12db5f3ef297c5d5fe385fa3": {
+            "text": "Configuration brute"
+        },
+        "9256bf7bb7a45066e51b9d36771ce930": {
+            "text": "Informations brutes"
+        },
+        "8e7353e270f92a6c107972ea736f0330": {
+            "text": "Fichiers de support"
+        },
+        "d4f92a77a92921fb8ffedd71039834c6": {
+            "text": "Options disponibles uniquement en mode avancé."
+        },
+        "2f44417567bc123bd7c60de8c2a2b444": {
+            "text": "avant"
+        },
+        "632a2406bbcbcd553eec45ac14b40a0a": {
+            "text": "après"
+        },
+        "fd50b49603c0cfa8d50d7c2933cc052c": {
+            "text": "Installer %s ?"
+        },
+        "bf07f89fd86a5f3f7e8adb1833ce11bb": {
+            "text": "Aucun fichier de langue disponible pour le module"
+        },
+        "4ba2c3760d90822344a0ef877706ceca": {
+            "text": "Traductions de langue du module"
+        },
+        "b7b039d0210f657d8600e7356ac5016c": {
+            "text": "Importer les traductions pour le module %s"
+        },
+        "aa62c21c0ac6b3651b220804c8633047": {
+            "text": "Importer dans %s"
+        },
+        "a73e218ed0a476a4a5ac1a3f5aef776f": {
+            "text": "Fichier CSV introuvable"
+        }
+    }
+}

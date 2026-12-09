@@ -1,0 +1,36 @@
+{
+    "file": "wire/modules/Session/SessionLoginThrottle/SessionLoginThrottle.module",
+    "textdomain": "wire--modules--session--sessionloginthrottle--sessionloginthrottle-module",
+    "translations": {
+        "1e1e8e326d1d9a6a539b91fbe60a702a": {
+            "text": "Aşırı deneme nedeniyle giriş yapılmadı."
+        },
+        "87f1eff9c1a8afd8f0ecee1583f88ab2": {
+            "text": "Başka bir giriş denemesi yapmadan önce lütfen en az %d saniye bekleyin."
+        },
+        "2a5391490b60fb767804efa36b94d79c": {
+            "text": "IP adresine göre sınırlandırılsın mı?"
+        },
+        "8d6451e8c8b2f9d07c6a9701e270025a": {
+            "text": "Varsayılan olarak sınırlandırma yalnızca kullanıcı adına göre yapılır. Bu kutuyu işaretlerseniz sınırlandırma IP adresine göre de yapılır. Kullanıcılarınız paylaşımlı bir IP adresinden bağlanmıyorsa bu seçeneği etkinleştirmenizi öneririz."
+        },
+        "55c8511d5d205cbddcbc743e49a39100": {
+            "text": "Başarısız giriş denemesinden sonra kullanıcının bekletileceği saniye sayısı"
+        },
+        "42fc6578b1d8c5ab930e827eb9f10a27": {
+            "text": "Bu sayı başarısız deneme sayısıyla çarpılır; böylece her başarısız deneme bekleme süresini doğrusal olarak artırır. Bu nedenle bu değeri çok yüksek ayarlamamaya dikkat edin."
+        },
+        "9e72aded18bb6821af87ef367e7e002e": {
+            "text": "Bir kullanıcının yeni bir giriş denemesi yapmadan önce beklemek zorunda kalacağı en yüksek saniye sayısı"
+        },
+        "6a2cd9d9b7507e5d972cca6591440828": {
+            "text": "Bekleme süresi her denemede doğrusal olarak arttığından, bu ayar bekleme süresine bir üst sınır koyar. Bu değeri oldukça yüksek bir sayıda bırakmalısınız."
+        },
+        "ed6ad8c8924b2e836590cad9cc6c9328": {
+            "text": "60=1 dakika, 300=5 dakika, 600=10 dakika, 3600=1 saat, 86400=1 gün"
+        },
+        "8d20dfe684273bce0c81cab1de853cc9": {
+            "text": "Kullanıcı adı/IP engellendiğinde günlük dosyasına kaydedilsin mi?"
+        }
+    }
+}

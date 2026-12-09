@@ -1,0 +1,52 @@
+{
+    "file": "wire/modules/Page/PagePaths/PagePaths.module",
+    "textdomain": "wire--modules--page--pagepaths--pagepaths-module",
+    "translations": {
+        "d6fee4e5741568290c0f4c4edc81f70f": {
+            "text": "Updated %d path",
+            "line": 518,
+            "plural": "singular"
+        },
+        "b198072961bf47ed9c790c1006f98372": {
+            "text": "Updated %d paths",
+            "line": 518,
+            "plural": "plural"
+        },
+        "065841e0c8ff52e2dab2200f62d36832": {
+            "text": "Please build the page paths index for your %d pages, either from this module’s settings or on the command line: %s",
+            "line": 909
+        },
+        "1d957f5760c9e0d6b7aff1049eeb3c03": {
+            "text": "Completed rebuild in %01.1f seconds",
+            "line": 991
+        },
+        "197b94887c65d8aa396bb5080f7d66ff": {
+            "text": "Rebuild page paths index for %d pages",
+            "line": 1004
+        },
+        "2eac6090faeb03e3bc9dab9323642864": {
+            "text": "Rebuild now",
+            "line": 1005
+        },
+        "0a46c92779efe41f4b79884f93906225": {
+            "text": "Estimated rebuild time is about 1 second per 5000 pages (longer with multiple languages).",
+            "line": 1007
+        },
+        "c46d2f416d22eb335a7f85725b516a6d": {
+            "text": "There are %d pages to process.",
+            "line": 1008
+        },
+        "99ffa5d449bb0d96811cbca0f60bd612": {
+            "text": "On a large site, you may prefer to rebuild on the command line instead: %s",
+            "line": 1009
+        },
+        "059ede5738edbc41d9d2037e1785f3a9": {
+            "text": "There are currently %d rows stored by this module (path paths and versions of path paths).",
+            "line": 1011
+        },
+        "fff87d4b1b8c614ab3389cb892a53361": {
+            "text": "Please choose the “rebuild now” option to create your page paths index.",
+            "line": 1013
+        }
+    }
+}

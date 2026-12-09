@@ -1,0 +1,19 @@
+{
+    "file": "wire/core/Inputfield/InputfieldWrapper.php",
+    "textdomain": "wire--core--inputfield--inputfieldwrapper-php",
+    "translations": {
+        "d6a6d393040fe53b20243c9abeee036b": {
+            "text": "Missing required value",
+            "line": 190
+        },
+        "474306ce3c500f0bce3fb8891a2401cb": {
+            "text": "Toggle open/close",
+            "line": 755
+        },
+        "c0cb5f0fcf239ab3d9c1fcd31fff1efc": {
+            "text": ",",
+            "line": 810,
+            "comment": "Comma or other character to separate multiple error messages"
+        }
+    }
+}

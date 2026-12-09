@@ -1,0 +1,165 @@
+{
+    "file": "wire/modules/Process/ProcessLogin/ProcessLogin.module",
+    "textdomain": "wire--modules--process--processlogin--processlogin-module",
+    "translations": {
+        "a0bfb8e59e6c13fc8d990781f77694fe": {
+            "text": "Devam Et"
+        },
+        "1860fb17b107cbb39cf6bbfa61130803": {
+            "text": "Profili Düzenle"
+        },
+        "ce8ae9da5b7cd6c3df2929543a9af92d": {
+            "text": "E-posta"
+        },
+        "7b27f5e583e36dc50e5648f38c65ac55": {
+            "text": "Bu e-posta adresi için giriş desteklenmiyor."
+        },
+        "355f835c4f5fd628f83983152533363c": {
+            "text": "Çerez denetimi başarısız: giriş yapmak için lütfen çerezleri etkinleştirin."
+        },
+        "d03d931ed70198dc13af35410030754c": {
+            "text": "JavaScript denetimi başarısız: giriş yapmak için lütfen JavaScript'i etkinleştirin."
+        },
+        "01a569ddc6cf67ddec2a683f0a5f5956": {
+            "text": "Parolanızı mı unuttunuz?"
+        },
+        "fbda2a5cde5a86fc243eb050230f25a6": {
+            "text": "Geçersiz giriş adı"
+        },
+        "99dea78007133396a7b8ed70578ac6ae": {
+            "text": "Giriş Yap"
+        },
+        "48649d8c2d04aa439d10bc45eaba8f75": {
+            "text": "Giriş başarısız"
+        },
+        "987180bcb4c386f67e0922affbf79d0b": {
+            "text": "Giriş"
+        },
+        "5048eab3b6b17142d965cf9d43f6e460": {
+            "text": "Giriş yaptınız."
+        },
+        "0d5dfb1efbd4144f5e7c8d80df1d09f1": {
+            "text": "Çıkış yaptınız"
+        },
+        "dc647eb65e6711e155375218212b3964": {
+            "text": "Parola"
+        },
+        "f6039d44b29456b20f8f373155ae4973": {
+            "text": "Kullanıcı Adı"
+        },
+        "1c315fe64c02f0dc4a605373f68d911b": {
+            "text": "Kullanıcı Adı veya E-posta"
+        },
+        "9b74fc37d2e8f56c60b51adb9cfc4b4b": {
+            "text": "Güncellemeler uygulandığı için giriş sonrası sistem denetimleri atlanıyor (%s)"
+        },
+        "b357b524e740bc85b9790a0712d84a30": {
+            "text": "E-posta adresi"
+        },
+        "5682f33e4050198546baa582422d61aa": {
+            "text": "E-posta alanınız için [“benzersiz” ayarını etkinleştirmeniz](%s) gerekir"
+        },
+        "59a4a5414d86131a42c9e2715b82bb21": {
+            "text": "Tüm süper kullanıcıların tanımlanmış bir e-posta adresi olmalıdır"
+        },
+        "190c0e4ccd74444bc05cda57fa0465fe": {
+            "text": "Etkinleştirmek için aşağıdaki notlara bakın"
+        },
+        "a1413ed049a4bed0e649c409b4462b49": {
+            "text": "Giriş türü"
+        },
+        "987dce661afca3372aa3e05702fb1d06": {
+            "text": "Kullanıcı adı"
+        },
+        "9e70a5d3dab1960c04b55a29f310331e": {
+            "text": "Her ikisi de"
+        },
+        "0300fd7b40fcdc00704dac9cff1a831f": {
+            "text": "E-posta ile girişi kullanmak için: "
+        },
+        "8b10281154afa6312e3e8448c14f7134": {
+            "text": "İki faktörlü kimlik doğrulama"
+        },
+        "aef111cc10b28b4cf297865dbc1253bb": {
+            "text": "ProcessWire modül dizinindeki Tfa modülleri"
+        },
+        "ab77fff843383131e8f774ba78654a91": {
+            "text": "Bunu yapılandırmak için önce bir veya daha fazla Tfa modülü kurmalı ve ardından buraya dönmelisiniz."
+        },
+        "c32dc189adbf7de6a1277780634d1a75": {
+            "text": "Aşağıdaki Tfa modülleri bulundu:"
+        },
+        "ef8f23f26034e25bcf827a963aa8c8b7": {
+            "text": "(yapılandırmak için tıklayın)"
+        },
+        "cd718f93e76d48331ff1f6c8a86226a2": {
+            "text": "İki faktörlü kimlik doğrulamayı zorunlu kıl"
+        },
+        "2eeb1b1520e3542ede796b6245e1695a": {
+            "text": "Tür"
+        },
+        "23baebcb2653b738b5e1eb8a93e3ee28": {
+            "text": "Burada bir Tfa modülü seçildiğinde, iki faktörlü kimlik doğrulama kullanmayan kullanıcılar için (giriş sırasında) otomatik olarak etkinleştirilir."
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Devre Dışı"
+        },
+        "eb85010d3dccc246aa17a0a4671be4a4": {
+            "text": "Roller"
+        },
+        "2af7712565017bd05b828e1a625c7375": {
+            "text": "İki faktörlü kimlik doğrulamayı zorunlu kılmak istediğiniz rolleri işaretleyin veya (mümkün olan durumlarda) TÜM rollerde zorunlu kılmak için hiçbirini işaretlemeyin."
+        },
+        "f00ee62461e9cc7a824e71feff114251": {
+            "text": "Şu roller için iki faktörlü kimlik doğrulamayı önemle öner"
+        },
+        "ab848ea82288648eb2aabe4e9e2f4dc6": {
+            "text": "Yönetim paneline giriş yaptıktan sonra ProcessWire, burada seçtiğiniz rollerdeki kullanıcılara hesapları için iki faktörlü kimlik doğrulama kullanmalarını önerecektir."
+        },
+        "b88a66937b3f8fa44719aa2d7b5ea94d": {
+            "text": "Tarayıcıları/konumları hatırlandığında kullanıcılara kod girişini atlama seçeneği sunulsun mu?"
+        },
+        "d6340b7e300601dbe176deca28d5e216": {
+            "text": "Bu ayar, giriş sırasındaki kod girme ekranında kullanıcılara “Bu bilgisayarı hatırla?” seçeneği sunar."
+        },
+        "275269a543b575d0897e5a56d291cbf1": {
+            "text": "Kullanıcının tarayıcısının/konumunun kaç gün boyunca hatırlanabileceğini girin veya devre dışı bırakmak için 0 yazın."
+        },
+        "37eb4d02a9ee33ced10a5ad495bc7ad8": {
+            "text": "Kullanıcı aracısı (User-Agent: tarayıcı, platform ve her birinin sürümü)"
+        },
+        "6b7e493b999bf8d0c92bdc3b29024968": {
+            "text": "Sürümsüz kullanıcı aracısı (yalnızca tarayıcı ve platform, sürüm bilgisi yok — sık değişme olasılığı daha düşüktür)"
+        },
+        "cff941a9aa13dfcab50294eeaa022925": {
+            "text": "Accept üst bilgisi (kullanıcının tarayıcısının kabul ettiği içerik türleri)"
+        },
+        "c672dab899263b4175d85bfc8cb7e101": {
+            "text": "Geçerli istek şeması (HTTP veya HTTPS)"
+        },
+        "00a49b9092610102db06e4608e243215": {
+            "text": "Sunucu ana bilgisayar adı ($config->httpHost değeri)"
+        },
+        "06ed01dbecaff9408ecd32c52b79017a": {
+            "text": "Kullanıcının IP adresi (REMOTE_ADDR)"
+        },
+        "3add8b73a114f103016f69709c744c6b": {
+            "text": "Kullanıcının yönlendirilmiş veya istemci IP adresi (HTTP_X_FORWARDED_FOR veya HTTP_CLIENT_IP)"
+        },
+        "4b5d3e81071a18d907f2cb045c473d68": {
+            "text": "Şu özelliklerden herhangi biri değiştiğinde kullanıcının kod girişini atlamasına izin verme"
+        },
+        "ef162e74cf4f410e781d7527ff762b2d": {
+            "text": "Parola, kullanıcı adı, e-posta veya kullanıcının tarayıcısındaki rastgele çerez değiştiğinde giriş sırasında her zaman kod girilmesi gerekir."
+        },
+        "93e378bb66b2ea325b7f8af83f060341": {
+            "text": "Buna ek olarak, aşağıda işaretlenen öğelerden herhangi birinde değişiklik olması da giriş sırasında kod girilmesini gerektirecektir."
+        },
+        "5b83708cddebc0c2b79a0aa6a9fe3b41": {
+            "text": "Bu özellikler, atadığımız rastgele çerezin ötesinde kullanıcının tarayıcısının bir parmak izini oluşturur."
+        },
+        "f4ccf290dcc14df62d1579062d98f413": {
+            "text": "Bu ayar yalnızca tarayıcıyı/konumu hatırlama seçeneği etkinleştirildiğinde geçerlidir."
+        }
+    }
+}

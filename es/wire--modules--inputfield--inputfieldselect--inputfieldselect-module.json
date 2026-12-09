@@ -1,0 +1,69 @@
+{
+    "file": "wire/modules/Inputfield/InputfieldSelect/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect--inputfieldselect-module",
+    "translations": {
+        "7c63f89ebf4832b00f3e7365c794b642": {
+            "text": "Para tener valores predeterminados preseleccionados, introduzca los valores de las opciones (uno por línea) a continuación."
+        },
+        "032f6def0f9076885bcd8366ce324178": {
+            "text": "Para tener un valor predeterminado preseleccionado, introduzca el valor de la opción a continuación."
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Valor predeterminado"
+        },
+        "d1fd1babab2eaee3f04bcbc5278193d2": {
+            "text": "Para la selección de página predeterminada, el valor sería el número de ID de la página."
+        },
+        "5c6d4a4ac74797a290100dc74f6cd79d": {
+            "text": "IMPORTANTE: El valor predeterminado no se utiliza a menos que el campo sea obligatorio (vea la casilla “obligatorio” en esta pantalla)."
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Opciones"
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Introduzca las opciones que se pueden seleccionar, una por línea."
+        },
+        "be1ae5e510797cd29556ba58e16bb3cd": {
+            "text": "Para utilizar etiquetas de opción en varios idiomas, consulte las instrucciones debajo de este campo."
+        },
+        "e1d42070d11f4e125dd41933a7931336": {
+            "text": "Instrucciones:"
+        },
+        "c3a5b7cc9aad41a355971c9da775b523": {
+            "text": "Especifique una opción por línea."
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "Para mantener un valor y una etiqueta separados, sepárelos con un signo igual. Ejemplo: valor=Mi opción"
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "Para preceder su lista con una opción en blanco, introduzca solo un signo igual \"=\" como primera opción."
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "Para hacer que una opción esté seleccionada, precédala con un signo más. Ejemplo: +Mi opción"
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "Para crear un optgroup (grupo de opciones), aplique sangría a las opciones del grupo con 3 o más espacios."
+        },
+        "cc56b7dd49d4042aa921e44a93428c3f": {
+            "text": "Para añadir una línea horizontal, especifique 3 o más guiones en una línea sin nada más. Ejemplo: ---"
+        },
+        "318d7ecad4ade4ae80008273a964b97d": {
+            "text": "Instrucciones multiidioma:"
+        },
+        "f189fffae88b8e320c77d585dda388d4": {
+            "text": "Recomendamos usar `value=label`, donde `value` es el mismo en todos los idiomas y `label` se traduce."
+        },
+        "276062e72d8dad493a3c12ee48129c09": {
+            "text": "Primero defina las opciones de su idioma predeterminado y luego copie y pegue en los otros idiomas y traduzca las etiquetas."
+        },
+        "1de150b2c32ea78f720ed5680ede3e36": {
+            "text": "Las opciones seleccionadas y los optgroups se definen en el idioma predeterminado; las demás entradas son solo para la traducción de etiquetas."
+        },
+        "6fad098a8ac595a164cf68a53d2669ec": {
+            "text": "Las etiquetas que no están traducidas heredan la etiqueta del idioma predeterminado."
+        },
+        "f645f1e738bbb01f10d1fdbdc5ca2d5f": {
+            "text": "Las etiquetas de optgroup se pueden traducir en otros idiomas como `Etiqueta predeterminada=Etiqueta traducida`"
+        }
+    }
+}
