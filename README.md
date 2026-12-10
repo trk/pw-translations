@@ -1,5 +1,7 @@
 # ProcessWire Core Translations (`pw-translations`)
 
+> **Documentation:** [docs.totoglu.com/pw-translations/](https://docs.totoglu.com/pw-translations/)
+
 Version-tracked, multi-language localization repository and CLI toolchain for **ProcessWire 3.x** core (`wire/`).
 
 Each language directory (`tr/`, `de/`, `fr/`, ...) stores pure ProcessWire `LanguageTranslator` textdomain JSON files and compiles into a flat, ready-to-upload `<lang>.zip` archive on every GitHub Release.
